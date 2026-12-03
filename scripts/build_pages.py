@@ -195,6 +195,8 @@ def body_lines(req, rs, notes, lang):
                 lines += ['[.req]']
             if prev is not None:
                 lines.append('')
+            if t.startswith('[') and t.endswith(']'):
+                t += '{empty}'  # else Asciidoctor reads the whole line as a block attribute list
             lines.append(t)
         else:
             t, x = inline(r[2], notes, lang)

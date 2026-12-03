@@ -283,7 +283,7 @@ Os requisitos desta seção referem-se às funcionalidades do SIGAD para apoiar 
 [.en]
 --
 [.req]
-[.req-id]#1.1.1# [.ob.ob-o]#O#{nbsp} A SIGAD must include, and be compatible with, the classification scheme of the body or entity, with the following information:footnote:[The __obligation__ field uses the following classification: O – mandatory; AD – highly desirable; F – optional.]
+[.req-id]#1.1.1# [.ob.ob-o]#O#{nbsp} A SIGAD must include, and be compatible with, the classification scheme of the body or entity, with the following information:footnote:[The __obligation__ field uses the following classification: O – mandatory; AD – highly desirable; F – optional.]{empty}
 
 * class identifier;
 * class name;
