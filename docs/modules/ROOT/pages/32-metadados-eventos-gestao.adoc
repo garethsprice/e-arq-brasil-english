@@ -1,5 +1,5 @@
 = 2 Management events
-:title-pt: 2 Eventos de gestão
+:page-title-pt: 2 Eventos de gestão
 :page-toclevels: 2
 
 [[p156]]
@@ -17,10 +17,8 @@ Estas informações referem-se às informações relacionadas ao controle do cic
 --
 ====
 
-== 2.1 Life-cycle management events
-
-[.pt-h]
-2.1 Eventos de gestão do ciclo de vida
+[#_2_1_life_cycle_management_events]
+== [.h-en]##2.1 Life-cycle management events##[.h-pt]##2.1 Eventos de gestão do ciclo de vida##
 
 [.pair]
 ====
@@ -162,10 +160,8 @@ Os eventos de gestão do ciclo de vida previstos são:
 --
 ====
 
-=== ECV1. Capture
-
-[.pt-h]
-ECV1. Captura
+[#_ecv1_capture]
+=== [.h-en]##ECV1. Capture##[.h-pt]##ECV1. Captura##
 
 [.pair]
 ====
@@ -181,10 +177,8 @@ Descreve a captura do documento.
 --
 ====
 
-=== ECV2. Transfer – Sending
-
-[.pt-h]
-ECV2. Transferência – Envio
+[#_ecv2_transfer_sending]
+=== [.h-en]##ECV2. Transfer – Sending##[.h-pt]##ECV2. Transferência – Envio##
 
 [.pair]
 ====
@@ -228,10 +222,8 @@ Deve ser feito um registro para cada lote transferido.
 --
 ====
 
-=== ECV3. Transfer – Receipt
-
-[.pt-h]
-ECV3. Transferência – Recebimento
+[#_ecv3_transfer_receipt]
+=== [.h-en]##ECV3. Transfer – Receipt##[.h-pt]##ECV3. Transferência – Recebimento##
 
 [.pair]
 ====
@@ -275,10 +267,8 @@ Deve ser feito um registro para cada lote transferido.
 --
 ====
 
-=== ECV4. Transfer to permanent custody – Sending
-
-[.pt-h]
-ECV4. Recolhimento – Envio
+[#_ecv4_transfer_to_permanent_custody_sending]
+=== [.h-en]##ECV4. Transfer to permanent custody – Sending##[.h-pt]##ECV4. Recolhimento – Envio##
 
 [.pair]
 ====
@@ -308,10 +298,8 @@ Registrar no elemento __Detalhe do evento__ informações complementares, tais c
 --
 ====
 
-=== ECV5. Destruction
-
-[.pt-h]
-ECV5. Eliminação
+[#_ecv5_destruction]
+=== [.h-en]##ECV5. Destruction##[.h-pt]##ECV5. Eliminação##
 
 [.pair]
 ====
@@ -356,10 +344,8 @@ Nota: a eliminação é precedida por uma avaliação, feita fora do sistema e q
 ====
 
 [[p157]]
-=== ECV6. Access restriction
-
-[.pt-h]
-[.pg]#p.{nbsp}157# ECV6. Restrição de acesso
+[#_ecv6_access_restriction]
+=== [.h-en]##ECV6. Access restriction##[.h-pt]##[.pg]#p.{nbsp}157# ECV6. Restrição de acesso##
 
 [.pair]
 ====
@@ -403,10 +389,8 @@ Quanto às demais hipóteses de sigilo, registrar no elemento __Detalhe do event
 --
 ====
 
-=== ECV7. Change of access restriction
-
-[.pt-h]
-ECV7. Alteração da restrição de acesso
+[#_ecv7_change_of_access_restriction]
+=== [.h-en]##ECV7. Change of access restriction##[.h-pt]##ECV7. Alteração da restrição de acesso##
 
 [.pair]
 ====
@@ -450,10 +434,8 @@ Quanto à retirada das demais hipóteses de sigilo, registrar no elemento __Deta
 --
 ====
 
-=== 2.1.1 Event identifier
-
-[.pt-h]
-2.1.1 Identificador do evento
+[#_2_1_1_event_identifier]
+=== [.h-en]##2.1.1 Event identifier##[.h-pt]##2.1.1 Identificador do evento##
 
 [.pair.tbl]
 ====
@@ -522,10 +504,8 @@ Quanto à retirada das demais hipóteses de sigilo, registrar no elemento __Deta
 ====
 
 [[p158]]
-=== 2.1.2 Event type
-
-[.pt-h]
-[.pg]#p.{nbsp}158# 2.1.2 Tipo de evento
+[#_2_1_2_event_type]
+=== [.h-en]##2.1.2 Event type##[.h-pt]##[.pg]#p.{nbsp}158# 2.1.2 Tipo de evento##
 
 [.pair.tbl]
 ====
@@ -609,10 +589,8 @@ Quanto à retirada das demais hipóteses de sigilo, registrar no elemento __Deta
 --
 ====
 
-=== 2.1.3 Case file/dossier identifier
-
-[.pt-h]
-2.1.3 Identificador do processo/dossiê
+[#_2_1_3_case_file_dossier_identifier]
+=== [.h-en]##2.1.3 Case file/dossier identifier##[.h-pt]##2.1.3 Identificador do processo/dossiê##
 
 [.pair.tbl]
 ====
@@ -681,10 +659,8 @@ Quanto à retirada das demais hipóteses de sigilo, registrar no elemento __Deta
 ====
 
 [[p159]]
-=== 2.1.4 Document identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}159# 2.1.4 Identificador do documento
+[#_2_1_4_document_identifier]
+=== [.h-en]##2.1.4 Document identifier##[.h-pt]##[.pg]#p.{nbsp}159# 2.1.4 Identificador do documento##
 
 [.pair.tbl]
 ====
@@ -754,10 +730,8 @@ Obrigatório para eventos de transferência (ECV4 e ECV5), para identificar os d
 --
 ====
 
-=== 2.1.5 Batch identifier
-
-[.pt-h]
-2.1.5 Identificador do lote
+[#_2_1_5_batch_identifier]
+=== [.h-en]##2.1.5 Batch identifier##[.h-pt]##2.1.5 Identificador do lote##
 
 [.pair.tbl]
 ====
@@ -826,10 +800,8 @@ Obrigatório para eventos de transferência (ECV4 e ECV5), para identificar os d
 ====
 
 [[p160]]
-=== 2.1.6 Event date and time
-
-[.pt-h]
-[.pg]#p.{nbsp}160# 2.1.6 Data e hora do evento
+[#_2_1_6_event_date_and_time]
+=== [.h-en]##2.1.6 Event date and time##[.h-pt]##[.pg]#p.{nbsp}160# 2.1.6 Data e hora do evento##
 
 [.pair.tbl]
 ====
@@ -897,10 +869,8 @@ Obrigatório para eventos de transferência (ECV4 e ECV5), para identificar os d
 --
 ====
 
-=== 2.1.7 Agent responsible for the event
-
-[.pt-h]
-2.1.7 Agente responsável pelo evento
+[#_2_1_7_agent_responsible_for_the_event]
+=== [.h-en]##2.1.7 Agent responsible for the event##[.h-pt]##2.1.7 Agente responsável pelo evento##
 
 [.pair.tbl]
 ====
@@ -983,10 +953,8 @@ Alteração da restrição de acesso: responsável pela restrição de acesso
 ====
 
 [[p161]]
-=== 2.1.8 Event details
-
-[.pt-h]
-[.pg]#p.{nbsp}161# 2.1.8 Detalhes do evento
+[#_2_1_8_event_details]
+=== [.h-en]##2.1.8 Event details##[.h-pt]##[.pg]#p.{nbsp}161# 2.1.8 Detalhes do evento##
 
 [.pair.tbl]
 ====
@@ -1054,10 +1022,8 @@ Alteração da restrição de acesso: responsável pela restrição de acesso
 --
 ====
 
-== 2.2 Case file/dossier management events
-
-[.pt-h]
-2.2 Eventos de gestão do processo/dossiê
+[#_2_2_case_file_dossier_management_events]
+== [.h-en]##2.2 Case file/dossier management events##[.h-pt]##2.2 Eventos de gestão do processo/dossiê##
 
 [.pair]
 ====
@@ -1264,10 +1230,8 @@ Os eventos de gestão de processo previstos são:
 ====
 
 [[p162]]
-=== 2.2.1 Event identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}162# 2.2.1 Identificador do evento
+[#_2_2_1_event_identifier]
+=== [.h-en]##2.2.1 Event identifier##[.h-pt]##[.pg]#p.{nbsp}162# 2.2.1 Identificador do evento##
 
 [.pair.tbl]
 ====
@@ -1335,10 +1299,8 @@ Os eventos de gestão de processo previstos são:
 --
 ====
 
-=== 2.2.2 Event type
-
-[.pt-h]
-2.2.2 Tipo de evento
+[#_2_2_2_event_type]
+=== [.h-en]##2.2.2 Event type##[.h-pt]##2.2.2 Tipo de evento##
 
 [.pair.tbl]
 ====
@@ -1427,10 +1389,8 @@ EPROC10. Tramitação – Recebimento
 ====
 
 [[p163]]
-=== 2.2.3 Case file/dossier identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}163# 2.2.3 Identificador do processo/dossiê
+[#_2_2_3_case_file_dossier_identifier]
+=== [.h-en]##2.2.3 Case file/dossier identifier##[.h-pt]##[.pg]#p.{nbsp}163# 2.2.3 Identificador do processo/dossiê##
 
 [.pair.tbl]
 ====
@@ -1498,10 +1458,8 @@ EPROC10. Tramitação – Recebimento
 --
 ====
 
-=== 2.2.4 Volume identifier
-
-[.pt-h]
-2.2.4 Identificador do volume
+[#_2_2_4_volume_identifier]
+=== [.h-en]##2.2.4 Volume identifier##[.h-pt]##2.2.4 Identificador do volume##
 
 [.pair.tbl]
 ====
@@ -1572,10 +1530,8 @@ Esse metadado só deve ser registrado nos eventos de abertura e encerramento de 
 ====
 
 [[p164]]
-=== 2.2.5 Event date and time
-
-[.pt-h]
-[.pg]#p.{nbsp}164# 2.2.5 Data e hora do evento
+[#_2_2_5_event_date_and_time]
+=== [.h-en]##2.2.5 Event date and time##[.h-pt]##[.pg]#p.{nbsp}164# 2.2.5 Data e hora do evento##
 
 [.pair.tbl]
 ====
@@ -1643,10 +1599,8 @@ Esse metadado só deve ser registrado nos eventos de abertura e encerramento de 
 --
 ====
 
-=== 2.2.6 Agent responsible for the event
-
-[.pt-h]
-2.2.6 Agente responsável pelo evento
+[#_2_2_6_agent_responsible_for_the_event]
+=== [.h-en]##2.2.6 Agent responsible for the event##[.h-pt]##2.2.6 Agente responsável pelo evento##
 
 [.pair.tbl]
 ====
@@ -1715,10 +1669,8 @@ Esse metadado só deve ser registrado nos eventos de abertura e encerramento de 
 ====
 
 [[p165]]
-=== 2.2.7 Document identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}165# 2.2.7 Identificador do documento
+[#_2_2_7_document_identifier]
+=== [.h-en]##2.2.7 Document identifier##[.h-pt]##[.pg]#p.{nbsp}165# 2.2.7 Identificador do documento##
 
 [.pair.tbl]
 ====

@@ -170,8 +170,12 @@ footer.footer a { color: #1a1a1a; }
 
 /* ---------- Side-by-side reading (EN | PT) ---------- */
 .doc { font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; font-size: 1.05rem; line-height: 1.65; }
-.doc .title-pt { margin-top: -.5rem; color: #52596B; font-style: italic; }
-.doc .pt-h { color: #52596B; font-style: italic; margin-top: -.6rem; font-size: .95rem; }
+/* bilingual headings: [.h-en] + [.h-pt] inside one real heading */
+.doc .h-pt { display: block; color: #52596B; font-style: italic; font-weight: normal; font-size: .62em; line-height: 1.35; margin-top: .15em; }
+html[data-lang-mode="en"] .doc .h-pt { display: none; }
+.toc .h-pt { display: none; }
+html[data-lang-mode="pt"] .doc .h-en, html[data-lang-mode="pt"] .toc .h-en { display: none; }
+html[data-lang-mode="pt"] .doc .h-pt, html[data-lang-mode="pt"] .toc .h-pt { display: inline; color: inherit; font-style: inherit; font-weight: inherit; font-size: inherit; line-height: inherit; margin: 0; }
 
 .doc .exampleblock.pair { margin: 0; }
 .doc .exampleblock.pair > .content { background: none; border: 0; padding: 0; box-shadow: none; }
@@ -189,11 +193,18 @@ html[data-lang-mode="both"] aside.toc.sidebar { display: none; }
   html[data-lang-mode="both"] .doc .exampleblock.pair > .content::after { display: none; content: none; }
   html[data-lang-mode="both"] .doc .exampleblock.pair > .content > .pt { order: 2; border-left: 1px solid #E4E6EB; padding-left: 1.25rem; }
   html[data-lang-mode="both"] .doc .exampleblock.pair > .content > .en { order: 1; }
+  html[data-lang-mode="both"] .doc:not(.essay) :is(h1.page, h2, h3, h4, h5, h6):has(> .h-pt) {
+    display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 2.5rem; align-items: start;
+  }
+  html[data-lang-mode="both"] .doc:not(.essay) :is(h1.page, h2, h3, h4, h5, h6) > .h-pt {
+    font-size: 1em; font-style: inherit; font-weight: inherit; line-height: inherit; margin: 0; color: #3d4250;
+    border-left: 1px solid #E4E6EB; padding-left: 1.25rem;
+  }
 }
 @media screen and (max-width: 899.5px) {
   html[data-lang-mode="both"] .doc .exampleblock.pair .pt { font-size: .9em; border-left: 2px solid #E4E6EB; padding-left: .75rem; }
 }
-html[data-lang-mode="en"] .doc .pt, html[data-lang-mode="en"] .doc .pt-h, html[data-lang-mode="en"] .doc .title-pt { display: none; }
+html[data-lang-mode="en"] .doc .pt { display: none; }
 html[data-lang-mode="pt"] .doc .en { display: none; }
 html[data-lang-mode="pt"] .doc .pt { color: #1a1a1a; }
 

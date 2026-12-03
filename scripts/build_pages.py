@@ -32,6 +32,15 @@ REQ = re.compile(r'^\{req:([\d.]+)\|(O|AD|F)\}\s*', re.S)
 LIST = re.compile(r'^( *)[-•] (.*)$')
 
 
+
+def section_id(md, seen):
+    """Stable section id from the English heading, in Asciidoctor's default style."""
+    t = re.sub(r'\[\^[^\]]*\]', '', md)
+    t = re.sub(r'[*`\\]', '', t).lower()
+    sid = '_' + re.sub(r'\W+', '_', t).strip('_')
+    seen[sid] = seen.get(sid, 0) + 1
+    return sid if seen[sid] == 1 else f'{sid}_{seen[sid]}'
+
 def parse(path):
     text = path.read_text(encoding='utf-8')
     raw = [b.strip('\n') for b in re.split(r'\n[ \t]*\n', text) if b.strip()]
@@ -300,7 +309,7 @@ def build(name):
 
     heads = [k for k in kinds_pt if k.startswith('h')]
     top = min(int(k[1]) for k in heads) if heads else None
-    out, pending, title_done = [], None, False
+    out, pending, title_done, seen_ids = [], None, False, {}
     for (k, ptv), (_, env) in zip(pt, en):
         if k == 'page':
             pending = ptv
@@ -311,13 +320,15 @@ def build(name):
         if k.startswith('h'):
             lvl = int(k[1])
             if lvl == top and not title_done:
-                out[:0] = [f'= {inline(env)[0]}', f':title-pt: {inline(ptv)[0]}', ':page-toclevels: 2', '']
+                out[:0] = [f'= {inline(env)[0]}', f':page-title-pt: {inline(ptv)[0]}', ':page-toclevels: 2', '']
                 title_done = True
                 out += anchor
                 continue
             h_en = inline(env, en_notes, 'en')[0]
             h_pt, extra = inline(ptv, pt_notes, 'pt')
-            out += anchor + ['=' * (lvl - top + 1) + ' ' + h_en, '', '[.pt-h]', mark + h_pt, '']
+            assert '##' not in h_en + h_pt, f'nested unconstrained mark in heading: {env}'
+            sid = section_id(env, seen_ids)
+            out += anchor + [f'[#{sid}]', '=' * (lvl - top + 1) + f' [.h-en]##{h_en}##[.h-pt]##{mark}{h_pt}##', '']
             if extra:
                 out += fn_lines(extra)[1:] + ['']
         elif k == 'quote':

@@ -1,5 +1,5 @@
 = 6 Preservation events
-:title-pt: 6 Eventos de preservação
+:page-title-pt: 6 Eventos de preservação
 :page-toclevels: 2
 
 [[p193]]
@@ -143,10 +143,8 @@ Os eventos de preservação previstos são:
 --
 ====
 
-== EPRES1 Compression
-
-[.pt-h]
-EPRES1 Compressão
+[#_epres1_compression]
+== [.h-en]##EPRES1 Compression##[.h-pt]##EPRES1 Compressão##
 
 [.pair]
 ====
@@ -162,10 +160,8 @@ Registro da compressão ou descompressão de componentes digitais.
 --
 ====
 
-== EPRES2 Decipherment
-
-[.pt-h]
-EPRES2 Decifração
+[#_epres2_decipherment]
+== [.h-en]##EPRES2 Decipherment##[.h-pt]##EPRES2 Decifração##
 
 [.pair]
 ====
@@ -181,10 +177,8 @@ Registro da decifração de componentes digitais criptografados.
 --
 ====
 
-== EPRES3 Digital signature validation
-
-[.pt-h]
-EPRES3 Validação de assinatura digital
+[#_epres3_digital_signature_validation]
+== [.h-en]##EPRES3 Digital signature validation##[.h-pt]##EPRES3 Validação de assinatura digital##
 
 [.pair]
 ====
@@ -200,10 +194,8 @@ Registro da validação da assinatura digital de um documento, no momento da cap
 --
 ====
 
-== EPRES4 Hash calculation
-
-[.pt-h]
-EPRES4 Cálculo __hash__
+[#_epres4_hash_calculation]
+== [.h-en]##EPRES4 Hash calculation##[.h-pt]##EPRES4 Cálculo __hash__##
 
 [.pair]
 ====
@@ -220,10 +212,8 @@ Registro do cálculo __hash__ do arquivo, a ser armazenado no elemento de metada
 ====
 
 [[p194]]
-== EPRES5 Fixity checkfootnote:[Fixity checking is a preservation event that consists of verifying the integrity of the bitstream that makes up a digital component. It is carried out by comparing the result of the hash calculation with the value stored in the metadata element __earq.componente.fixidade__. Not to be confused with fixedness of documentary form, which concerns maintaining the form of a document, that is, the guarantee that its documentary appearance or presentation remains the same each time the document is manifested, or can be altered only according to fixed rules (i.e., it has bounded variability). It is important to note that loss of bit integrity does not necessarily imply loss of integrity of the conceptual document, which occurs only when its form and content are altered, lawfully or unlawfully.]
-
-[.pt-h]
-[.pg]#p.{nbsp}194# EPRES5 Verificação de fixidade^[72]^
+[#_epres5_fixity_check]
+== [.h-en]##EPRES5 Fixity checkfootnote:[Fixity checking is a preservation event that consists of verifying the integrity of the bitstream that makes up a digital component. It is carried out by comparing the result of the hash calculation with the value stored in the metadata element __earq.componente.fixidade__. Not to be confused with fixedness of documentary form, which concerns maintaining the form of a document, that is, the guarantee that its documentary appearance or presentation remains the same each time the document is manifested, or can be altered only according to fixed rules (i.e., it has bounded variability). It is important to note that loss of bit integrity does not necessarily imply loss of integrity of the conceptual document, which occurs only when its form and content are altered, lawfully or unlawfully.]##[.h-pt]##[.pg]#p.{nbsp}194# EPRES5 Verificação de fixidade^[72]^##
 
 [.fn-pt]
 ^[72]^ A verificação da fixidade é um evento de preservação que consiste em verificar a integridade da cadeia de bits que constitui um componente digital. É realizada por meio da comparação do resultado do cálculo __hash__ com o valor armazenado no metadado __earq.componente.fixidade__. Não confundir com fixidez da forma documental, que diz respeito à manutenção da forma de um documento, ou seja, a garantia de que sua aparência ou apresentação documental permanece a mesma cada vez que o documento é manifestado, ou pode ser alterada segundo regras fixas (i.e., é dotado de variabilidade limitada). É importante notar que a perda da integridade dos bits não implica necessariamente a perda da integridade do documento conceitual, que só se dá quando há alteração na sua forma e conteúdo, de maneira lícita ou ilícita.
@@ -242,10 +232,8 @@ Registro da verificação da fixidade do componente digital.
 --
 ====
 
-== EPRES6 Migration
-
-[.pt-h]
-EPRES6 Migração
+[#_epres6_migration]
+== [.h-en]##EPRES6 Migration##[.h-pt]##EPRES6 Migração##
 
 [.pair]
 ====
@@ -261,10 +249,8 @@ Registro de procedimento de migração do componente digital.
 --
 ====
 
-== EPRES7 Replication
-
-[.pt-h]
-EPRES7 Replicação
+[#_epres7_replication]
+== [.h-en]##EPRES7 Replication##[.h-pt]##EPRES7 Replicação##
 
 [.pair]
 ====
@@ -280,10 +266,8 @@ Registro de procedimento de replicação do componente digital.
 --
 ====
 
-== EPRES8 Virus check
-
-[.pt-h]
-EPRES8 Verificação de vírus
+[#_epres8_virus_check]
+== [.h-en]##EPRES8 Virus check##[.h-pt]##EPRES8 Verificação de vírus##
 
 [.pair]
 ====
@@ -299,10 +283,8 @@ Registro de verificação de vírus no componente digital.
 --
 ====
 
-== EPRES9 Validation
-
-[.pt-h]
-EPRES9 Validação
+[#_epres9_validation]
+== [.h-en]##EPRES9 Validation##[.h-pt]##EPRES9 Validação##
 
 [.pair]
 ====
@@ -318,10 +300,8 @@ Registro da validação do documento.
 --
 ====
 
-== 6.1 Event identifier
-
-[.pt-h]
-6.1 Identificador do evento
+[#_6_1_event_identifier]
+== [.h-en]##6.1 Event identifier##[.h-pt]##6.1 Identificador do evento##
 
 [.pair.tbl]
 ====
@@ -390,10 +370,8 @@ Registro da validação do documento.
 ====
 
 [[p195]]
-== 6.2 Event type
-
-[.pt-h]
-[.pg]#p.{nbsp}195# 6.2 Tipo de evento
+[#_6_2_event_type]
+== [.h-en]##6.2 Event type##[.h-pt]##[.pg]#p.{nbsp}195# 6.2 Tipo de evento##
 
 [.pair.tbl]
 ====
@@ -479,10 +457,8 @@ Registro da validação do documento.
 --
 ====
 
-== 6.3 Digital component
-
-[.pt-h]
-6.3 Componente digital
+[#_6_3_digital_component]
+== [.h-en]##6.3 Digital component##[.h-pt]##6.3 Componente digital##
 
 [.pair.tbl]
 ====
@@ -551,10 +527,8 @@ Registro da validação do documento.
 ====
 
 [[p196]]
-== 6.4 Event date and time
-
-[.pt-h]
-[.pg]#p.{nbsp}196# 6.4 Data e hora do evento
+[#_6_4_event_date_and_time]
+== [.h-en]##6.4 Event date and time##[.h-pt]##[.pg]#p.{nbsp}196# 6.4 Data e hora do evento##
 
 [.pair.tbl]
 ====
@@ -622,10 +596,8 @@ Registro da validação do documento.
 --
 ====
 
-== 6.5 Agent responsible for the event
-
-[.pt-h]
-6.5 Agente responsável pelo evento
+[#_6_5_agent_responsible_for_the_event]
+== [.h-en]##6.5 Agent responsible for the event##[.h-pt]##6.5 Agente responsável pelo evento##
 
 [.pair.tbl]
 ====
@@ -694,10 +666,8 @@ Registro da validação do documento.
 ====
 
 [[p197]]
-== 6.6 Event outcome
-
-[.pt-h]
-[.pg]#p.{nbsp}197# 6.6 Resultado do evento
+[#_6_6_event_outcome]
+== [.h-en]##6.6 Event outcome##[.h-pt]##[.pg]#p.{nbsp}197# 6.6 Resultado do evento##
 
 [.pair.tbl]
 ====
@@ -773,10 +743,8 @@ __CV-01 [código para registrar que o__ checksum __foi validado].__
 --
 ====
 
-== 6.7 Event details
-
-[.pt-h]
-6.7 Detalhes do evento
+[#_6_7_event_details]
+== [.h-en]##6.7 Event details##[.h-pt]##6.7 Detalhes do evento##
 
 [.pair.tbl]
 ====

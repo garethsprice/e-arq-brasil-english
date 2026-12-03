@@ -1,5 +1,5 @@
 = 1 Document
-:title-pt: 1 Documento
+:page-title-pt: 1 Documento
 :page-toclevels: 2
 
 [[p122]]
@@ -31,10 +31,8 @@ Alguns elementos de metadados de identificação devem ser aplicados nos três, 
 --
 ====
 
-== 1.1 Document identifier
-
-[.pt-h]
-1.1 Identificador do documento
+[#_1_1_document_identifier]
+== [.h-en]##1.1 Document identifier##[.h-pt]##1.1 Identificador do documento##
 
 [.pair.tbl]
 ====
@@ -154,10 +152,8 @@ As instituições devem seguir normas específicas em seu âmbito de atuação o
 ====
 
 [[p123]]
-== 1.2 Document number
-
-[.pt-h]
-[.pg]#p.{nbsp}123# 1.2 Número do documento
+[#_1_2_document_number]
+== [.h-en]##1.2 Document number##[.h-pt]##[.pg]#p.{nbsp}123# 1.2 Número do documento##
 
 [.pair.tbl]
 ====
@@ -260,10 +256,8 @@ As instituições devem seguir normas específicas em seu âmbito de atuação o
 ====
 
 [[p124]]
-== 1.3 Registry number
-
-[.pt-h]
-[.pg]#p.{nbsp}124# 1.3 Número do protocolo
+[#_1_3_registry_number]
+== [.h-en]##1.3 Registry number##[.h-pt]##[.pg]#p.{nbsp}124# 1.3 Número do protocolo##
 
 [.pair.tbl]
 ====
@@ -364,10 +358,8 @@ Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
 ====
 
 [[p125]]
-== 1.4 Case file/dossier identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}125# 1.4 Identificador do processo/dossiê
+[#_1_4_case_file_dossier_identifier]
+== [.h-en]##1.4 Case file/dossier identifier##[.h-pt]##[.pg]#p.{nbsp}125# 1.4 Identificador do processo/dossiê##
 
 [.pair.tbl]
 ====
@@ -472,10 +464,8 @@ As instituições devem seguir normas específicas em seu âmbito de atuação o
 ====
 
 [[p126]]
-== 1.5 Case file registry number
-
-[.pt-h]
-[.pg]#p.{nbsp}126# 1.5 Número de protocolo do processo
+[#_1_5_case_file_registry_number]
+== [.h-en]##1.5 Case file registry number##[.h-pt]##[.pg]#p.{nbsp}126# 1.5 Número de protocolo do processo##
 
 [.pair.tbl]
 ====
@@ -580,10 +570,8 @@ Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
 ====
 
 [[p127]]
-== 1.6 Volume identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}127# 1.6 Identificador do volume
+[#_1_6_volume_identifier]
+== [.h-en]##1.6 Volume identifier##[.h-pt]##[.pg]#p.{nbsp}127# 1.6 Identificador do volume##
 
 [.pair.tbl]
 ====
@@ -688,10 +676,8 @@ As instituições devem seguir normas específicas em seu âmbito de atuação o
 ====
 
 [[p128]]
-== 1.7 Volume number
-
-[.pt-h]
-[.pg]#p.{nbsp}128# 1.7 Número do volume
+[#_1_7_volume_number]
+== [.h-en]##1.7 Volume number##[.h-pt]##[.pg]#p.{nbsp}128# 1.7 Número do volume##
 
 [.pair.tbl]
 ====
@@ -786,10 +772,8 @@ Documento: -
 ====
 
 [[p129]]
-== 1.8 Medium type
-
-[.pt-h]
-[.pg]#p.{nbsp}129# 1.8 Tipo de meio
+[#_1_8_medium_type]
+== [.h-en]##1.8 Medium type##[.h-pt]##[.pg]#p.{nbsp}129# 1.8 Tipo de meio##
 
 [.pair.tbl]
 ====
@@ -888,10 +872,8 @@ Ver elemento __1.29__ (Relação com outros documentos).
 ====
 
 [[p130]]
-== 1.9 Status
-
-[.pt-h]
-[.pg]#p.{nbsp}130# 1.9 Status
+[#_1_9_status]
+== [.h-en]##1.9 Status##[.h-pt]##[.pg]#p.{nbsp}130# 1.9 Status##
 
 [.pair.tbl]
 ====
@@ -1000,10 +982,8 @@ Valores sugeridos: minuta, original, cópia.
 ====
 
 [[p131]]
-== 1.10 Version identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}131# 1.10 Identificador de versão
+[#_1_10_version_identifier]
+== [.h-en]##1.10 Version identifier##[.h-pt]##[.pg]#p.{nbsp}131# 1.10 Identificador de versão##
 
 [.pair.tbl]
 ====
@@ -1100,10 +1080,8 @@ Versões de documentos podem integrar processos e/ou dossiês.
 ====
 
 [[p132]]
-== 1.11 Title
-
-[.pt-h]
-[.pg]#p.{nbsp}132# 1.11 Título
+[#_1_11_title]
+== [.h-en]##1.11 Title##[.h-pt]##[.pg]#p.{nbsp}132# 1.11 Título##
 
 [.pair.tbl]
 ====
@@ -1210,10 +1188,8 @@ Dublin Core: Título (__dc.title__)
 ====
 
 [[p133]]
-== 1.12 Description
-
-[.pt-h]
-[.pg]#p.{nbsp}133# 1.12 Descrição
+[#_1_12_description]
+== [.h-en]##1.12 Description##[.h-pt]##[.pg]#p.{nbsp}133# 1.12 Descrição##
 
 [.pair.tbl]
 ====
@@ -1312,10 +1288,8 @@ Dublin Core: Descrição (__dc.description__)
 ====
 
 [[p134]]
-== 1.13 Subject
-
-[.pt-h]
-[.pg]#p.{nbsp}134# 1.13 Assunto
+[#_1_13_subject]
+== [.h-en]##1.13 Subject##[.h-pt]##[.pg]#p.{nbsp}134# 1.13 Assunto##
 
 [.pair.tbl]
 ====
@@ -1414,10 +1388,8 @@ Dublin Core: Assunto (__dc.subject__)
 ====
 
 [[p135]]
-== 1.14 Author
-
-[.pt-h]
-[.pg]#p.{nbsp}135# 1.14 Autor
+[#_1_14_author]
+== [.h-en]##1.14 Author##[.h-pt]##[.pg]#p.{nbsp}135# 1.14 Autor##
 
 [.pair.tbl]
 ====
@@ -1525,10 +1497,8 @@ e-PMG: criador.autor (__creator.autor__)
 ====
 
 [[p136]]
-== 1.15 Addressee
-
-[.pt-h]
-[.pg]#p.{nbsp}136# 1.15 Destinatário
+[#_1_15_addressee]
+== [.h-en]##1.15 Addressee##[.h-pt]##[.pg]#p.{nbsp}136# 1.15 Destinatário##
 
 [.pair.tbl]
 ====
@@ -1639,10 +1609,8 @@ __Cidadãos brasileiros__
 ====
 
 [[p137]]
-== 1.16 Originator
-
-[.pt-h]
-[.pg]#p.{nbsp}137# 1.16 Originador
+[#_1_16_originator]
+== [.h-en]##1.16 Originator##[.h-pt]##[.pg]#p.{nbsp}137# 1.16 Originador##
 
 [.pair.tbl]
 ====
@@ -1741,10 +1709,8 @@ Documento: Não repetível
 ====
 
 [[p138]]
-== 1.17 Writer
-
-[.pt-h]
-[.pg]#p.{nbsp}138# 1.17 Redator
+[#_1_17_writer]
+== [.h-en]##1.17 Writer##[.h-pt]##[.pg]#p.{nbsp}138# 1.17 Redator##
 
 [.pair.tbl]
 ====
@@ -1843,10 +1809,8 @@ Documento: Repetível
 ====
 
 [[p139]]
-== 1.18 Interested party
-
-[.pt-h]
-[.pg]#p.{nbsp}139# 1.18 Interessado
+[#_1_18_interested_party]
+== [.h-en]##1.18 Interested party##[.h-pt]##[.pg]#p.{nbsp}139# 1.18 Interessado##
 
 [.pair.tbl]
 ====
@@ -1963,10 +1927,8 @@ Pode-se fazer o cadastro de interessados internos da organização por categoria
 ====
 
 [[p140]]
-== 1.19 Digital component identifier
-
-[.pt-h]
-[.pg]#p.{nbsp}140# 1.19 Identificador do componente digital
+[#_1_19_digital_component_identifier]
+== [.h-en]##1.19 Digital component identifier##[.h-pt]##[.pg]#p.{nbsp}140# 1.19 Identificador do componente digital##
 
 [.pair.tbl]
 ====
@@ -2067,10 +2029,8 @@ __A mesma situação aplica-se a documentos estruturados em bases de dados.__
 ====
 
 [[p141]]
-== 1.20 Genre
-
-[.pt-h]
-[.pg]#p.{nbsp}141# 1.20 Gênero
+[#_1_20_genre]
+== [.h-en]##1.20 Genre##[.h-pt]##[.pg]#p.{nbsp}141# 1.20 Gênero##
 
 [.pair.tbl]
 ====
@@ -2174,10 +2134,8 @@ e-PMG: Tipo^[56]^ (__type__)
 ====
 
 [[p142]]
-== 1.21 Species
-
-[.pt-h]
-[.pg]#p.{nbsp}142# 1.21 Espécie
+[#_1_21_species]
+== [.h-en]##1.21 Species##[.h-pt]##[.pg]#p.{nbsp}142# 1.21 Espécie##
 
 [.pair.tbl]
 ====
@@ -2279,10 +2237,8 @@ Relaciona-se com tipo documental; descrição e título.
 ====
 
 [[p143]]
-== 1.22 Type
-
-[.pt-h]
-[.pg]#p.{nbsp}143# 1.22 Tipo
+[#_1_22_type]
+== [.h-en]##1.22 Type##[.h-pt]##[.pg]#p.{nbsp}143# 1.22 Tipo##
 
 [.pair.tbl]
 ====
@@ -2378,10 +2334,8 @@ Relaciona-se com espécie documental.
 ====
 
 [[p144]]
-== 1.23 Language
-
-[.pt-h]
-[.pg]#p.{nbsp}144# 1.23 Idioma
+[#_1_23_language]
+== [.h-en]##1.23 Language##[.h-pt]##[.pg]#p.{nbsp}144# 1.23 Idioma##
 
 [.pair.tbl]
 ====
@@ -2482,10 +2436,8 @@ Dublin Core: Linguagem (__dc.Language__)
 ====
 
 [[p145]]
-== 1.24 Number of sheets
-
-[.pt-h]
-[.pg]#p.{nbsp}145# 1.24 Quantidade de folhas
+[#_1_24_number_of_sheets]
+== [.h-en]##1.24 Number of sheets##[.h-pt]##[.pg]#p.{nbsp}145# 1.24 Quantidade de folhas##
 
 [.pair.tbl]
 ====
@@ -2588,10 +2540,8 @@ As instituições devem determinar as normas para esse tipo de ação.
 ====
 
 [[p146]]
-== 1.25 Sequential numbering of documents
-
-[.pt-h]
-[.pg]#p.{nbsp}146# 1.25 Numeração sequencial dos documentos
+[#_1_25_sequential_numbering_of_documents]
+== [.h-en]##1.25 Sequential numbering of documents##[.h-pt]##[.pg]#p.{nbsp}146# 1.25 Numeração sequencial dos documentos##
 
 [.pair.tbl]
 ====
@@ -2691,10 +2641,8 @@ Documento: Não repetível
 --
 ====
 
-== 1.26 Indication of annexes
-
-[.pt-h]
-1.26 Indicação de anexos
+[#_1_26_indication_of_annexes]
+== [.h-en]##1.26 Indication of annexes##[.h-pt]##1.26 Indicação de anexos##
 
 [.pair.tbl]
 ====
@@ -2783,10 +2731,8 @@ Documento: Não repetível
 ====
 
 [[p147]]
-== 1.27 Indication of annotation
-
-[.pt-h]
-[.pg]#p.{nbsp}147# 1.27 Indicação de anotação
+[#_1_27_indication_of_annotation]
+== [.h-en]##1.27 Indication of annotation##[.h-pt]##[.pg]#p.{nbsp}147# 1.27 Indicação de anotação##
 
 [.pair.tbl]
 ====
@@ -2876,10 +2822,8 @@ A anotação em si __**é**__ registrada em outro metadado ou em campo específi
 --
 ====
 
-== 1.28 Unit responsible for carrying out the action
-
-[.pt-h]
-1.28 Unidade responsável pela execução da ação
+[#_1_28_unit_responsible_for_carrying_out_the_action]
+== [.h-en]##1.28 Unit responsible for carrying out the action##[.h-pt]##1.28 Unidade responsável pela execução da ação##
 
 [.pair.tbl]
 ====
@@ -2968,10 +2912,8 @@ Documento: Não repetível
 ====
 
 [[p148]]
-== 1.29 Relationship with other documents
-
-[.pt-h]
-[.pg]#p.{nbsp}148# 1.29 Relação com outros documentos
+[#_1_29_relationship_with_other_documents]
+== [.h-en]##1.29 Relationship with other documents##[.h-pt]##[.pg]#p.{nbsp}148# 1.29 Relação com outros documentos##
 
 [.pair.tbl]
 ====
@@ -3098,10 +3040,8 @@ Dublin Core: Relação (__dc.Relation__)
 ====
 
 [[p149]]
-== 1.30 Access levels
-
-[.pt-h]
-[.pg]#p.{nbsp}149# 1.30 Níveis de acesso
+[#_1_30_access_levels]
+== [.h-en]##1.30 Access levels##[.h-pt]##[.pg]#p.{nbsp}149# 1.30 Níveis de acesso##
 
 [.pair.tbl]
 ====
@@ -3214,10 +3154,8 @@ Dublin Core: Direitos (__dc.rights__)
 ====
 
 [[p150]]
-== 1.31 Expected declassification
-
-[.pt-h]
-[.pg]#p.{nbsp}150# 1.31 Previsão de desclassificação
+[#_1_31_expected_declassification]
+== [.h-en]##1.31 Expected declassification##[.h-pt]##[.pg]#p.{nbsp}150# 1.31 Previsão de desclassificação##
 
 [.pair.tbl]
 ====
@@ -3314,10 +3252,8 @@ Documento: Não repetível
 ====
 
 [[p151]]
-== 1.32 Date of creation
-
-[.pt-h]
-[.pg]#p.{nbsp}151# 1.32 Data de produção
+[#_1_32_date_of_creation]
+== [.h-en]##1.32 Date of creation##[.h-pt]##[.pg]#p.{nbsp}151# 1.32 Data de produção##
 
 [.pair.tbl]
 ====
@@ -3415,10 +3351,8 @@ Dublin Core: Data (__dc.date.created__)
 --
 ====
 
-== 1.33 Place of creation
-
-[.pt-h]
-1.33 Local de produção
+[#_1_33_place_of_creation]
+== [.h-en]##1.33 Place of creation##[.h-pt]##1.33 Local de produção##
 
 [.pair.tbl]
 ====
@@ -3513,10 +3447,8 @@ Documento: Não repetível
 ====
 
 [[p152]]
-== 1.34 Class
-
-[.pt-h]
-[.pg]#p.{nbsp}152# 1.34 Classe
+[#_1_34_class]
+== [.h-en]##1.34 Class##[.h-pt]##[.pg]#p.{nbsp}152# 1.34 Classe##
 
 [.pair.tbl]
 ====
@@ -3614,10 +3546,8 @@ Documento: Não repetível
 ====
 
 [[p153]]
-== 1.35 Expected disposition
-
-[.pt-h]
-[.pg]#p.{nbsp}153# 1.35 Destinação prevista
+[#_1_35_expected_disposition]
+== [.h-en]##1.35 Expected disposition##[.h-pt]##[.pg]#p.{nbsp}153# 1.35 Destinação prevista##
 
 [.pair.tbl]
 ====
@@ -3725,10 +3655,8 @@ e-PMG: Destinação.ação (__disposal.action__)
 ====
 
 [[p154]]
-== 1.36 Retention period
-
-[.pt-h]
-[.pg]#p.{nbsp}154# 1.36 Prazo de guarda
+[#_1_36_retention_period]
+== [.h-en]##1.36 Retention period##[.h-pt]##[.pg]#p.{nbsp}154# 1.36 Prazo de guarda##
 
 [.pair.tbl]
 ====
@@ -3832,10 +3760,8 @@ e-PMG: Destinação.prazoDeGuarda (__disposal.timePeriod__)
 ====
 
 [[p155]]
-== 1.37 Location
-
-[.pt-h]
-[.pg]#p.{nbsp}155# 1.37 Localização
+[#_1_37_location]
+== [.h-en]##1.37 Location##[.h-pt]##[.pg]#p.{nbsp}155# 1.37 Localização##
 
 [.pair.tbl]
 ====

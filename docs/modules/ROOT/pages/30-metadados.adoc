@@ -1,5 +1,5 @@
 = Metadata
-:title-pt: Metadados
+:page-title-pt: Metadados
 :page-toclevels: 2
 
 [[p111]]
@@ -80,10 +80,8 @@ Os metadados relativos aos eventos (gestão do ciclo de vida, gestão do process
 ====
 
 [[p112]]
-== Methodology
-
-[.pt-h]
-[.pg]#p.{nbsp}112# Metodologia
+[#_methodology]
+== [.h-en]##Methodology##[.h-pt]##[.pg]#p.{nbsp}112# Metodologia##
 
 [.pair]
 ====
@@ -181,10 +179,8 @@ Esquemas, normas e padrões nacionais e internacionais foram usados como referê
 --
 ====
 
-== Organisation of the metadata scheme
-
-[.pt-h]
-Organização do esquema de metadados
+[#_organisation_of_the_metadata_scheme]
+== [.h-en]##Organisation of the metadata scheme##[.h-pt]##Organização do esquema de metadados##
 
 [.pair]
 ====
@@ -679,10 +675,8 @@ Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
 ====
 
 [[p116]]
-=== 1 Document
-
-[.pt-h]
-[.pg]#p.{nbsp}116# 1 Documento
+[#_1_document]
+=== [.h-en]##1 Document##[.h-pt]##[.pg]#p.{nbsp}116# 1 Documento##
 
 [.pair]
 ====
@@ -771,10 +765,8 @@ Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
 ====
 
 [[p117]]
-=== 2 Management event
-
-[.pt-h]
-[.pg]#p.{nbsp}117# 2 Evento de gestão
+[#_2_management_event]
+=== [.h-en]##2 Management event##[.h-pt]##[.pg]#p.{nbsp}117# 2 Evento de gestão##
 
 [.pair]
 ====
@@ -822,10 +814,8 @@ Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
 --
 ====
 
-=== 3 Class
-
-[.pt-h]
-3 Classe
+[#_3_class]
+=== [.h-en]##3 Class##[.h-pt]##3 Classe##
 
 [.pair]
 ====
@@ -866,10 +856,8 @@ Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
 ====
 
 [[p118]]
-=== 4 Class management events
-
-[.pt-h]
-[.pg]#p.{nbsp}118# 4 Eventos de gerenciamento de classe
+[#_4_class_management_events]
+=== [.h-en]##4 Class management events##[.h-pt]##[.pg]#p.{nbsp}118# 4 Eventos de gerenciamento de classe##
 
 [.pair]
 ====
@@ -895,10 +883,8 @@ Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
 --
 ====
 
-=== 5 Digital component
-
-[.pt-h]
-5 Componente digital
+[#_5_digital_component]
+=== [.h-en]##5 Digital component##[.h-pt]##5 Componente digital##
 
 [.pair]
 ====
@@ -942,10 +928,8 @@ Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
 --
 ====
 
-=== 6 Preservation event
-
-[.pt-h]
-6 Evento de preservação
+[#_6_preservation_event]
+=== [.h-en]##6 Preservation event##[.h-pt]##6 Evento de preservação##
 
 [.pair]
 ====
@@ -973,10 +957,8 @@ Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
 --
 ====
 
-=== 7 Agent
-
-[.pt-h]
-7 Agente
+[#_7_agent]
+=== [.h-en]##7 Agent##[.h-pt]##7 Agente##
 
 [.pair]
 ====
@@ -1703,10 +1685,8 @@ Para os elementos de metadados relativos ao registro de __eventos__ (gestão do 
 --
 ====
 
-== Note on filling in date/time
-
-[.pt-h]
-Nota a respeito do preenchimento de data/hora
+[#_note_on_filling_in_date_time]
+== [.h-en]##Note on filling in date/time##[.h-pt]##Nota a respeito do preenchimento de data/hora##
 
 [.pair]
 ====

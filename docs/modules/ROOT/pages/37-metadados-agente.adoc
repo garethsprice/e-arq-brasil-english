@@ -1,5 +1,5 @@
 = 7 Agent
-:title-pt: 7 Agente
+:page-title-pt: 7 Agente
 :page-toclevels: 2
 
 [[p198]]
@@ -31,10 +31,8 @@ Em geral esses elementos são controlados pelo sistema de controle de acesso uti
 --
 ====
 
-== 7.1 Agent identifier
-
-[.pt-h]
-7.1 Identificador do agente
+[#_7_1_agent_identifier]
+== [.h-en]##7.1 Agent identifier##[.h-pt]##7.1 Identificador do agente##
 
 [.pair.tbl]
 ====
@@ -123,10 +121,8 @@ __65418932__
 ====
 
 [[p199]]
-== 7.2 Agent name
-
-[.pt-h]
-[.pg]#p.{nbsp}199# 7.2 Nome do agente
+[#_7_2_agent_name]
+== [.h-en]##7.2 Agent name##[.h-pt]##[.pg]#p.{nbsp}199# 7.2 Nome do agente##
 
 [.pair.tbl]
 ====
@@ -216,10 +212,8 @@ __SIAFI__
 --
 ====
 
-== 7.3 Agent status
-
-[.pt-h]
-7.3 Status do agente
+[#_7_3_agent_status]
+== [.h-en]##7.3 Agent status##[.h-pt]##7.3 Status do agente##
 
 [.pair.tbl]
 ====

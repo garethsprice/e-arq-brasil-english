@@ -1,5 +1,5 @@
 = Part II — Specification of requirements for computerised archival records management systems (SIGAD)
-:title-pt: Parte II — Especificação de requisitos para sistemas informatizados de gestão arquivística de documentos (SIGAD)
+:page-title-pt: Parte II — Especificação de requisitos para sistemas informatizados de gestão arquivística de documentos (SIGAD)
 :page-toclevels: 2
 
 [[p50]]
@@ -129,15 +129,11 @@ No caso do SIGAD apoiar a produção de documentos dentro do sistema, também s�
 --
 ====
 
-== Functional requirements
+[#_functional_requirements]
+== [.h-en]##Functional requirements##[.h-pt]##Requisitos funcionais##
 
-[.pt-h]
-Requisitos funcionais
-
-== 1 Organisation of records
-
-[.pt-h]
-1 Organização dos documentos arquivísticos
+[#_1_organisation_of_records]
+== [.h-en]##1 Organisation of records##[.h-pt]##1 Organização dos documentos arquivísticos##
 
 [.pair]
 ====
@@ -265,10 +261,8 @@ flowchart TD
 --
 ====
 
-=== 1.1 Configuring and administering the classification scheme in the SIGAD
-
-[.pt-h]
-1.1 Configuração e administração do plano de classificação no SIGAD
+[#_1_1_configuring_and_administering_the_classification_scheme_in_the_sigad]
+=== [.h-en]##1.1 Configuring and administering the classification scheme in the SIGAD##[.h-pt]##1.1 Configuração e administração do plano de classificação no SIGAD##
 
 [.pair]
 ====
@@ -625,10 +619,8 @@ Ver capítulo 13 – Interoperabilidade
 --
 ====
 
-=== 1.2 Configuring the retention and disposition schedule
-
-[.pt-h]
-1.2 Configuração da tabela de temporalidade e destinação de documentos
+[#_1_2_configuring_the_retention_and_disposition_schedule]
+=== [.h-en]##1.2 Configuring the retention and disposition schedule##[.h-pt]##1.2 Configuração da tabela de temporalidade e destinação de documentos##
 
 [.pair]
 ====
@@ -872,10 +864,8 @@ Ver capítulo 13 – Interoperabilidade
 ====
 
 [[p55]]
-=== 1.3 Classification and metadata of filing units
-
-[.pt-h]
-[.pg]#p.{nbsp}55# 1.3 Classificação e metadados das unidades de arquivamento
+[#_1_3_classification_and_metadata_of_filing_units]
+=== [.h-en]##1.3 Classification and metadata of filing units##[.h-pt]##[.pg]#p.{nbsp}55# 1.3 Classificação e metadados das unidades de arquivamento##
 
 [.pair]
 ====
@@ -1106,10 +1096,8 @@ __Exemplos desta herança são prazos de guarda previstos na tabela de temporali
 ====
 
 [[p56]]
-== 2 Capture
-
-[.pt-h]
-[.pg]#p.{nbsp}56# 2 Captura
+[#_2_capture]
+== [.h-en]##2 Capture##[.h-pt]##[.pg]#p.{nbsp}56# 2 Captura##
 
 [.pair]
 ====
@@ -1164,10 +1152,8 @@ A captura de documentos digitais em um SIGAD pode ser feita de diversas formas:
 --
 ====
 
-=== 2.1 General procedures
-
-[.pt-h]
-2.1 Procedimentos gerais
+[#_2_1_general_procedures]
+=== [.h-en]##2.1 General procedures##[.h-pt]##2.1 Procedimentos gerais##
 
 [.pair.reqp]
 ====
@@ -1552,10 +1538,8 @@ __Um SIGAD não deve considerar minutas como versão. Cada versão deve ser dota
 ====
 
 [[p59]]
-=== 2.2 Batch capture
-
-[.pt-h]
-[.pg]#p.{nbsp}59# 2.2 Captura em lote
+[#_2_2_batch_capture]
+=== [.h-en]##2.2 Batch capture##[.h-pt]##[.pg]#p.{nbsp}59# 2.2 Captura em lote##
 
 [.pair.reqp]
 ====
@@ -1587,10 +1571,8 @@ __Exemplos de lotes de documento: mensagens de correio eletrônico, correspondê
 --
 ====
 
-=== 2.3 Capture of email messages
-
-[.pt-h]
-2.3 Captura de mensagens de correio eletrônico
+[#_2_3_capture_of_email_messages]
+=== [.h-en]##2.3 Capture of email messages##[.h-pt]##2.3 Captura de mensagens de correio eletrônico##
 
 [.pair]
 ====
@@ -1681,10 +1663,8 @@ Observação: este último procedimento requer que os usuários avaliem a pertin
 ====
 
 [[p60]]
-=== 2.4 Capture of non-digital or hybrid documents
-
-[.pt-h]
-[.pg]#p.{nbsp}60# 2.4 Captura de documentos não digitais ou híbridos
+[#_2_4_capture_of_non_digital_or_hybrid_documents]
+=== [.h-en]##2.4 Capture of non-digital or hybrid documents##[.h-pt]##[.pg]#p.{nbsp}60# 2.4 Captura de documentos não digitais ou híbridos##
 
 [.pair]
 ====
@@ -1780,10 +1760,8 @@ __Essa informação só será acessada por usuários autorizados.__
 --
 ====
 
-=== 2.5 File format and structure of the documents to be capturedfootnote:[The structure of documents refers to one or more files that make up the document, as illustrated in requirement 2.5.2.]
-
-[.pt-h]
-2.5 Formato de arquivo e estrutura^[38]^ dos documentos a serem capturados
+[#_2_5_file_format_and_structure_of_the_documents_to_be_captured]
+=== [.h-en]##2.5 File format and structure of the documents to be capturedfootnote:[The structure of documents refers to one or more files that make up the document, as illustrated in requirement 2.5.2.]##[.h-pt]##2.5 Formato de arquivo e estrutura^[38]^ dos documentos a serem capturados##
 
 [.fn-pt]
 ^[38]^ A estrutura dos documentos refere-se a um ou mais arquivos que compõem o documento, conforme exemplificado no requisito 2.5.2.
@@ -1802,10 +1780,8 @@ Bodies and entities need to capture a wide range of documents with different fil
 --
 ====
 
-==== Self-modifying documents
-
-[.pt-h]
-Documentos automodificáveis
+[#_self_modifying_documents]
+==== [.h-en]##Self-modifying documents##[.h-pt]##Documentos automodificáveis##
 
 [.pair]
 ====
@@ -1979,10 +1955,8 @@ __Quando não for viável o SIGAD capturar o objeto digital, ele tem que ser cap
 ====
 
 [[p62]]
-=== 2.6 Structure of management procedures
-
-[.pt-h]
-[.pg]#p.{nbsp}62# 2.6 Estrutura dos procedimentos de gestão
+[#_2_6_structure_of_management_procedures]
+=== [.h-en]##2.6 Structure of management procedures##[.h-pt]##[.pg]#p.{nbsp}62# 2.6 Estrutura dos procedimentos de gestão##
 
 [.pair]
 ====
@@ -2119,10 +2093,8 @@ __Por exemplo, uma correspondência sem assinatura digital válida ou uma fatura
 ====
 
 [[p63]]
-== 3 Appraisal: retention and disposition
-
-[.pt-h]
-[.pg]#p.{nbsp}63# 3 Avaliação: temporalidade e destinação
+[#_3_appraisal_retention_and_disposition]
+== [.h-en]##3 Appraisal: retention and disposition##[.h-pt]##[.pg]#p.{nbsp}63# 3 Avaliação: temporalidade e destinação##
 
 [.pair]
 ====
@@ -2180,10 +2152,8 @@ Este capítulo estabelece requisitos para a aplicação da tabela de temporalida
 --
 ====
 
-=== 3.1 Application of the retention and disposition schedule
-
-[.pt-h]
-3.1 Aplicação da tabela de temporalidade e destinação de documentos
+[#_3_1_application_of_the_retention_and_disposition_schedule]
+=== [.h-en]##3.1 Application of the retention and disposition schedule##[.h-pt]##3.1 Aplicação da tabela de temporalidade e destinação de documentos##
 
 [.pair]
 ====
@@ -2340,10 +2310,8 @@ __Por exemplo, emitir aviso ao administrador, caso um documento arquivístico po
 ====
 
 [[p64]]
-=== 3.2 Export of documents
-
-[.pt-h]
-[.pg]#p.{nbsp}64# 3.2 Exportação de documentos
+[#_3_2_export_of_documents]
+=== [.h-en]##3.2 Export of documents##[.h-pt]##[.pg]#p.{nbsp}64# 3.2 Exportação de documentos##
 
 [.pair]
 ====
@@ -2604,10 +2572,8 @@ __Este requisito se aplica principalmente nos casos em que é feita exportação
 --
 ====
 
-=== 3.3 Destruction
-
-[.pt-h]
-3.3 Eliminação
+[#_3_3_destruction]
+=== [.h-en]##3.3 Destruction##[.h-pt]##3.3 Eliminação##
 
 [.pair]
 ====
@@ -2832,10 +2798,8 @@ __O administrador deve indicar o subconjunto de metadados que deverá ser mantid
 ====
 
 [[p67]]
-=== 3.4 Appraisal and disposition of non-digital and hybrid records
-
-[.pt-h]
-[.pg]#p.{nbsp}67# 3.4 Avaliação e destinação de documentos arquivísticos não digitais e híbridos
+[#_3_4_appraisal_and_disposition_of_non_digital_and_hybrid_records]
+=== [.h-en]##3.4 Appraisal and disposition of non-digital and hybrid records##[.h-pt]##[.pg]#p.{nbsp}67# 3.4 Avaliação e destinação de documentos arquivísticos não digitais e híbridos##
 
 [.pair]
 ====

@@ -1,5 +1,5 @@
 = Glossary
-:title-pt: Glossário
+:page-title-pt: Glossário
 :page-toclevels: 2
 
 [[p200]]

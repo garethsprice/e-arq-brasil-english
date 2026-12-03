@@ -1,5 +1,5 @@
 = Introduction
-:title-pt: Introdução
+:page-title-pt: Introdução
 :page-toclevels: 2
 
 [[p10]]
@@ -107,10 +107,8 @@ O e-ARQ Brasil especifica todas as atividades e operações técnicas da gestão
 ====
 
 [[p11]]
-== 1 Objectives
-
-[.pt-h]
-[.pg]#p.{nbsp}11# 1 Objetivos
+[#_1_objectives]
+== [.h-en]##1 Objectives##[.h-pt]##[.pg]#p.{nbsp}11# 1 Objetivos##
 
 [.pair]
 ====
@@ -128,10 +126,8 @@ O e-ARQ Brasil especifica todas as atividades e operações técnicas da gestão
 --
 ====
 
-== 2 Scope and use
-
-[.pt-h]
-2 Âmbito e utilização
+[#_2_scope_and_use]
+== [.h-en]##2 Scope and use##[.h-pt]##2 Âmbito e utilização##
 
 [.pair]
 ====
@@ -245,10 +241,8 @@ The use of all or part of the content of this document for commercial purposes i
 --
 ====
 
-== 3 Limits of the specification
-
-[.pt-h]
-3 Limites da especificação
+[#_3_limits_of_the_specification]
+== [.h-en]##3 Limits of the specification##[.h-pt]##3 Limites da especificação##
 
 [.pair]
 ====
@@ -292,15 +286,11 @@ Por último, observa-se que a gestão arquivística de documentos imagéticos, a
 --
 ====
 
-== 4 Standards and other reference guidance
+[#_4_standards_and_other_reference_guidance]
+== [.h-en]##4 Standards and other reference guidance##[.h-pt]##4 Normas e outras orientações de referência##
 
-[.pt-h]
-4 Normas e outras orientações de referência
-
-=== 4.1 Standards
-
-[.pt-h]
-4.1 Normas
+[#_4_1_standards]
+=== [.h-en]##4.1 Standards##[.h-pt]##4.1 Normas##
 
 [.pair]
 ====
@@ -385,10 +375,8 @@ Por último, observa-se que a gestão arquivística de documentos imagéticos, a
 --
 ====
 
-=== 4.2 Resolutions of the National Archives Council
-
-[.pt-h]
-4.2 Resoluções do Conselho Nacional de Arquivos
+[#_4_2_resolutions_of_the_national_archives_council]
+=== [.h-en]##4.2 Resolutions of the National Archives Council##[.h-pt]##4.2 Resoluções do Conselho Nacional de Arquivos##
 
 [.pair]
 ====
@@ -553,10 +541,8 @@ Trata de diretrizes para elaboração e uso dos instrumentos técnicos de gestã
 ====
 
 [[p14]]
-=== 4.3 Standards and requirements models for computerised archival records management systems
-
-[.pt-h]
-[.pg]#p.{nbsp}14# 4.3 Normas e modelos de requisitos para sistemas informatizados de gestão arquivística de documentos
+[#_4_3_standards_and_requirements_models_for_computerised_archival_records_management_systems]
+=== [.h-en]##4.3 Standards and requirements models for computerised archival records management systems##[.h-pt]##[.pg]#p.{nbsp}14# 4.3 Normas e modelos de requisitos para sistemas informatizados de gestão arquivística de documentos##
 
 [.pair]
 ====
@@ -578,10 +564,8 @@ Trata de diretrizes para elaboração e uso dos instrumentos técnicos de gestã
 --
 ====
 
-=== 4.4 Metadata standards, models and schemes
-
-[.pt-h]
-4.4 Padrões, modelos e esquemas de metadados
+[#_4_4_metadata_standards_models_and_schemes]
+=== [.h-en]##4.4 Metadata standards, models and schemes##[.h-pt]##4.4 Padrões, modelos e esquemas de metadados##
 
 [.pair]
 ====
@@ -605,10 +589,8 @@ Trata de diretrizes para elaboração e uso dos instrumentos técnicos de gestã
 --
 ====
 
-=== 4.5 Guidance on the management and preservation of digital documents
-
-[.pt-h]
-4.5 Orientações para gestão e preservação de documentos digitais
+[#_4_5_guidance_on_the_management_and_preservation_of_digital_documents]
+=== [.h-en]##4.5 Guidance on the management and preservation of digital documents##[.h-pt]##4.5 Orientações para gestão e preservação de documentos digitais##
 
 [.pair]
 ====
@@ -632,10 +614,8 @@ Trata de diretrizes para elaboração e uso dos instrumentos técnicos de gestã
 --
 ====
 
-== 5 Organisation of the specification
-
-[.pt-h]
-5 Organização da especificação
+[#_5_organisation_of_the_specification]
+== [.h-en]##5 Organisation of the specification##[.h-pt]##5 Organização da especificação##
 
 [.pair]
 ====
@@ -736,10 +716,8 @@ O esquema de metadados apresenta elementos relacionados a documento, classe, com
 --
 ====
 
-== Obligation of the requirements
-
-[.pt-h]
-Obrigatoriedade dos requisitos
+[#_obligation_of_the_requirements]
+== [.h-en]##Obligation of the requirements##[.h-pt]##Obrigatoriedade dos requisitos##
 
 [.pair]
 ====
@@ -881,10 +859,8 @@ Alguns capítulos ou seções são integralmente opcionais, e a decisão pela ad
 --
 ====
 
-== Obligation of the metadata
-
-[.pt-h]
-Obrigatoriedade dos metadados
+[#_obligation_of_the_metadata]
+== [.h-en]##Obligation of the metadata##[.h-pt]##Obrigatoriedade dos metadados##
 
 [.pair]
 ====

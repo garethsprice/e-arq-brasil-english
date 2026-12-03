@@ -12,6 +12,19 @@
       }
       btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.mode); }); });
       set(mode);
+      // the sidebar copies each heading's whole text: rebuild links as EN/PT spans
+      document.querySelectorAll('.toc-menu a[href^="#"]').forEach(function (a) {
+        var h = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+        if (!h || !h.querySelector('.h-pt')) return;
+        a.textContent = '';
+        ['h-en', 'h-pt'].forEach(function (c) {
+          var src = h.querySelector('.' + c).cloneNode(true);
+          src.querySelectorAll('sup, .pg').forEach(function (x) { x.remove(); });
+          var sp = document.createElement('span');
+          sp.className = c; sp.textContent = src.textContent.trim();
+          a.appendChild(sp);
+        });
+      });
     });
     if (window.matchMedia('(min-width: 769px)').matches) {
       document.addEventListener('DOMContentLoaded', function () {

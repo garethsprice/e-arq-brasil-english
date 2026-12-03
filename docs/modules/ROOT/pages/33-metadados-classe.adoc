@@ -1,5 +1,5 @@
 = 3 Class
-:title-pt: 3 Classe
+:page-title-pt: 3 Classe
 :page-toclevels: 2
 
 [[p165]]
@@ -31,10 +31,8 @@ Esses metadados registram as informações descritivas relativas a cada uma das 
 --
 ====
 
-== 3.1 Class identifier
-
-[.pt-h]
-3.1 Identificador da classe
+[#_3_1_class_identifier]
+== [.h-en]##3.1 Class identifier##[.h-pt]##3.1 Identificador da classe##
 
 [.pair.tbl]
 ====
@@ -121,10 +119,8 @@ Esses metadados registram as informações descritivas relativas a cada uma das 
 ====
 
 [[p166]]
-== 3.2 Class name
-
-[.pt-h]
-[.pg]#p.{nbsp}166# 3.2 Nome da classe
+[#_3_2_class_name]
+== [.h-en]##3.2 Class name##[.h-pt]##[.pg]#p.{nbsp}166# 3.2 Nome da classe##
 
 [.pair.tbl]
 ====
@@ -214,10 +210,8 @@ Esses metadados registram as informações descritivas relativas a cada uma das 
 ====
 
 [[p167]]
-== 3.3 Class code
-
-[.pt-h]
-[.pg]#p.{nbsp}167# 3.3 Código da classe
+[#_3_3_class_code]
+== [.h-en]##3.3 Class code##[.h-pt]##[.pg]#p.{nbsp}167# 3.3 Código da classe##
 
 [.pair.tbl]
 ====
@@ -303,10 +297,8 @@ Esses metadados registram as informações descritivas relativas a cada uma das 
 --
 ====
 
-== 3.4 Class subordination
-
-[.pt-h]
-3.4 Subordinação da classe
+[#_3_4_class_subordination]
+== [.h-en]##3.4 Class subordination##[.h-pt]##3.4 Subordinação da classe##
 
 [.pair.tbl]
 ====
@@ -393,10 +385,8 @@ Esses metadados registram as informações descritivas relativas a cada uma das 
 ====
 
 [[p168]]
-== 3.5 Indication of permission for use
-
-[.pt-h]
-[.pg]#p.{nbsp}168# 3.5 Indicação de permissão de uso
+[#_3_5_indication_of_permission_for_use]
+== [.h-en]##3.5 Indication of permission for use##[.h-pt]##[.pg]#p.{nbsp}168# 3.5 Indicação de permissão de uso##
 
 [.pair.tbl]
 ====
@@ -482,10 +472,8 @@ Esses metadados registram as informações descritivas relativas a cada uma das 
 --
 ====
 
-== 3.6 Indication of active/inactive class
-
-[.pt-h]
-3.6 Indicação de classe ativa/inativa
+[#_3_6_indication_of_active_inactive_class]
+== [.h-en]##3.6 Indication of active/inactive class##[.h-pt]##3.6 Indicação de classe ativa/inativa##
 
 [.pair.tbl]
 ====
@@ -572,10 +560,8 @@ Esses metadados registram as informações descritivas relativas a cada uma das 
 ====
 
 [[p169]]
-== 3.7 Retention period in the current phase
-
-[.pt-h]
-[.pg]#p.{nbsp}169# 3.7 Prazo na idade corrente
+[#_3_7_retention_period_in_the_current_phase]
+== [.h-en]##3.7 Retention period in the current phase##[.h-pt]##[.pg]#p.{nbsp}169# 3.7 Prazo na idade corrente##
 
 [.pair.tbl]
 ====
@@ -664,10 +650,8 @@ No caso do prazo previsto na tabela de temporalidade e destinação de documento
 ====
 
 [[p170]]
-== 3.8 Counting event in the current phase
-
-[.pt-h]
-[.pg]#p.{nbsp}170# 3.8 Evento de contagem na idade corrente
+[#_3_8_counting_event_in_the_current_phase]
+== [.h-en]##3.8 Counting event in the current phase##[.h-pt]##[.pg]#p.{nbsp}170# 3.8 Evento de contagem na idade corrente##
 
 [.pair.tbl]
 ====
@@ -755,10 +739,8 @@ Quando o evento não for especificado, considera-se o arquivamento como evento d
 --
 ====
 
-== 3.9 Retention period in the intermediate phase
-
-[.pt-h]
-3.9 Prazo na idade intermediária
+[#_3_9_retention_period_in_the_intermediate_phase]
+== [.h-en]##3.9 Retention period in the intermediate phase##[.h-pt]##3.9 Prazo na idade intermediária##
 
 [.pair.tbl]
 ====
@@ -845,10 +827,8 @@ Quando o evento não for especificado, considera-se o arquivamento como evento d
 ====
 
 [[p171]]
-== 3.10 Counting event in the intermediate phase
-
-[.pt-h]
-[.pg]#p.{nbsp}171# 3.10 Evento de contagem na idade intermediária
+[#_3_10_counting_event_in_the_intermediate_phase]
+== [.h-en]##3.10 Counting event in the intermediate phase##[.h-pt]##[.pg]#p.{nbsp}171# 3.10 Evento de contagem na idade intermediária##
 
 [.pair.tbl]
 ====
@@ -936,10 +916,8 @@ Quando o evento não for especificado, considera-se a transferência como evento
 --
 ====
 
-== 3.11 Final disposition
-
-[.pt-h]
-3.11 Destinação final
+[#_3_11_final_disposition]
+== [.h-en]##3.11 Final disposition##[.h-pt]##3.11 Destinação final##
 
 [.pair.tbl]
 ====
@@ -1028,10 +1006,8 @@ Valores previstos: eliminação ou preservação.
 ====
 
 [[p172]]
-== 3.12 Secrecy associated with the class
-
-[.pt-h]
-[.pg]#p.{nbsp}172# 3.12 Sigilo associado à classe
+[#_3_12_secrecy_associated_with_the_class]
+== [.h-en]##3.12 Secrecy associated with the class##[.h-pt]##[.pg]#p.{nbsp}172# 3.12 Sigilo associado à classe##
 
 [.pair.tbl]
 ====
@@ -1122,10 +1098,8 @@ Não confundir com a atribuição de grau de sigilo (confidencial, reservado, se
 ====
 
 [[p173]]
-== 3.13 Remarks
-
-[.pt-h]
-[.pg]#p.{nbsp}173# 3.13 Observação
+[#_3_13_remarks]
+== [.h-en]##3.13 Remarks##[.h-pt]##[.pg]#p.{nbsp}173# 3.13 Observação##
 
 [.pair.tbl]
 ====

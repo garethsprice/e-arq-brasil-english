@@ -1,12 +1,10 @@
 = Requirements (continued)
-:title-pt: Requisitos (continuação)
+:page-title-pt: Requisitos (continuação)
 :page-toclevels: 2
 
 [[p96]]
-== 8 Preservation
-
-[.pt-h]
-8 Preservação
+[#_8_preservation]
+== [.h-en]##8 Preservation##[.h-pt]##8 Preservação##
 
 [.pair]
 ====
@@ -216,10 +214,8 @@ Destaca-se que existem requisitos de preservação funcionais e não funcionais.
 --
 ====
 
-=== 8.1 Physical aspects
-
-[.pt-h]
-8.1 Aspectos físicos
+[#_8_1_physical_aspects]
+=== [.h-en]##8.1 Physical aspects##[.h-pt]##8.1 Aspectos físicos##
 
 [.pair.reqp]
 ====
@@ -288,10 +284,8 @@ __A vida útil pretendida de um suporte pode ser menor que sua vida útil previs
 ====
 
 [[p99]]
-=== 8.2 Logical aspects
-
-[.pt-h]
-[.pg]#p.{nbsp}99# 8.2 Aspectos lógicos
+[#_8_2_logical_aspects]
+=== [.h-en]##8.2 Logical aspects##[.h-pt]##[.pg]#p.{nbsp}99# 8.2 Aspectos lógicos##
 
 [.pair.reqp]
 ====
@@ -428,10 +422,8 @@ __Nesse contexto, a correção de erros refere-se à restauração de dados corr
 ====
 
 [[p100]]
-=== 8.3 General aspects
-
-[.pt-h]
-[.pg]#p.{nbsp}100# 8.3 Aspectos gerais
+[#_8_3_general_aspects]
+=== [.h-en]##8.3 General aspects##[.h-pt]##[.pg]#p.{nbsp}100# 8.3 Aspectos gerais##
 
 [.pair.reqp]
 ====
@@ -529,15 +521,11 @@ __Nesse contexto, a correção de erros refere-se à restauração de dados corr
 --
 ====
 
-== Non-functional requirements
+[#_non_functional_requirements]
+== [.h-en]##Non-functional requirements##[.h-pt]##Requisitos não funcionais##
 
-[.pt-h]
-Requisitos não funcionais
-
-== 9 Storage
-
-[.pt-h]
-9 Armazenamento
+[#_9_storage]
+== [.h-en]##9 Storage##[.h-pt]##9 Armazenamento##
 
 [.pair]
 ====
@@ -596,10 +584,8 @@ Os itens a seguir enumeram requisitos de armazenamento organizados segundo os cr
 ====
 
 [[p101]]
-=== 9.1 Durability
-
-[.pt-h]
-[.pg]#p.{nbsp}101# 9.1 Durabilidade
+[#_9_1_durability]
+=== [.h-en]##9.1 Durability##[.h-pt]##[.pg]#p.{nbsp}101# 9.1 Durabilidade##
 
 [.pair]
 ====
@@ -759,10 +745,8 @@ __Este requisito aplica-se, principalmente, às memórias secundária e terciár
 ====
 
 [[p102]]
-=== 9.2 Capacity
-
-[.pt-h]
-[.pg]#p.{nbsp}102# 9.2 Capacidade
+[#_9_2_capacity]
+=== [.h-en]##9.2 Capacity##[.h-pt]##[.pg]#p.{nbsp}102# 9.2 Capacidade##
 
 [.pair]
 ====
@@ -887,10 +871,8 @@ __Este tipo de estimativa possibilita ao administrador antecipar ações de expa
 ====
 
 [[p103]]
-=== 9.3 Storage effectiveness
-
-[.pt-h]
-[.pg]#p.{nbsp}103# 9.3 Efetividade de armazenamento
+[#_9_3_storage_effectiveness]
+=== [.h-en]##9.3 Storage effectiveness##[.h-pt]##[.pg]#p.{nbsp}103# 9.3 Efetividade de armazenamento##
 
 [.pair.reqp]
 ====
@@ -980,10 +962,8 @@ As técnicas recomendadas incluem:
 --
 ====
 
-== 10 Administrative functions
-
-[.pt-h]
-10 Funções administrativas
+[#_10_administrative_functions]
+== [.h-en]##10 Administrative functions##[.h-pt]##10 Funções administrativas##
 
 [.pair.reqp]
 ====
@@ -1042,10 +1022,8 @@ As técnicas recomendadas incluem:
 ====
 
 [[p104]]
-== 11 Compliance with legislation and regulations
-
-[.pt-h]
-[.pg]#p.{nbsp}104# 11 Conformidade com a legislação e regulamentações
+[#_11_compliance_with_legislation_and_regulations]
+== [.h-en]##11 Compliance with legislation and regulations##[.h-pt]##[.pg]#p.{nbsp}104# 11 Conformidade com a legislação e regulamentações##
 
 [.pair]
 ====
@@ -1115,10 +1093,8 @@ __Este requisito pode ser personalizado para cada contexto, como, por exemplo, s
 ====
 
 [[p105]]
-== 12 Usability
-
-[.pt-h]
-[.pg]#p.{nbsp}105# 12 Usabilidade
+[#_12_usability]
+== [.h-en]##12 Usability##[.h-pt]##[.pg]#p.{nbsp}105# 12 Usabilidade##
 
 [.pair]
 ====
@@ -1633,10 +1609,8 @@ __Exemplo: não devem ser utilizados menus audíveis em ambientes que apresentam
 ====
 
 [[p109]]
-== 13 Interoperability
-
-[.pt-h]
-[.pg]#p.{nbsp}109# 13 Interoperabilidade
+[#_13_interoperability]
+== [.h-en]##13 Interoperability##[.h-pt]##[.pg]#p.{nbsp}109# 13 Interoperabilidade##
 
 [.pair]
 ====
@@ -1752,10 +1726,8 @@ __Isso é fundamental para que as operações, feitas em ambiente com interopera
 ====
 
 [[p110]]
-== 14 Availability
-
-[.pt-h]
-[.pg]#p.{nbsp}110# 14 Disponibilidade
+[#_14_availability]
+== [.h-en]##14 Availability##[.h-pt]##[.pg]#p.{nbsp}110# 14 Disponibilidade##
 
 [.pair]
 ====
@@ -1801,10 +1773,8 @@ Os requisitos de disponibilidade devem ser especificados pelo administrador do S
 --
 ====
 
-== 15 Performance and scalability
-
-[.pt-h]
-15 Desempenho e escalabilidade
+[#_15_performance_and_scalability]
+== [.h-en]##15 Performance and scalability##[.h-pt]##15 Desempenho e escalabilidade##
 
 [.pair]
 ====

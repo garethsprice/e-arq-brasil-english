@@ -1,12 +1,10 @@
 = Part I — Records management
-:title-pt: Parte I — Gestão arquivística de documentos
+:page-title-pt: Parte I — Gestão arquivística de documentos
 :page-toclevels: 2
 
 [[p17]]
-== 1 Introductory considerations
-
-[.pt-h]
-1 Considerações iniciais
+[#_1_introductory_considerations]
+== [.h-en]##1 Introductory considerations##[.h-pt]##1 Considerações iniciais##
 
 [.pair]
 ====
@@ -189,10 +187,8 @@ Foi, portanto, no âmbito do CONARQ, que a Câmara Técnica de Documentos Eletr�
 ====
 
 [[p19]]
-== 2 Conceptual basis
-
-[.pt-h]
-[.pg]#p.{nbsp}19# 2 Base conceitual
+[#_2_conceptual_basis]
+== [.h-en]##2 Conceptual basis##[.h-pt]##[.pg]#p.{nbsp}19# 2 Base conceitual##
 
 [.pair]
 ====
@@ -364,10 +360,8 @@ Nesse sentido, é importante conceituar o termo sistema e, então, apresentar as
 --
 ====
 
-=== System
-
-[.pt-h]
-Sistema
+[#_system]
+=== [.h-en]##System##[.h-pt]##Sistema##
 
 [.pair]
 ====
@@ -383,10 +377,8 @@ Conjunto de elementos interdependentes distribuído por entradas (recursos), sa�
 --
 ====
 
-=== Information system
-
-[.pt-h]
-Sistema de informação
+[#_information_system]
+=== [.h-en]##Information system##[.h-pt]##Sistema de informação##
 
 [.pair]
 ====
@@ -402,10 +394,8 @@ Conjunto organizado, não necessariamente informatizado, de políticas, procedim
 --
 ====
 
-=== Computerised system
-
-[.pt-h]
-Sistema informatizado
+[#_computerised_system]
+=== [.h-en]##Computerised system##[.h-pt]##Sistema informatizado##
 
 [.pair]
 ====
@@ -421,10 +411,8 @@ Sistema que apoia o acesso e a gestão de dados, informação e/ou documentos em
 --
 ====
 
-=== Records management
-
-[.pt-h]
-Gestão arquivística de documentos
+[#_records_management]
+=== [.h-en]##Records management##[.h-pt]##Gestão arquivística de documentos##
 
 [.pair]
 ====
@@ -440,10 +428,8 @@ Conjunto de procedimentos e operações técnicas referentes à produção, tram
 --
 ====
 
-=== Records management system
-
-[.pt-h]
-Sistema de gestão arquivística de documentos
+[#_records_management_system]
+=== [.h-en]##Records management system##[.h-pt]##Sistema de gestão arquivística de documentos##
 
 [.pair]
 ====
@@ -459,10 +445,8 @@ Conjunto de procedimentos e operações técnicas, cuja interação permite a ef
 --
 ====
 
-=== Computerised archival records management system (SIGAD)
-
-[.pt-h]
-Sistema informatizado de gestão arquivística de documentos (SIGAD)
+[#_computerised_archival_records_management_system_sigad]
+=== [.h-en]##Computerised archival records management system (SIGAD)##[.h-pt]##Sistema informatizado de gestão arquivística de documentos (SIGAD)##
 
 [.pair]
 ====
@@ -588,10 +572,8 @@ It must be made clear that a SIGAD differs from Electronic Document Management (
 --
 ====
 
-=== Electronic Document Management (GED)
-
-[.pt-h]
-Gerenciamento Eletrônico de Documentos (GED)
+[#_electronic_document_management_ged]
+=== [.h-en]##Electronic Document Management (GED)##[.h-pt]##Gerenciamento Eletrônico de Documentos (GED)##
 
 [.pair]
 ====
@@ -636,10 +618,8 @@ O GED pode englobar tecnologias de digitalização, automação de fluxos de tra
 --
 ====
 
-=== Enterprise Content Management (ECM)
-
-[.pt-h]
-Enterprise Content Management (ECM)
+[#_enterprise_content_management_ecm]
+=== [.h-en]##Enterprise Content Management (ECM)##[.h-pt]##Enterprise Content Management (ECM)##
 
 [.pair]
 ====
@@ -766,10 +746,8 @@ Os requisitos para estas opções serão objeto de um documento complementar ao 
 --
 ====
 
-== 3 Essential aspects of records management
-
-[.pt-h]
-3 Aspectos essenciais da gestão arquivística de documentos
+[#_3_essential_aspects_of_records_management]
+== [.h-en]##3 Essential aspects of records management##[.h-pt]##3 Aspectos essenciais da gestão arquivística de documentos##
 
 [.pair]
 ====
@@ -1013,10 +991,8 @@ O programa de gestão arquivística de documentos deve ter como base a política
 --
 ====
 
-== 4 Definition of the archival policyfootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1).]
-
-[.pt-h]
-4 Definição da política arquivística^[13]^
+[#_4_definition_of_the_archival_policy]
+== [.h-en]##4 Definition of the archival policyfootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1).]##[.h-pt]##4 Definição da política arquivística^[13]^##
 
 [.fn-pt]
 ^[13]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1).
@@ -1092,10 +1068,8 @@ It is essential that all employees be involved in the records management policy 
 --
 ====
 
-== 5 Assignment of responsibilitiesfootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1-2).]
-
-[.pt-h]
-5 Designação de responsabilidades^[14]^
+[#_5_assignment_of_responsibilities]
+== [.h-en]##5 Assignment of responsibilitiesfootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1-2).]##[.h-pt]##5 Designação de responsabilidades^[14]^##
 
 [.fn-pt]
 ^[14]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1-2).
@@ -1140,10 +1114,8 @@ As responsabilidades devem ser distribuídas a todos os funcionários de acordo 
 --
 ====
 
-== 6 Planning the records management programmefootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).]
-
-[.pt-h]
-6 Planejamento do programa de gestão arquivística de documentos^[15]^
+[#_6_planning_the_records_management_programme]
+== [.h-en]##6 Planning the records management programmefootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).]##[.h-pt]##6 Planejamento do programa de gestão arquivística de documentos^[15]^##
 
 [.fn-pt]
 ^[15]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).
@@ -1212,10 +1184,8 @@ No planejamento do programa de gestão, algumas tarefas fundamentais devem ser c
 --
 ====
 
-== 7 Implementation of the records management programmefootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).]
-
-[.pt-h]
-7 Implantação do programa de gestão arquivística de documentos^[16]^
+[#_7_implementation_of_the_records_management_programme]
+== [.h-en]##7 Implementation of the records management programmefootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).]##[.h-pt]##7 Implantação do programa de gestão arquivística de documentos^[16]^##
 
 [.fn-pt]
 ^[16]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).
@@ -1277,10 +1247,8 @@ A revisão deve gerar decisões, providências e medidas de aperfeiçoamento do 
 ====
 
 [[p28]]
-=== 7.1 Requirements to be met by the records management programme
-
-[.pt-h]
-[.pg]#p.{nbsp}28# 7.1 Exigências a serem cumpridas pelo programa de gestão arquivística de documentos
+[#_7_1_requirements_to_be_met_by_the_records_management_programme]
+=== [.h-en]##7.1 Requirements to be met by the records management programme##[.h-pt]##[.pg]#p.{nbsp}28# 7.1 Exigências a serem cumpridas pelo programa de gestão arquivística de documentos##
 
 [.pair]
 ====
@@ -1588,10 +1556,8 @@ __Exigência__: para assegurar o acesso, o programa de gestão arquivística dev
 ====
 
 [[p30]]
-=== 7.2 Methodology for planning and implementing the management programme
-
-[.pt-h]
-[.pg]#p.{nbsp}30# 7.2 Metodologia do planejamento e da implantação do programa de gestão
+[#_7_2_methodology_for_planning_and_implementing_the_management_programme]
+=== [.h-en]##7.2 Methodology for planning and implementing the management programme##[.h-pt]##[.pg]#p.{nbsp}30# 7.2 Metodologia do planejamento e da implantação do programa de gestão##
 
 [.pair]
 ====
@@ -2276,10 +2242,8 @@ Os produtos resultantes deste passo podem incluir:
 --
 ====
 
-=== 7.3 Suspension or discontinuation of a SIGAD
-
-[.pt-h]
-7.3 Suspensão ou extinção do SIGAD
+[#_7_3_suspension_or_discontinuation_of_a_sigad]
+=== [.h-en]##7.3 Suspension or discontinuation of a SIGAD##[.h-pt]##7.3 Suspensão ou extinção do SIGAD##
 
 [.pair]
 ====

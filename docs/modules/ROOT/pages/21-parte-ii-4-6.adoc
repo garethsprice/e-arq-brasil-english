@@ -1,12 +1,10 @@
 = Functional requirements (continued)
-:title-pt: Requisitos funcionais (continuação)
+:page-title-pt: Requisitos funcionais (continuação)
 :page-toclevels: 2
 
 [[p67]]
-== 4 Searching, retrieval and presentation of documents
-
-[.pt-h]
-[.pg]#p.{nbsp}67# 4 Pesquisa, localização e apresentação dos documentos
+[#_4_searching_retrieval_and_presentation_of_documents]
+== [.h-en]##4 Searching, retrieval and presentation of documents##[.h-pt]##[.pg]#p.{nbsp}67# 4 Pesquisa, localização e apresentação dos documentos##
 
 [.pair]
 ====
@@ -36,10 +34,8 @@ Todas essas funcionalidades têm de ser submetidas aos controles de acesso descr
 --
 ====
 
-=== 4.1 General aspects
-
-[.pt-h]
-4.1 Aspectos gerais
+[#_4_1_general_aspects]
+=== [.h-en]##4.1 General aspects##[.h-pt]##4.1 Aspectos gerais##
 
 [.pair.reqp]
 ====
@@ -90,10 +86,8 @@ Todas essas funcionalidades têm de ser submetidas aos controles de acesso descr
 ====
 
 [[p68]]
-=== 4.2 Searching and retrieval
-
-[.pt-h]
-[.pg]#p.{nbsp}68# 4.2 Pesquisa e localização
+[#_4_2_searching_and_retrieval]
+=== [.h-en]##4.2 Searching and retrieval##[.h-pt]##[.pg]#p.{nbsp}68# 4.2 Pesquisa e localização##
 
 [.pair]
 ====
@@ -436,10 +430,8 @@ __Por exemplo, o argumento de pesquisa “Bra{asterisk}il“ pode recuperar “B
 ====
 
 [[p70]]
-=== 4.3 Presentation: viewing, printing, sound output
-
-[.pt-h]
-[.pg]#p.{nbsp}70# 4.3 Apresentação: visualização, impressão, emissão de som
+[#_4_3_presentation_viewing_printing_sound_output]
+=== [.h-en]##4.3 Presentation: viewing, printing, sound output##[.h-pt]##[.pg]#p.{nbsp}70# 4.3 Apresentação: visualização, impressão, emissão de som##
 
 [.pair]
 ====
@@ -833,10 +825,8 @@ __No que se refere à interoperabilidade com outros sistemas, ver capítulo 13 �
 ====
 
 [[p72]]
-== 5 Creation of documents
-
-[.pt-h]
-[.pg]#p.{nbsp}72# 5 Elaboração de documentos
+[#_5_creation_of_documents]
+== [.h-en]##5 Creation of documents##[.h-pt]##[.pg]#p.{nbsp}72# 5 Elaboração de documentos##
 
 [.pair]
 ====
@@ -866,10 +856,8 @@ It is optional for a SIGAD to support the creation of documents. Accordingly, th
 --
 ====
 
-=== 5.1 General procedures
-
-[.pt-h]
-5.1 Procedimentos gerais
+[#_5_1_general_procedures]
+=== [.h-en]##5.1 General procedures##[.h-pt]##5.1 Procedimentos gerais##
 
 [.pair.reqp]
 ====
@@ -915,10 +903,8 @@ It is optional for a SIGAD to support the creation of documents. Accordingly, th
 --
 ====
 
-=== 5.2 Management of dossiers/case files
-
-[.pt-h]
-5.2 Gerenciamento dos dossiês/processos
+[#_5_2_management_of_dossiers_case_files]
+=== [.h-en]##5.2 Management of dossiers/case files##[.h-pt]##5.2 Gerenciamento dos dossiês/processos##
 
 [.pair]
 ====
@@ -1037,10 +1023,8 @@ __Em hipótese alguma pode o SIGAD permitir que uma ação do usuário ou falha 
 ====
 
 [[p73]]
-=== 5.3 Additional requirements for the management of case files
-
-[.pt-h]
-[.pg]#p.{nbsp}73# 5.3 Requisitos adicionais para o gerenciamento de processos
+[#_5_3_additional_requirements_for_the_management_of_case_files]
+=== [.h-en]##5.3 Additional requirements for the management of case files##[.h-pt]##[.pg]#p.{nbsp}73# 5.3 Requisitos adicionais para o gerenciamento de processos##
 
 [.pair]
 ====
@@ -1256,10 +1240,8 @@ __Para manter a integridade do processo, somente o último volume receberá novo
 --
 ====
 
-=== 5.4 Volumes: opening, closure and metadata
-
-[.pt-h]
-5.4 Volumes: abertura, encerramento e metadados
+[#_5_4_volumes_opening_closure_and_metadata]
+=== [.h-en]##5.4 Volumes: opening, closure and metadata##[.h-pt]##5.4 Volumes: abertura, encerramento e metadados##
 
 [.pair]
 ====
@@ -1438,10 +1420,8 @@ __Apenas o volume produzido mais recentemente pode estar aberto; os demais volum
 --
 ====
 
-=== 5.5 Management of non-digital and hybrid records and case files/dossiers
-
-[.pt-h]
-5.5 Gerenciamento de documentos e processos/dossiês arquivísticos não digitais e híbridos
+[#_5_5_management_of_non_digital_and_hybrid_records_and_case_files_dossiers]
+=== [.h-en]##5.5 Management of non-digital and hybrid records and case files/dossiers##[.h-pt]##5.5 Gerenciamento de documentos e processos/dossiês arquivísticos não digitais e híbridos##
 
 [.pair]
 ====
@@ -1604,10 +1584,8 @@ __Para o conceito de captura, ver capítulo 2.__
 ====
 
 [[p76]]
-== 6 Routing and workflow
-
-[.pt-h]
-[.pg]#p.{nbsp}76# 6 Tramitação e fluxo de trabalho
+[#_6_routing_and_workflow]
+== [.h-en]##6 Routing and workflow##[.h-pt]##[.pg]#p.{nbsp}76# 6 Tramitação e fluxo de trabalho##
 
 [.pair]
 ====
@@ -1714,10 +1692,8 @@ Um participante de um fluxo de trabalho pode ser um indivíduo específico, um g
 ====
 
 [[p77]]
-=== 6.1 Workflow control
-
-[.pt-h]
-[.pg]#p.{nbsp}77# 6.1 Controle do fluxo de trabalho
+[#_6_1_workflow_control]
+=== [.h-en]##6.1 Workflow control##[.h-pt]##[.pg]#p.{nbsp}77# 6.1 Controle do fluxo de trabalho##
 
 [.pair.reqp]
 ====
@@ -2089,10 +2065,8 @@ __O fluxo só prosseguirá com a autorização do usuário.__
 ====
 
 [[p79]]
-=== 6.2 Control of versions and of document status
-
-[.pt-h]
-[.pg]#p.{nbsp}79# 6.2 Controle de versões e do status do documento
+[#_6_2_control_of_versions_and_of_document_status]
+=== [.h-en]##6.2 Control of versions and of document status##[.h-pt]##[.pg]#p.{nbsp}79# 6.2 Controle de versões e do status do documento##
 
 [.pair]
 ====

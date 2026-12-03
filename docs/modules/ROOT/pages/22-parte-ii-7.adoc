@@ -1,5 +1,5 @@
 = 7 Security
-:title-pt: 7 Segurança
+:page-title-pt: 7 Segurança
 :page-toclevels: 2
 
 [[p79]]
@@ -95,10 +95,8 @@ Esses requisitos não esgotam o tema segurança da informação, pois a seguran�
 --
 ====
 
-== 7.1 Backups
-
-[.pt-h]
-7.1 Cópias de segurança
+[#_7_1_backups]
+== [.h-en]##7.1 Backups##[.h-pt]##7.1 Cópias de segurança##
 
 [.pair]
 ====
@@ -287,10 +285,8 @@ Os requisitos de cópias de segurança não são necessariamente funcionalidades
 ====
 
 [[p81]]
-== 7.2 Access control
-
-[.pt-h]
-[.pg]#p.{nbsp}81# 7.2 Controle de acesso
+[#_7_2_access_control]
+== [.h-en]##7.2 Access control##[.h-pt]##[.pg]#p.{nbsp}81# 7.2 Controle de acesso##
 
 [.pair]
 ====
@@ -320,10 +316,8 @@ Observe-se que o controle de acesso pode ser uma funcionalidade do SIGAD ou pode
 --
 ====
 
-=== Identification and authentication of users
-
-[.pt-h]
-Identificação e autenticação de usuários
+[#_identification_and_authentication_of_users]
+=== [.h-en]##Identification and authentication of users##[.h-pt]##Identificação e autenticação de usuários##
 
 [.pair]
 ====
@@ -430,10 +424,8 @@ __Senha, crachá, chave criptográfica,__ token __USB,__ smartcard, __biometria 
 ====
 
 [[p82]]
-=== General aspects of access control
-
-[.pt-h]
-[.pg]#p.{nbsp}82# Aspectos gerais de controle de acesso
+[#_general_aspects_of_access_control]
+=== [.h-en]##General aspects of access control##[.h-pt]##[.pg]#p.{nbsp}82# Aspectos gerais de controle de acesso##
 
 [.pair]
 ====
@@ -562,10 +554,8 @@ __Este requisito se aplica tanto a pesquisas em metadados quanto a pesquisas no 
 ====
 
 [[p83]]
-=== Access control by user groups
-
-[.pt-h]
-[.pg]#p.{nbsp}83# Controle de acesso por grupos de usuários
+[#_access_control_by_user_groups]
+=== [.h-en]##Access control by user groups##[.h-pt]##[.pg]#p.{nbsp}83# Controle de acesso por grupos de usuários##
 
 [.pair]
 ====
@@ -666,10 +656,8 @@ Estes requisitos só são aplicáveis às organizações em que há controle de 
 ====
 
 [[p84]]
-=== Access control by user roles
-
-[.pt-h]
-[.pg]#p.{nbsp}84# Controle de acesso por papéis de usuários
+[#_access_control_by_user_roles]
+=== [.h-en]##Access control by user roles##[.h-pt]##[.pg]#p.{nbsp}84# Controle de acesso por papéis de usuários##
 
 [.pair]
 ====
@@ -792,10 +780,8 @@ Estes requisitos só são aplicáveis aos órgãos e entidades em que há contro
 ====
 
 [[p85]]
-== 7.3 Classification of information by secrecy classification level and access restriction on sensitive information
-
-[.pt-h]
-[.pg]#p.{nbsp}85# 7.3 Classificação da informação quanto ao grau de sigilo e restrição de acesso à informação sensível
+[#_7_3_classification_of_information_by_secrecy_classification_level_and_access_restriction_on_sensitive_information]
+== [.h-en]##7.3 Classification of information by secrecy classification level and access restriction on sensitive information##[.h-pt]##[.pg]#p.{nbsp}85# 7.3 Classificação da informação quanto ao grau de sigilo e restrição de acesso à informação sensível##
 
 [.pair]
 ====
@@ -1152,10 +1138,8 @@ __Os documentos com classificação de sigilo têm que se tornar ostensivos ante
 ====
 
 [[p87]]
-== 7.4 Audit trails
-
-[.pt-h]
-[.pg]#p.{nbsp}87# 7.4 Trilhas de auditoria
+[#_7_4_audit_trails]
+== [.h-en]##7.4 Audit trails##[.h-pt]##[.pg]#p.{nbsp}87# 7.4 Trilhas de auditoria##
 
 [.pair]
 ====
@@ -1475,10 +1459,8 @@ __Alguns sistemas podem oferecer diversas interfaces de acesso aos documentos. P
 ====
 
 [[p89]]
-== 7.5 Digital signature
-
-[.pt-h]
-[.pg]#p.{nbsp}89# 7.5 Assinatura digital
+[#_7_5_digital_signature]
+== [.h-en]##7.5 Digital signature##[.h-pt]##[.pg]#p.{nbsp}89# 7.5 Assinatura digital##
 
 [.pair]
 ====
@@ -1661,10 +1643,8 @@ Os requisitos só são aplicáveis quando há necessidade de utilizar assinatura
 ====
 
 [[p90]]
-== 7.6 Digital timestamp
-
-[.pt-h]
-[.pg]#p.{nbsp}90# 7.6 Carimbo digital do tempo
+[#_7_6_digital_timestamp]
+== [.h-en]##7.6 Digital timestamp##[.h-pt]##[.pg]#p.{nbsp}90# 7.6 Carimbo digital do tempo##
 
 [.pair]
 ====
@@ -1782,10 +1762,8 @@ Os requisitos são aplicáveis quando há necessidade de utilizar carimbo digita
 ====
 
 [[p91]]
-== 7.7 Digital watermarks
-
-[.pt-h]
-[.pg]#p.{nbsp}91# 7.7 Marcas d’água digitais
+[#_7_7_digital_watermarks]
+== [.h-en]##7.7 Digital watermarks##[.h-pt]##[.pg]#p.{nbsp}91# 7.7 Marcas d’água digitais##
 
 [.pair]
 ====
@@ -1877,10 +1855,8 @@ Estes requisitos só são aplicáveis às organizações em que são usadas marc
 --
 ====
 
-== 7.8 Registered signature by means of user identification and password
-
-[.pt-h]
-7.8 Assinatura cadastrada mediante identificação do usuário e senha
+[#_7_8_registered_signature_by_means_of_user_identification_and_password]
+== [.h-en]##7.8 Registered signature by means of user identification and password##[.h-pt]##7.8 Assinatura cadastrada mediante identificação do usuário e senha##
 
 [.pair]
 ====
@@ -1959,10 +1935,8 @@ Estes requisitos só são aplicáveis a organizações que permitem a autentica�
 ====
 
 [[p92]]
-== 7.9 Encryption
-
-[.pt-h]
-[.pg]#p.{nbsp}92# 7.9 Criptografia
+[#_7_9_encryption]
+== [.h-en]##7.9 Encryption##[.h-pt]##[.pg]#p.{nbsp}92# 7.9 Criptografia##
 
 [.pair]
 ====
@@ -2168,10 +2142,8 @@ __A remoção da cifração pode ocorrer quando sua manutenção resultar na ind
 --
 ====
 
-== 7.10 Tracking of change of medium or location
-
-[.pt-h]
-7.10 Acompanhamento de mudança de suporte ou de local
+[#_7_10_tracking_of_change_of_medium_or_location]
+== [.h-en]##7.10 Tracking of change of medium or location##[.h-pt]##7.10 Acompanhamento de mudança de suporte ou de local##
 
 [.pair]
 ====
@@ -2252,10 +2224,8 @@ Durante seu ciclo de vida, os documentos arquivísticos digitais e seus respecti
 ====
 
 [[p94]]
-== 7.11 Self-protection
-
-[.pt-h]
-[.pg]#p.{nbsp}94# 7.11 Autoproteção
+[#_7_11_self_protection]
+== [.h-en]##7.11 Self-protection##[.h-pt]##[.pg]#p.{nbsp}94# 7.11 Autoproteção##
 
 [.pair]
 ====
@@ -2424,10 +2394,8 @@ __Permissões de controle de acesso, chaves criptográficas e parâmetros de alg
 ====
 
 [[p95]]
-== 7.12 Altering, deleting and redacting digital records
-
-[.pt-h]
-[.pg]#p.{nbsp}95# 7.12 Alterar, apagar e truncar documentos arquivísticos digitais
+[#_7_12_altering_deleting_and_redacting_digital_records]
+== [.h-en]##7.12 Altering, deleting and redacting digital records##[.h-pt]##[.pg]#p.{nbsp}95# 7.12 Alterar, apagar e truncar documentos arquivísticos digitais##
 
 [.pair]
 ====

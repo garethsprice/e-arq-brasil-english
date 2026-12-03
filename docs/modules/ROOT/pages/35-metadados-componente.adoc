@@ -1,5 +1,5 @@
 = 5 Digital component
-:title-pt: 5 Componente digital
+:page-title-pt: 5 Componente digital
 :page-toclevels: 2
 
 [[p178]]
@@ -17,10 +17,8 @@ Estas informações referem-se à identidade e às características do component
 --
 ====
 
-== 5.1 Digital component identifier
-
-[.pt-h]
-5.1 Identificador do componente digital
+[#_5_1_digital_component_identifier]
+== [.h-en]##5.1 Digital component identifier##[.h-pt]##5.1 Identificador do componente digital##
 
 [.pair.tbl]
 ====
@@ -114,10 +112,8 @@ __http://purl.oclc.org /OCLC/PURL/FAQ__
 ====
 
 [[p179]]
-== 5.2 Original name
-
-[.pt-h]
-[.pg]#p.{nbsp}179# 5.2 Nome original
+[#_5_2_original_name]
+== [.h-en]##5.2 Original name##[.h-pt]##[.pg]#p.{nbsp}179# 5.2 Nome original##
 
 [.pair.tbl]
 ====
@@ -204,10 +200,8 @@ __http://purl.oclc.org /OCLC/PURL/FAQ__
 ====
 
 [[p180]]
-== 5.3 Size
-
-[.pt-h]
-[.pg]#p.{nbsp}180# 5.3 Tamanho
+[#_5_3_size]
+== [.h-en]##5.3 Size##[.h-pt]##[.pg]#p.{nbsp}180# 5.3 Tamanho##
 
 [.pair.tbl]
 ====
@@ -294,10 +288,8 @@ __http://purl.oclc.org /OCLC/PURL/FAQ__
 ====
 
 [[p181]]
-== 5.4 Creating software
-
-[.pt-h]
-[.pg]#p.{nbsp}181# 5.4 __Software__ de criação
+[#_5_4_creating_software]
+== [.h-en]##5.4 Creating software##[.h-pt]##[.pg]#p.{nbsp}181# 5.4 __Software__ de criação##
 
 [.pair.tbl]
 ====
@@ -400,10 +392,8 @@ Premis:dateCreatedByApplication
 ====
 
 [[p182]]
-== 5.5 Composition level
-
-[.pt-h]
-[.pg]#p.{nbsp}182# 5.5 Nível de composição
+[#_5_5_composition_level]
+== [.h-en]##5.5 Composition level##[.h-pt]##[.pg]#p.{nbsp}182# 5.5 Nível de composição##
 
 [.pair.tbl]
 ====
@@ -492,10 +482,8 @@ Nível de composição <**1**> (um) ou maior indica que o componente digital foi
 ====
 
 [[p183]]
-== 5.6 Inhibitor
-
-[.pt-h]
-[.pg]#p.{nbsp}183# 5.6 Inibidor
+[#_5_6_inhibitor]
+== [.h-en]##5.6 Inhibitor##[.h-pt]##[.pg]#p.{nbsp}183# 5.6 Inibidor##
 
 [.pair.tbl]
 ====
@@ -611,10 +599,8 @@ Premis:inhibitorKey
 ====
 
 [[p184]]
-== 5.7 File format
-
-[.pt-h]
-[.pg]#p.{nbsp}184# 5.7 Formato de arquivo
+[#_5_7_file_format]
+== [.h-en]##5.7 File format##[.h-pt]##[.pg]#p.{nbsp}184# 5.7 Formato de arquivo##
 
 [.pair.tbl]
 ====
@@ -720,10 +706,8 @@ Premis:formatVersion
 ====
 
 [[p185]]
-== 5.8 Location
-
-[.pt-h]
-[.pg]#p.{nbsp}185# 5.8 Localização
+[#_5_8_location]
+== [.h-en]##5.8 Location##[.h-pt]##[.pg]#p.{nbsp}185# 5.8 Localização##
 
 [.pair.tbl]
 ====
@@ -824,10 +808,8 @@ Premis:contentLocationValue
 ====
 
 [[p186]]
-== 5.9 Medium
-
-[.pt-h]
-[.pg]#p.{nbsp}186# 5.9 Suporte
+[#_5_9_medium]
+== [.h-en]##5.9 Medium##[.h-pt]##[.pg]#p.{nbsp}186# 5.9 Suporte##
 
 [.pair.tbl]
 ====
@@ -916,10 +898,8 @@ Os responsáveis pela preservação digital devem gerenciar a obsolescência das
 ====
 
 [[p187]]
-== 5.10 Software dependency
-
-[.pt-h]
-[.pg]#p.{nbsp}187# 5.10 Dependência de __software__
+[#_5_10_software_dependency]
+== [.h-en]##5.10 Software dependency##[.h-pt]##[.pg]#p.{nbsp}187# 5.10 Dependência de __software__##
 
 [.pair.tbl]
 ====
@@ -1036,10 +1016,8 @@ Premis:swOtherInformation
 ====
 
 [[p188]]
-== 5.11 Hardware dependency
-
-[.pt-h]
-[.pg]#p.{nbsp}188# 5.11 Dependência de __hardware__
+[#_5_11_hardware_dependency]
+== [.h-en]##5.11 Hardware dependency##[.h-pt]##[.pg]#p.{nbsp}188# 5.11 Dependência de __hardware__##
 
 [.pair.tbl]
 ====
@@ -1150,10 +1128,8 @@ Premis:hwOtherInformation
 ====
 
 [[p189]]
-== 5.12 Other dependencies
-
-[.pt-h]
-[.pg]#p.{nbsp}189# 5.12 Outras dependências
+[#_5_12_other_dependencies]
+== [.h-en]##5.12 Other dependencies##[.h-pt]##[.pg]#p.{nbsp}189# 5.12 Outras dependências##
 
 [.pair.tbl]
 ====
@@ -1252,10 +1228,8 @@ Premis:dependencyIdentifierValue
 ====
 
 [[p190]]
-== 5.13 Relationship with other digital components
-
-[.pt-h]
-[.pg]#p.{nbsp}190# 5.13 Relação com outros componentes digitais
+[#_5_13_relationship_with_other_digital_components]
+== [.h-en]##5.13 Relationship with other digital components##[.h-pt]##[.pg]#p.{nbsp}190# 5.13 Relação com outros componentes digitais##
 
 [.pair.tbl]
 ====
@@ -1356,10 +1330,8 @@ Premis:relatedObjectIdentifier
 ====
 
 [[p191]]
-== 5.14 Fixity
-
-[.pt-h]
-[.pg]#p.{nbsp}191# 5.14 Fixidade
+[#_5_14_fixity]
+== [.h-en]##5.14 Fixity##[.h-pt]##[.pg]#p.{nbsp}191# 5.14 Fixidade##
 
 [.pair.tbl]
 ====
@@ -1477,10 +1449,8 @@ Premis: messageDigestOriginator
 ====
 
 [[p192]]
-== 5.15 Digital signature
-
-[.pt-h]
-[.pg]#p.{nbsp}192# 5.15 Assinatura digital
+[#_5_15_digital_signature]
+== [.h-en]##5.15 Digital signature##[.h-pt]##[.pg]#p.{nbsp}192# 5.15 Assinatura digital##
 
 [.pair.tbl]
 ====

@@ -1,12 +1,10 @@
 = Annex
-:title-pt: Anexo
+:page-title-pt: Anexo
 :page-toclevels: 2
 
 [[p220]]
-== e-ARQ Brasil Entity-Relationship Model
-
-[.pt-h]
-Modelo de Entidades e Relacionamentos do e-ARQ Brasil
+[#_e_arq_brasil_entity_relationship_model]
+== [.h-en]##e-ARQ Brasil Entity-Relationship Model##[.h-pt]##Modelo de Entidades e Relacionamentos do e-ARQ Brasil##
 
 [.pair]
 ====

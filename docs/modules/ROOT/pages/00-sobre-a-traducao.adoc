@@ -1,5 +1,5 @@
 = About this translation
-:title-pt: Sobre a tradução
+:page-title-pt: Sobre a tradução
 :page-role: essay
 :page-toclevels: 1
 

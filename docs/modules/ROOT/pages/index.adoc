@@ -1,5 +1,5 @@
 = Requirements model for computerised archival records management systems
-:title-pt: e-ARQ Brasil: Modelo de Requisitos para Sistemas Informatizados de Gestão Arquivística de Documentos
+:page-title-pt: e-ARQ Brasil: Modelo de Requisitos para Sistemas Informatizados de Gestão Arquivística de Documentos
 :page-toclevels: 0
 
 [.lead]

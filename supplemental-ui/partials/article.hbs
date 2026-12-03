@@ -1,9 +1,6 @@
 <article class="doc{{#if page.attributes.role}} {{page.attributes.role}}{{/if}}">
-{{#with page.title}}
-<h1 class="page">{{{this}}}</h1>
-{{/with}}
-{{#if page.attributes.title-pt}}
-<p class="title-pt" lang="pt">{{{page.attributes.title-pt}}}</p>
+{{#if page.title}}
+<h1 class="page"><span class="h-en">{{{page.title}}}</span>{{#if page.attributes.title-pt}}<span class="h-pt" lang="pt">{{{page.attributes.title-pt}}}</span>{{/if}}</h1>
 {{/if}}
 {{{page.contents}}}
 {{> pagination}}

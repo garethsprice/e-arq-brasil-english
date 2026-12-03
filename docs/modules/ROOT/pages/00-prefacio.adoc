@@ -1,5 +1,5 @@
 = Preface
-:title-pt: Prefácio
+:page-title-pt: Prefácio
 :page-toclevels: 2
 
 [[p8]]

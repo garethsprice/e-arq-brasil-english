@@ -1,5 +1,5 @@
 = Translator's Introduction
-:title-pt: Introdução do tradutor
+:page-title-pt: Introdução do tradutor
 :page-role: essay
 :page-toclevels: 1
 

@@ -1,5 +1,5 @@
 = References
-:title-pt: Referências
+:page-title-pt: Referências
 :page-toclevels: 2
 
 [[p222]]

@@ -1,5 +1,5 @@
 = 4 Class management events
-:title-pt: 4 Eventos de gerenciamento da classe
+:page-title-pt: 4 Eventos de gerenciamento da classe
 :page-toclevels: 2
 
 [[p173]]
@@ -219,10 +219,8 @@ Os eventos de gerenciamento da classe previstos são:
 --
 ====
 
-== 4.1 Event identifier
-
-[.pt-h]
-4.1 Identificador do evento
+[#_4_1_event_identifier]
+== [.h-en]##4.1 Event identifier##[.h-pt]##4.1 Identificador do evento##
 
 [.pair.tbl]
 ====
@@ -291,10 +289,8 @@ Os eventos de gerenciamento da classe previstos são:
 ====
 
 [[p175]]
-== 4.2 Event type
-
-[.pt-h]
-[.pg]#p.{nbsp}175# 4.2 Tipo de evento
+[#_4_2_event_type]
+== [.h-en]##4.2 Event type##[.h-pt]##[.pg]#p.{nbsp}175# 4.2 Tipo de evento##
 
 [.pair.tbl]
 ====
@@ -386,10 +382,8 @@ Os eventos de gerenciamento da classe previstos são:
 --
 ====
 
-== 4.3 Affected class identifier
-
-[.pt-h]
-4.3 Identificador da classe afetada
+[#_4_3_affected_class_identifier]
+== [.h-en]##4.3 Affected class identifier##[.h-pt]##4.3 Identificador da classe afetada##
 
 [.pair.tbl]
 ====
@@ -458,10 +452,8 @@ Os eventos de gerenciamento da classe previstos são:
 ====
 
 [[p176]]
-== 4.4 Event date and time
-
-[.pt-h]
-[.pg]#p.{nbsp}176# 4.4 Data e hora do evento
+[#_4_4_event_date_and_time]
+== [.h-en]##4.4 Event date and time##[.h-pt]##[.pg]#p.{nbsp}176# 4.4 Data e hora do evento##
 
 [.pair.tbl]
 ====
@@ -529,10 +521,8 @@ Os eventos de gerenciamento da classe previstos são:
 --
 ====
 
-== 4.5 Agent responsible for the event
-
-[.pt-h]
-4.5 Agente responsável pelo evento
+[#_4_5_agent_responsible_for_the_event]
+== [.h-en]##4.5 Agent responsible for the event##[.h-pt]##4.5 Agente responsável pelo evento##
 
 [.pair.tbl]
 ====
@@ -601,10 +591,8 @@ Os eventos de gerenciamento da classe previstos são:
 ====
 
 [[p177]]
-== 4.6 Previous attribute value
-
-[.pt-h]
-[.pg]#p.{nbsp}177# 4.6 Valor anterior do atributo
+[#_4_6_previous_attribute_value]
+== [.h-en]##4.6 Previous attribute value##[.h-pt]##[.pg]#p.{nbsp}177# 4.6 Valor anterior do atributo##
 
 [.pair.tbl]
 ====

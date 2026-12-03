@@ -1,20 +1,16 @@
 = Part I (continued)
-:title-pt: Parte I (continuação)
+:page-title-pt: Parte I (continuação)
 :page-toclevels: 2
 
 [[p34]]
-== 8 Technical procedures and operations of the records management system for digital and non-digital documentsfootnote:[This chapter used as its base text the standard AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 13–20).]
-
-[.pt-h]
-8 Procedimentos e operações técnicas do sistema de gestão arquivística de documentos digitais e não digitais^[22]^
+[#_8_technical_procedures_and_operations_of_the_records_management_system_for_digital_and_non_digital_documents]
+== [.h-en]##8 Technical procedures and operations of the records management system for digital and non-digital documentsfootnote:[This chapter used as its base text the standard AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 13–20).]##[.h-pt]##8 Procedimentos e operações técnicas do sistema de gestão arquivística de documentos digitais e não digitais^[22]^##
 
 [.fn-pt]
 ^[22]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 13–20).
 
-=== 8.1 Capture
-
-[.pt-h]
-8.1 Captura
+[#_8_1_capture]
+=== [.h-en]##8.1 Capture##[.h-pt]##8.1 Captura##
 
 [.pair]
 ====
@@ -185,10 +181,8 @@ Entre os documentos que exigem captura estão aqueles que:
 --
 ====
 
-==== 8.1.1 Registration
-
-[.pt-h]
-8.1.1 Registro
+[#_8_1_1_registration]
+==== [.h-en]##8.1.1 Registration##[.h-pt]##8.1.1 Registro##
 
 [.pair]
 ====
@@ -365,10 +359,8 @@ O registro pode incluir informações descritivas mais detalhadas a respeito do 
 --
 ====
 
-==== 8.1.2 Classification
-
-[.pt-h]
-8.1.2 Classificação
+[#_8_1_2_classification]
+==== [.h-en]##8.1.2 Classification##[.h-pt]##8.1.2 Classificação##
 
 [.pair]
 ====
@@ -432,10 +424,8 @@ Os objetivos da classificação são:
 --
 ====
 
-==== 8.1.3 Indexing
-
-[.pt-h]
-8.1.3 Indexação
+[#_8_1_3_indexing]
+==== [.h-en]##8.1.3 Indexing##[.h-pt]##8.1.3 Indexação##
 
 [.pair]
 ====
@@ -491,10 +481,8 @@ A indexação tem como objetivo ampliar as possibilidades de busca e facilitar a
 --
 ====
 
-==== 8.1.4 Assignment of access restrictions
-
-[.pt-h]
-8.1.4 Atribuição de restrição de acesso
+[#_8_1_4_assignment_of_access_restrictions]
+==== [.h-en]##8.1.4 Assignment of access restrictions##[.h-pt]##8.1.4 Atribuição de restrição de acesso##
 
 [.pair]
 ====
@@ -552,10 +540,8 @@ A atribuição de restrições de acesso deve ser feita no momento da captura no
 --
 ====
 
-==== 8.1.5 Filing
-
-[.pt-h]
-8.1.5 Arquivamento
+[#_8_1_5_filing]
+==== [.h-en]##8.1.5 Filing##[.h-pt]##8.1.5 Arquivamento##
 
 [.pair]
 ====
@@ -613,10 +599,8 @@ A operação de arquivamento dos documentos digitais se diferencia do arquivamen
 --
 ====
 
-=== 8.2 Appraisal, retention and disposition
-
-[.pt-h]
-8.2 Avaliação, temporalidade e destinação
+[#_8_2_appraisal_retention_and_disposition]
+=== [.h-en]##8.2 Appraisal, retention and disposition##[.h-pt]##8.2 Avaliação, temporalidade e destinação##
 
 [.pair]
 ====
@@ -786,10 +770,8 @@ O sistema de gestão arquivística de documentos deve prever as seguintes açõe
 --
 ====
 
-==== Destruction
-
-[.pt-h]
-Eliminação
+[#_destruction]
+==== [.h-en]##Destruction##[.h-pt]##Eliminação##
 
 [.pair]
 ====
@@ -830,10 +812,8 @@ A eliminação deve ser precedida da elaboração da listagem, do edital de ciê
 ====
 
 [[p40]]
-==== Transfer
-
-[.pt-h]
-[.pg]#p.{nbsp}40# Transferência
+[#_transfer]
+==== [.h-en]##Transfer##[.h-pt]##[.pg]#p.{nbsp}40# Transferência##
 
 [.pair]
 ====
@@ -883,10 +863,8 @@ Quando os documentos transferidos ficam sob custódia de um órgão ou entidade 
 --
 ====
 
-==== Transfer to permanent custody
-
-[.pt-h]
-Recolhimento
+[#_transfer_to_permanent_custody]
+==== [.h-en]##Transfer to permanent custody##[.h-pt]##Recolhimento##
 
 [.pair]
 ====
@@ -943,10 +921,8 @@ Os procedimentos de transferência e recolhimento de documentos digitais para in
 --
 ====
 
-=== 8.3 Searching, retrieval and presentation of documents
-
-[.pt-h]
-8.3 Pesquisa, localização e apresentação dos documentos
+[#_8_3_searching_retrieval_and_presentation_of_documents]
+=== [.h-en]##8.3 Searching, retrieval and presentation of documents##[.h-pt]##8.3 Pesquisa, localização e apresentação dos documentos##
 
 [.pair]
 ====
@@ -990,10 +966,8 @@ Todos os recursos de pesquisa, localização e apresentação de documentos têm
 --
 ====
 
-=== 8.4 Security: access control, audit trails and backups
-
-[.pt-h]
-8.4 Segurança: controle de acesso, trilhas de auditoria e cópias de segurança
+[#_8_4_security_access_control_audit_trails_and_backups]
+=== [.h-en]##8.4 Security: access control, audit trails and backups##[.h-pt]##8.4 Segurança: controle de acesso, trilhas de auditoria e cópias de segurança##
 
 [.pair]
 ====
@@ -1023,10 +997,8 @@ Além disso, também devem ser levados em conta exigências e procedimentos de s
 --
 ====
 
-==== Access control
-
-[.pt-h]
-Controle de acesso
+[#_access_control]
+==== [.h-en]##Access control##[.h-pt]##Controle de acesso##
 
 [.pair]
 ====
@@ -1145,10 +1117,8 @@ O monitoramento e mapeamento das permissões de acesso devem ser um processo con
 --
 ====
 
-==== Use and tracking
-
-[.pt-h]
-Uso e rastreamento
+[#_use_and_tracking]
+==== [.h-en]##Use and tracking##[.h-pt]##Uso e rastreamento##
 
 [.pair]
 ====
@@ -1190,10 +1160,8 @@ O rastreamento dos documentos em trilhas de auditoria é uma medida de seguranç
 --
 ====
 
-==== Audit trail
-
-[.pt-h]
-Trilha de auditoria
+[#_audit_trail]
+==== [.h-en]##Audit trail##[.h-pt]##Trilha de auditoria##
 
 [.pair]
 ====
@@ -1270,10 +1238,8 @@ A trilha de auditoria é também um documento arquivístico, que serve para apoi
 ====
 
 [[p43]]
-==== Backups
-
-[.pt-h]
-[.pg]#p.{nbsp}43# Cópias de segurança
+[#_backups]
+==== [.h-en]##Backups##[.h-pt]##[.pg]#p.{nbsp}43# Cópias de segurança##
 
 [.pair]
 ====
@@ -1331,10 +1297,8 @@ Como o objetivo é restaurar o sistema em caso de falhas, as informações não 
 --
 ====
 
-==== Infrastructure security
-
-[.pt-h]
-Segurança da infraestrutura
+[#_infrastructure_security]
+==== [.h-en]##Infrastructure security##[.h-pt]##Segurança da infraestrutura##
 
 [.pair]
 ====
@@ -1367,10 +1331,8 @@ A natureza das medidas de segurança da infraestrutura de instalações do acerv
 ====
 
 [[p44]]
-=== 8.5 Storage
-
-[.pt-h]
-[.pg]#p.{nbsp}44# 8.5 Armazenamento
+[#_8_5_storage]
+=== [.h-en]##8.5 Storage##[.h-pt]##[.pg]#p.{nbsp}44# 8.5 Armazenamento##
 
 [.pair]
 ====
@@ -1563,10 +1525,8 @@ As memórias secundária e terciária são adequadas ao armazenamento.
 --
 ====
 
-=== 8.6 Preservation
-
-[.pt-h]
-8.6 Preservação
+[#_8_6_preservation]
+=== [.h-en]##8.6 Preservation##[.h-pt]##8.6 Preservação##
 
 [.pair]
 ====
@@ -1698,10 +1658,8 @@ As estratégias de preservação de documentos digitais e dos respectivos metada
 --
 ====
 
-== 9 Instruments used in records managementfootnote:[This chapter used as its base text the standard AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 8–12).]
-
-[.pt-h]
-9 Instrumentos utilizados na gestão arquivística de documentos^[33]^
+[#_9_instruments_used_in_records_management]
+== [.h-en]##9 Instruments used in records managementfootnote:[This chapter used as its base text the standard AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 8–12).]##[.h-pt]##9 Instrumentos utilizados na gestão arquivística de documentos^[33]^##
 
 [.fn-pt]
 ^[33]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 8–12).
@@ -1720,10 +1678,8 @@ A series of instruments needs to be developed to support the technical procedure
 --
 ====
 
-=== Main instruments
-
-[.pt-h]
-Instrumentos principais
+[#_main_instruments]
+=== [.h-en]##Main instruments##[.h-pt]##Instrumentos principais##
 
 [.pair]
 ====
@@ -1745,10 +1701,8 @@ Instrumentos principais
 --
 ====
 
-=== Additional instruments
-
-[.pt-h]
-Instrumentos adicionais
+[#_additional_instruments]
+=== [.h-en]##Additional instruments##[.h-pt]##Instrumentos adicionais##
 
 [.pair]
 ====
@@ -1794,10 +1748,8 @@ Outros instrumentos que não são específicos da gestão arquivística de docum
 --
 ====
 
-=== 9.1 Classification scheme or code
-
-[.pt-h]
-9.1 Plano ou código de classificação
+[#_9_1_classification_scheme_or_code]
+=== [.h-en]##9.1 Classification scheme or code##[.h-pt]##9.1 Plano ou código de classificação##
 
 [.pair]
 ====
@@ -1882,10 +1834,8 @@ O número de níveis de classificação varia de acordo com o órgão ou entidad
 --
 ====
 
-=== 9.2 Retention and disposition schedule
-
-[.pt-h]
-9.2 Tabela de temporalidade e destinação
+[#_9_2_retention_and_disposition_schedule]
+=== [.h-en]##9.2 Retention and disposition schedule##[.h-pt]##9.2 Tabela de temporalidade e destinação##
 
 [.pair]
 ====
@@ -2025,10 +1975,8 @@ O prazo de guarda estabelecido para a idade intermediária corresponde ao perío
 --
 ====
 
-=== 9.3 Records management manual
-
-[.pt-h]
-9.3 Manual de gestão arquivística de documentos
+[#_9_3_records_management_manual]
+=== [.h-en]##9.3 Records management manual##[.h-pt]##9.3 Manual de gestão arquivística de documentos##
 
 [.pair]
 ====
@@ -2072,10 +2020,8 @@ O manual pode compreender os seguintes pontos:
 --
 ====
 
-=== 9.4 Access and security classification scheme
-
-[.pt-h]
-9.4 Esquema de classificação de acesso e segurança
+[#_9_4_access_and_security_classification_scheme]
+=== [.h-en]##9.4 Access and security classification scheme##[.h-pt]##9.4 Esquema de classificação de acesso e segurança##
 
 [.pair]
 ====
@@ -2105,10 +2051,8 @@ O órgão ou entidade deve controlar quem está autorizado a acessar os document
 --
 ====
 
-=== 9.5 Glossary
-
-[.pt-h]
-9.5 Glossário
+[#_9_5_glossary]
+=== [.h-en]##9.5 Glossary##[.h-pt]##9.5 Glossário##
 
 [.pair]
 ====
@@ -2138,10 +2082,8 @@ Um glossário pode estar anexo ao plano de classificação e à tabela de tempor
 --
 ====
 
-=== 9.6 Controlled vocabulary and thesaurus
-
-[.pt-h]
-9.6 Vocabulário controlado e tesauro
+[#_9_6_controlled_vocabulary_and_thesaurus]
+=== [.h-en]##9.6 Controlled vocabulary and thesaurus##[.h-pt]##9.6 Vocabulário controlado e tesauro##
 
 [.pair]
 ====
