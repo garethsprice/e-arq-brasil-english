@@ -28,6 +28,22 @@ make build-full        # site + PDF + EPUB, in Docker -> build/site/_exports
 
 Preview with `cd build/site && python3 -m http.server 8000`.
 
+### EPUB for e-readers
+
+```sh
+make epub                                   # site, then both editions -> dist/
+python3 scripts/build_epub.py [--bilingual] [--force-diagrams] [--send DEVICE]
+```
+
+`scripts/build_epub.py` turns the built site (`build/site`, in `nav.adoc` order) into EPUB 3:
+`dist/e-arq-brasil-v2-en.epub` (English only, the default) and, with `--bilingual`,
+`dist/e-arq-brasil-v2-en-pt.epub` (each Portuguese block, heading and diagram under its English one). It needs
+Python 3 with Pillow, and Google Chrome or Chromium to render the Mermaid diagrams to PNG with the site's own
+Mermaid set-up (loaded from the CDN; cached in `build/epub-diagrams/`, `--force-diagrams` redraws them). A
+diagram too big to read on a phone, such as the annex's entity-relationship model, is shown whole and then
+again as a grid of enlarged pieces; a Mermaid timeline becomes a list. `--send DEVICE` copies the files to a
+tailnet device with Taildrop. This is separate from `make build-epub`, which uses Antora Assembler in Docker.
+
 ## Layout
 
 - `docs/modules/ROOT/pages/`: one `.adoc` per page (generated, except `index.adoc` and `00-sobre-a-traducao.adoc`);

@@ -1,4 +1,4 @@
-.PHONY: docker-build build build-full build-pdf build-epub clean serve open
+.PHONY: docker-build build build-full build-pdf build-epub epub clean serve open
 
 docker-build: ## Build the Docker image
 	docker compose build
@@ -14,6 +14,10 @@ build-pdf: docker-build ## Build site + PDF (Docker)
 
 build-epub: docker-build ## Build site + EPUB (Docker)
 	docker compose run --rm antora npm run build:epub
+
+epub: ## Build the e-reader EPUBs (English, English | Portuguese) -> dist/ (local: Node, Python + Pillow, Chrome)
+	npm run build
+	python3 scripts/build_epub.py --bilingual $(EPUB_ARGS)
 
 clean: ## Remove build output
 	rm -rf build
