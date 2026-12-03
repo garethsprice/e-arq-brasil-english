@@ -1,0 +1,64 @@
+                                                                           e-Arq Brasil     11
+
+
+
+
+1 	 Objetivos
+
+• Orientar a implantação da gestão arquivística de documentos arquivísticos digitais e não digitais;
+
+• fornecer especificações técnicas e funcionais, além de metadados, para orientar a aquisição
+  e/ou a especificação e desenvolvimento de sistemas informatizados de gestão arquivística de
+  documentos.
+
+
+2 	 Âmbito e utilização
+
+O e-ARQ Brasil deve ser utilizado para desenvolver um sistema informatizado ou para avaliar um
+já existente, cuja atividade principal seja a gestão arquivística de documentos.
+
+O e-ARQ Brasil é aplicável aos sistemas que produzem e mantêm somente documentos digitais e aos
+sistemas que compreendem documentos digitais, não digitais e híbridos. Com relação aos documen-
+tos não digitais, o sistema apenas apoia o registro dos metadados desses documentos. No caso dos
+documentos digitais, o sistema inclui os próprios documentos, ou a referência a documentos digitais
+externos ao SIGAD, além dos metadados.
+
+Desde que a organização estabeleça um programa de gestão arquivística de documentos, o
+e-ARQ Brasil é aplicável aos setores público e privado de qualquer esfera e âmbito de atuação,
+servindo para todos os tipos de documentos arquivísticos. Destina-se, igualmente, aos documen-
+tos relativos às atividades-meio e às atividades-fim de um órgão ou entidade e não se restringe
+a um ramo de atividade específica. Pode ser adotado como padrão ou norma pela administração
+pública federal, estadual, municipal, dos poderes Executivo, Legislativo e Judiciário, a fim de
+uniformizar o desenvolvimento e aquisição de sistemas que visem produzir e manter documentos
+arquivísticos em formato digital.
+
+O e-ARQ Brasil é especialmente dirigido a:
+
+• profissionais da gestão arquivística de documentos: para orientar a execução desses serviços
+  a partir de uma abordagem arquivística;
+
+• profissionais de tecnologia da informação: para orientar o desenvolvimento de um SIGAD em
+  conformidade com os requisitos exigidos;
+
+• auditores: como base para auditoria ou inspeção do SIGAD instalado;
+
+• potenciais usuários de um SIGAD: como apoio na elaboração de edital para apresentação de
+  propostas de fornecimento de software;
+
+• potenciais compradores de serviços externos de gestão de documentos: como material auxiliar
+  para a especificação dos serviços a serem comprados;
+
+• instituições acadêmicas e organizações de formação profissional: como um documento de re-
+  ferência e recurso de ensino para a formação em gestão arquivística de documentos.
+
+Todo o conteúdo deste documento está em consonância com a política do Conselho Nacional
+de Arquivos, que verifica a proteção especial dos documentos de arquivo e, particularmente, a
+preservação do patrimônio arquivístico digital. As orientações, políticas e especificações contidas
+neste documento estão alinhadas com a necessidade de garantir que os documentos arquivísticos
+digitais sejam produzidos e mantidos de forma confiável, autêntica, e permaneçam acessíveis.
+
+O conteúdo deste documento é de domínio público, não havendo restrições à sua reprodução nem
+à utilização das informações nele contidas. A reprodução pode ser feita em qualquer suporte, sem
+necessidade de autorização específica, desde que sejam mencionados os créditos ao Conselho
+Nacional de Arquivos. O uso do material, no todo ou em parte, com fins depreciativos será objeto
+

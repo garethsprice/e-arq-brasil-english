@@ -1,0 +1,56 @@
+                                                                                e-Arq Brasil     62
+
+
+
+
+2.6. 	
+     Estrutura dos procedimentos de gestão
+
+A gestão arquivística de documentos digitais prevê o estabelecimento de três domínios no am-
+biente eletrônico: espaço individual, espaço do grupo e espaço geral. O espaço individual cor-
+responde ao domínio definido para cada funcionário; o espaço do grupo, ao domínio para cada
+grupo, equipe, comitê; e o espaço geral, ao serviço de protocolo e arquivos do órgão ou entidade,
+e sua principal característica é que, uma vez ali, o documento não pode mais ser alterado.
+
+As regras estabelecidas pelo sistema de gestão arquivística de documentos definem:
+
+• os espaços em que os documentos podem ser produzidos, recebidos, alterados, capturados (re-
+  gistrados, classificados, indexados e arquivados ou encaminhados), armazenados e eliminados;
+
+• o espaço em que os metadados serão incluídos;
+
+• os direitos de acesso a cada espaço e a maneira como os documentos tramitarão dentro e fora
+  do órgão ou entidade.
+
+Uma vez capturados no espaço geral, os documentos e seus metadados têm que ser mantidos em
+versão definitiva e protegidos contra alterações deliberadas ou acidentais. O conteúdo, contexto
+e forma dos documentos capturados devem ser mantidos ao longo de todo o seu ciclo de vida, a
+fim de preservar sua autenticidade.
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 2.6.1         Em caso do SIGAD apoiar a produção de documentos, ele tem que ser capaz               O
+               de reconhecer três domínios para o controle dos procedimentos de gestão:
+               espaço individual, espaço do grupo e espaço geral.
+
+ 2.6.2         Em caso do SIGAD apoiar a produção de documentos, ele tem que ser capaz               O
+               de operacionalizar as regras estabelecidas pelo sistema de gestão arquivística
+               de documentos nos três espaços.
+
+ 2.6.3         Um SIGAD tem que impedir que o conteúdo de um documento seja alterado                 O
+               por usuários e administradores, exceto se a alteração fizer parte do processo
+               documental.
+               Ver seção 7.12 – Alterar, apagar e truncar documentos arquivísticos digitais
+
+ 2.6.4         É altamente desejável que um SIGAD possa emitir um aviso caso se tente               AD
+               capturar um documento incompleto ou inconsistente a ponto de comprometer
+               sua futura autenticidade.
+               Por exemplo, uma correspondência sem assinatura digital válida ou uma fatura de
+               fornecedor não identificado.
+
+ 2.6.5         É altamente desejável que um SIGAD possa emitir um aviso caso se tente               AD
+               capturar um documento cuja autenticidade não possa ser verificada no futuro.
+

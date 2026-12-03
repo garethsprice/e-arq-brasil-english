@@ -1,0 +1,50 @@
+                                                                         e-Arq Brasil     126
+
+
+
+
+1.5. 	
+     Número de protocolo do processo
+
+
+
+ Designação       Número de protocolo do processo
+
+
+ Rótulo           earq.processo.protocolo
+
+
+ Definição        Número ou código alfanumérico de registro no protocolo do processo.
+
+
+                  Identificar o número de registro no protocolo do processo.
+ Objetivo         Permitir o controle dos registros de autuações de processos.
+                  Permitir a pesquisa sobre processos.
+
+                         Processo                        Volume                  Documento
+                            O                              NA                        NA
+ Aplica-se a
+                     Ver elemento 1.3                                         Ver elemento 1.2
+                   (Número do protocolo)                                   (Número do documento)
+
+ Repetibilidade           Não repetível                    -                            -
+
+                  Em alguns casos o número de registro no protocolo do documento avulso é atri-
+                  buído seguindo a mesma sistemática do processo. Assim, os metadados 1.5 e 1.3
+ Nota de          podem ser tratados como o mesmo elemento de metadados e registrados no mes-
+ aplicação        mo campo.
+                  Dossiê não recebe número de protocolo.
+
+                  Processo n. 00302.000125/2008;
+ Exemplos
+                  Processo n. 04060.001412/2000-26.
+
+                  As instituições devem seguir normas específicas em seu âmbito de atuação ou es-
+ Regra de         fera de competência.
+ preenchimento
+                  Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+
+ Requisito        2.1.9
+
+ Equivalência     --
+

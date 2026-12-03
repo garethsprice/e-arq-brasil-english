@@ -1,0 +1,51 @@
+                                                                       e-Arq Brasil     138
+
+
+
+
+1.17. 	
+      Redator
+
+
+
+ Designação       Redator
+
+
+ Rótulo           earq.documento.redator
+
+
+ Definição        Responsável pela elaboração do conteúdo do documento.
+
+
+                  Identificar o redator do documento.
+                  Fornecer informação sobre o contexto de produção do documento.
+ Objetivo
+                  Demonstrar a autenticidade de um documento, indicando o responsável pela arti-
+                  culação de seu conteúdo.
+
+                       Processo/dossiê                  Volume                  Documento
+ Aplica-se a
+                             NA                           NA                        O
+
+
+ Repetibilidade               -                           -                      Repetível
+
+
+ Nota de
+                  Registrar mesmo quando o nome do redator for igual ao nome do autor.
+ aplicação
+
+
+ Exemplos         Santos, José ou José Santos
+
+
+ Regra de
+                  As instituições devem estabelecer normas para controlar as entradas de nomes.
+ preenchimento
+
+
+ Requisito        2.1.4 / 4.2.6
+
+
+ Equivalência     --
+

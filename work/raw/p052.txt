@@ -1,0 +1,68 @@
+                                                                               e-Arq Brasil     52
+
+
+
+
+Referência   Requisito                                                                          Obrig.36
+
+
+1.1.5        Um SIGAD tem que registrar a mudança de nome, identificador e código de                  O
+             uma classe já existente no respectivo metadado.
+
+1.1.6        Um SIGAD tem que permitir o deslocamento de uma classe inteira, incluídas                O
+             as subclasses, grupo, subgrupos e documentos nela classificados, para outro
+             ponto do plano de classificação, bem como o desmembramento ou fusão de
+             classes. Nesse caso, é necessário fazer o registro do deslocamento nos meta-
+             dados do plano de classificação.
+
+1.1.7        Um SIGAD tem que permitir que apenas usuários autorizados tornem inativa                 O
+             uma classe em que não sejam mais classificados documentos.
+
+1.1.8        Um SIGAD tem que permitir que um usuário autorizado apague uma classe                    O
+             inativa.
+
+
+1.1.9        Um SIGAD tem que impedir a eliminação de uma classe que tenha documentos                 O
+             nela classificados. Essa eliminação pode ocorrer a partir do momento em que
+             todos os documentos ali classificados tenham sido recolhidos ou eliminados ou
+             que esses documentos tenham sido reclassificados.
+
+1.1.10       Um SIGAD tem que permitir a associação de metadados às classes, conforme                 O
+             estabelecido no padrão de metadados, e deve restringir a inclusão e alteração
+             desses mesmos metadados somente a usuários autorizados.
+
+1.1.11       Um SIGAD tem que disponibilizar pelo menos dois mecanismos de atribuição                 O
+             de identificadores a classes do plano de classificação, prevendo a possibilidade
+             de se utilizarem ambos, separadamente ou em conjunto, na mesma aplicação:
+             • atribuição de um código numérico ou alfanumérico;
+             • atribuição de um termo que identifique cada classe.
+
+1.1.12       É altamente desejável que um SIGAD preveja um atributo associado às classes             AD
+             para registrar a permissão de uso daquela classe para classificar um documento.
+             Em algumas classes, não é permitido incluir documentos. Nesse caso, os docu-
+             mentos devem ser classificados apenas nos níveis subordinados.
+             Por exemplo, no Código de classificação e Tabela de temporalidade e destinação
+             de documentos relativos às atividades-meio do Poder Executivo federal:
+             Não é permitido classificar documentos no grupo 021 (ADMINISTRAÇÃO GE-
+             RAL:PESSOAL:RECRUTAMENTO E SELEÇÃO). Os documentos de recrutamento
+             e seleção devem ser classificados nos subgrupos 021.1 (ADMINISTRAÇÃO GE-
+             RAL:PESSOAL: RECRUTAMENTO E SELEÇÃO: CANDIDATOS A CARGO E EMPRE-
+             GO PÚBLICOS) e 021.2 (ADMINISTRAÇÃO GERAL:PESSOAL: RECRUTAMENTO
+             E SELEÇÃO:EXAMES DE SELEÇÃO).
+
+1.1.13       Um SIGAD tem que utilizar o termo completo para identificar uma classe.                  O
+             Entende-se por termo completo toda a hierarquia referente àquela classe. Por
+             exemplo:
+             MATERIAL: AQUISIÇÃO: MATERIAL PERMANENTE: COMPRA
+             MATERIAL: AQUISIÇÃO: MATERIAL DE CONSUMO: COMPRA
+
+1.1.14       Um SIGAD tem que assegurar que os termos completos, que identificam cada                 O
+             classe, sejam únicos no plano de classificação.
+
+1.1.15       Um SIGAD pode prever pesquisa e navegação na estrutura do plano de classi-               F
+             ficação por meio de uma interface gráfica.
+
+1.1.16       É altamente desejável que um SIGAD seja capaz de importar e exportar, total             AD
+             ou parcialmente, um plano de classificação.
+             Ver capítulo 13 – Interoperabilidade
+

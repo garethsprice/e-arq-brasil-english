@@ -1,0 +1,49 @@
+                                                                        e-Arq Brasil     133
+
+
+
+
+1.12. 	
+      Descrição
+
+
+
+ Designação       Descrição
+
+
+ Rótulo           dc.description
+
+
+ Definição        Exposição concisa do conteúdo do documento, processo ou dossiê.
+
+
+                  Identificar o conteúdo do documento.
+ Objetivo
+                  Facilitar a pesquisa.
+
+                      Processo/dossiê                    Volume                  Documento
+ Aplica-se a
+                             F                             NA                        F
+
+
+ Repetibilidade         Não repetível                       -                   Não repetível
+
+
+ Nota de
+ aplicação
+
+                  Convênio de cooperação para desenvolvimento de aplicações do laser entre a insti-
+ Exemplos
+                  tuição A e a instituição B, com recursos do Programa Nacional ABC.
+
+ Regra de         Cada instituição deverá fixar critérios e modelos com elementos básicos para a
+ preenchimento    elaboração da descrição.
+
+
+ Requisito        2.1.4 / 2.1.10
+
+
+                  e-PMG: Descrição (description.abstract)
+ Equivalência
+                  Dublin Core: Descrição (dc.description)
+

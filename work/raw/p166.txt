@@ -1,0 +1,53 @@
+                                                                                         e-Arq Brasil     166
+
+
+
+
+3.2. 	
+     Nome da classe
+
+
+
+ Designação               Nome da classe
+
+
+ Rótulo                   earq.classe.nome
+
+
+ Definição                Nome de uma divisão de um plano ou de um código de classificação.
+
+
+                          Registrar a denominação das diversas classes62 do plano ou código de classificação
+ Objetivo
+                          adotado.
+
+
+ Obrigatoriedade                                                       O
+
+
+ Repetibilidade                                                  Não repetível
+
+
+ Nota de
+                          Refere-se às classes, subclasses, grupos e subgrupos.
+ aplicação
+
+
+ Exemplos                 “Pessoal”, “Recrutamento e seleção”, “Material permanente” e “Compra”.
+
+
+ Regra de                 Registrar a denominação específica da classe, sem repetir a do nível hierárquico
+ preenchimento            superior.
+
+
+ Requisito                1.1.11
+
+
+ Equivalência             --
+
+
+
+
+62   Recorda-se que para fins deste documento a menção à classe refere-se a todos os níveis do plano ou código de classi-
+     ficação: classe, subclasse, grupo e subgrupo.
+

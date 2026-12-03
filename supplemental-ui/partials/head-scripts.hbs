@@ -1,0 +1,23 @@
+<script>
+  (function () {
+    var KEY = 'earq-lang-mode', mode = 'both';
+    try { mode = localStorage.getItem(KEY) || 'both'; } catch (e) {}
+    document.documentElement.setAttribute('data-lang-mode', mode);
+    document.addEventListener('DOMContentLoaded', function () {
+      var btns = document.querySelectorAll('.lang-mode button');
+      function set(m) {
+        document.documentElement.setAttribute('data-lang-mode', m);
+        btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.mode === m); });
+        try { localStorage.setItem(KEY, m); } catch (e) {}
+      }
+      btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.mode); }); });
+      set(mode);
+    });
+    if (window.matchMedia('(min-width: 769px)').matches) {
+      document.addEventListener('DOMContentLoaded', function () {
+        var toggle = document.querySelector('.nav-menu-toggle');
+        if (toggle && !toggle.classList.contains('is-active')) toggle.click();
+      });
+    }
+  })();
+</script>

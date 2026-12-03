@@ -1,0 +1,69 @@
+                                                                                               e-Arq Brasil     85
+
+
+
+
+7.3. 	
+     Classificação da informação quanto ao grau de sigilo e restrição de acesso à
+     informação sensível
+
+Os documentos produzidos pelos órgãos da administração pública estão sujeitos aos graus de
+sigilo e demais caracterizações de restrição de acesso definidos na legislação vigente.
+
+Os requisitos descritos nesta seção referem-se aos documentos arquivísticos com classificação de
+grau de sigilo ou outras restrições legais de acesso. Informação com restrição legal de acesso pode
+estar relacionada a dados pessoais sensíveis,45 a documentos preparatórios cuja disponibilidade
+possa comprometer o andamento de uma atividade, ou, ainda, a sigilos comercial, bancário, in-
+dustrial, telefônico, segredo de justiça etc., que possuem legislações específicas. Os requisitos são
+flexíveis para atender tanto às organizações privadas como aos órgãos públicos.
+
+
+
+ Referência        Requisito                                                                                          Obrig.
+
+
+ 7.3.1             Um SIGAD tem que implementar a classificação de grau de sigilo e demais carac-                           O
+                   terizações de restrição de acesso de documentos, dossiês/processos e classes
+                   do plano de classificação, e de todas as operações de usuários nos documentos.
+
+ 7.3.2             Um SIGAD tem que implementar a identificação de restrições legais de acesso                              O
+                   baseando-se nos seguintes atributos de segurança:
+                   • tipo de restrição legal de acesso;
+                   • credencial de segurança do usuário.
+                   Os tipos de restrição legal podem ser documentos preparatórios, dados pes-
+                   soais, sigilo comercial, bancário, industrial, telefônico, segredo de justiça etc.
+
+ 7.3.3             Um SIGAD tem que tratar a classificação de grau de sigilo baseando-se nos                                O
+                   seguintes atributos de segurança:
+                   • grau de sigilo do documento;
+                   • credencial de segurança do usuário;
+                   • identificação da autoridade classificadora.
+                   O grau de sigilo tem que estar associado à credencial de segurança.
+                   Incluem-se também os documentos recebidos com classificação de grau de sigilo.
+
+ 7.3.4             É altamente desejável que um SIGAD formalize a decisão de classificação da                              AD
+                   informação em qualquer grau de sigilo, conforme legislação vigente.
+                   A título de exemplo, o Poder Executivo federal utiliza o Termo de Classificação
+                   de Informação – TCI, conforme estabelecido no decreto n. 7.724, de 16 de maio
+                   de 2012, que registra as seguintes informações:
+                   • código de indexação de documento;
+                   • grau de sigilo;
+                   • categoria na qual se enquadra a informação;
+                   • tipo de documento;
+                   • data da produção do documento;
+                   • indicação de dispositivo legal que fundamenta a classificação;
+                   • razões da classificação;
+                   • indicação do prazo de sigilo, contado em anos, meses ou dias, ou do evento
+                     que defina o seu termo final;
+                   • data da classificação;
+                   • identificação da autoridade que classificou a informação.
+
+
+
+
+45   Lei n. 13.709, de 14 de agosto de 2018. Inciso II do art. 5º que define “dado pessoal sensível: dado pessoal sobre
+     origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso,
+     filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma
+     pessoa natural”. Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709.htm. Acesso
+     em: 24 jan. 2020.
+

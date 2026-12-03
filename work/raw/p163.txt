@@ -1,0 +1,71 @@
+                                                                         e-Arq Brasil     163
+
+
+
+
+2.2.3. 	
+       Identificador do processo/dossiê
+
+
+
+ Designação        Identificador do processo/dossiê
+
+
+ Rótulo            earq.eventoProc.processoId
+
+
+ Definição         Identificador do processo.
+
+
+ Repetibilidade                                     Não repetível
+
+
+ Obrigatoriedade                                          O
+
+
+ Regra de
+                   O código deve ser obtido no metadado 1.4 identificador do processo/dossiê.
+ preenchimento
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+
+
+
+
+2.2.4. 	
+       Identificador do volume
+
+
+
+ Designação        Identificador do volume
+
+
+ Rótulo            earq.eventoProc.volumeId
+
+
+ Definição         Identificador do volume.
+
+
+ Repetibilidade                                     Não repetível
+
+
+ Obrigatoriedade                                         OA
+
+
+                   O código deve ser obtido no metadado 1.7 número do volume.
+ Regra de
+ preenchimento     Esse metadado só deve ser registrado nos eventos de abertura e encerramento
+                   de volume.
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+

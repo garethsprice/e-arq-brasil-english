@@ -1,0 +1,74 @@
+                                                                              e-Arq Brasil     183
+
+
+
+
+5.6. 	
+     Inibidor
+
+
+
+ Designação             Inibidor
+
+
+ Rótulo                 earq.componente.inibidor
+
+
+ Definição              Recursos que inibem o acesso, uso ou migração do componente digital.
+
+
+                        Informar se um arquivo está criptografado, se tem proteção por senha, bem como
+ Objetivo
+                        as informações necessárias para sua decifração e acesso.
+
+
+ Obrigatoriedade                                               F
+
+
+ Repetibilidade                                          Não repetível
+
+
+                        Devem ser informados o tipo de inibidor, o alvo e a chave de acesso.
+                        Esse metadado deve ser registrado de forma estruturada, em três subelementos,
+                        conforme a seguir:
+                        Componente.InibidorTipo – refere-se ao método utilizado;
+ Nota de
+ aplicação              Componente.InibidorAlvo – refere-se ao conteúdo ou à função protegida pelo ini-
+                        bidor;
+                        Componente.InibidorChave – refere-se à chave ou senha para decifração.
+                        A chave deve ser indicada, quando conhecida. No entanto, não é recomendável ser
+                        armazenada na forma de texto em um banco de dados não seguro.
+
+                        Componente.InibidorTipo: DES
+ Exemplos               Componente.InibidorAlvo: All content
+                        Componente.Inibidorchave: 65kgedr5
+
+                        Quando um documento produzido externamente ao SIGAD tem um inibidor, é pre-
+                        ciso que estas informações sejam fornecidas como metadados e enviadas junta-
+                        mente com o documento capturado.
+                        Recomenda-se o uso de formas controladas para o subelemento “InibidorTipo”,
+                        preferencialmente a tabela sugerida no PREMIS Data dictionary:64 DES, PGP, Blow-
+ Regra de               fish e Password Protection.
+ preenchimento
+                        Quando o subelemento “InibidorAlvo” não é informado, assume-se que é todo o
+                        conteúdo do componente digital.
+                        Recomenda-se o uso de formas controladas para o subelemento “InibidorAlvo”,
+                        preferencialmente a tabela sugerida no PREMIS Data dictionary:65 All content,
+                        Function:play, Function:print.
+
+
+ Requisito              Ver capítulo 8 (Preservação)
+
+
+                        Premis:inhibitorType
+ Equivalência           Premis:inhibitorTarget
+                        Premis:inhibitorKey
+
+
+
+
+64   Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://
+     id.loc.gov/vocabulary/preservation/inhibitorType.html. Acesso em: 24 jan. 2020.
+65   Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://
+     id.loc.gov/vocabulary/preservation/inhibitorTarget.html. Acesso em: 24 jan. 2020.
+

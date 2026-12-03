@@ -1,0 +1,1787 @@
+= 2 Management events
+:title-pt: 2 Eventos de gestão
+:page-toclevels: 2
+
+[[p156]]
+[.pair]
+====
+[.en]
+--
+This information refers to the information related to the control of the life cycle and to the registry procedures for controlling documents, whether stand-alone documents or case files (__processos__).
+--
+
+[.pt]
+[lang=pt]
+--
+Estas informações referem-se às informações relacionadas ao controle do ciclo de vida e aos procedimentos de protocolo para controle dos documentos, avulsos e processos.
+--
+====
+
+== 2.1 Life-cycle management events
+
+[.pt-h]
+2.1 Eventos de gestão do ciclo de vida
+
+[.pair]
+====
+[.en]
+--
+Records the events of capture, movement and control of the life cycle of the document and case file/dossier. Each event should be recorded by the following set of metadata elements:
+--
+
+[.pt]
+[lang=pt]
+--
+Registra os eventos de captura, movimentação e controle do ciclo de vida do documento e processo/dossiê. Cada evento deve ser registrado pelo seguinte conjunto de elementos de metadados:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}1. Event identifier
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}1. Identificador do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}2. Event type
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}2. Tipo de evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}3. Case file/dossier identifier
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}3. Identificador do processo/dossiê
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}4. Document identifier
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}4. Identificador do documento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}5. Batch identifier
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}5. Identificador do lote
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}6. Event date and time
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}6. Data e hora do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}7. Agent responsible for the event
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}7. Agente responsável pelo evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}8. Event detail
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}8. Detalhe do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The life-cycle management events provided for are:
+--
+
+[.pt]
+[lang=pt]
+--
+Os eventos de gestão do ciclo de vida previstos são:
+--
+====
+
+=== ECV1. Capture
+
+[.pt-h]
+ECV1. Captura
+
+[.pair]
+====
+[.en]
+--
+Describes the capture of the document.
+--
+
+[.pt]
+[lang=pt]
+--
+Descreve a captura do documento.
+--
+====
+
+=== ECV2. Transfer – Sending
+
+[.pt-h]
+ECV2. Transferência – Envio
+
+[.pair]
+====
+[.en]
+--
+Record of the sending of a transfer of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro do envio de transferência de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Record in the __Event detail__ element additional information, such as: method used for sending, location, medium, number of the transfer certificate.
+--
+
+[.pt]
+[lang=pt]
+--
+Registrar no elemento __Detalhe do evento__ informações complementares, tais como: método utilizado para o envio, localização, suporte, número do termo de transferência.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+One record should be made for each batch transferred.
+--
+
+[.pt]
+[lang=pt]
+--
+Deve ser feito um registro para cada lote transferido.
+--
+====
+
+=== ECV3. Transfer – Receipt
+
+[.pt-h]
+ECV3. Transferência – Recebimento
+
+[.pair]
+====
+[.en]
+--
+Record of the receipt of the transfer of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro do recebimento da transferência de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Record in the __Event detail__ element additional information, such as: location, medium, identifier of the corresponding ECV2.
+--
+
+[.pt]
+[lang=pt]
+--
+Registrar no elemento __Detalhe do evento__ informações complementares, tais como: localização, suporte, identificador do ECV2 correspondente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+One record should be made for each batch transferred.
+--
+
+[.pt]
+[lang=pt]
+--
+Deve ser feito um registro para cada lote transferido.
+--
+====
+
+=== ECV4. Transfer to permanent custody – Sending
+
+[.pt-h]
+ECV4. Recolhimento – Envio
+
+[.pair]
+====
+[.en]
+--
+Record of the sending of documents for transfer to permanent custody.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro do envio de recolhimento de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Record in the __Event detail__ element additional information, such as: method used for sending, location, medium, number of the certificate of transfer to permanent custody.
+--
+
+[.pt]
+[lang=pt]
+--
+Registrar no elemento __Detalhe do evento__ informações complementares, tais como: método utilizado para o envio, localização, suporte, número do termo de recolhimento.
+--
+====
+
+=== ECV5. Destruction
+
+[.pt-h]
+ECV5. Eliminação
+
+[.pair]
+====
+[.en]
+--
+Record of the destruction procedure.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro do procedimento de eliminação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Record in the __Event detail__ element additional information, such as: type of procedure (shredding, degaussing, donation etc.), number of the destruction certificate, number of the public notice.
+--
+
+[.pt]
+[lang=pt]
+--
+Registrar no elemento __Detalhe do evento__ informações complementares, tais como: tipo de procedimento (fragmentação, desmagnetização, doação etc.), número do termo de eliminação, número do edital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Note: destruction is preceded by an appraisal, carried out outside the system, which supports the destruction decision.
+--
+
+[.pt]
+[lang=pt]
+--
+Nota: a eliminação é precedida por uma avaliação, feita fora do sistema e que subsidia a decisão de eliminação.
+--
+====
+
+[[p157]]
+=== ECV6. Access restriction
+
+[.pt-h]
+[.pg]#p.{nbsp}157# ECV6. Restrição de acesso
+
+[.pair]
+====
+[.en]
+--
+Record of the procedure of secrecy classification and of marking other grounds for secrecy and access restriction.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro do procedimento de classificação de sigilo e de marcação de outras hipóteses de sigilo e restrição de acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+As regards secrecy classification, record in the __Event detail__ element additional information, such as: secrecy classification level, legal basis, expected date of declassification.
+--
+
+[.pt]
+[lang=pt]
+--
+Quanto à classificação de sigilo, registrar no elemento __Detalhe do evento__ informações complementares, tais como: grau de sigilo, fundamentação legal, data prevista para desclassificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+As regards the other grounds for secrecy, record in the __Event detail__ element additional information, such as: type of access restriction (personal, banking or tax information, industrial property), expected period for the restriction to end (where applicable), justification.
+--
+
+[.pt]
+[lang=pt]
+--
+Quanto às demais hipóteses de sigilo, registrar no elemento __Detalhe do evento__ informações complementares, tais como: tipo de restrição de acesso (informação pessoal, bancária, fiscal, propriedade industrial), previsão de prazo para cessação da restrição (quando for o caso), justificativa.
+--
+====
+
+=== ECV7. Change of access restriction
+
+[.pt-h]
+ECV7. Alteração da restrição de acesso
+
+[.pair]
+====
+[.en]
+--
+Record of the procedure of changing the access restriction, which may be the removal of the restriction or reclassification (in the case of secrecy classification).
+--
+
+[.pt]
+[lang=pt]
+--
+Registro do procedimento de alteração da restrição de acesso, que pode ser a remoção da restrição ou a reclassificação (no caso da classificação de sigilo).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+As regards declassification or reclassification of secrecy, record in the __Event detail__ element additional information, such as: secrecy classification level, new expected date of declassification, reason.
+--
+
+[.pt]
+[lang=pt]
+--
+Quanto à desclassificação ou reclassificação de sigilo, registrar no elemento __Detalhe do evento__ informações complementares, tais como: grau de sigilo, nova data prevista para desclassificação, motivação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+As regards the withdrawal of the other grounds for secrecy, record in the __Event detail__ element additional information, such as: type of access restriction (personal, banking or tax information, industrial property), justification.
+--
+
+[.pt]
+[lang=pt]
+--
+Quanto à retirada das demais hipóteses de sigilo, registrar no elemento __Detalhe do evento__ informações complementares, tais como: tipo de restrição de acesso (informação pessoal, bancária, fiscal, propriedade industrial), justificativa.
+--
+====
+
+=== 2.1.1 Event identifier
+
+[.pt-h]
+2.1.1 Identificador do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event identifier
+
+|Label
+|``+earq.eventoCv.id+``
+
+|Definition
+|Identifier of the life-cycle event being recorded in the SIGAD.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|Should be recorded automatically by the SIGAD.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do evento
+
+|Rótulo
+|``+earq.eventoCv.id+``
+
+|Definição
+|Identificador do evento de ciclo de vida que está sendo registrado no SIGAD.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Deve ser registrado automaticamente pelo SIGAD.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p158]]
+=== 2.1.2 Event type
+
+[.pt-h]
+[.pg]#p.{nbsp}158# 2.1.2 Tipo de evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event type
+
+|Label
+|``+earq.eventoCv.tipo+``
+
+|Definition
+|Identification of the type of life-cycle management event.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|This element may take the following values: +
+• Capture +
+• Transfer – Sending +
+• Transfer – Receipt +
+• Transfer to permanent custody – Sending +
+• Destruction +
+• Assignment of access restriction +
+• Secrecy Declassification +
+• Secrecy Reclassification
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Tipo de evento
+
+|Rótulo
+|``+earq.eventoCv.tipo+``
+
+|Definição
+|Identificação do tipo de evento de gestão do ciclo de vida.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Este elemento poderá assumir os seguintes valores: +
+• Captura +
+• Transferência – Envio +
+• Transferência – Recebimento +
+• Recolhimento – Envio +
+• Eliminação +
+• Atribuição de restrição de acesso +
+• Desclassificação de Sigilo +
+• Reclassificação de Sigilo
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+=== 2.1.3 Case file/dossier identifier
+
+[.pt-h]
+2.1.3 Identificador do processo/dossiê
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Case file/dossier identifier
+
+|Label
+|``+earq.eventoCv.processoId+``
+
+|Definition
+|Identifier of the case file/dossier affected by the event.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Filling rule
+|The code should be obtained from metadata element __1.4 case file/dossier identifier__.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do processo/dossiê
+
+|Rótulo
+|``+earq.eventoCv.processoId+``
+
+|Definição
+|Identificador do processo/dossiê que está sendo afetado pelo evento.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Regra de preenchimento
+|O código deve ser obtido no metadado __1.4 identificador do processo/dossiê__.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p159]]
+=== 2.1.4 Document identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}159# 2.1.4 Identificador do documento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Document identifier
+
+|Label
+|``+earq.eventoCv.documentoId+``
+
+|Definition
+|Identifier of the document.
+
+|Obligation
+|O
+
+|Repeatability
+|Repeatable
+
+|Filling rule
+|The code should be obtained from metadata element __1.1 document identifier__. +
+Mandatory for transfer events (ECV4 and ECV5), to identify the documents transferred.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do documento
+
+|Rótulo
+|``+earq.eventoCv.documentoId+``
+
+|Definição
+|Identificador do documento.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Repetível
+
+|Regra de preenchimento
+|O código deve ser obtido no metadado __1.1 identificador do documento__. +
+Obrigatório para eventos de transferência (ECV4 e ECV5), para identificar os documentos transferidos.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+=== 2.1.5 Batch identifier
+
+[.pt-h]
+2.1.5 Identificador do lote
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Batch identifier
+
+|Label
+|``+earq.eventoCv.loteId+``
+
+|Definition
+|Identifier of the batch affected by the event.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|The code may be generated automatically in the Transfer-sending, Transfer-receipt, Transfer to permanent custody and Destruction events.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do lote
+
+|Rótulo
+|``+earq.eventoCv.loteId+``
+
+|Definição
+|Identificador do lote que está sendo afetado pelo evento.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|O código pode ser gerado automaticamente no evento Transferência-envio, Transferência-recebimento, Recolhimento e Eliminação.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p160]]
+=== 2.1.6 Event date and time
+
+[.pt-h]
+[.pg]#p.{nbsp}160# 2.1.6 Data e hora do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event date and time
+
+|Label
+|``+earq.eventoCv.dataHora+``
+
+|Definition
+|Date and time at which the event took place.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|It is recommended to follow the ISO 8601:2019 standard – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Data e hora do evento
+
+|Rótulo
+|``+earq.eventoCv.dataHora+``
+
+|Definição
+|Data e hora que o evento foi realizado.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|É recomendável seguir o padrão da ISO 8601:2019 – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+=== 2.1.7 Agent responsible for the event
+
+[.pt-h]
+2.1.7 Agente responsável pelo evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Agent responsible for the event
+
+|Label
+|``+earq.eventoCv.agenteId+``
+
+|Definition
+|Agent responsible for carrying out the event. +
+Capture: person responsible for the capture +
+Transfer – sending: person responsible for sending the documents for intermediate retention +
+Transfer – receipt: person responsible for receiving the documents for intermediate retention +
+Transfer to permanent custody – sending: person responsible for sending the documents for permanent retention +
+Destruction: person responsible for the destruction of the documents +
+Access restriction: person responsible for the access restriction +
+Change of access restriction: person responsible for the access restriction
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|The code should be obtained from metadata element __4.2 agent identifier__.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Agente responsável pelo evento
+
+|Rótulo
+|``+earq.eventoCv.agenteId+``
+
+|Definição
+|Agente responsável pela realização do evento. +
+Captura: responsável pela captura +
+Transferência – envio: responsável pelo envio dos documentos para guarda intermediária +
+Transferência – recebimento: responsável pelo recebimento dos documentos para guarda intermediária +
+Recolhimento – envio: responsável pelo envio dos documentos para guarda permanente +
+Eliminação: responsável pela eliminação dos documentos +
+Restrição de acesso: responsável pela restrição de acesso +
+Alteração da restrição de acesso: responsável pela restrição de acesso
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|O código deve ser obtido no metadado __4.2 identificador do agente__.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p161]]
+=== 2.1.8 Event details
+
+[.pt-h]
+[.pg]#p.{nbsp}161# 2.1.8 Detalhes do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event details
+
+|Label
+|``+earq.eventoCv.detalhe+``
+
+|Definition
+|Record of additional information about the life-cycle management event.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|Information may be recorded such as identifier of the transfer method; transfer certificate; identifier of the certificate of transfer to permanent custody; identifier of the public notice; legal basis for the classification; reason for the declassification; justifications; medium; location.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Detalhes do evento
+
+|Rótulo
+|``+earq.eventoCv.detalhe+``
+
+|Definição
+|Registro de informações adicionais a respeito do evento de gestão do ciclo de vida.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Podem ser registradas informações tais como identificador do método de transferência; termo de transferência; identificador do termo de recolhimento; identificador do edital; fundamentação legal da classificação; motivação da desclassificação; justificativas; suporte; localização.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 2.2 Case file/dossier management events
+
+[.pt-h]
+2.2 Eventos de gestão do processo/dossiê
+
+[.pair]
+====
+[.en]
+--
+Records the events related to the registry procedures carried out on case files. It also includes the opening, closure and reopening of dossiers. Each event should be recorded by the following set of metadata elements:
+--
+
+[.pt]
+[lang=pt]
+--
+Registra os eventos relacionados aos procedimentos de protocolo realizados com os processos. Inclui também abertura, encerramento e reabertura de dossiês. Cada evento deve ser registrado pelo seguinte conjunto de elementos de metadados:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+1 Event identifier
+--
+
+[.pt]
+[lang=pt]
+--
+1 Identificador do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+2 Event type
+--
+
+[.pt]
+[lang=pt]
+--
+2 Tipo de evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+3 Case file/dossier identifier
+--
+
+[.pt]
+[lang=pt]
+--
+3 Identificador do processo/dossiê
+--
+====
+
+[.pair]
+====
+[.en]
+--
+4 Volume identifier
+--
+
+[.pt]
+[lang=pt]
+--
+4 Identificador do volume
+--
+====
+
+[.pair]
+====
+[.en]
+--
+5 Event date and time
+--
+
+[.pt]
+[lang=pt]
+--
+5 Data e hora do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+6 Agent responsible for the event
+--
+
+[.pt]
+[lang=pt]
+--
+6 Agente responsável pelo evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+7 Document identifier
+--
+
+[.pt]
+[lang=pt]
+--
+7 Identificador do documento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The case-file management events provided for are:
+--
+
+[.pt]
+[lang=pt]
+--
+Os eventos de gestão de processo previstos são:
+--
+====
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|EPROC1
+|Opening of volume/case file/dossier
+
+|EPROC2
+|Closure of volume/case file/dossier
+
+|EPROC3
+|Reopening case file/dossier
+
+|EPROC4
+|Joining by annexation
+
+|EPROC5
+|Joining by attachment
+
+|EPROC6
+|Detachment
+
+|EPROC7
+|Removal
+
+|EPROC8
+|Splitting
+
+|EPROC9
+|Routing – Sending
+
+|EPROC10
+|Routing – Receipt
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|EPROC1
+|Abertura de volume/processo/dossiê
+
+|EPROC2
+|Encerramento de volume/processo/dossiê
+
+|EPROC3
+|Reabertura processo/dossiê
+
+|EPROC4
+|Juntada anexação
+
+|EPROC5
+|Juntada apensação
+
+|EPROC6
+|Desapensação
+
+|EPROC7
+|Desentranhamento
+
+|EPROC8
+|Desmembramento
+
+|EPROC9
+|Tramitação – Envio
+
+|EPROC10
+|Tramitação – Recebimento
+
+|===
+--
+====
+
+[[p162]]
+=== 2.2.1 Event identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}162# 2.2.1 Identificador do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event identifier
+
+|Label
+|``+earq.eventoCv.id+``
+
+|Definition
+|Identifier of the case-file management event being recorded in the SIGAD.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|Should be recorded automatically by the SIGAD.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do evento
+
+|Rótulo
+|``+earq.eventoCv.id+``
+
+|Definição
+|Identificador do evento de gestão de processo que está sendo registrado no SIGAD.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Deve ser registrado automaticamente pelo SIGAD.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+=== 2.2.2 Event type
+
+[.pt-h]
+2.2.2 Tipo de evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event type
+
+|Label
+|``+earq.eventoProc.tipo+``
+
+|Definition
+|Identification of the case-file management event.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|This element may take the following values: +
+EPROC1. Opening of volume/case file/dossier +
+EPROC2. Closure of volume/case file/dossier +
+EPROC3. Reopening case file/dossier +
+EPROC4. Joining by annexation +
+EPROC5. Joining by attachment +
+EPROC6. Detachment +
+EPROC7. Removal +
+EPROC8. Splitting +
+EPROC9. Routing – Sending +
+EPROC10. Routing – Receipt
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Tipo de evento
+
+|Rótulo
+|``+earq.eventoProc.tipo+``
+
+|Definição
+|Identificação do evento de gestão do processo.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Este elemento poderá assumir os seguintes valores: +
+EPROC1. Abertura de volume/processo/dossiê +
+EPROC2. Encerramento de volume/processo/dossiê +
+EPROC3. Reabertura processo/dossiê +
+EPROC4. Juntada anexação +
+EPROC5. Juntada apensação +
+EPROC6. Desapensação +
+EPROC7. Desentranhamento +
+EPROC8. Desmembramento +
+EPROC9. Tramitação – Envio +
+EPROC10. Tramitação – Recebimento
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p163]]
+=== 2.2.3 Case file/dossier identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}163# 2.2.3 Identificador do processo/dossiê
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Case file/dossier identifier
+
+|Label
+|``+earq.eventoProc.processoId+``
+
+|Definition
+|Identifier of the case file.
+
+|Repeatability
+|Not repeatable
+
+|Obligation
+|O
+
+|Filling rule
+|The code should be obtained from metadata element __1.4 case file/dossier identifier__.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do processo/dossiê
+
+|Rótulo
+|``+earq.eventoProc.processoId+``
+
+|Definição
+|Identificador do processo.
+
+|Repetibilidade
+|Não repetível
+
+|Obrigatoriedade
+|O
+
+|Regra de preenchimento
+|O código deve ser obtido no metadado __1.4 identificador do processo/dossiê__.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+=== 2.2.4 Volume identifier
+
+[.pt-h]
+2.2.4 Identificador do volume
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Volume identifier
+
+|Label
+|``+earq.eventoProc.volumeId+``
+
+|Definition
+|Identifier of the volume.
+
+|Repeatability
+|Not repeatable
+
+|Obligation
+|OA
+
+|Filling rule
+|The code should be obtained from metadata element __1.7 volume number__. +
+This metadata element should only be recorded in the volume opening and closure events.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do volume
+
+|Rótulo
+|``+earq.eventoProc.volumeId+``
+
+|Definição
+|Identificador do volume.
+
+|Repetibilidade
+|Não repetível
+
+|Obrigatoriedade
+|OA
+
+|Regra de preenchimento
+|O código deve ser obtido no metadado __1.7 número do volume__. +
+Esse metadado só deve ser registrado nos eventos de abertura e encerramento de volume.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p164]]
+=== 2.2.5 Event date and time
+
+[.pt-h]
+[.pg]#p.{nbsp}164# 2.2.5 Data e hora do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event date and time
+
+|Label
+|``+earq.eventoProc.dataHora+``
+
+|Definition
+|Date and time at which the event took place.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|It is recommended to follow the ISO 8601:2019 standard – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Data e hora do evento
+
+|Rótulo
+|``+earq.eventoProc.dataHora+``
+
+|Definição
+|Data e hora que o evento foi realizado.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|É recomendável seguir o padrão da ISO 8601:2019 – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+=== 2.2.6 Agent responsible for the event
+
+[.pt-h]
+2.2.6 Agente responsável pelo evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Agent responsible for the event
+
+|Label
+|``+earq.eventoProc.agenteId+``
+
+|Definition
+|Agent responsible for carrying out the event.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|The code should be obtained from metadata element __4.2 agent identifier__.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Agente responsável pelo evento
+
+|Rótulo
+|``+earq.eventoProc.agenteId+``
+
+|Definição
+|Agente responsável pela realização do evento.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|O código deve ser obtido no metadado __4.2 identificador do agente__.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p165]]
+=== 2.2.7 Document identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}165# 2.2.7 Identificador do documento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Document identifier
+
+|Label
+|``+earq.eventoProc.DocId+``
+
+|Definition
+|Identifier of the document.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Filling rule
+|Mandatory for event EPROC7, to record the documents that were removed.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do documento
+
+|Rótulo
+|``+earq.eventoProc.DocId+``
+
+|Definição
+|Identificador do documento.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Regra de preenchimento
+|Obrigatório para o evento EPROC7 para registrar os documentos que foram desentranhados.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====

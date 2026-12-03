@@ -1,0 +1,68 @@
+                                                                                       e-Arq Brasil     73
+
+
+
+
+5.3. 	
+     Requisitos adicionais para o gerenciamento de processos
+
+A formação e manutenção de processos no setor público obedecem a regras específicas, que os
+diferenciam dos dossiês e apoiam a preservação de sua autenticidade. O detalhamento dessas
+regras está previsto em normas e legislação específica, que deverão ser respeitadas pelo órgão
+ou entidade, de acordo com sua esfera e âmbito de atuação.
+
+Esta seção inclui requisitos específicos para a gestão dos processos, aplicáveis caso o SIGAD
+capture esse tipo de documento.
+
+
+
+ Referência           Requisito                                                                             Obrig.
+
+
+ 5.3.1                Um SIGAD tem que prever a formação/autuação de processos,41 por usuário                    O
+                      autorizado conforme estabelecido em legislação específica.
+
+ 5.3.2                É altamente desejável que um SIGAD preveja funcionalidades para apoiar a iden-            AD
+                      tificação de processos relativos à mesma ação ou interessado, e emita um aviso.
+                      Essa funcionalidade pode ser utilizada sob demanda do usuário, para identifi-
+                      car a existência de processos específicos, ou para apoiar controles/restrições
+                      do sistema na execução de atividade específica, como, por exemplo, juntada
+                      de processos por anexação.
+
+ 5.3.3                Um SIGAD tem que prever que os documentos integrantes do processo digital                  O
+                      recebam numeração sequencial sem falhas, não se admitindo que documentos
+                      diferentes recebam a mesma numeração.
+
+ 5.3.4                Um SIGAD tem que impedir a renumeração dos documentos integrantes de                       O
+                      um processo digital.
+                      Este requisito tem por objetivo impedir a exclusão não autorizada de documen-
+                      tos de um processo. Casos especiais que autorizem a renumeração, como no
+                      caso dos documentos do processo acessório na juntada por anexação, devem
+                      obedecer à legislação específica na devida esfera e âmbito de competência.
+
+ 5.3.5                Um SIGAD tem que prever procedimentos para juntada de processos segundo                    O
+                      a legislação específica na devida esfera e âmbito de competência. A juntada
+                      pode ser por anexação42 ou apensação.43
+                      Este procedimento deve ser registrado nos metadados do processo.
+
+ 5.3.6                Um SIGAD tem que prever procedimentos para desapensação de processos                       O
+                      segundo a legislação específica na devida esfera e âmbito de competência.
+                      Esse procedimento deve ser registrado nos metadados do processo.
+
+ 5.3.7                Um SIGAD tem que prever procedimentos para desentranhamento de docu-                       O
+                      mentos integrantes de um processo, segundo norma específica na devida es-
+                      fera e âmbito de competência.
+                      Esse procedimento deve ser registrado nos metadados do processo.
+
+
+
+
+41   Ver Glossário.
+
+42   Juntada por anexação é a união definitiva e irreversível de um ou mais processos ou documentos a outro processo
+     considerado principal, desde que pertençam ao mesmo interessado e contenham o mesmo assunto.
+
+43   Juntada por apensação é a união provisória de um ou mais processos a um processo mais antigo, mantendo cada um
+     a sua numeração específica, destinada ao estudo e à uniformidade de tratamento em matérias semelhantes, tendo ou
+     não o mesmo interessado.
+

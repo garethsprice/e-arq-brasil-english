@@ -1,0 +1,65 @@
+                                                                                     e-Arq Brasil     45
+
+
+
+
+• custo relativo das opções de armazenamento dos documentos: além do custo dos dispositivos
+     de armazenamento, devem ser considerados, para sua manipulação, os valores dos equipa-
+     mentos e do software de controle. Pelo previsível alto custo, pode-se considerar a possibilida-
+     de de terceirização do armazenamento. Nesse caso, porém, surgem outros problemas, como
+     garantias legais sobre a custódia, restrições de acesso e capacidade tecnológica. Recursos
+     como o uso de criptografia podem impedir o acesso não autorizado, assim como a utilização de
+     checksum31 permite rastrear eventuais comprometimentos de conteúdo.
+
+Os documentos digitais são armazenados em dispositivos eletrônicos, magnéticos e ópticos. É
+interessante notar que, do ponto de vista tecnológico, distinguem-se três tipos de memória, em
+ordem decrescente de preço e velocidade de acesso:
+
+• memória primária;
+
+• memória secundária;
+
+• memória terciária.
+
+A memória primária é essencial a qualquer sistema computacional. É nela que software e dados
+são armazenados durante a execução. Representantes típicas dessa classe são as memórias RAM
+(random access memory), memórias extremamente rápidas. Seu conteúdo é de natureza dinâ-
+mica, volátil, e permanece registrado apenas durante a execução do software.
+
+A memória secundária apresenta volume maior de armazenamento que a primária, sendo, por
+outro lado, mais lenta. Não é volátil. São exemplos os discos rígidos magnéticos (hard disk, HD),
+que podem ser usados isoladamente ou combinados em disk arrays. Diversas tecnologias permi-
+tem, com o uso de disk arrays, obter maior desempenho e confiabilidade do que seria possível
+com discos isolados.
+
+A memória terciária compreende fitas magnéticas, discos ópticos e outros. Usos típicos incluem
+armazenamento do acervo digital e cópias de segurança. Outra nomenclatura corrente para essa
+classe de memória é ”mídias de armazenamento”. A memória terciária tem característica não vo-
+látil na preservação de dados. Seu preço unitário é tão pequeno, que requisitos de confiabilidade
+devem prevalecer. Em caso de desastre, o prejuízo com a perda de dados é superior ao preço das
+mídias que fisicamente os contêm.
+
+As memórias secundária e terciária são adequadas ao armazenamento.
+
+
+8.6. 	
+     Preservação
+
+Os documentos arquivísticos têm de se manter acessíveis e utilizáveis pelo tempo que for neces-
+sário, garantindo-se sua longevidade, funcionalidade e acesso contínuo. Devem ser asseguradas
+as características dos documentos, tais como autenticidade e acesso, pela adoção de estratégias
+institucionais e técnicas proativas de produção e preservação que garantam sua perenidade. Es-
+sas estratégias são estabelecidas por uma política de preservação.
+
+Tradicionalmente, a preservação de documentos arquivísticos concentra-se na obtenção da esta-
+bilidade do suporte da informação. Nos documentos não digitais, conteúdo e suporte estão intrin-
+secamente ligados, de modo que a manutenção do suporte garante a preservação do documento.
+Por outro lado, nos documentos digitais, o foco da preservação é a manutenção do acesso, que
+pode implicar mudança de suporte e formato, bem como atualização do ambiente tecnológico.
+A fragilidade do suporte digital e a obsolescência tecnológica de hardware, software e formato
+exigem intervenções periódicas.
+
+
+
+31    Valor calculado a partir dos dados que permite verificar se houve alteração.
+

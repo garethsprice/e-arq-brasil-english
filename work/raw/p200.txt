@@ -1,0 +1,59 @@
+                                                                        e-Arq Brasil     200
+
+
+
+
+GLOSSÁRIO
+
+
+AC
+      Ver Autoridade Certificadora
+
+Acessibilidade
+      Facilidade no acesso ao conteúdo e ao significado de um documento digital. (I) Acessibility.
+      Ver também: Acesso.
+
+Acesso
+      Direito, oportunidade ou meios de encontrar, recuperar e usar a informação.
+      Ver também: Acessibilidade, Classificação de segurança, Credencial de segurança, Restri-
+      ção de acesso.
+
+ACT
+      Ver Autoridade de Carimbo do Tempo.
+
+Anexo
+      Um documento digital que segue junto com uma mensagem de correio eletrônico ou um
+      fluxo de trabalho. (I) Attachment.
+      Ver também: Correio eletrônico, Mensagem de correio eletrônico.
+
+Anotação
+      Informação acrescentada ao documento arquivístico após sua produção. Exemplo: “urgen-
+      te”, “arquive-se”, número do protocolo, código de classificação, temporalidade, data, hora
+      e local da transmissão, indicação de anexos e outros.
+      Ver também: Documento arquivístico.
+
+AR
+      Ver Autoridade de Registro.
+
+Armazenamento
+      Guarda de documentos arquivísticos em local apropriado. (I) Storage.
+      Ver também: Armazenamento (documento digital).
+
+Armazenamento (documento digital)
+      Guarda de documentos digitais em dispositivos de memória não volátil. (I) Storage.
+      Ver também: Armazenamento, Sistema de storage.
+
+Arquivamento (atividade)
+      Sequência de operações intelectuais e físicas que visam à guarda ordenada de documentos.
+      (ARQUIVO NACIONAL, 2005, p. 26)
+
+Arquivamento (decisão)
+      Ação pela qual uma autoridade determina a guarda de um documento, cessada a sua tra-
+      mitação. (ARQUIVO NACIONAL, 2005, p. 26)
+
+Arquivo (fundo)
+      Conjunto de documentos produzidos e acumulados por uma entidade coletiva, pública ou
+      privada, pessoa ou família, no desempenho de suas atividades, independentemente da
+      natureza do suporte. (E) Fondo, (F) Fonds, (I) Archive Group.
+      Ver também: Organicidade, Produtor.
+

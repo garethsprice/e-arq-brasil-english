@@ -1,0 +1,70 @@
+                                                                                  e-Arq Brasil     46
+
+
+
+
+As estratégias de preservação de documentos arquivísticos devem ser selecionadas com base em
+sua capacidade de manter as características desses documentos e na avaliação custo-benefício.
+Podem incluir monitoramento e controle ambiental, restrições de acesso, cuidados no manuseio
+direto e obtenção de suportes e materiais mais duráveis (papel, tinta, disco óptico, fita magnética).
+
+No caso específico dos documentos digitais, essas estratégias incluem a prevenção da obsoles-
+cência tecnológica e de danos físicos ao suporte, por meio de procedimentos de migração, como
+atualização de suporte (refreshing) e conversão.32
+
+Outras técnicas utilizadas na preservação de documentos digitais são emulação, encapsulamento
+e preservação da tecnologia. A adoção de formatos digitais abertos configura-se, adicionalmente,
+como medida de preservação recomendável e necessária.
+
+Qualquer que seja a estratégia de preservação adotada, é preciso documentar os procedimentos
+e as estruturas de metadados.
+
+O desenvolvimento de novas tecnologias pode tornar disponíveis outros procedimentos para pre-
+servar documentos digitais por longos períodos.
+
+O SIGAD pode interoperar com um Repositório Arquivístico Digital Confiável (RDC-Arq) para ar-
+mazenar documentos de guarda longa e os destinados à guarda permanente.
+
+As estratégias de preservação de documentos digitais e dos respectivos metadados devem ser
+formuladas e integradas ao SIGAD desde a fase de elaboração do projeto do sistema. Só assim
+será possível garantir o uso e o acesso aos documentos digitais durante todo o período previsto
+para sua guarda.
+
+
+9 	 Instrumentos utilizados na gestão arquivística de documentos33
+
+É necessário o desenvolvimento de uma série de instrumentos para apoiar os procedimentos e
+operações técnicas de gestão arquivística de documentos.
+
+
+Instrumentos principais
+
+• plano de classificação, codificado ou não, baseado nas funções e atividades do órgão ou enti-
+     dade;
+
+• tabela de temporalidade e destinação;
+
+• manual de gestão arquivística de documentos;
+
+• esquema de classificação referente à segurança e ao acesso aos documentos.
+
+
+Instrumentos adicionais
+
+• glossário;
+
+• vocabulário controlado;
+
+• tesauro.
+
+Outros instrumentos que não são específicos da gestão arquivística de documentos, mas podem
+apoiar as operações de gestão:
+
+
+
+
+32    Ver Glossário.
+
+33    Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL,
+      2002, p. 8–12).
+

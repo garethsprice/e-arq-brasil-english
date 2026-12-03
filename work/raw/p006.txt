@@ -1,0 +1,65 @@
+3   Avaliação: temporalidade e destinação                                     63
+
+    3.1   Aplicação da tabela de temporalidade e destinação de documentos     63
+
+    3.2   Exportação de documentos                                            64
+
+    3.3   Eliminação                                                          65
+
+    3.4   Avaliação e destinação de documentos arquivísticos
+          não digitais e híbridos                                             67
+
+4   Pesquisa, localização e apresentação dos documentos                       67
+
+    4.1   Aspectos gerais                                                     67
+
+    4.2   Pesquisa e localização                                              68
+
+    4.3   Apresentação: visualização, impressão, emissão de som               70
+
+5   Elaboração de documentos                                                  72
+
+    5.1   Procedimentos gerais                                                72
+
+    5.2   Gerenciamento dos dossiês/processos                                 72
+
+    5.3   Requisitos adicionais para o gerenciamento de processos             73
+
+    5.4   Volumes: abertura, encerramento e metadados                         74
+
+    5.5   Gerenciamento de documentos e processos/dossiês arquivísticos não
+          digitais e híbridos                                                 75
+
+6   Tramitação e fluxo de trabalho                                            76
+
+    6.1   Controle do fluxo de trabalho                                       77
+
+    6.2   Controle de versões e do status do documento                        79
+
+7   Segurança                                                                 79
+
+    7.1   Cópias de segurança                                                 80
+
+    7.2   Controle de acesso                                                  81
+
+    7.3   Classificação da informação quanto ao grau de sigilo
+          e restrição de acesso à informação sensível                         85
+
+    7.4   Trilhas de auditoria                                                87
+
+    7.5   Assinatura digital                                                  89
+
+    7.6   Carimbo digital do tempo                                            90
+
+    7.7   Marcas d’água digitais                                              91
+
+    7.8   Assinatura cadastrada mediante identificação do usuário e senha     91
+
+    7.9   Criptografia                                                        92
+
+    7.10 Acompanhamento de mudança de suporte ou de local                     93
+
+    7.11 Autoproteção                                                         94
+
+    7.12 Alterar, apagar e truncar documentos arquivísticos digitais          95
+

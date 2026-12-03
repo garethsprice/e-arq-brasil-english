@@ -1,0 +1,55 @@
+                                                                                      e-Arq Brasil     143
+
+
+
+
+1.22. 	
+      Tipo
+
+
+
+ Designação              Tipo
+
+
+                         Indica o tipo documental, ou seja, a configuração da espécie documental de acordo
+ Definição
+                         com a atividade que a gerou.
+
+                         Complementar à descrição do documento ou à identificação do título.
+ Objetivo
+                         Permite a pesquisa limitada a um determinado tipo.
+
+                              Processo/dossiê                     Volume                        Documento
+ Aplica-se a
+                                    NA                              NA                              F
+
+
+ Repetibilidade                       -                               -                        Não repetível
+
+
+                         Há instituições que preparam, como instrumento complementar de gestão de seus
+                         documentos, glossários de tipos documentais que são produzidos no cumprimento
+ Nota de                 de suas funções e atividades. A existência dessas tabelas pode facilitar o registro
+ aplicação               desse elemento.
+                         Relaciona-se com espécie documental.
+
+                         Relatório de pesquisa; carta precatória; ofício-circular; prontuário médico; prontu-
+ Exemplos
+                         ário de funcionário.
+
+ Regra de
+                         --
+ preenchimento
+
+
+ Requisito               2.1.4
+
+
+ Equivalência            Nobrade: 1.5 Dimensão e suporte58
+
+
+
+
+58   A informação de dimensão deve ser registrada associada ao gênero, espécie ou tipo. Conforme a Nobrade, à exceção
+     dos documentos textuais, todos os demais gêneros devem ser, preferencialmente, quantificados por espécie ou tipo.
+

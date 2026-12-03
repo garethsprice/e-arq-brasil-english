@@ -1,0 +1,65 @@
+                                                                            e-Arq Brasil     100
+
+
+
+
+8.3. 	
+     Aspectos gerais
+
+
+
+ Referência   Requisito                                                                       Obrig.
+
+
+ 8.3.1        Um SIGAD tem que registrar, em trilhas de auditoria, as operações de preser-             O
+              vação realizadas.
+
+ 8.3.2        É altamente desejável que um SIGAD utilize suportes de armazenamento e                   AD
+              recursos de hardware e software que sejam maduros, estáveis no mercado e
+              amplamente disponíveis.
+
+ 8.3.3        As modificações em um SIGAD e em sua base tecnológica têm que ser verifi-                O
+              cadas num ambiente exclusivo para essa finalidade, de modo a garantir que,
+              após a implantação das alterações, os dados continuem sendo acessados sem
+              alteração de conteúdo.
+
+ 8.3.4        É altamente desejável que um SIGAD utilize normas amplamente aceitas, des-               AD
+              critas em especificações abertas e disponíveis publicamente, no que se refere
+              a estruturas para codificação, armazenamento e banco de dados.
+
+ 8.3.5        É altamente desejável que um SIGAD evite o uso de estruturas proprietárias               AD
+              para codificação, armazenamento ou banco de dados. Caso venha a utilizá-las,
+              devem estar plenamente documentadas, e essa documentação, disponível
+              para o administrador.
+
+ 8.3.6        Um SIGAD tem que gerir metadados relativos à preservação dos documentos                  O
+              e seus respectivos componentes.
+
+
+
+
+REQUISITOS NÃO FUNCIONAIS
+
+
+9 	 Armazenamento
+
+A estrutura de armazenamento em um SIGAD deve fazer parte de uma arquitetura tec-
+nológica que permita a preservação e a recuperação de longo prazo dos documentos
+arquivísticos. Por isso, essa estrutura deve abrigar os documentos, seus metadados, os
+metadados do sistema (informações sobre segurança, direitos de acesso e usuários, en-
+tre outros), trilhas de auditoria e cópias de segurança. Do ponto de vista físico, tais infor-
+mações residem em dispositivos de armazenamento eletrônicos, magnéticos e ópticos.
+
+A arquitetura tecnológica para gerenciamento de documentos digitais deve ser pla-
+nejada e dimensionada de acordo com a missão e as competências da organização.
+Além disso, os equipamentos devem adequar-se às características on-line ou off-line
+das operações. Operações on-line são aquelas que só podem ser realizadas através
+do SIGAD, ao passo que operações off-line podem ser executadas em outros sistemas
+computacionais, pois estão desvinculadas do funcionamento do SIGAD.
+
+Um SIGAD deve utilizar dispositivos e técnicas de armazenamento que garantam a in-
+tegridade dos documentos arquivísticos digitais.
+
+Os itens a seguir enumeram requisitos de armazenamento organizados segundo os cri-
+térios de durabilidade, capacidade e efetividade de armazenamento.
+

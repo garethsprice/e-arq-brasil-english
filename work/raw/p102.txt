@@ -1,0 +1,51 @@
+                                                                              e-Arq Brasil     102
+
+
+
+
+9.2. 	
+     Capacidade
+
+Um SIGAD deve garantir escalabilidade no armazenamento, permitindo a expansão ilimitada dos
+dispositivos de armazenamento.
+
+
+
+ Referência   Requisito                                                                          Obrig.
+
+
+ 9.2.1        Um SIGAD tem que possuir capacidade de armazenamento suficiente para                   O
+              acomodação de todos os documentos e suas cópias de segurança.
+              Para grandes volumes de dados, é conveniente o uso de dispositivos com maior
+              capacidade unitária de armazenamento, a fim de reduzir a sobrecarga operacional.
+
+ 9.2.2        Em um SIGAD, tem que ser prevista a possibilidade de expansão da estrutura             O
+              de armazenamento.
+              A quantidade de memória primária deve ser superestimada no momento da
+              aquisição, a fim de minimizar as indisponibilidades do SIGAD nas situações de
+              expansão desse tipo de memória.
+              Quando da aquisição de disk arrays, as possibilidades de expansão dos equi-
+              pamentos de controle devem ser consideradas.
+              Para backups em fita magnética, em sistemas com grande volume de informa-
+              ção, devem ser utilizados sistemas automáticos de seleção, troca e controle
+              de fitas (robots).
+
+ 9.2.3        É altamente desejável que um SIGAD permita ao administrador configurar os             AD
+              limites de capacidade de armazenamento dos diversos dispositivos.
+
+ 9.2.4        É altamente desejável que um SIGAD ofereça ao administrador facilidades               AD
+              para monitoração da capacidade de armazenamento.
+              Esse controle indica, por exemplo, capacidade utilizada, capacidade disponível
+              e taxa de ocupação. Tais informações são úteis para subsidiar ações de expan-
+              são em tempo hábil.
+
+ 9.2.5        É altamente desejável que um SIGAD informe, automaticamente, ao admi-                 AD
+              nistrador quando os dispositivos de armazenamento on-line atingirem níveis
+              críticos de ocupação.
+
+ 9.2.6        É altamente desejável que um SIGAD mantenha estatísticas de taxa de cres-             AD
+              cimento de utilização de memória secundária e terciária para informar ao ad-
+              ministrador previsões de exaustão de recursos.
+              Este tipo de estimativa possibilita ao administrador antecipar ações de expan-
+              são antes que a utilização atinja níveis críticos.
+

@@ -1,0 +1,66 @@
+                                                                        e-Arq Brasil     114
+
+
+
+
+• Todo documento arquivístico digital é composto por um ou mais componentes digitais.
+
+• Ao longo do ciclo de vida, uma série de eventos ocorre no documento, e eles devem ser re-
+  gistrados no SIGAD. Cada documento arquivístico está relacionado a uma série de eventos de
+  gestão do ciclo de vida e eventos de gestão de processos.
+
+Evento de gestão do ciclo de vida refere-se às ações de gestão que ocorrem com os docu-
+mentos arquivísticos ao longo de seu ciclo de vida, como captura, classificação, desclassificação,
+eliminação, transferência, recolhimento, entre outros.
+
+• Evento de gestão do ciclo de vida relaciona-se com o documento e com o agente responsável
+  pela ação.
+
+Evento de gestão dos processos/dossiês refere-se aos procedimentos de protocolo realizados
+com os processos, como abertura de volume/processo/dossiê, encerramento de volume/processo/
+dossiê, tramitação, juntada, desapensação, desentranhamento, desmembramento, entre outros.
+
+• Evento de gestão dos processos/dossiês relaciona-se com o documento (quando aplicável),
+  com o processo, e com o agente responsável pela ação.
+
+Classe refere-se aos diversos níveis de agregação do plano de classificação: classes, subclasses,
+grupos e subgrupos, que são organizados de forma hierárquica. Um plano de classificação é com-
+posto por uma hierarquia de classes, subclasses, grupos, subgrupos numa estrutura de árvore,
+que podem ser identificados por códigos. No contexto do e-ARQ Brasil, a entidade classe refe-
+re-se, de forma genérica, aos níveis citados. Assim, quando um requisito trata da classe, estão
+sendo considerados todos os níveis do plano de classificação.
+
+Em cada classe estão também associadas informações a respeito da temporalidade e da destina-
+ção prevista para os documentos nela classificados.
+
+Uma classe que tenha outras classes a ela subordinadas não pode conter processos/dossiês ou
+documentos arquivísticos.
+
+Todas as alterações ocorridas no plano de classificação e na tabela de temporalidade e destinação
+devem ficar registradas nos eventos de gerenciamento de classe.
+
+As classes estão relacionadas a:
+
+• outras classes a ela subordinadas; ou
+
+• processo/dossiê; e/ou
+
+• documentos arquivísticos; e
+
+• evento de gerenciamento de classe.
+
+Evento de gerenciamento de classe refere-se às ações de manutenção do código de classifi-
+cação e da tabela de temporalidade e destinação de documentos, que implicam a alteração dos
+atributos das classes, tais como: alteração de nome da classe, alteração de subordinação, alte-
+ração de temporalidade prevista, dentre outros.
+
+• Evento de gerenciamento de classe relaciona-se com a classe e o agente responsável pela ação.
+
+Componente digital refere-se aos objetos digitais que compõem o documento arquivístico di-
+gital. De modo geral, pode-se dizer que componentes digitais são os arquivos de computador
+que contêm as informações de conteúdo, forma e composição necessárias à apresentação do
+documento arquivístico.
+
+Uma série de eventos de preservação ocorre nos componentes digitais para permitir o acesso con-
+tinuado ao longo do tempo e deve ser registrada pelo SIGAD.
+

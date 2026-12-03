@@ -1,0 +1,93 @@
+                                                                           e-Arq Brasil     167
+
+
+
+
+3.3. 	
+     Código da classe
+
+
+
+ Designação        Código da classe
+
+
+ Rótulo            earq.classe.codigo
+
+
+ Definição         Código relativo a uma divisão de um plano ou de um código de classificação.
+
+
+ Objetivo          Registrar o código atribuído à classe respectiva.
+
+
+ Obrigatoriedade                                            O
+
+
+ Repetibilidade                                       Não repetível
+
+
+ Nota de
+                   Refere-se às classes, subclasses, grupos e subgrupos.
+ aplicação
+
+
+ Exemplos          020, 021, 033.1, 033.11
+
+
+ Regra de
+                   --
+ preenchimento
+
+
+ Requisito         1.1.11
+
+
+ Equivalência      --
+
+
+
+
+3.4. 	
+     Subordinação da classe
+
+
+
+ Designação        Subordinação da classe
+
+
+ Rótulo            earq.classe.subordinacao
+
+
+                   Subordinação da classe na hierarquia do plano de classificação ou do código de
+ Definição
+                   classificação.
+
+                   Recuperar a relação hierárquica das diversas classes de um plano ou código de
+ Objetivo
+                   classificação.
+
+
+ Obrigatoriedade                                            O
+
+
+ Repetibilidade                                       Não repetível
+
+
+ Nota de
+                   A obrigatoriedade não se aplica às classes de primeiro nível.
+ aplicação
+
+
+ Exemplos          033 (código hierárquico superior ao 033.1)
+
+
+ Regra de
+                   Registrar o código da classe imediatamente superior.
+ preenchimento
+
+
+ Requisito         1.1.13
+
+
+ Equivalência      --
+

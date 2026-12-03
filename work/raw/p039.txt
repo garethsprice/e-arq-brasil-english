@@ -1,0 +1,66 @@
+                                                                         e-Arq Brasil     39
+
+
+
+
+Deve-se evitar a transferência para os arquivos intermediários de documentos que não tenham
+sido anteriormente avaliados, pois as atividades de avaliação e seleção nesses arquivos são ex-
+tremamente onerosas do ponto de vista técnico e gerencial.
+
+A destinação dos documentos é efetivada após a atividade de seleção, que consiste na separação
+dos documentos de valor permanente daqueles passíveis de eliminação, mediante critérios e téc-
+nicas estabelecidos na tabela de temporalidade e destinação.
+
+A complexidade e a abrangência dos conhecimentos exigidos pelo processo de avaliação, que
+implica o estabelecimento de critérios de valor, requerem a participação de pessoas das diversas
+áreas profissionais do órgão ou entidade, conforme legislação vigente.
+
+O sistema de gestão arquivística de documentos, particularmente no caso de um SIGAD, deve
+identificar a temporalidade e a destinação previstas para o documento no momento da captura
+e do registro, de acordo com os prazos e ações estabelecidos na tabela de temporalidade e des-
+tinação do órgão ou entidade. Essa informação deve ser registrada em um metadado associado
+ao documento.
+
+O sistema de gestão arquivística de documentos também deve poder identificar os documentos
+que já cumpriram sua temporalidade, para implementar a destinação prevista. Se for um SIGAD,
+esse sistema deve ser capaz de listar os documentos que tenham cumprido o prazo previsto na
+tabela de temporalidade e destinação.
+
+As determinações sobre a destinação devem ser aplicadas aos documentos, de forma sistemáti-
+ca, no curso das atividades rotineiras do órgão ou entidade. Essas determinações não podem ser
+implementadas em documentos que estejam com pendências, sob litígio ou investigação.
+
+O sistema de gestão arquivística de documentos deve prever as seguintes ações:
+
+• retenção dos documentos, por um determinado período, no arquivo corrente do órgão ou en-
+  tidade que os gerou;
+
+• eliminação física;
+
+• transferência;
+
+• recolhimento para instituição arquivística.
+
+
+Eliminação
+
+Eliminar significa destruir os documentos que, na avaliação, foram considerados sem valor para
+guarda permanente.
+
+A eliminação deve ser precedida da elaboração da listagem, do edital de ciência de eliminação
+e do termo de eliminação, de acordo com a legislação vigente, e deve obedecer aos seguintes
+princípios:
+
+• a eliminação deve sempre ser autorizada pela autoridade arquivística na sua esfera de com-
+  petência;
+
+• os documentos arquivísticos que estiverem pendentes, sob litígio ou investigação ou classifica-
+  dos em quaisquer graus de sigilo não podem ser destruídos;
+
+• a eliminação deve ser realizada de forma a impossibilitar a recuperação posterior de qualquer
+  informação confidencial contida nos documentos eliminados, como, por exemplo, dados de
+  identificação pessoal ou assinatura;
+
+• todas as cópias dos documentos eliminados, inclusive cópias de segurança e cópias de preser-
+  vação, independentemente do suporte, devem ser destruídas.
+

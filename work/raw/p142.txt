@@ -1,0 +1,57 @@
+                                                                                      e-Arq Brasil     142
+
+
+
+
+1.21. 	
+      Espécie
+
+
+
+ Designação              Espécie
+
+
+ Rótulo                  earq.documento.especie
+
+
+                         Indica a espécie documental, ou seja, a configuração da informação no documento
+ Definição
+                         de acordo com a disposição e a natureza das informações nele contidas.
+
+                         Complementar a descrição do documento ou a identificação de título.
+ Objetivo
+                         Facilitar a pesquisa.
+
+                              Processo/dossiê                     Volume                        Documento
+ Aplica-se a
+                                    NA                              NA                              F
+
+
+ Repetibilidade                       -                               -                        Não repetível
+
+
+                         As instituições podem preparar, como instrumento complementar de gestão, glos-
+ Nota de                 sários de espécies de documentos que são produzidos no cumprimento de suas fun-
+ aplicação               ções e atividades. A existência de tabelas pode facilitar o registro desse elemento.
+                         Relaciona-se com tipo documental; descrição e título.
+
+
+ Exemplos                Processo; ofício; ata; relatório; projeto; prontuário.
+
+
+ Regra de
+                         --
+ preenchimento
+
+
+ Requisito               2.1.4
+
+
+ Equivalência            Nobrade: 1.5 Dimensão e suporte57
+
+
+
+
+57    A informação de dimensão deve ser registrada associada ao gênero, espécie ou tipo. Conforme a Nobrade, à exceção
+     dos documentos textuais, todos os demais gêneros devem ser, preferencialmente, quantificados por espécie ou tipo.
+

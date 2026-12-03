@@ -1,0 +1,67 @@
+                                                                                           e-Arq Brasil     23
+
+
+
+
+metidos aos procedimentos de gestão arquivística (registro, classificação e destinação) de ma-
+neira adequada. A gestão arquivística de documentos digitais produzidos em sistemas de negócio
+pode ser feita de três maneiras:
+
+• implementação de funcionalidades para que os sistemas de negócio exportem os documentos
+     arquivísticos e seus metadados para um SIGAD (nesse caso os documentos são mantidos e
+     gerenciados no SIGAD);
+
+• integração dos sistemas de negócio com um SIGAD (nesse caso os documentos são mantidos
+     no sistema de negócio e a gestão arquivística é realizada pelo SIGAD por meio da interação
+     entre os dois sistemas);
+
+• implementação de funcionalidades de gestão arquivística de documentos no próprio sistema
+     de negócio (nesse caso os documentos são mantidos e gerenciados no sistema de negócio até
+     a destinação final, ou seja, eliminação ou guarda permanente).
+
+Os requisitos para estas opções serão objeto de um documento complementar ao e-ARQ Brasil.
+
+
+3 	 Aspectos essenciais da gestão arquivística de documentos
+
+Os documentos produzidos e recebidos no decorrer das atividades de um órgão ou entidade,
+independentemente do suporte em que se apresentam, registram suas políticas, funções, pro-
+cedimentos e decisões. Nesse sentido, são documentos arquivísticos, os quais, de acordo com a
+norma ISO 15.489, conferem aos órgãos e entidades a capacidade de:
+
+• conduzir as atividades de forma transparente, possibilitando a governança e o controle social
+     das informações;
+
+• apoiar e documentar a elaboração de políticas e o processo de tomada de decisão;
+
+• possibilitar a continuidade das atividades em caso de sinistro;
+
+• fornecer evidência em caso de litígio;
+
+• proteger os interesses do órgão ou entidade e os direitos dos funcionários e dos usuários ou
+     clientes;
+
+• assegurar e documentar as atividades de pesquisa, desenvolvimento e inovação, bem como a
+     pesquisa histórica;
+
+• manter a memória corporativa e coletiva.
+
+Para que tenham essa capacidade, os documentos arquivísticos precisam ser confiáveis, autênticos,
+acessíveis e compreensíveis, o que só é possível por meio da implantação de um programa de gestão
+arquivística de documentos.
+
+A Câmara Técnica de Documentos Eletrônicos (CTDE) define gestão arquivística de documentos12
+como o conjunto de procedimentos e operações técnicas referentes à produção, tramitação, uso,
+avaliação e arquivamento de documentos arquivísticos em idades corrente e intermediária, vi-
+sando a sua eliminação ou recolhimento para guarda permanente.
+
+
+
+
+      sistemas de negócio não cumprem com todas as características diplomáticas, configurando-se como documentos po-
+      tencialmente arquivísticos. Nesse caso, o sistema de negócio deverá ser alterado para que os documentos passem a ter
+      todas essas características, tornando-se, de fato, arquivísticos.
+
+12    Entende-se gestão arquivística de documentos como sinônimo de gestão de documentos, ressaltando a característica
+      arquivística desta gestão para diferenciá-la de outros tipos de gerenciamento de documentos.
+

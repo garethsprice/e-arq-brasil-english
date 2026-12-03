@@ -1,0 +1,53 @@
+                                                                       e-Arq Brasil     204
+
+
+
+
+Ciclo vital dos documentos
+     Sucessivas fases por que passam os documentos arquivísticos, da sua produção à guarda
+     permanente ou eliminação.
+     Ver também: Gestão arquivística de documentos.
+
+Classe
+     Primeiro nível hierárquico de um plano de classificação, normalmente seguido dos níveis
+     subclasse, grupo e subgrupo.
+     Ver também: Plano de classificação.
+
+Classificação arquivística
+     Organização dos documentos de um arquivo ou coleção, de acordo com o Plano de classi-
+     ficação, Código de classificação ou Quadro de arranjo. (ARQUIVO NACIONAL, 2005, p. 49)
+     Ver também: Captura, Código de classificação, Plano de classificação.
+
+Classificação de segurança
+     Atribuição a documentos, ou às informações neles contidas, de graus de sigilo, conforme
+     legislação específica. (ARQUIVO NACIONAL, 2005, p. 49)
+     Ver também: Acesso, Grau de sigilo, Restrição de acesso.
+
+Classificação documental
+     Ver Classificação arquivística.
+
+Classificação quanto ao grau de sigilo
+     Ver Classificação de segurança.
+
+Código de classificação
+     Conjunto de símbolos, normalmente letras e/ou números, derivado de um plano de clas-
+     sificação.
+     Ver também: Classificação arquivística, Plano de classificação.
+
+Completeza
+     Atributo de um documento arquivístico que se refere à presença de todos os elementos
+     intrínsecos e extrínsecos exigidos pela organização produtora e pelo sistema jurídico-ad-
+     ministrativo a que pertence, de maneira a ser capaz de gerar consequências. (I) Comple-
+     teness.
+     Ver também: Confiabilidade, Elemento extrínseco, Elemento intrínseco.
+
+Componente digital
+     Objeto digital que é parte de um ou mais documentos digitais, incluindo os metadados ne-
+     cessários para ordenar, estruturar ou manifestar seu conteúdo e forma, que requer deter-
+     minadas ações de preservação. Um documento arquivístico digital pode ser composto por
+     um ou mais componentes digitais. Exemplo: uma fotografia digital tem apenas um compo-
+     nente digital, que é o arquivo com a imagem, já um documento multimídia tem diversos
+     componentes digitais, que são os arquivos com o código executável, os textos, as imagens
+     e os registros sonoros. (I) Digital Component.
+     Ver também: Objeto lógico, Documento digital, Preservação digital.
+

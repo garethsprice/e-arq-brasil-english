@@ -1,0 +1,62 @@
+                                                                                        e-Arq Brasil     153
+
+
+
+
+1.35. 	
+      Destinação prevista
+
+
+
+ Designação               Destinação prevista
+
+
+                          earq.documento.destinacao
+ Rótulo
+                          earq.processo.destinacao
+
+                          Indicação da próxima ação de destinação (transferência, eliminação ou recolhimen-
+ Definição
+                          to) prevista para o documento, em cumprimento à tabela de temporalidade.
+
+
+ Objetivo                 Apoiar o controle do ciclo de vida do documento.
+
+
+                               Processo/dossiê                      Volume                        Documento
+ Aplica-se a
+                                      O                               NA                              O
+
+
+ Repetibilidade                 Não repetível                           -                        Não repetível
+
+
+                          Para a finalidade deste instrumento, considera-se a transferência como uma ação
+                          de destinação.
+ Nota de
+                          As instituições devem estabelecer uma tabela de temporalidade associada ao plano
+ aplicação
+                          de classificação para aplicar este elemento.
+                          Este elemento está relacionado ao 1.33.
+
+
+ Exemplos                 --
+
+
+ Regra de                 Deve ser preenchido de forma automática pelo SIGAD.
+ preenchimento            Valores permitidos: eliminação, transferência e recolhimento.
+
+
+ Requisito                1.3.13 / 3.1.4 / 5.4.3
+
+
+                          Nobrade: 3.2 Avaliação, eliminação e temporalidade60
+ Equivalência
+                          e-PMG: Destinação.ação (disposal.action)
+
+
+
+
+60   Registro de informações quanto a destinação, prazos de guarda e datas para cumprimento das ações previstas relativas
+     à unidade de descrição. Recomendado na Nobrade para documentos em idade intermediária.
+

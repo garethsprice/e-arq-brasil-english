@@ -1,0 +1,50 @@
+                                                                              e-Arq Brasil     174
+
+
+
+
+EPROC7 	 Alteração de prazo corrente
+
+EPROC8 	 Alteração de evento corrente
+
+EPROC9 	 Alteração de prazo intermediária
+
+EPROC10 	Alteração de evento intermediária
+
+EPROC11 	Alteração de destinação
+
+EPROC12 	Alteração de sigilo associado à classe
+
+
+4.1. 	
+     Identificador do evento
+
+
+
+ Designação         Identificador do evento
+
+
+ Rótulo             earq.eventoClasse.id
+
+
+                    Identificador do evento de gerenciamento de classe que está sendo registrado no
+ Definição
+                    SIGAD.
+
+
+ Obrigatoriedade                                              O
+
+
+ Repetibilidade                                         Não repetível
+
+
+ Regra de
+                    Deve ser registrado automaticamente pelo SIGAD.
+ preenchimento
+
+
+ Requisito          1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+
+ Equivalência       --
+

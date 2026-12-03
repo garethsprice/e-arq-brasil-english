@@ -1,0 +1,51 @@
+                                                                          e-Arq Brasil     137
+
+
+
+
+1.16. 	
+      Originador
+
+
+
+ Designação        Originador
+
+
+ Rótulo            earq.documento.originador
+
+
+                   Pessoa física ou jurídica designada no endereço eletrônico ou login em que o docu-
+ Definição
+                   mento é gerado e/ou enviado.
+
+                   Identificar o originador do documento.
+                   Fornecer informação sobre o contexto de produção do documento.
+ Objetivo
+                   Demonstrar a autenticidade de um documento, indicando o responsável legal pela
+                   sua emissão.
+
+                        Processo/dossiê                 Volume                     Documento
+ Aplica-se a
+                              NA                          NA                          OA
+
+
+ Repetibilidade                 -                           -                     Não repetível
+
+
+ Nota de           Aplica-se quando o nome do originador for diferente do nome do autor ou do re-
+ aplicação         dator.
+
+
+ Exemplos          Santos, José ou José Santos
+
+
+ Regra de
+                   As instituições devem estabelecer normas para controlar as entradas de nomes.
+ preenchimento
+
+
+ Requisito         2.1.4 / 4.2.6
+
+
+ Equivalência      --
+

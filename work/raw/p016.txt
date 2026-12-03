@@ -1,0 +1,16 @@
+                                                                         e-Arq Brasil     16
+
+
+
+
+(F) facultativo
+
+Obrigatório = o elemento deve, obrigatoriamente, estar presente.
+
+Obrigatório, se aplicável = o elemento pode ser aplicável ou não, porém, se aplicável, sua
+presença é obrigatória.
+
+Facultativo = os elementos facultativos estão relacionados à implementação do SIGAD e cabe à
+instituição decidir ou não pelo seu uso. O grau facultativo pode tornar-se obrigatório para deter-
+minada instituição, dependendo de suas necessidades específicas.
+

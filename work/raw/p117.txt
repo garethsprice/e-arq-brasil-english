@@ -1,0 +1,43 @@
+                                                         e-Arq Brasil     117
+
+
+
+
+2 	 Evento de gestão
+
+    2.1. 	 Eventos de gestão do ciclo de vida
+             2.1.1.   Identificador do evento
+             2.1.2.   Tipo de evento
+             2.1.3.   Identificador do processo/dossiê
+             2.1.4.   Identificador do documento
+             2.1.5.   Identificador do lote
+             2.1.6.   Data e hora do evento
+             2.1.7.   Agente responsável pelo evento
+             2.1.8.   Detalhe do evento
+
+    2.2. 	 Eventos de gestão do processo/dossiê
+             2.2.1.   Identificador do evento
+             2.1.2.   Tipo do evento
+             2.1.3.   Identificador do processo
+             2.1.4.   Identificador do volume
+             2.1.5.   Data e hora do evento
+             2.1.6.   Agente responsável pelo evento
+             2.1.7.   Identificador do documento
+
+
+3 	 Classe
+
+    3.1. 	 Identificador da classe
+    3.2. 	 Nome da classe
+    3.3. 	 Código da classe
+    3.4. 	 Subordinação da classe
+    3.5. 	 Indicação de permissão de uso
+    3.6. 	 Indicação de classe ativa/inativa
+    3.7. 	 Prazo na idade corrente
+    3.8. 	 Evento de contagem na idade corrente
+    3.9. 	 Prazo na idade intermediária
+    3.10. 	 Evento de contagem na idade intermediária
+    3.11. 	 Destinação final
+    3.12. 	 Sigilo associado à classe
+    3.13. 	 Observação
+

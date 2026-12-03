@@ -1,0 +1,46 @@
+= e-ARQ Brasil (English)
+:title-pt: e-ARQ Brasil: Modelo de Requisitos para Sistemas Informatizados de Gestão Arquivística de Documentos
+:page-toclevels: 0
+
+[.lead]
+Conselho Nacional de Arquivos (CONARQ), Câmara Técnica de Documentos Eletrônicos, _e-ARQ Brasil: Modelo de Requisitos para Sistemas Informatizados de Gestão Arquivística de Documentos_, version 2, adopted by CONARQ in June 2021 (Rio de Janeiro: Arquivo Nacional, May 2022). ISBN 978-85-7009-007-2. An unofficial English translation, set side by side with the Portuguese.
+
+e-ARQ Brasil is Brazil's national model of requirements for a *SIGAD*: a computerised archival records management system. It covers the records management programme a SIGAD sits in (Part I), the functional and non-functional requirements a SIGAD must meet (Part II), and the metadata scheme it must record.
+
+== How to read this
+
+* Use the *EN | PT* buttons in the top bar to show both languages, English only, or Portuguese only. Your choice is remembered.
+* Grey tags like [.pg]##p.{nbsp}51## mark where each page of the 2022 PDF begins (the printed page number, which is one less than the PDF viewer's page number). Each one is also a link target, such as `20-parte-ii-1-3.html#p51`.
+* Each requirement starts with its number and obligation level: [.ob.ob-o]#O# mandatory ("must"), [.ob.ob-ad]#AD# highly desirable ("it is highly desirable that"), [.ob.ob-f]#F# optional ("may").
+* Footnotes marked _Translator's note_ are the translator's. All others are CONARQ's.
+* Only the Portuguese text is authoritative. See xref:00-sobre-a-traducao.adoc[About this translation].
+
+== Contents
+
+* xref:00-sobre-a-traducao.adoc[About this translation]: terminology choices and conventions. Start here.
+* xref:00-prefacio.adoc[Preface]
+* xref:01-introducao.adoc[Introduction]: objectives, scope, reference standards, obligation levels
+
+=== Part I — Records management
+* xref:10-parte-i-1-7.adoc[Sections 1–7]: concepts, policy, responsibilities, planning and implementing the programme
+* xref:11-parte-i-8-9.adoc[Sections 8–9]: capture, appraisal, search, security, storage, preservation; management instruments
+
+=== Part II — Specification of requirements for SIGADs
+* xref:20-parte-ii-1-3.adoc[1 Organisation of records · 2 Capture · 3 Appraisal]
+* xref:21-parte-ii-4-6.adoc[4 Search, retrieval and presentation · 5 Creation of documents · 6 Routing and workflow]
+* xref:22-parte-ii-7.adoc[7 Security]
+* xref:23-parte-ii-8-15.adoc[8 Preservation · Non-functional requirements 9–15]
+
+=== Metadata
+* xref:30-metadados.adoc[Introduction, methodology and structure of the scheme]
+* xref:31-metadados-documento.adoc[1 Document] · xref:32-metadados-eventos-gestao.adoc[2 Management events] · xref:33-metadados-classe.adoc[3 Class] · xref:34-metadados-eventos-classe.adoc[4 Class management events]
+* xref:35-metadados-componente.adoc[5 Digital component] · xref:36-metadados-eventos-preservacao.adoc[6 Preservation events] · xref:37-metadados-agente.adoc[7 Agent]
+
+=== Back matter
+* xref:40-glossario.adoc[Glossary]
+* xref:50-anexo.adoc[Annex: entity-relationship model]
+* xref:51-referencias.adoc[References]
+
+== Licence
+
+The original is © 2022 Conselho Nacional de Arquivos and licensed under https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 (CC BY 4.0)], which allows translation and redistribution with attribution. This translation is not made or endorsed by CONARQ or the Arquivo Nacional.

@@ -1,0 +1,53 @@
+                                                                                         e-Arq Brasil     90
+
+
+
+
+7.6. 	
+     Carimbo digital do tempo
+
+Carimbo digital do tempo é um componente digital vinculado a um documento digital, emitido por
+uma Autoridade de Carimbo do Tempo (ACT) que serve como evidência de que uma informação di-
+gital existia numa determinada data e hora no passado. É um elemento diplomático de autenticação.
+No contexto arquivístico, pode registrar a data e a hora em que ocorreu um evento, como produção,
+recebimento, leitura, modificação ou eliminação de documento.
+
+O carimbo digital do tempo, calculado a partir do hash do documento, é o registro da data e da
+hora em que a requisição do carimbo digital do tempo (Time Stamp Request – TSQ) com o hash do
+documento chegou à Autoridade de Carimbo do Tempo, e não se refere necessariamente à data e
+hora de produção do documento.
+
+O uso de carimbo digital do tempo na administração pública foi padronizado e normalizado com a
+criação da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil).46 A utilização de carimbos de
+tempo no âmbito da ICP-Brasil é facultativa. Documentos assinados digitalmente são válidos com
+ou sem o carimbo digital do tempo. No entanto, recomenda-se sua utilização quando da produção
+de documentos arquivísticos.
+
+Os requisitos são aplicáveis quando há necessidade de utilizar carimbo digital do tempo para
+assegurar autenticação, imputabilidade e irretratabilidade (ou irrefutabilidade) em relação a um
+determinado ponto no tempo. Assim, esse conjunto de requisitos como um todo é facultativo e a
+obrigatoriedade apontada nesta seção deve ser seguida quando, e somente quando, um SIGAD
+fizer uso de carimbo digital do tempo.
+
+
+
+ Referência       Requisito                                                                                    Obrig.
+
+
+ 7.6.1            Um SIGAD tem que ter acesso a relógios e carimbador de tempo confiáveis                           O
+                  para seu próprio uso.
+
+ 7.6.2            Um SIGAD tem que ser capaz de verificar a validade do carimbo digital do                          O
+                  tempo no momento da captura do documento.
+
+ 7.6.3            Um SIGAD, no processo de verificação do carimbo digital do tempo, tem que                         O
+                  ser capaz de registrar, nos metadados do documento, o seguinte:
+                  • validade do carimbo digital do tempo;
+                  • registro da verificação do carimbo digital do tempo;
+                  • data e hora em que ocorreu a verificação.
+
+
+
+
+46   Ver DOC_ICP-11, 12, 13 e 14. Disponível em: https://www.gov.br/iti/pt-br/assuntos/legislacao/documentos-principais.
+

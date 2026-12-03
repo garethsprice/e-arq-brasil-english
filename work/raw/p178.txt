@@ -1,0 +1,65 @@
+                                                                                         e-Arq Brasil     178
+
+
+
+
+5 	 Componente digital
+
+Estas informações referem-se à identidade e às características do componente digital e possibili-
+tam a identificação destes componentes no sistema de gestão arquivística de documentos, além
+de apoiar as ações de preservação de documentos digitais.
+
+
+5.1. 	
+     Identificador do componente digital
+
+
+
+ Designação               Identificador do componente digital
+
+
+ Rótulo                   earq.componente.id
+
+
+                          Designação usada para identificar no SIGAD os componentes digitais que integram
+ Definição
+                          o documento.
+
+                          Identificar de forma unívoca e persistente os componentes digitais dos documen-
+                          tos armazenados pelo SIGAD. Cada componente digital mantido no repositório tem
+ Objetivo
+                          que possuir um identificador único para relacioná-lo aos metadados descritivos e
+                          técnicos de forma que o SIGAD possa gerenciá-lo.
+
+
+ Obrigatoriedade                                                       O
+
+
+ Repetibilidade                                                  Não repetível
+
+
+ Nota de
+                          O identificador do componente digital tem que ser único no âmbito do SIGAD.
+ aplicação
+
+                          IU24548
+ Exemplos                 10.1016/S1057-2317(03)00016-X
+                          http://purl.oclc.org /OCLC/PURL/FAQ
+
+                          Pode ser utilizado um identificador persistente, tal como DOI,63 Handle System,
+ Regra de
+                          mas isso não é obrigatório. Esta é uma decisão de implementação, e o tipo de
+ preenchimento
+                          identificador e a regra de formação deste devem estar claramente documentados.
+
+
+ Requisito                2.1.20
+
+
+ Equivalência             Premis:ObjectIdentifierValue
+
+
+
+
+63   DOI – Digital Object Identifier. Disponível em: https://www.doi.org/. Acesso em: 24 jan. 2020.
+

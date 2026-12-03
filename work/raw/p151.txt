@@ -1,0 +1,96 @@
+                                                                           e-Arq Brasil     151
+
+
+
+
+1.32. 	
+      Data de produção
+
+
+
+ Designação       Data de produção
+
+
+ Rótulo           dc.date.created
+
+
+ Definição        Registro cronológico (data e hora) da produção do documento.
+
+
+ Objetivo         Indicar local e data em que foi produzido o documento.
+
+
+                       Processo/dossiê                  Volume                   Documento
+ Aplica-se a
+                              O                           NA                         O
+
+
+ Repetibilidade         Não repetível                     --                     Não repetível
+
+
+ Nota de
+                  --
+ aplicação
+
+
+ Exemplos         --
+
+
+ Regra de
+                  É recomendável seguir o padrão da ISO 8601.
+ preenchimento
+
+
+ Requisito        2.1.4 / 2.3.1 / 4.2.6 / 5.2.1
+
+
+                  Nobrade: 1.3 Data(s)
+ Equivalência     e-PMG: data.criação (date.created)
+                  Dublin Core: Data (dc.date.created)
+
+
+
+
+1.33. 	
+      Local de produção
+
+
+
+ Designação       Local de produção
+
+
+ Rótulo           earq.documento.local
+
+
+ Definição        Registro do local da produção do documento, também denominado de data tópica.
+
+
+ Objetivo         Indicar local em que foi produzido o documento.
+
+
+                       Processo/dossiê                  Volume                   Documento
+ Aplica-se a
+                             NA                           NA                         O
+
+
+ Repetibilidade               -                           -                      Não repetível
+
+
+ Nota de
+                  --
+ aplicação
+
+
+ Exemplos         --
+
+
+ Regra de
+                  --
+ preenchimento
+
+
+ Requisito        2.1.4 / 2.3.1 / 4.2.6 / 5.2.1
+
+
+ Equivalência     Nobrade: 1.3 Data(s)
+

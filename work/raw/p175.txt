@@ -1,0 +1,82 @@
+                                                                             e-Arq Brasil     175
+
+
+
+
+4.2. 	
+     Tipo de evento
+
+
+
+ Designação        Tipo de evento
+
+
+ Rótulo            earq.eventoClasse.tipo
+
+
+ Definição         Identificação do tipo de evento de gerenciamento de classe.
+
+
+ Obrigatoriedade                                              O
+
+
+ Repetibilidade                                        Não repetível
+
+
+                   Este elemento poderá assumir os seguintes valores:
+                   • Abertura de classe
+                   • Desativação de classe
+                   • Reativação de classe
+                   • Mudança de nome de classe
+                   • Deslocamento de classe
+ Regra de
+                   • Extinção de classe
+ preenchimento
+                   • Alteração de prazo corrente
+                   • Alteração de evento corrente
+                   • Alteração de prazo intermediária
+                   • Alteração de evento intermediária
+                   • Alteração de destinação
+                   • Alteração de sigilo associado à classe
+
+
+ Requisito         1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+
+ Equivalência      --
+
+
+
+
+4.3. 	
+     Identificador da classe afetada
+
+
+
+ Designação        Identificador da classe afetada
+
+
+ Rótulo            earq.eventoClasse.classeId
+
+
+                   Identificador da classe afetada pelo evento de gerenciamento de classe que está
+ Definição
+                   sendo registrado.
+
+
+ Obrigatoriedade                                              O
+
+
+ Repetibilidade                                        Não repetível
+
+
+ Regra de
+                   O identificador deve ser obtido no elemento 3.1.1 earq.classe.id.
+ preenchimento
+
+
+ Requisito         1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+
+ Equivalência      --
+

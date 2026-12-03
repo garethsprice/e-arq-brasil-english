@@ -1,0 +1,71 @@
+                                                                               e-Arq Brasil     77
+
+
+
+
+6.1. 	
+     Controle do fluxo de trabalho
+
+
+
+ Referência   Requisito                                                                         Obrig.
+
+
+ 6.1.1        Um recurso de fluxo de trabalho de um SIGAD tem que fornecer os passos                O
+              necessários para o cumprimento de trâmites preestabelecidos ou aleatórios.
+              Nesse caso, cada passo significa o deslocamento de um documento ou dossiê/
+              processo de um participante para outro, a fim de serem objeto de ações.
+
+ 6.1.2        Um SIGAD tem que ter capacidade, sem limitações, de estabelecer o número              O
+              necessário de trâmites nos fluxos de trabalho.
+
+ 6.1.3        O fluxo de trabalho de um SIGAD tem que disponibilizar uma função para                O
+              avisar um participante do fluxo de que um documento lhe foi enviado, especi-
+              ficando a ação necessária.
+
+ 6.1.4        É altamente desejável que o fluxo de trabalho de um SIGAD permita o uso do           AD
+              correio eletrônico, para que um usuário possa informar a outros usuários sobre
+              documentos que requeiram sua atenção.
+              Esse requisito requer a integração com um sistema de correio eletrônico exis-
+              tente.
+
+ 6.1.5        O recurso de fluxo de trabalho de um SIGAD tem que permitir que fluxos de             O
+              trabalho pré-programados sejam definidos, alterados e mantidos exclusiva-
+              mente por usuário autorizado.
+
+ 6.1.6        É altamente desejável que o administrador possa autorizar usuários individu-         AD
+              ais a redistribuir tarefas ou ações de um fluxo de trabalho a um usuário ou
+              grupo diferente do previsto.
+              Um usuário pode precisar enviar um documento a outro usuário, devido ao
+              seu conteúdo específico ou caso o usuário responsável se encontre em licença.
+
+ 6.1.7        Um recurso de fluxo de trabalho de um SIGAD tem que registrar na trilha de            O
+              auditoria todas as alterações ocorridas neste fluxo.
+
+ 6.1.8        Um recurso de fluxo de trabalho de um SIGAD tem que registrar a tramitação            O
+              de um documento a fim de que os usuários possam conhecer a situação de
+              cada documento no fluxo.
+
+ 6.1.9        É altamente desejável que um recurso de fluxo de trabalho de um SIGAD ge-            AD
+              rencie os documentos em filas de espera que possam ser examinadas e con-
+              troladas por usuário autorizado.
+
+ 6.1.10       É altamente desejável que um recurso de fluxo de trabalho de um SIGAD tenha          AD
+              a capacidade de deixar que os usuários visualizem a fila de espera de trabalhos
+              a eles destinados e selecionem os itens a serem trabalhados.
+
+ 6.1.11       É altamente desejável que um recurso de fluxo de trabalho de um SIGAD for-           AD
+              neça fluxos condicionais de acordo com os dados de entrada do usuário ou a
+              partir dos dados do SIGAD.
+              Os fluxos que remetem o documento a um dos participantes dependem de
+              uma condição determinada por um deles. Por exemplo, um fluxo pode levar
+              um documento a um participante ou a outro, conforme os dados de entrada
+              do participante anterior; ou a definição do fluxo pode depender de um valor
+              calculado pelo sistema.
+
+ 6.1.12       Um recurso de fluxo de trabalho de um SIGAD tem que fornecer um histórico             O
+              de movimentação dos documentos.
+              O histórico de movimentação corresponde a um conjunto de metadados de
+              datas de entrada e saída, nomes de responsáveis, título do documento, pro-
+              vidências etc.
+

@@ -1,0 +1,65 @@
+                                                                                          e-Arq Brasil     107
+
+
+
+
+ Referência       Requisito                                                                                      Obrig.
+
+
+ 12.1.15          É altamente desejável que a interface do SIGAD com o usuário seja adequada                          AD
+                  a adaptações e personalizações que permitam sua utilização por usuários com
+                  deficiência ou mobilidade reduzida, de acordo com as políticas de inclusão da
+                  organização. Essas opções devem ser compatíveis com software especializado
+                  que possa vir a ser acoplado (por exemplo, leitores de tela para cegos), bem
+                  como seguir orientações específicas de acessibilidade de interface.
+                  Para ambientes e sítios apoiados na web, é importante seguir orientações es-
+                  pecíficas de acessibilidade.50
+                  É desejável que o padrão considerado possa ser verificado por meio da
+                  aplicação de uma validação manual ou automática, de preferência visando à
+                  obtenção de certificação de acessibilidade.
+
+ 12.1.16          É altamente desejável que um SIGAD permita a realização de transações ou ta-                        AD
+                  refas mais frequentemente executadas com um pequeno número de interações
+                  (por exemplo, cliques de mouse) e sem mudanças excessivas de contexto.
+
+ 12.1.17          É altamente desejável que um SIGAD esteja fortemente integrado ao sistema                           AD
+                  de correio eletrônico da organização, de forma a permitir a geração de men-
+                  sagens com possibilidade de manipular documentos digitais, sem necessidade
+                  de sair do SIGAD.
+                  Este requisito deve estar de acordo com as normas de segurança.
+
+ 12.1.18          Em caso de integração do SIGAD com o sistema de correio eletrônico, é alta-                         AD
+                  mente desejável que seja possível fazer referências a documentos arquivísti-
+                  cos sem necessidade de envio de cópias adicionais.
+
+ 12.1.19          É altamente desejável que um SIGAD esteja integrado com o sistema padrão de                         AD
+                  edição de documentos, de modo que possa fazer uso da facilidade de gravação.
+
+ 12.1.20          Um SIGAD pode fornecer recursos que possibilitem o reconhecimento óptico                              F
+                  de caracteres (como, por exemplo, OCR – optical character recognition e ICR
+                  – intelligent character recognition), quando for necessária a introdução de
+                  metadados a partir de imagens de documentos impressos ou etiquetas identi-
+                  ficadoras de documentos.
+
+ 12.1.21          É altamente desejável que um SIGAD permita a definição e utilização de referên-                     AD
+                  cias cruzadas entre documentos arquivísticos digitais correlacionados, bem como a
+                  fácil navegação entre eles, inclusive com o uso de hyperlinks.
+                  O uso de hiperlinks deve ser limitado a documentos dentro do mesmo processo/
+                  dossiê. Hiperlinks com documentos externos ao ambiente, ou mesmo em outros
+                  processos/dossiês, podem ficar obsoletos ao longo do tempo, comprometendo a
+                  completitude do processo/dossiê.
+
+ 12.1.22          É altamente desejável que um SIGAD disponibilize pelo menos dois papéis                             AD
+                  de acesso diferenciados, um para usuário final e outro para administrador de
+                  sistema.
+
+
+
+
+50   Exemplos: “eMAG – Modelo de Acessibilidade em Governo Eletrônico”, disponível em: https://www.gov.br/governodi-
+     gital/pt-br/acessibilidade-digital/modelo-de-acessibilidade; decreto n. 5.296, de 2 de dezembro de 2004, que “esta-
+     belece normas gerais e critérios básicos para a promoção da acessibilidade das pessoas portadoras de deficiência ou
+     com mobilidade reduzida”; “Guia de acessibilidade – PRODAM”, disponível em: http://prodam.sp.gov.br/acessibilidade;
+     “W3C – Markup Validation Service”, disponível em: https://validator.w3.org/; lei n. 13.146, de 6 de julho de 2012, que
+     “institui a lei brasileira de inclusão da pessoa com deficiência”.
+

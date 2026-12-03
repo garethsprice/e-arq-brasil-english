@@ -1,0 +1,79 @@
+                                                                            e-Arq Brasil     113
+
+
+
+
+• Padrão de Metadados do Governo Eletrônico – e-PMG, Brasil;
+
+• PREMIS – Data dictionary for preservation metadata, version 3, 2015.
+
+
+Organização do esquema de metadados
+
+Foram definidos metadados para as entidades: documento (documento, volume e processo/dos-
+siê), evento de gestão do ciclo de vida, evento de gestão de processos/dossiês, classe, evento de
+gerenciamento de classe, componente digital, evento de preservação e agente.
+
+A seguir apresenta-se um modelo que representa estas entidades e seus relacionamentos de for-
+ma simplificada. Anexo encontra-se o Modelo de Entidades e Relacionamentos (MER) elaborado,
+a partir do esquema de metadados, com maior nível de detalhe.
+
+
+     Evento
+       CLASSEde                        CLASSE
+ gerenciamento de                     CLASSE
+       classe
+
+
+
+
+             CLASSE                     CLASSE                    CLASSE              CLASSE
+            Processo                   Volume                   Documento        Componente digital
+
+
+
+
+                             CLASSE
+                        Evento de gestão
+                       do processo/dossiê
+                                                                                       CLASSE
+                                                                                     Evento de
+                                                                                    preservação
+
+                                                  CLASSE
+                                            Evento de  gestão
+                                             do ciclo de vida
+
+
+      CLASSE
+     CLASSE
+
+
+
+
+Este modelo deve ser entendido da seguinte maneira:
+Documento refere-se ao documento que foi capturado pelo SIGAD, isto é, declarado como ar-
+quivístico e incorporado ao sistema por meio de registro, classificação, arquivamento etc. Esta é
+a entidade mais importante de um SIGAD.
+
+Documentos arquivísticos relacionam-se entre si, formando agregações, denominadas processos
+ou dossiês. Os documentos arquivísticos podem ser classificados e gerenciados de duas formas:
+agregados em processos ou dossiês ou individualmente (documento a documento).
+
+Os processos/dossiês, por sua vez, podem ser divididos em volumes. Esta prática tem origem nos
+documentos não digitais, de forma a possibilitar que os volumes tenham tamanho e peso de fácil
+manejo. No caso dos documentos digitais, tal prática pode se mostrar apropriada em situações
+em que a divisão em volumes facilite a manipulação dos processos/dossiês, como, por exemplo,
+nas atividades de seleção, transferência etc.
+
+Em geral, a maior parte dos processos/dossiês não apresenta mais de um volume. Neste caso, o
+conceito de volume é transparente para os usuários.
+
+Os documentos arquivísticos são:
+
+• armazenados em um volume de um processo/dossiê; ou classificados diretamente em alguma
+  classe.
+
+• Todo documento arquivístico tem que ser relacionado a um volume ou a uma classe no mo-
+  mento da captura para o SIGAD.
+

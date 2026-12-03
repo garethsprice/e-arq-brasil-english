@@ -1,0 +1,54 @@
+                                                                        e-Arq Brasil     202
+
+
+
+
+Autoridade Certificadora (AC)
+     Organização que emite, renova ou revoga certificados digitais de outras autoridades certi-
+     ficadoras ou de titulares finais.
+     Ver também: Certificação digital, Chave privada, Chave pública, Infraestrutura de Chaves
+     Públicas.
+
+Autoridade de Carimbo do Tempo (ACT)
+     Organização que tem a responsabilidade de emissão de carimbo digital do tempo.
+     Ver também: Carimbo digital do tempo, Certificação digital, Infraestrutura de Chaves Públicas.
+
+Autoridade Certificadora do Tempo (ACT)
+     Ver Autoridade de Carimbo do Tempo.
+
+Autoridade de Registro (AR)
+     Organização que distribui certificados digitais aos usuários finais, mediante processo de
+     identificação estabelecido nas práticas definidas na Infraestrutura de Chaves Públicas – ICP.
+     Ver também: Certificação digital, Chave privada, Chave pública, Infraestrutura de Chaves
+     Públicas.
+
+Avaliação
+     Processo de análise de documentos arquivísticos que estabelece seus prazos de guarda
+     e sua destinação, de acordo com os valores que lhes são atribuídos. (E) Valoración, (I)
+     Appraisal.
+     Ver também: Destinação, Valor primário, Valor secundário.
+
+Backup
+     Ver Cópia de segurança.
+
+Banco de dados (ambiente computacional)
+     Ambiente computacional composto por: a) dados estruturados em bases de dados relacio-
+     nadas entre si, segundo um modelo de dados; b) regras que definem as operações válidas
+     sobre os dados e garantem sua integridade.
+     Ver também: Base de dados, Sistema Gerenciador de Banco de Dados.
+
+Banco de dados (software)
+     Ver Sistema Gerenciador de Banco de Dados.
+
+Base de dados
+     Conjunto de dados estruturados, com as respectivas regras de acesso, formatação e vali-
+     dação, e gerenciados por um Sistema Gerenciador de Banco de Dados - SGBD.
+     Ver também: Banco de dados (ambiente computacional), Sistema Gerenciador de Banco
+     de Dados.
+
+Captura
+     Declaração de um documento como documento arquivístico, incorporando-o ao sistema de
+     gestão arquivística, por meio de, no mínimo, as seguintes ações: registro; classificação;
+     indexação; arquivamento; e, quando couber, atribuição de restrição de acesso.
+     Ver também: Classificação arquivística, Registro.
+

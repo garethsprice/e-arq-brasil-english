@@ -1,0 +1,55 @@
+                                                                        e-Arq Brasil     140
+
+
+
+
+1.19. 	
+      Identificador do componente digital
+
+
+
+ Designação       Identificador do componente digital
+
+
+ Rótulo           earq.componente.id
+
+
+ Definição        Identificador dos componentes digitais que integram o documento.
+
+
+                  Estabelecer a relação entre o documento e os componentes digitais necessários
+ Objetivo
+                  para apresentá-lo.
+
+                       Processo/dossiê                Volume                     Documento
+ Aplica-se a
+                             NA                         NA                           O
+
+
+ Repetibilidade               -                           -                       Repetível
+
+
+                  Um documento pode ser formado por um ou mais componentes digitais, que são os
+                  componentes físicos do documento. De forma geral, pode se dizer que os compo-
+ Nota de          nentes digitais são os arquivos de computador que formam um documento.
+ aplicação
+                  Cada componente deve ser identificado individualmente a fim de que o documento
+                  possa ser recuperado de maneira completa.
+
+                  Um documento multimídia pode estar armazenado em diversos arquivos com as in-
+                  formações de texto, imagens, som e relação entre eles. É necessário que o sistema
+                  computacional leia cada um deles para apresentá-lo ao usuário.
+ Exemplos
+                  Um documento em formato .pdf com assinatura digital externa a ele, armazenado
+                  em dois componentes digitais.
+                  A mesma situação aplica-se a documentos estruturados em bases de dados.
+
+ Regra de         Deve ser preenchido a partir do metadado Identificador do componente digital:
+ preenchimento    componente.Id.
+
+
+ Requisito        2.1.6 / 2.1.8 / 2.1.20
+
+
+ Equivalência     --
+

@@ -1,0 +1,44 @@
+                                                                           e-Arq Brasil     99
+
+
+
+
+8.2. 	
+     Aspectos lógicos
+
+
+
+Referência   Requisito                                                                      Obrig.
+
+
+8.2.1        Um SIGAD tem que manter cópias de segurança.                                            O
+             As cópias de segurança devem ser guardadas em ambientes seguros, em lo-
+             cais diferentes de onde se encontra a informação original.
+
+8.2.2        Um SIGAD tem que possuir funcionalidades para verificação periódica dos da-             O
+             dos e documentos armazenados, visando à detecção de possíveis erros.
+             Nesse caso, recomenda-se o uso de um checksum robusto, ou seja, que per-
+             mita a constatação da integridade dos dados e seja seguro quanto a fraudes.
+
+8.2.3        Um SIGAD tem que permitir a substituição dos dados e documentos armaze-                 O
+             nados que apresentarem erros.
+
+8.2.4        Um SIGAD pode permitir a correção dos erros detectados nos dados e docu-                 F
+             mentos armazenados.
+             Nesse contexto, a correção de erros refere-se à restauração de dados corrom-
+             pidos.
+
+8.2.5        É altamente desejável que um SIGAD informe os resultados da verificação pe-             AD
+             riódica dos dados armazenados, incluindo os erros detectados, bem como as
+             substituições e correções de dados realizadas.
+
+8.2.6        É altamente desejável que um SIGAD mantenha um histórico dos resultados                 AD
+             da verificação periódica dos dados e documentos armazenados.
+
+8.2.7        Ações de preservação têm que ser efetivadas sempre que se torne patente ou              O
+             previsível a obsolescência da tecnologia utilizada pelo SIGAD.
+
+8.2.8        Um SIGAD tem que suportar a transferência em bloco de documentos (incluin-              O
+             do as demais informações associadas a cada documento) para outros suportes
+             e/ou sistemas, de acordo com as normas aplicáveis aos formatos utilizados.
+

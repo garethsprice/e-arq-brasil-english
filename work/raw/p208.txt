@@ -1,0 +1,58 @@
+                                                                       e-Arq Brasil     208
+
+
+
+
+Documento arquivístico digital
+     Documento digital reconhecido e tratado como um documento arquivístico. (I) Digital Record.
+     Ver também: Documento arquivístico eletrônico, Fixidez.
+
+Documento arquivístico eletrônico
+     Documento eletrônico reconhecido e tratado como um documento arquivístico. (I) Electro-
+     nic Record.
+     Ver também: Documento arquivístico, Documento arquivístico digital.
+
+Documento digital
+     Informação registrada, codificada em dígitos binários, acessível e interpretável por meio de
+     sistema computacional. (I) Digital Document.
+     Ver também: Componente digital, Documento arquivístico digital, Documento eletrônico,
+     Documento não digital, Documento híbrido, Dossiê híbrido, Processo híbrido.
+
+Documento eletrônico
+     Informação registrada, codificada em forma analógica ou em dígitos binários, acessível e
+     interpretável por meio de um equipamento eletrônico. (I) Electronic Document.
+     Nota: na literatura arquivística internacional, algumas vezes encontra-se o termo “docu-
+     mento eletrônico” como sinônimo de “documento digital”.
+     Ver também: Documento, Documento arquivístico eletrônico, Documento digital, Docu-
+     mento não digital.
+
+Documento híbrido
+     Documento constituído de partes digitais e não digitais.
+     Ver também: Documento digital, Documento eletrônico, Documento não digital, Represen-
+     tante digital.
+
+Documento não digital
+     Documento que se apresenta em suporte, formato e codificação diferente dos digitais, tais
+     como: documentos em papel, documentos em películas e documentos eletrônicos analógicos.
+     Ver também: Documento digital, Documento eletrônico, Documento híbrido, Representante
+     digital.
+
+DOI (Digital Object Identifier)
+     Sistema para identificação persistente de objetos digitais em redes, bem como para o in-
+     tercâmbio de informações sobre propriedade intelectual desses objetos.
+     Nota: marca registrada da DOI Foundation. Disponível em: http://www.doi.org. Acesso
+     em: 26 jun. 2020.
+
+Dossiê
+     Conjunto de documentos, relacionados entre si por ação, evento, pessoa, lugar e/ou pro-
+     jeto, que constitui uma unidade.
+     Ver também: Documento, Dossiê híbrido, Item documental, Processo.
+
+Dossiê híbrido
+     Dossiê constituído por documentos digitais e não digitais. Exemplo: projetos arquitetônicos
+     que apresentam a descrição em papel e as plantas, em disco óptico.
+     Ver também: Documento digital, Dossiê, Processo híbrido.
+
+E-mail
+     Ver Correio eletrônico.
+

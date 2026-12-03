@@ -1,0 +1,40 @@
+                                                                           e-Arq Brasil     69
+
+
+
+
+Referência   Requisito                                                                      Obrig.
+
+4.2.11       É altamente desejável que um SIGAD permita a utilização de caracteres curin-      AD
+             ga e de truncamento à direita para pesquisa no conteúdo do documento.
+
+4.2.12       É altamente desejável que um SIGAD proporcione pesquisa por proximidade,          AD
+             isto é, que uma palavra apareça no conteúdo do documento a uma distância
+             máxima de outra.
+
+4.2.13       É altamente desejável que um SIGAD permita que os usuários armazenem              AD
+             pesquisas para reutilização posterior.
+
+4.2.14       É altamente desejável que um SIGAD permita que os usuários refinem pesqui-        AD
+             sas já realizadas.
+
+4.2.15       Quando o órgão ou entidade utilizar tesauros ou vocabulário controlado, é         AD
+             altamente desejável que um SIGAD seja capaz de realizar pesquisa dos do-
+             cumentos e dossiês/processos por meio da navegação nesses instrumentos.
+
+4.2.16       É altamente desejável que um SIGAD permita a pesquisa de termos já em de-         AD
+             suso, fazendo relação com os termos atualizados, com o apoio de um tesauro
+             ou vocabulário controlado, caso existam.
+
+4.2.17       É altamente desejável que um SIGAD permita que usuários autorizados confi-        AD
+             gurem e alterem os campos default de pesquisa de forma a definir metadados
+             como campos de pesquisa.
+
+4.2.18       Um SIGAD tem que permitir a pesquisa e recuperação de uma unidade de ar-           O
+             quivamento completa e exibir a lista de todos os documentos que a compõem,
+             como uma unidade e num único processo de recuperação.
+
+4.2.19       Um SIGAD tem que limitar o acesso a qualquer informação (metadado ou con-          O
+             teúdo de um documento arquivístico) se restrições de acesso e questões de
+             segurança assim determinarem.
+

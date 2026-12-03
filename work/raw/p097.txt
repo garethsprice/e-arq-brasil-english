@@ -1,0 +1,62 @@
+                                                                          e-Arq Brasil     97
+
+
+
+
+e componentes utilizados na execução de programas (software). Em alguns casos, os fabricantes
+procuram manter a compatibilidade com o antigo hardware, assegurando que software e formatos
+antigos continuem sendo utilizados. No entanto, essa situação não persiste indefinidamente, pois
+a compatibilidade geralmente é mantida apenas em relação aos hardwares recém-substituídos.
+
+As mudanças em software – incluindo sistemas operacionais, sistemas de gerenciamento de
+banco de dados e aplicativos como editores de texto, planilhas eletrônicas, editores de imagem,
+entre outros – costumam ser frequentes. Os softwares podem ser, simplesmente, descontinu-
+ados, substituídos por outros equivalentes, supostamente melhores, ou, ainda, ter sua versão
+atualizada para correção de bugs ou acréscimo de novas funcionalidades. É importante notar que
+os fornecedores de software deixam de prestar suporte a versões mais antigas de seus produtos.
+
+Os formatos também sofrem alterações, muitas vezes devido a mudanças ocorridas nos progra-
+mas (software) aos quais estão associados. Novos programas (software) podem ser compatíveis
+com os formatos antigos, mas podem apresentar incorreções durante operações de leitura e es-
+crita de dados nesses formatos.
+
+Estas são algumas das técnicas comumente utilizadas para evitar os riscos provenientes da ob-
+solescência tecnológica:
+
+• preservação da tecnologia: é a manutenção de um parque de equipamentos e programas para
+  replicação de uma configuração mais antiga. Possibilita o acesso aos documentos originais no
+  ambiente em que foram produzidos, porém, a manutenção e a integração com outros sistemas
+  podem tornar-se problemáticas ao longo do tempo. A preservação do hardware, em especial, é
+  uma alternativa cara, mesmo nas situações em que é compartilhado por mais de um usuário.
+  Além disso, essa alternativa não é exequível no longo prazo, uma vez que o hardware pode ser
+  danificado de forma irreversível, ficando completamente indisponível;
+
+• emulação: é um processo que permite, por meio de software, a imitação de software e hardwa-
+  re em outro ambiente computacional. Permite que um computador moderno, possivelmente
+  mais barato e de fácil manutenção, possa executar programas (software) antigos, desenvolvi-
+  dos, originalmente, para outra plataforma. Para evitar possíveis perdas de informação e fun-
+  cionalidades, deve ser realizada com bastante rigor. A probabilidade de perda de informações
+  e funcionalidades aumenta à medida que são utilizadas diversas camadas de emulação, como
+  resultado da aplicação desta técnica repetidas vezes;
+
+• migração: é a transferência periódica dos documentos de um ambiente computacional para
+  outro. Na preservação de documentos digitais a migração é correntemente realizada por meio
+  da atualização de suporte e/ou conversão de formatos;
+
+• atualização de suporte: consiste em copiar os documentos de um suporte para outro, sem mu-
+  dar sua codificação, para evitar perdas decorrentes da deterioração do suporte. É amplamente
+  utilizada e não provoca nenhuma perda ou alteração no documento, uma vez que a cadeia de
+  bits copiada para o outro suporte é rigorosamente idêntica à inicial;
+
+• conversão de formatos: é a conversão de um formato para outro, motivada principalmente
+  para contornar a obsolescência tecnológica. Os documentos em formatos obsoletos são con-
+  vertidos para novos formatos, apoiados em hardware e software mais atuais. Esse processo
+  não está livre de problemas, podendo resultar em perda de informações e funcionalidades. A
+  conversão também pode ser utilizada para reduzir a quantidade de formatos utilizados e, con-
+  sequentemente, de sistemas a serem mantidos e gerenciados, de modo a facilitar as ações de
+  preservação. Neste caso é chamada de normalização de formatos.
+
+Embora os problemas de degradação dos suportes e obsolescência tecnológica possam ser con-
+tornados com conhecimento técnico e uso de métodos de preservação, sua solução pode ser
+muito dispendiosa. Por isso, a preocupação com a preservação deve existir desde a concepção
+

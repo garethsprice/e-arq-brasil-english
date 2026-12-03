@@ -1,0 +1,68 @@
+                                                                                           e-Arq Brasil     56
+
+
+
+
+2 	 Captura
+
+A captura consiste em declarar um documento como documento arquivístico ao incorporá-lo num
+SIGAD por meio das ações de registro, classificação, indexação, atribuição de metadados, atri-
+buição de restrição de acesso e arquivamento.37
+
+O arquivamento envolve procedimentos diferentes no que diz respeito aos documentos digitais e não
+digitais. Enquanto os primeiros são arquivados dentro do SIGAD, os não digitais seguem a forma tradi-
+cional, isto é, em pastas ou equivalentes, sendo referenciados no SIGAD. Caso um documento não digital
+seja acompanhado de anexos digitais armazenados em mídia móvel (disquete, discos ópticos ou ópti-
+co-magnéticos, fitas magnéticas etc.), esses anexos devem ser mantidos preferencialmente no SIGAD.
+
+A captura de documentos digitais em um SIGAD pode ser feita de diversas formas:
+
+• captura individual de documento digital produzido fora do SIGAD, em aplicativo e formato específi-
+     cos (.doc, .pdf, .rtf) – o registro inicial é feito pelo usuário ao capturar o documento para o SIGAD;
+
+• captura individual de documento produzido em workflow ou em outro sistema de forma inte-
+     grada ao SIGAD – o registro e a anexação ao sistema de gestão arquivística podem ser auto-
+     máticos, complementados pelo usuário do SIGAD;
+
+• captura em lote – inclusão, no sistema, de um grupo de documentos do mesmo tipo oriundos
+     de outro SIGAD, de um GED ou de um sistema de negócios. Ex.: faturas diárias, dossiês, pro-
+     cessos, folhas de pagamento, boletins de notas de alunos, pedidos de financiamento.
+
+
+2.1. 	
+     Procedimentos gerais
+
+
+
+ Referência        Requisito                                                                                     Obrig.
+
+
+ 2.1.1             A captura tem que garantir a execução das seguintes funções:                                       O
+                   • registrar e gerenciar todos os documentos não digitais;
+                   • registrar e gerenciar todos os documentos digitais ou híbridos, independen-
+                     temente do contexto tecnológico;
+                   • classificar todos os documentos de acordo com o plano ou código de classi-
+                     ficação;
+                   • controlar e validar a introdução de metadados.
+
+
+ 2.1.2             Um SIGAD tem que ser capaz de capturar documentos digitais das formas a                            O
+                   seguir:
+                   • captura de documentos produzidos dentro do SIGAD;
+                   • captura de documento digital produzido fora do SIGAD;
+                   • captura de documento produzido em workflow ou em outros sistemas inte-
+                     grados ao SIGAD;
+                   • captura de documentos em lote.
+
+
+ 2.1.3             Um SIGAD tem que ser capaz de capturar e manter todos os componentes                               O
+                   digitais do documento.
+                   Os componentes digitais armazenam informações de conteúdo, da forma do-
+                   cumental e as relações entre elas.
+
+
+
+
+37    A captura deve seguir os procedimentos de protocolo previstos na legislação específica no âmbito e esfera de atuação
+      do órgão ou entidade.
+

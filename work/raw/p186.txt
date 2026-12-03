@@ -1,0 +1,51 @@
+                                                                        e-Arq Brasil     186
+
+
+
+
+5.9. 	
+     Suporte
+
+
+
+ Designação        Suporte
+
+
+ Rótulo            earq.componente.suporte
+
+
+ Definição         Suporte físico no qual o componente digital está armazenado.
+
+
+                   As informações sobre o suporte em que o componente digital está armazenado
+ Objetivo          apoiam o monitoramento das ações de preservação necessárias, como, por exem-
+                   plo, a atualização de suporte.
+
+
+ Obrigatoriedade                                          F
+
+
+ Repetibilidade                                     Não repetível
+
+
+                   Quanto ao suporte, devem ser registradas informações a respeito do tipo de su-
+                   porte utilizado e sua vida útil.
+ Nota de           Os responsáveis pela preservação digital devem gerenciar a obsolescência das
+ aplicação         mídias de armazenamento. Em geral, esse monitoramento é realizado no nível do
+                   sistema de armazenamento, e não especificamente para cada item documental ou
+                   componente digital.
+
+
+ Exemplos          Fita magnética, HD, CD-ROM, DVD.
+
+
+ Regra de
+                   --
+ preenchimento
+
+
+ Requisito         7.1.7
+
+
+ Equivalência      Premis:storageMedium
+

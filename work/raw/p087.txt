@@ -1,0 +1,64 @@
+                                                                                    e-Arq Brasil     87
+
+
+
+
+7.4. 	
+     Trilhas de auditoria
+
+A trilha de auditoria consiste num histórico de todas as intervenções, ou tentativas de interven-
+ção, feitas no documento e no próprio SIGAD. Nesse sentido, é também um metadado sobre os
+documentos arquivísticos digitais e informa sobre sua autenticidade.
+
+
+
+ Referência    Requisito                                                                              Obrig.
+
+
+ 7.4.1         Um SIGAD tem que ser capaz de registrar, na trilha de auditoria, informações               O
+               acerca das ações a seguir:
+               • data e hora da captura de todos os documentos;
+               • responsável pela captura;
+               • reclassificação, desclassificação ou redução do grau de sigilo de um documento ou
+                 dossiê/processo, com a classificação inicial e final;
+               • qualquer alteração na tabela de temporalidade e destinação de documentos;
+               • qualquer ação de reavaliação de documentos;
+               • qualquer alteração nos metadados associados a classes, dossiês/processos
+                 ou documentos;
+               • data e hora de produção, aditamento e eliminação de metadados;
+               • ações de exportação e importação envolvendo os documentos;
+               • usuário, data e hora de acesso ou tentativa de acesso a documentos e ao SIGAD;
+               • tentativas de acesso negado a qualquer documento;
+               • ações de eliminação de qualquer documento e seus metadados;
+               • tentativas de exportação (inclusive para backup) e importação (inclusive restore);
+               • alterações efetuadas nas permissões de acesso que afetem um dossiê/pro-
+                 cesso, documento ou usuário;
+               • infrações cometidas contra mecanismos de controle de acesso;
+               • todas as ações administrativas sobre os atributos de segurança (papéis, gru-
+                 pos, permissões etc.);
+               • todas as ações administrativas sobre dados de usuários (cadastro, ativação,
+                 bloqueio, atualização de dados e permissões, troca de senha etc.);
+               • todos os eventos de administração e manutenção das trilhas de auditoria
+                 (alarmes, cópias, configuração de parâmetros etc.).
+
+ 7.4.2         Um SIGAD tem que registrar, em cada evento auditado, informações sobre a                   O
+               identidade do usuário, desde que essa identificação esteja de acordo com a
+               política de privacidade da organização e a legislação vigente.
+
+ 7.4.3         Um SIGAD tem que permitir a leitura das trilhas de auditoria apenas a usuários             O
+               autorizados.
+
+ 7.4.4         Um SIGAD tem que assegurar que as informações da trilha de auditoria este-                 O
+               jam disponíveis para inspeção, a fim de que uma ocorrência específica possa
+               ser identificada e todas as informações correspondentes sejam claras e com-
+               preensíveis.
+
+ 7.4.5         É altamente desejável que um SIGAD possua mecanismos para realização de                   AD
+               buscas nos eventos das trilhas de auditoria.
+               Para facilitar a visualização do relatório, os resultados podem ser apresenta-
+               dos de modo ordenado, mas essa ordenação não pode alterar os dados incluí-
+               dos na trilha.
+
+ 7.4.6         Um SIGAD tem que ser capaz de impedir qualquer modificação na trilha de                    O
+               auditoria.
+

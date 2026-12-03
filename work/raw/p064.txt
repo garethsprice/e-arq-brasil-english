@@ -1,0 +1,67 @@
+                                                                                 e-Arq Brasil     64
+
+
+
+
+3.2. 	
+     Exportação de documentos
+
+É altamente desejável que um SIGAD tenha capacidade de exportar documentos para apoiar as
+ações de transferência e recolhimento de documentos, ou ainda para realizar uma migração ou
+enviar uma cópia para outro local ou sistema.
+
+Em alguns casos os documentos serão eliminados do SIGAD após a exportação; em outros, serão
+mantidos. Em todos os casos, é absolutamente necessário que as ações sejam executadas de
+maneira controlada, fazendo-se registro nos metadados e na trilha de auditoria e verificando-se
+os documentos relacionados.
+
+
+
+ Referência   Requisito                                                                            Obrig.
+
+
+ 3.2.1        Um SIGAD tem que ser capaz de exportar documentos e dossiês/processos digi-              O
+              tais e seus metadados para outro sistema dentro ou fora do órgão ou entidade.
+
+ 3.2.2        Quando um SIGAD exportar os documentos e dossiês/processos de uma classe para            O
+              executar uma ação de transferência ou recolhimento, tem que ser capaz de exportar
+              todos os documentos e dossiês/processos da classe incluídos na ação de destinação,
+              com seus respectivos volumes, documentos e metadados associados.
+
+ 3.2.3        Um SIGAD tem que ser capaz de exportar um documento e dossiê/processo ou gru-            O
+              po de documentos e dossiês/processos numa sequência de operações, de modo que:
+              • o conteúdo, o contexto e a estrutura dos documentos não se degradem;
+              • todos os componentes de um documento digital sejam exportados como
+                uma unidade. Por exemplo, uma mensagem de correio eletrônico e seus
+                respectivos anexos;
+              • todos os metadados do documento sejam relacionados a ele de forma que as
+                ligações possam ser mantidas no novo sistema;
+              • todas as ligações entre documentos, volumes e dossiês/processos sejam
+                mantidas.
+
+ 3.2.4        É altamente desejável que um SIGAD seja capaz de exportar dossiês/processos:            AD
+              • em seu formato nativo (ou no formato para o qual foi migrado);
+              • de acordo com os formatos definidos em padrões de interoperabilidade;
+              • de acordo com o formato definido pela instituição arquivística que irá rece-
+                ber a documentação, no caso de transferência ou recolhimento.
+
+ 3.2.5        É altamente desejável que um SIGAD seja capaz de exportar metadados nos                 AD
+              formatos previstos em padrões de interoperabilidade de governo.
+
+ 3.2.6        Um SIGAD tem que ser capaz de exportar todos os tipos de documentos que                  O
+              está apto a capturar.
+
+ 3.2.7        Um SIGAD tem que produzir um relatório detalhado sobre qualquer falha que                O
+              ocorra durante uma exportação. O relatório tem que identificar os documentos
+              e dossiês/processos que originaram erros de processamento ou cuja exporta-
+              ção não tenha sido bem sucedida.
+
+ 3.2.8        Um SIGAD tem que conservar todos os documentos e dossiês/processos di-                   O
+              gitais que foram exportados, pelo menos até que tenham sido importados no
+              sistema destinatário com êxito.
+
+ 3.2.9        Um SIGAD tem que manter metadados relativos a documentos e dossiês/pro-                  O
+              cessos que foram exportados.
+              O administrador deve indicar o subconjunto de metadados que deverá ser
+              mantido.
+

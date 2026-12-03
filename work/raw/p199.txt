@@ -1,0 +1,89 @@
+                                                                        e-Arq Brasil     199
+
+
+
+
+7.2. 	
+     Nome do agente
+
+
+
+ Designação        Nome do agente
+
+
+ Rótulo            earq.agente.nome
+
+
+ Definição         Nome do agente que interage com o SIGAD.
+
+
+ Objetivo          Identificar o nome do agente.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                       Não repetível
+
+
+ Nota de
+                   Um agente pode ser uma pessoa física, jurídica ou um sistema informatizado.
+ aplicação
+
+                   João da Silva
+ Exemplos          Ministério da Educação
+                   SIAFI
+
+ Regra de
+                   --
+ preenchimento
+
+
+ Requisito         7.2.1
+
+
+ Equivalência      --
+
+
+
+
+7.3. 	
+     Status do agente
+
+
+
+ Designação        Status do agente
+
+
+ Rótulo            earq.agente.status
+
+
+ Definição         Indicação se o agente está ativo ou inativo.
+
+
+ Objetivo          Apoiar o SIGAD para permitir ações somente de agentes ativos.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                       Não repetível
+
+
+ Nota de           Este metadado refere-se ao status do agente no SIGAD e não à sua situação em
+ aplicação         outros contextos da organização.
+
+
+ Exemplos          --
+
+
+ Regra de
+                   Valores previstos: ativo ou inativo.
+ preenchimento
+
+
+ Requisito         --
+
+
+ Equivalência      --
+

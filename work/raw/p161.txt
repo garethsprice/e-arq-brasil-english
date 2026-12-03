@@ -1,0 +1,83 @@
+                                                                                 e-Arq Brasil     161
+
+
+
+
+2.1.8. 	
+       Detalhes do evento
+
+
+
+    Designação           Detalhes do evento
+
+
+    Rótulo               earq.eventoCv.detalhe
+
+
+    Definição            Registro de informações adicionais a respeito do evento de gestão do ciclo de vida.
+
+
+    Obrigatoriedade                                             OA
+
+
+    Repetibilidade                                         Não repetível
+
+
+                         Podem ser registradas informações tais como identificador do método de transfe-
+    Regra de             rência; termo de transferência; identificador do termo de recolhimento; identifi-
+    preenchimento        cador do edital; fundamentação legal da classificação; motivação da desclassifica-
+                         ção; justificativas; suporte; localização.
+
+                         2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+    Requisito
+                         8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+    Equivalência         --
+
+
+
+
+2.2. 	
+     Eventos de gestão do processo/dossiê
+
+Registra os eventos relacionados aos procedimentos de protocolo realizados com os processos.
+Inclui também abertura, encerramento e reabertura de dossiês. Cada evento deve ser registrado
+pelo seguinte conjunto de elementos de metadados:
+
+1    Identificador do evento
+
+2    Tipo de evento
+
+3    Identificador do processo/dossiê
+
+4    Identificador do volume
+
+5    Data e hora do evento
+
+6    Agente responsável pelo evento
+
+7    Identificador do documento
+
+Os eventos de gestão de processo previstos são:
+
+EPROC1 	         Abertura de volume/processo/dossiê
+
+EPROC2 	         Encerramento de volume/processo/dossiê
+
+EPROC3 	         Reabertura processo/dossiê
+
+EPROC4 	         Juntada anexação
+
+EPROC5 	         Juntada apensação
+
+EPROC6 	         Desapensação
+
+EPROC7 	         Desentranhamento
+
+EPROC8 	         Desmembramento
+
+EPROC9 	         Tramitação – Envio
+
+EPROC10 	 Tramitação – Recebimento
+

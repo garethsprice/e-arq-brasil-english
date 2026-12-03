@@ -1,0 +1,51 @@
+                                                                         e-Arq Brasil     169
+
+
+
+
+3.7. 	
+     Prazo na idade corrente
+
+
+
+ Designação        Prazo na idade corrente
+
+
+ Rótulo            earq.classe.prazoCorrente
+
+
+ Definição         Prazo de guarda previsto para a idade corrente.
+
+
+ Objetivo          Apoiar o SIGAD na contagem do tempo de guarda do documento na idade corrente.
+
+
+ Obrigatoriedade                                          O
+
+
+ Repetibilidade                                     Não repetível
+
+
+                   Esse elemento é utilizado pelo SIGAD em conjunto com o elemento Evento de con-
+ Nota de
+                   tagem na idade corrente para identificar os documentos que já atingiram o prazo
+ aplicação
+                   previsto.
+
+
+ Exemplos          6 meses, 2 anos, 7 anos.
+
+
+                   Preencher conforme o prazo previsto na tabela de temporalidade e destinação de
+                   documentos.
+ Regra de
+ preenchimento     No caso do prazo previsto na tabela de temporalidade e destinação de documentos
+                   ser “enquanto vigora”, o valor do elemento Prazo na idade corrente será 0 (zero),
+                   associado ao evento “fim da vigência do documento”.
+
+
+ Requisito         1.2.2
+
+
+ Equivalência      --
+

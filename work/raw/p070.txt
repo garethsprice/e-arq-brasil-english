@@ -1,0 +1,66 @@
+                                                                                e-Arq Brasil     70
+
+
+
+
+4.3. 	
+     Apresentação: visualização, impressão, emissão de som
+
+Um SIGAD pode conter documentos arquivísticos com os mais diversos formatos e estruturas, e
+deve ter a capacidade de apresentar esses documentos ao usuário sem adulterá-los, seja exibin-
+do-os na tela do computador, imprimindo ou emitindo som.
+
+O SIGAD deve ter a capacidade de operar/executar os programas (software) adicionais necessá-
+rios e a configuração adequada, como, por exemplo, plug-in e configuração de navegador.
+
+
+ Referência   Requisito                                                                          Obrig.
+
+ 4.3.1        Um SIGAD tem que apresentar o resultado da pesquisa como uma lista de do-              O
+              cumentos e dossiês/processos digitais, não digitais ou híbridos que cumpram
+              os parâmetros da consulta e deve notificar o usuário se o resultado for nulo.
+
+ 4.3.2        Quando o resultado de uma pesquisa for nulo, o SIGAD pode sugerir outros                F
+              parâmetros aproximados que possam ser satisfeitos.
+              Por exemplo:
+              Pesquisa inicial com o parâmetro “Arquivo Naiconal”.
+              O SIGAD apresenta a seguinte mensagem: Você não quis dizer “Arquivo Na-
+              cional”?
+
+ 4.3.3        Após apresentar o resultado da pesquisa, um SIGAD tem que oferecer ao usu-             O
+              ário as opções:
+              • visualizar os documentos e dossiês/processos resultantes da pesquisa;
+              • redefinir os parâmetros de pesquisa e fazer nova consulta.
+
+ 4.3.4        É altamente desejável que um SIGAD permita que os documentos e dossiês/               AD
+              processos apresentados em uma lista de resultados sejam selecionados e, em
+              seguida, abertos por meio de um clique ou toque de tela ou acionamento de tecla.
+
+ 4.3.5        É altamente desejável que um SIGAD permita a configuração do formato da               AD
+              lista de resultados de pesquisa pelo usuário ou administrador, incluindo recur-
+              sos e funções como:
+              • seleção da ordem em que os resultados de pesquisa são apresentados;
+              • determinação do número de resultados de pesquisa exibidos em cada tela;
+              • estabelecimento do número máximo de resultados para uma pesquisa;
+              • armazenamento dos resultados de uma pesquisa;
+              • definição dos metadados a serem exibidos nas listas de resultados de pesquisa.
+
+ 4.3.6        É altamente desejável que um SIGAD forneça recursos que permitam ao usu-              AD
+              ário “navegar” para o nível de agregação imediatamente superior ou inferior,
+              como, por exemplo:
+              • de um documento para a unidade de arquivamento em que está incluído;
+              • de uma unidade de arquivamento para os documentos nela incluídos;
+              • de uma unidade de arquivamento para a respectiva classe;
+              • de uma classe para as unidades de arquivamento a ela relacionadas.
+
+ 4.3.7        Um SIGAD tem que ser capaz de apresentar o conteúdo de todos os documen-               O
+              tos arquivísticos digitais definidos pelo programa de gestão de documentos,
+              de forma que:
+              • preserve as características de exibição visual e de formato apresentados
+                pela aplicação geradora;
+              • exiba todos os componentes do documento digital em conjunto, como uma
+                unidade.
+              No caso de necessidade de captura de documentos em formatos de arquivo não
+              previstos no programa de gestão de documentos, o SIGAD tem que permitir o
+              download do documento para que possa ser visualizado em outro ambiente.
+

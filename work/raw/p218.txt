@@ -1,0 +1,54 @@
+                                                                      e-Arq Brasil     218
+
+
+
+
+Sistema Informatizado de Gestão Arquivística de Documentos (SIGAD)
+     Conjunto de procedimentos e operações técnicas característico do sistema de gestão ar-
+     quivística de documentos, processado eletronicamente e aplicável em ambientes digitais
+     ou em ambientes híbridos, isto é, em que existem documentos digitais e não digitais ao
+     mesmo tempo.
+     Ver também: Gestão arquivística de documentos, Sistema de gestão arquivística de docu-
+     mentos, Trilha de auditoria.
+
+Software
+     Ver Programa de computador.
+
+Suporte
+     Base física sobre a qual a informação é registrada. (I) Medium, (I) Storage Medium.
+     Ver também: Documento.
+
+Timestamp
+     Ver Carimbo digital do tempo.
+
+Tramitação
+     Curso do documento desde a sua produção ou recepção até o cumprimento de sua função
+     administrativa. Também denominado de trâmite ou movimentação. (ARQUIVO NACIONAL,
+     2005, p. 164)
+
+Transferência
+     Passagem de documentos do arquivo corrente para o arquivo intermediário. (ARQUIVO
+     NACIONAL, 2005, p. 165)
+     Nota: a transferência contempla mais que a movimentação da documentação, física ou de
+     um sistema para outro. Abrange a assunção de que o documento concluiu seus objetivos e
+     a formalização da passagem da responsabilidade pela manutenção dos documentos a uma
+     unidade institucional com essa competência.
+     Ver também: Recolhimento.
+
+Trilha de auditoria
+     Conjunto de informações registradas que permite o rastreamento de intervenções ou ten-
+     tativas de intervenções feitas no documento arquivístico digital ou no sistema computacio-
+     nal. (I) Audit Trail.
+     Ver também: Sistema Informatizado de Gestão Arquivística de Documentos.
+
+URN (Uniform Resource Name)
+     Nome atribuído a um recurso informacional na internet que tem por objetivo sua identi-
+     ficação única, de forma persistente e independente da sua localização, de modo que seja
+     possível encontrá-lo.
+
+Valor primário
+     Valor atribuído a documento em função do interesse que possa ter para a entidade produ-
+     tora, levando-se em conta a sua utilidade para fins administrativos, legais e fiscais. (AR-
+     QUIVO NACIONAL, 2005, p. 171)
+     Ver também: Avaliação, Valor secundário.
+

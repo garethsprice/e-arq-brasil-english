@@ -1,0 +1,50 @@
+                                                                                 e-Arq Brasil     81
+
+
+
+
+7.2. 	
+     Controle de acesso
+
+Esta seção trata dos requisitos de identificação e autenticação de usuários, controle de acesso
+baseado em grupos de usuários e em papéis de usuários, bem como dos requisitos comuns a
+qualquer tipo de controle de acesso.
+
+Observe-se que o controle de acesso pode ser uma funcionalidade do SIGAD ou pode ser utilizada
+uma aplicação externa de controle de acesso que interopera com o SIGAD. Assim, esse conjunto
+de requisitos como um todo é facultativo e a adoção e a obrigatoriedade apontadas nesta seção
+devem ser seguidas quando, e somente quando, o controle de acesso for realizado pelo SIGAD.
+
+
+Identificação e autenticação de usuários
+
+Os requisitos abaixo tratam do mapeamento da identidade do usuário legítimo e das permissões
+concedidas a ele, imediatamente após sua autenticação.
+
+Usuários acessam dados, metadados e funções via interface do programa. A associação entre
+identidade do usuário e autorizações de acesso é feita durante a fase de identificação e autenti-
+cação do usuário por meio da interface do programa, com base nas credenciais de autenticação.
+
+
+
+ Referência    Requisito                                                                           Obrig.
+
+
+ 7.2.1         Para implementar o controle de acesso, um SIGAD tem que manter pelo menos               O
+               os seguintes atributos dos usuários, de acordo com a política de segurança:
+               • identificador do usuário;
+               • autorizações de acesso;
+               • credenciais de autenticação.
+               Senha, crachá, chave criptográfica, token USB, smartcard, biometria (de im-
+               pressão digital, de retina etc.) são exemplos de credenciais de autenticação.
+
+ 7.2.2         Um SIGAD tem que exigir que o usuário esteja devidamente identificado e                 O
+               autenticado antes de iniciar qualquer operação no SIGAD.
+
+ 7.2.3         Um SIGAD tem que garantir que os valores dos atributos de segurança e controle          O
+               de acesso, associados ao usuário, estejam dentro de conjuntos de valores válidos.
+
+ 7.2.4         É altamente desejável que as credenciais de autenticação sejam alteradas pelo          AD
+               usuário proprietário ou pelo administrador, com a anuência do proprietário e
+               em conformidade com a política de segurança.
+

@@ -1,0 +1,68 @@
+                                                                          e-Arq Brasil     30
+
+
+
+
+7.2. 	
+     Metodologia do planejamento e da implantação do programa de gestão
+
+A metodologia do planejamento e da implantação de um programa de gestão arquivística de
+documentos estabelece oito passos que não são lineares, isto é, podem ser desenvolvidos em
+diferentes estágios, interativa, parcial ou gradualmente, de acordo com as necessidades do órgão
+ou entidade. A metodologia estabelece, ainda, ciclos de aplicação, e as tarefas previstas para os
+passos C a H devem ser realizadas periodicamente.
+
+Os oito passos citados acima são:
+
+a. Levantamento preliminar
+
+Consiste em identificar e registrar atos normativos, legislação, regimento e regulamento.
+
+O objetivo deste primeiro passo é gerar o conhecimento necessário sobre a missão, a estrutura
+organizacional e o contexto jurídico-administrativo no qual o órgão ou entidade opera, de forma
+que se possam identificar as exigências para produzir e manter documentos.
+
+O levantamento preliminar também implica uma apreciação geral dos pontos fortes e fracos das
+práticas de gestão de documentos existentes no órgão ou entidade. Essa apreciação será a base
+para a definição do escopo do programa de gestão.
+
+Este passo é fundamental para a definição de quais documentos devem ser produzidos e captura-
+dos, bem como para a elaboração do plano de classificação e da tabela de temporalidade e desti-
+nação, que devem ter como base as funções e atividades desenvolvidas pelo órgão ou entidade.
+
+b. Análise das funções, das atividades desenvolvidas e dos documentos produzidos
+
+Consiste em identificar, documentar e classificar cada função e atividade, bem como em identifi-
+car e documentar os fluxos de trabalho e os documentos produzidos.
+
+O objetivo deste passo é desenvolver um modelo conceitual sobre o que o órgão ou entidade faz
+e como faz, demonstrando como os documentos se relacionam com sua missão e suas ativida-
+des. O modelo subsidiará a definição dos procedimentos de produção, captura, controle, arma-
+zenamento, acesso e destinação dos documentos. Essa definição é particularmente importante
+em ambientes eletrônicos, onde os documentos adequados não são capturados e mantidos se o
+sistema não for projetado para isso.
+
+Os produtos resultantes deste passo podem incluir:
+
+• esquema de classificação das funções e atividades;
+
+• mapa dos fluxos de trabalho que mostre quais e quando os documentos são produzidos ou
+  recebidos como resultado das atividades desenvolvidas pelo órgão.
+
+A análise das funções e atividades fornece a base para desenvolver ferramentas de gestão arqui-
+vística de documentos, que podem incluir:
+
+• tesauro/vocabulário controlado para identificar e indexar documentos de uma atividade específica;
+
+• código de classificação para contextualizar os documentos produzidos e recebidos;
+
+• tabela de temporalidade e destinação que define os prazos de guarda e as ações de destinação
+  dos documentos.
+
+c. Identificação das exigências a serem cumpridas para a produção de documentos
+
+Consiste em identificar que documentos devem ser produzidos, determinar a forma documental
+que melhor satisfaça cada função ou atividade desempenhada e definir quem está autorizado a
+produzir cada documento. Essas exigências devem tomar por base a legislação vigente, as normas
+internas e os riscos decorrentes da falta de registro de uma atividade em documento arquivístico.
+

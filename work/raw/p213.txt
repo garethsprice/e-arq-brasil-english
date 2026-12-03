@@ -1,0 +1,49 @@
+                                                                          e-Arq Brasil     213
+
+
+
+
+Infraestrutura de Chaves Públicas (ICP)
+        Conjunto de técnicas, práticas e procedimentos que estabelecem os fundamentos técnicos
+        e metodológicos de um sistema de certificação digital baseado em chave pública. Normal-
+        mente, é composto por uma cadeia de autoridades certificadoras formada pela autoridade
+        certificadora raiz – AC Raiz, pelas demais autoridades certificadoras – AC e pelas autorida-
+        des de registro – AR.
+        Ver também: Autoridade certificadora, Autoridade de Carimbo do Tempo, Autoridade de
+        registro, Carimbo digital do tempo, Certificado digital, Chave privada, Chave pública, Crip-
+        tografia assimétrica.
+
+Integridade
+        Estado dos documentos que se encontram completos e que não sofreram nenhum tipo de
+        corrupção ou alteração não autorizada nem documentada.
+        Nota: não confundir com “integridade arquivística”, cujo objetivo, decorrente do princípio
+        da proveniência, “consiste em resguardar um fundo de misturas (sic) com outros, de par-
+        celamentos e de eliminações indiscriminadas. Também chamado integridade do fundo”.
+        (ARQUIVO NACIONAL, 2005, p. 108)
+        Ver também: Autenticidade, Documento arquivístico autêntico, Identidade.
+
+Item documental
+        Menor unidade arquivística intelectualmente indivisível.
+        Ver também: Dossiê.
+
+Marca d’água digital
+        Marcas d’água servem para marcar uma imagem digital com informação sobre a sua prove-
+        niência e características e são utilizadas para proteger a propriedade intelectual. As marcas
+        d’água sobrepõem, no mapa de bits de uma imagem, um desenho complexo, visível ou
+        invisível, o qual só pode ser suprimido mediante a utilização de um algoritmo e uma chave
+        protegida. (I) Digital Watermark.
+        Ver também: Elemento extrínseco.
+
+Mensagem de correio eletrônico
+        Documento digital produzido ou recebido via um sistema de correio eletrônico, incluindo
+        anexos que possam ser transmitidos com a mensagem. (I) Email Message.
+        Ver também: Anexo, Correio eletrônico, Endereço de correio eletrônico.
+
+Metadados
+        Dados estruturados que descrevem e permitem encontrar, gerenciar, compreender e/ou
+        preservar documentos arquivísticos ao longo do tempo.
+        Ver também: Dado, Esquema de codificação de metadados, Esquema de metadados.
+
+Mídia
+        Ver Suporte.
+

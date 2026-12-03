@@ -1,0 +1,69 @@
+                                                                          e-Arq Brasil     193
+
+
+
+
+    Designação        Assinatura digital
+
+
+    Requisito         7.5.4 / 7.5.5
+
+
+                      Premis: signatureEncoding
+                      Premis: signer
+                      Premis: signatureMethod
+    Equivalência
+                      Premis: signatureValue
+                      Premis: signatureValidationRules
+                      Premis: keyInformation
+
+
+
+
+6 	 Eventos de preservação
+
+Estas informações referem-se a eventos de preservação ocorridos com o componente digital. É impor-
+tante notar que esta listagem mostra os eventos mais importantes de serem registrados. Não se esgo-
+taram as possibilidades; os órgãos e entidades podem incluir outros eventos que julgarem necessários.
+
+Cada evento deve ser registrado pelo seguinte conjunto de elementos de metadados:
+
+1    Identificador do evento
+
+2    Tipo de evento
+
+3    Identificação do componente digital
+
+4    Data e hora do evento
+
+5    Agente responsável pelo evento
+
+6    Resultado do evento
+
+7    Detalhes do evento
+
+
+Os eventos de preservação previstos são:
+
+EPRES1 	
+       Compressão
+
+Registro da compressão ou descompressão de componentes digitais.
+
+EPRES2 	
+       Decifração
+
+Registro da decifração de componentes digitais criptografados.
+
+EPRES3 	
+       Validação de assinatura digital
+
+Registro da validação da assinatura digital de um documento, no momento da captura, por meio
+da conferência com o certificado digital.
+
+EPRES4 	
+       Cálculo hash
+
+Registro do cálculo hash do arquivo, a ser armazenado no elemento de metadado do componente
+digital earq.componente.fixidade, que serve para apoiar a verificação de fixidade ao longo do tempo.
+

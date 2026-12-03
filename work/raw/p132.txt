@@ -1,0 +1,54 @@
+                                                                             e-Arq Brasil     132
+
+
+
+
+1.11. 	
+      Título
+
+
+
+ Designação       Título
+
+
+ Rótulo           dc.title
+
+
+                  Elemento de descrição que nomeia o documento ou processo/dossiê. Pode ser for-
+                  mal ou atribuído:
+ Definição        formal - designação registrada no documento;
+                  atribuído - designação providenciada para identificação de um documento formal-
+                  mente desprovido de título.
+
+                  Identificar o documento.
+ Objetivo
+                  Servir como elemento de acesso ao documento.
+
+                       Processo/dossiê                   Volume                      Documento
+ Aplica-se a
+                              F                            NA                            O
+
+
+ Repetibilidade         Não repetível                        -                       Não repetível
+
+
+ Nota de
+                  --
+ aplicação
+
+                  Processo de aquisição de equipamentos de informática;
+ Exemplos
+                  Balancete da Universidade ACD 2007.
+
+ Regra de
+                  Cada instituição deverá fixar critérios para títulos atribuídos.
+ preenchimento
+
+
+ Requisito        2.1.4 / 4.2.6 / 5.5.2
+
+
+                  Nobrade: 1.2 Título
+ Equivalência     e-PMG: Título (Title)
+                  Dublin Core: Título (dc.title)
+

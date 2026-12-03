@@ -1,0 +1,62 @@
+                                                                            e-Arq Brasil     67
+
+
+
+
+3.4. 	
+     Avaliação e destinação de documentos arquivísticos não digitais e híbridos
+
+Os documentos arquivísticos não digitais e os híbridos gerenciados pelo SIGAD devem ter os
+procedimentos de avaliação e destinação controlados pelo SIGAD, da mesma forma que os do-
+cumentos digitais.
+
+
+
+ Referência   Requisito                                                                      Obrig.
+
+
+ 3.4.1        Um SIGAD tem que aplicar a mesma tabela de temporalidade e destinação de           O
+              documentos para os documentos não digitais, digitais ou híbridos.
+
+ 3.4.2        Um SIGAD tem que acompanhar os prazos de guarda dos documentos não                 O
+              digitais e deve dar início aos procedimentos de eliminação ou transferência
+              desses documentos, tomando em consideração suas especificidades.
+
+ 3.4.3        Um SIGAD tem que alertar o administrador sobre a existência e a localização        O
+              de uma parte não digital associada a um documento híbrido que esteja desti-
+              nado a ser exportado, transferido ou eliminado.
+
+ 3.4.4        É altamente desejável que um SIGAD exporte metadados de documentos e dos-         AD
+              siês/processos não digitais.
+
+
+
+
+4 	 Pesquisa, localização e apresentação dos documentos
+
+Um SIGAD precisa prover funcionalidades para pesquisa, localização e apresentação dos docu-
+mentos arquivísticos com o objetivo de permitir o acesso a eles.
+
+Todas essas funcionalidades têm de ser submetidas aos controles de acesso descritos no capítulo
+7 – Segurança.
+
+
+4.1. 	
+     Aspectos gerais
+
+
+
+ Referência   Requisito                                                                      Obrig.
+
+
+ 4.1.1        Um SIGAD tem que fornecer facilidades para pesquisa, localização e apresen-        O
+              tação dos documentos.
+
+ 4.1.2        É altamente desejável que um SIGAD forneça outras formas de interface de          AD
+              pesquisa, localização e apresentação opcionais via ambiente web.
+
+ 4.1.3        É altamente desejável que um SIGAD preveja a navegação gráfica no plano de        AD
+              classificação, a navegação direta de uma classe para os documentos arquivís-
+              ticos produzidos nesta classe e a seleção, recuperação e apresentação direta
+              dos documentos arquivísticos e de seus conteúdos por meio desse mecanismo.
+

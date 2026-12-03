@@ -1,0 +1,681 @@
+= 4 Class management events
+:title-pt: 4 Eventos de gerenciamento da classe
+:page-toclevels: 2
+
+[[p173]]
+[.pair]
+====
+[.en]
+--
+Records the management events of the classification scheme or code.
+--
+
+[.pt]
+[lang=pt]
+--
+Registra os eventos de gerenciamento do plano ou do código de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Each event should be recorded by the following set of metadata elements:
+--
+
+[.pt]
+[lang=pt]
+--
+Cada evento deve ser registrado pelo seguinte conjunto de elementos de metadados:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+1 Event identifier
+--
+
+[.pt]
+[lang=pt]
+--
+1 Identificador do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+2 Event type
+--
+
+[.pt]
+[lang=pt]
+--
+2 Tipo de evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+3 Affected class identifier
+--
+
+[.pt]
+[lang=pt]
+--
+3 Identificador da classe afetada
+--
+====
+
+[.pair]
+====
+[.en]
+--
+4 Event date and time
+--
+
+[.pt]
+[lang=pt]
+--
+4 Data e hora do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+5 Agent responsible for the event
+--
+
+[.pt]
+[lang=pt]
+--
+5 Agente responsável pelo evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+6 Previous attribute value
+--
+
+[.pt]
+[lang=pt]
+--
+6 Valor anterior do atributo
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The class management events provided for are:
+--
+
+[.pt]
+[lang=pt]
+--
+Os eventos de gerenciamento da classe previstos são:
+--
+====
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|EPROC1
+|Class opening
+
+|EPROC2
+|Class deactivation
+
+|EPROC3
+|Class reactivation
+
+|EPROC4
+|Class name change
+
+|EPROC5
+|Class relocation
+
+|EPROC6
+|Class abolition
+
+|EPROC7
+|Change of current-phase period
+
+|EPROC8
+|Change of current-phase event
+
+|EPROC9
+|Change of intermediate-phase period
+
+|EPROC10
+|Change of intermediate-phase event
+
+|EPROC11
+|Change of disposition
+
+|EPROC12
+|Change of secrecy associated with the class
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|EPROC1
+|Abertura de classe
+
+|EPROC2
+|Desativação de classe
+
+|EPROC3
+|Reativação de classe
+
+|EPROC4
+|Mudança de nome de classe
+
+|EPROC5
+|Deslocamento de classe
+
+|EPROC6
+|Extinção de classe
+
+|EPROC7
+|Alteração de prazo corrente
+
+|EPROC8
+|Alteração de evento corrente
+
+|EPROC9
+|Alteração de prazo intermediária
+
+|EPROC10
+|Alteração de evento intermediária
+
+|EPROC11
+|Alteração de destinação
+
+|EPROC12
+|Alteração de sigilo associado à classe
+
+|===
+--
+====
+
+== 4.1 Event identifier
+
+[.pt-h]
+4.1 Identificador do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event identifier
+
+|Label
+|``+earq.eventoClasse.id+``
+
+|Definition
+|Identifier of the class management event being recorded in the SIGAD.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|Should be recorded automatically by the SIGAD.
+
+|Requirement
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do evento
+
+|Rótulo
+|``+earq.eventoClasse.id+``
+
+|Definição
+|Identificador do evento de gerenciamento de classe que está sendo registrado no SIGAD.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Deve ser registrado automaticamente pelo SIGAD.
+
+|Requisito
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p175]]
+== 4.2 Event type
+
+[.pt-h]
+[.pg]#p.{nbsp}175# 4.2 Tipo de evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event type
+
+|Label
+|``+earq.eventoClasse.tipo+``
+
+|Definition
+|Identification of the type of class management event.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|This element may take the following values: +
+• Class opening +
+• Class deactivation +
+• Class reactivation +
+• Class name change +
+• Class relocation +
+• Class abolition +
+• Change of current-phase period +
+• Change of current-phase event +
+• Change of intermediate-phase period +
+• Change of intermediate-phase event +
+• Change of disposition +
+• Change of secrecy associated with the class
+
+|Requirement
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Tipo de evento
+
+|Rótulo
+|``+earq.eventoClasse.tipo+``
+
+|Definição
+|Identificação do tipo de evento de gerenciamento de classe.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Este elemento poderá assumir os seguintes valores: +
+• Abertura de classe +
+• Desativação de classe +
+• Reativação de classe +
+• Mudança de nome de classe +
+• Deslocamento de classe +
+• Extinção de classe +
+• Alteração de prazo corrente +
+• Alteração de evento corrente +
+• Alteração de prazo intermediária +
+• Alteração de evento intermediária +
+• Alteração de destinação +
+• Alteração de sigilo associado à classe
+
+|Requisito
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 4.3 Affected class identifier
+
+[.pt-h]
+4.3 Identificador da classe afetada
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Affected class identifier
+
+|Label
+|``+earq.eventoClasse.classeId+``
+
+|Definition
+|Identifier of the class affected by the class management event being recorded.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|The identifier should be obtained from element __3.1.1 earq.classe.id__.
+
+|Requirement
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador da classe afetada
+
+|Rótulo
+|``+earq.eventoClasse.classeId+``
+
+|Definição
+|Identificador da classe afetada pelo evento de gerenciamento de classe que está sendo registrado.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|O identificador deve ser obtido no elemento __3.1.1 earq.classe.id__.
+
+|Requisito
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p176]]
+== 4.4 Event date and time
+
+[.pt-h]
+[.pg]#p.{nbsp}176# 4.4 Data e hora do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event date and time
+
+|Label
+|``+earq.eventoClasse.dataHora+``
+
+|Definition
+|Date and time at which the event took place.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|It is recommended to follow the ISO 8601:2019 standard – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requirement
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Data e hora do evento
+
+|Rótulo
+|``+earq.eventoClasse.dataHora+``
+
+|Definição
+|Data e hora que o evento foi realizado.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|É recomendável seguir o padrão da ISO 8601:2019 – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requisito
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 4.5 Agent responsible for the event
+
+[.pt-h]
+4.5 Agente responsável pelo evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Agent responsible for the event
+
+|Label
+|``+earq.eventoClasse.agenteId+``
+
+|Definition
+|To identify the agent responsible for the event.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|The identifier should be obtained from element __4.1 agent identifier__.
+
+|Requirement
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Agente responsável pelo evento
+
+|Rótulo
+|``+earq.eventoClasse.agenteId+``
+
+|Definição
+|Identificar o agente responsável pelo evento.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|O identificador deve ser obtido no elemento __4.1 identificador do agente__.
+
+|Requisito
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p177]]
+== 4.6 Previous attribute value
+
+[.pt-h]
+[.pg]#p.{nbsp}177# 4.6 Valor anterior do atributo
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Previous attribute value
+
+|Label
+|``+earq.eventoClasse.valorAnterior+``
+
+|Definition
+|The value of the element before the event took place.
+
+|Purpose
+|To allow the historical retrieval of altered content.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|Before making the change, copy the value of the specific __Class identification__ element that is being changed (earq.classe.nome, earq.classe.codigo, earq.classe.subordinacao, earq.classe.indicadorUso, earq.classe.indicadorAtiva, earq.classe.prazoCorrente, earq.classe.eventoCorrente, earq.classe.prazoIntermediaria, earq.classe.eventoIntermediaria, earq.Classe.destinacao, earq.classe.sigilo, earq.classe.observacao). +
+Mandatory for events EGC7, EGC8, EGC9, EGC10, EGC11 and EGC12.
+
+|Requirement
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Valor anterior do atributo
+
+|Rótulo
+|``+earq.eventoClasse.valorAnterior+``
+
+|Definição
+|O valor do elemento antes da realização do evento.
+
+|Objetivo
+|Possibilitar a recuperação histórica dos conteúdos alterados.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Antes de realizar a alteração, copiar o valor do elemento específico de __Identificação da classe__ que está sendo alterado (earq.classe.nome, earq.classe.codigo, earq.classe.subordinacao, earq.classe.indicadorUso, earq.classe.indicadorAtiva, earq.classe.prazoCorrente, earq.classe.eventoCorrente, earq.classe.prazoIntermediaria, earq.classe.eventoIntermediaria, earq.Classe.destinacao, earq.classe.sigilo, earq.classe.observacao). +
+Obrigatórios para os eventos EGC7, EGC8, EGC9, EGC10, EGC11 e EGC12.
+
+|Requisito
+|1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+|Equivalência
+|--
+
+|===
+--
+====

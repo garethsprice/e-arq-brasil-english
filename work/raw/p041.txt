@@ -1,0 +1,69 @@
+                                                                                                e-Arq Brasil     41
+
+
+
+
+do sistema de gestão arquivística de documentos, a pesquisa é feita utilizando-se instrumentos
+de busca, como guias, inventários, catálogos, repertórios e índices. Já em um SIGAD, a pesqui-
+sa se faz por meio de parâmetros predefinidos, selecionados entre as informações coletadas no
+momento do registro do documento e entre os metadados a ele associados.
+
+Todos os recursos de pesquisa, localização e apresentação de documentos têm que ser submeti-
+dos a controles de acesso e segurança, que serão especificados a seguir.
+
+
+8.4. 	
+     Segurança: controle de acesso, trilhas de auditoria e cópias de segurança
+
+O sistema de gestão arquivística deve prever controles de acesso e procedimentos de segurança que
+garantam a integridade dos documentos. Entre esses procedimentos, podem-se destacar o uso de con-
+troles técnicos e programáticos, diferenciando tipos de documentos, perfis de usuários e características
+de acesso aos dados, e a manutenção de trilhas de auditoria e de rotinas de cópias de segurança.
+
+Além disso, também devem ser levados em conta exigências e procedimentos de segurança da
+infraestrutura das instalações.
+
+
+Controle de acesso
+
+O sistema de gestão arquivística precisa limitar ou autorizar o acesso a documentos por usuário
+e/ou grupos de usuários.
+
+O controle de acesso deve garantir, no mínimo, as seguintes funções:
+
+• restrição de acesso aos documentos;
+
+• exibição dos documentos, criptografados ou não, e dos metadados somente aos usuários au-
+     torizados;
+
+• uso e intervenção nos documentos somente pelos usuários autorizados;
+
+• registro de acesso em trilha de auditoria.
+
+Os documentos também devem ser analisados com relação às precauções de segurança, ou seja,
+se são considerados ostensivos ou sigilosos. No caso dos documentos sigilosos,28 existem regras,
+normas e legislação29 que estabelecem diferentes razões, graus de sigilo e tipos de restrição de
+acesso a serem atribuídos a cada documento, além de definirem as autoridades competentes
+para fazê-lo (ver seção 8.1.4 – Atribuição de restrição de acesso).
+
+Os documentos relativos ao resguardo da inviolabilidade da intimidade, da vida privada, da honra
+e da imagem das pessoas, como, por exemplo, dossiês funcionais e prontuários médicos, estão
+sujeitos a restrições de acesso, conforme legislação específica. O mesmo se dá em relação aos
+documentos referentes a sigilo comercial, bancário, industrial, telefônico, segredo de justiça etc.,
+que possuem legislações específicas.
+
+Adicionalmente, deverá ser aposta restrição de acesso a documentos preparatórios ou informação
+neles contidas, sempre que sua disponibilidade possa comprometer o andamento da transação.30
+
+
+
+
+28    Sobre o sigilo ver lei n. 12.527, de 18 de novembro de 2011, e sua regulamentação. Disponível em: http://www.planalto.gov.
+      br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm. Acesso em: 24 jan. 2020.
+
+29    Decreto n. 7.845, de 14 de novembro de 2012. Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2011-
+      2014/2012/Decreto/D7845.htm. Acesso em: 24 jan. 2020. Decreto n. 7.724, de 16 de maio de 2012. Disponível em:
+      http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/Decreto/D7724.htm. Acesso em: 24 jan. 2020.
+
+30    Conforme inciso XII do art. 3º, e art. 20 do decreto n. 7.724, de 16 de maio de 2012.
+

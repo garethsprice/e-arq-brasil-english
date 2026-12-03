@@ -1,0 +1,58 @@
+                                                                                 e-Arq Brasil     94
+
+
+
+
+7.11. 	
+      Autoproteção
+
+Num ambiente digital, a autoproteção consiste na capacidade do sistema informatizado de verificar
+a integridade de programas e dados de controle como uma medida de proteção inicial. As técnicas
+de autoproteção aumentam a confiança no funcionamento correto dos programas de computador.
+
+Esta seção trata dos requisitos relativos à capacidade do SIGAD de se autoproteger contra erros,
+falhas ou ataques ao próprio sistema.
+
+Além dos requisitos de autoproteção, o SIGAD deve interagir com outros sistemas de proteção,
+tais como antivírus, anti-spyware e firewall.
+
+
+
+ Referência    Requisito                                                                          Obrig.
+
+
+ 7.11.1        É altamente desejável que um SIGAD faça a verificação de vírus ou pragas antes        AD
+               da efetivação da captura.
+
+ 7.11.2        É altamente desejável que um SIGAD tenha dispositivos e procedimentos que             AD
+               reduzam a possibilidade de erros, falhas e descontinuidades no seu funcio-
+               namento, capazes de causar danos ou perdas aos documentos arquivísticos
+               digitais.
+
+ 7.11.3        Após falha ou descontinuidade do SIGAD, quando a recuperação automática                O
+               não for possível, um SIGAD tem que ser capaz de entrar em modo de ma-
+               nutenção, no qual é oferecida a possibilidade de restaurar o SIGAD para um
+               estado seguro.
+               Na restauração ao estado seguro, um SIGAD deve ser capaz de garantir a recupe-
+               ração de perdas ocorridas, inclusive dos documentos de transações mais recentes.
+
+ 7.11.4        É altamente desejável que um SIGAD garanta que os dados de segurança,                 AD
+               quando replicados, sejam consistentes.
+               Permissões de controle de acesso, chaves criptográficas e parâmetros de algo-
+               ritmos criptográficos são exemplos de dados de segurança.
+
+ 7.11.5        Um SIGAD tem que preservar um estado seguro de funcionamento, interrom-                O
+               pendo completamente a interação com usuários comuns, quando ocorrer um
+               dos erros a seguir:
+               • falha de comunicação entre cliente e servidor;
+               • perda de integridade das informações de controle de acesso;
+               • falta de espaço para registro nas trilhas de auditoria.
+
+ 7.11.6        Quando não for possível escrever na trilha de auditoria, é altamente desejável        AD
+               que um SIGAD impeça toda operação de qualquer usuário e passe para o modo
+               de manutenção.
+
+ 7.11.7        Um SIGAD pode atribuir a cada componente digital do documento, no momen-                F
+               to da captura, um código de manutenção de integridade baseado em cripto-
+               grafia robusta.
+

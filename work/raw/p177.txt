@@ -1,0 +1,42 @@
+                                                                             e-Arq Brasil     177
+
+
+
+
+4.6. 	
+     Valor anterior do atributo
+
+
+
+ Designação        Valor anterior do atributo
+
+
+ Rótulo            earq.eventoClasse.valorAnterior
+
+
+ Definição         O valor do elemento antes da realização do evento.
+
+
+ Objetivo          Possibilitar a recuperação histórica dos conteúdos alterados.
+
+
+ Obrigatoriedade                                            OA
+
+
+ Repetibilidade                                        Não repetível
+
+
+                   Antes de realizar a alteração, copiar o valor do elemento específico de Identificação
+                   da classe que está sendo alterado (earq.classe.nome, earq.classe.codigo, earq.
+                   classe.subordinacao, earq.classe.indicadorUso, earq.classe.indicadorAtiva, earq.
+ Regra de          classe.prazoCorrente, earq.classe.eventoCorrente, earq.classe.prazoIntermedia-
+ preenchimento     ria, earq.classe.eventoIntermediaria, earq.Classe.destinacao, earq.classe.sigilo,
+                   earq.classe.observacao).
+                   Obrigatórios para os eventos EGC7, EGC8, EGC9, EGC10, EGC11 e EGC12.
+
+
+ Requisito         1.1.4 / 1.1.5 / 1.1.6 / 1.1.7 / 1.1.8 / 1.2.6 / 1.2.7 / 1.2.8
+
+
+ Equivalência      --
+

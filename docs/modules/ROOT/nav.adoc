@@ -1,0 +1,29 @@
+* xref:index.adoc[Home]
+* xref:00-sobre-a-traducao.adoc[About this translation]
+* xref:00-prefacio.adoc[Preface]
+* xref:01-introducao.adoc[Introduction]
+
+.Part I: Records management
+* xref:10-parte-i-1-7.adoc[Sections 1–7: Concepts, policy and programme]
+* xref:11-parte-i-8-9.adoc[Sections 8–9: Procedures and instruments]
+
+.Part II: Requirements for a SIGAD
+* xref:20-parte-ii-1-3.adoc[1–3 Organisation, capture, appraisal]
+* xref:21-parte-ii-4-6.adoc[4–6 Search, creation, workflow]
+* xref:22-parte-ii-7.adoc[7 Security]
+* xref:23-parte-ii-8-15.adoc[8 Preservation; 9–15 Non-functional]
+
+.Metadata
+* xref:30-metadados.adoc[Metadata: introduction and structure]
+* xref:31-metadados-documento.adoc[1 Document]
+* xref:32-metadados-eventos-gestao.adoc[2 Management events]
+* xref:33-metadados-classe.adoc[3 Class]
+* xref:34-metadados-eventos-classe.adoc[4 Class management events]
+* xref:35-metadados-componente.adoc[5 Digital component]
+* xref:36-metadados-eventos-preservacao.adoc[6 Preservation events]
+* xref:37-metadados-agente.adoc[7 Agent]
+
+.Back matter
+* xref:40-glossario.adoc[Glossary]
+* xref:50-anexo.adoc[Annex: entity-relationship model]
+* xref:51-referencias.adoc[References]

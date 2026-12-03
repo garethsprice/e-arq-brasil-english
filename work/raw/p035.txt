@@ -1,0 +1,66 @@
+                                                                        e-Arq Brasil     35
+
+
+
+
+As decisões sobre captura e retenção devem ser consideradas no momento da concepção do sis-
+tema de gestão arquivística de documentos. A decisão referente a quais documentos devem ser
+capturados e por quanto tempo devem ser mantidos requer que se levem em conta os seguintes
+fatores: legislação vigente, exigências quanto à transparência e ao exercício das atividades do
+órgão ou entidade, e o grau de risco que correm caso não capturem documentos arquivísticos.
+
+Entre os documentos que exigem captura estão aqueles que:
+
+• responsabilizam uma organização ou indivíduo por uma ação;
+
+• documentam uma obrigação ou responsabilidade;
+
+• estão relacionados à prestação de contas do órgão ou entidade.
+
+
+8.1.1. 	Registro
+
+O registro consiste em formalizar a captura do documento dentro do sistema de gestão arquivística
+por meio da atribuição de um número identificador e de uma descrição informativa. Em um SIGAD,
+essa descrição informativa corresponde à atribuição de metadados.
+
+O registro tem por objetivo demonstrar que o documento foi produzido ou recebido pelo órgão
+ou entidade e capturado pelo sistema de gestão arquivística de documentos, assim como facilitar
+sua recuperação.
+
+Os documentos podem ser registrados em níveis diferentes dentro de um sistema de gestão ar-
+quivística de documentos, ou seja, além do número identificador atribuído pelo sistema, o docu-
+mento pode receber também um número único do processo/dossiê a que pertence.
+
+No caso do SIGAD apoiar a produção de documentos internamente, poderá controlar a identifica-
+ção/numeração de documentos, tais como, ofícios, memorandos, pareceres, relatórios, decretos,
+instruções normativas e outros.
+
+O registro dos documentos no SIGAD, no momento da captura, pode equivaler ao registro de
+protocolo. As atividades de protocolo são constituídas pelo conjunto de operações que visam ao
+controle dos documentos produzidos e recebidos que tramitam no órgão ou entidade, assegu-
+rando sua localização, recuperação e acesso. Após o recebimento dos documentos, o serviço de
+protocolo faz o registro, atribuindo-lhes número e data de entrada, anotando o código de clas-
+sificação e o assunto, e procedendo à distribuição dos documentos nas unidades destinatárias.
+
+Na administração pública, em determinados casos, documentos formam processos, os quais devem
+ser autuados por uma unidade protocolizadora. Um processo é o documento ou conjunto de docu-
+mentos que exige um estudo mais detalhado ou procedimentos como despachos, pareceres técnicos,
+anexos ou, ainda, instruções para pagamento de despesas. No procedimento de autuação, a unidade
+protocolizadora faz o registro do processo, atribuindo-lhe um número único. Esse número é formado
+a partir de parâmetros estabelecidos por normas que garantam sua unicidade e integridade.
+
+Nesse sentido, devem ser seguidas as recomendações e normas específicas existentes para a
+utilização dos serviços de protocolo nas diversas esferas e âmbitos da administração pública,
+que regulamentam o registro, autuação e outros procedimentos relativos aos processos e demais
+documentos oficiais.
+
+O registro inclui os seguintes metadados obrigatórios:
+
+• número identificador atribuído pelo SIGAD;
+
+• data e hora do registro;
+
+• título ou descrição abreviada: palavra, frase ou grupo de caracteres que nomeiam um docu-
+  mento arquivístico;
+

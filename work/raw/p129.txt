@@ -1,0 +1,52 @@
+                                                                          e-Arq Brasil     129
+
+
+
+
+1.8. 	
+     Tipo de meio
+
+
+
+ Designação       Tipo de meio
+
+
+                  earq.documento.meio
+ Rótulo
+                  earq.processo.meio
+
+                  Identificação do meio do documento/volume/processo/dossiê: digital, não digital
+ Definição
+                  ou híbrido.
+
+                  Identificar se o documento/volume/processo/dossiê é digital, não digital ou híbrido
+ Objetivo
+                  para controlar as relações entre os meios e o monitoramento de preservação.
+
+                       Processo/dossiê                 Volume                     Documento
+ Aplica-se a
+                              F                          NA                           O
+
+
+ Repetibilidade         Não repetível                      -                     Não repetível
+
+
+                  No documento/volume/processo/dossiê híbrido, os relacionamentos deverão ser re-
+ Nota de          gistrados para identificar a parte não digital e a parte digital.
+ aplicação
+                  Ver elemento 1.29 (Relação com outros documentos).
+
+
+ Exemplos         --
+
+
+ Regra de
+                  --
+ preenchimento
+
+
+ Requisito        2.4 / 3.2.13 / 5.5.1 / 5.5.2
+
+
+ Equivalência     Nobrade: 1.5 Dimensão e suporte / 4.4 Características físicas e requisitos técnicos
+

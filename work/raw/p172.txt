@@ -1,0 +1,57 @@
+                                                                           e-Arq Brasil     172
+
+
+
+
+3.12. 	
+      Sigilo associado à classe
+
+
+
+ Designação        Sigilo associado à classe
+
+
+ Rótulo            earq.classe.sigilo
+
+
+                   Restrição de acesso aos documentos, aplicada de forma geral aos documentos de
+ Definição
+                   uma classe.
+
+                   Automatizar a atribuição de restrição de acesso a documentos que possuam infor-
+ Objetivo
+                   mação pessoal, sensível e outras previstas em legislação vigente.
+
+
+ Obrigatoriedade                                           OA
+
+
+ Repetibilidade                                       Não repetível
+
+
+                   Aplica-se a restrição de acesso aos documentos que possuam informação pessoal,
+                   sensível e outras previstas em legislação vigente.
+                   O valor previsto nesse elemento da classe deve ser herdado automaticamente
+ Nota de
+                   pelo documento (elemento de identificação do documento – Níveis de acesso) no
+ aplicação
+                   momento da classificação.
+                   Não confundir com a atribuição de grau de sigilo (confidencial, reservado, secreto
+                   e ultrassecreto) a documentos.
+
+                   Informação pessoal (no caso da classe Apuração de responsabilidade e ação dis-
+ Exemplos
+                   ciplinar).
+
+                   Utilizar os valores previstos para o elemento de identificação do documento – Ní-
+ Regra de
+                   veis de acesso, excetuando-se os relativos à atribuição de grau de sigilo (confiden-
+ preenchimento
+                   cial, reservado, secreto e ultrassecreto).
+
+
+ Requisito         1.1.12
+
+
+ Equivalência      --
+

@@ -1,0 +1,64 @@
+                                                                                        e-Arq Brasil     101
+
+
+
+
+9.1. 	
+     Durabilidade
+
+Os dispositivos de armazenamento de um SIGAD e os documentos neles armazenados devem
+estar sujeitos a ações de preservação que garantam sua longevidade.
+
+
+
+ Referência       Requisito                                                                                    Obrig.
+
+
+ 9.1.1            É altamente desejável que um SIGAD utilize, preferencialmente, dispositivos                      AD
+                  e padrões de armazenamento maduros, estáveis no mercado e amplamente
+                  disponíveis.
+                  Um SIGAD deve utilizar, preferencialmente, padrões abertos de armazenamento.
+                  A escolha dos dispositivos de armazenamento deve contemplar padrões está-
+                  veis de mercado e fornecedores consolidados.
+
+ 9.1.2            A escolha de dispositivos tem que ser revista sempre que a evolução tecnoló-                      O
+                  gica indicar mudanças importantes.
+
+ 9.1.3            Atividades de migração têm que ser efetivadas, preventivamente, sempre que                        O
+                  se torne patente ou previsível a obsolescência do padrão corrente.
+
+ 9.1.4            Para as memórias secundárias, um SIGAD tem que manter registro de MTBF                            O
+                  (mean time between failure),48 bem como suas datas de aquisição.
+
+ 9.1.5            Para as memórias secundárias e terciárias, um SIGAD tem que fazer o geren-                        O
+                  ciamento das mídias por meio do registro de durabilidade prevista, data de
+                  aquisição e histórico de utilização.
+                  As informações técnicas sobre previsibilidade de duração de mídias referidas
+                  no requisito 9.1.3 devem ser obtidas, preferencialmente, a partir de órgãos
+                  independentes. Quando isso não for possível, podem ser utilizadas informa-
+                  ções de fornecedores.
+                  Em ambos os casos deve ficar registrada a origem da informação.
+
+ 9.1.6            Para as memórias secundárias e terciárias, é altamente desejável que um SI-                      AD
+                  GAD mantenha estatísticas da durabilidade efetivamente observada.
+
+ 9.1.7            O acesso às informações armazenadas em memória terciária deve ser efetua-                        AD
+                  do, preferencialmente, mediante o uso de rede de dados.
+                  O objetivo é minimizar o acesso físico às mídias, visando à diminuição do des-
+                  gaste. A manipulação direta das mídias deve ser restrita aos administradores
+                  do SIGAD, e não aos usuários comuns.
+
+ 9.1.8            Quando se proceder à eliminação de documentos, as memórias de suporte têm                         O
+                  que ser, devidamente, “sanitizadas”, isto é, ter suas informações, efetivamen-
+                  te, indisponibilizadas.
+                  Este requisito aplica-se, principalmente, às memórias secundária e terciária,
+                  por sua característica não volátil. As informações devem ser eliminadas de
+                  forma irreversível, incluindo, no caso de memória terciária, a possibilidade de
+                  destruição física das mídias.
+
+
+
+
+48   MTBF (mean time between failure), ou tempo médio entre falhas, é um valor relativo ao período médio entre as falhas
+     de um sistema ou dispositivo, que permite a avaliação de sua confiabilidade ou vida útil.
+

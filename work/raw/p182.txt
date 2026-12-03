@@ -1,0 +1,54 @@
+                                                                         e-Arq Brasil     182
+
+
+
+
+5.5. 	
+     Nível de composição
+
+
+
+ Designação        Nível de composição
+
+
+ Rótulo            earq.componente.nivelComposicao
+
+
+                   Informação sobre se o componente digital está sujeito a um ou mais processos de
+ Definição
+                   compressão, criptografia ou empacotamento, bem como qual é esse nível.
+
+                   Fornecer informações para orientar as intervenções necessárias para o acesso ao
+ Objetivo
+                   documento.
+
+
+ Obrigatoriedade                                         OA
+
+
+ Repetibilidade                                     Não repetível
+
+
+                   Nível de composição <0> (zero) indica que o componente digital não está sujeito
+                   a nenhum desses processos.
+                   Nível de composição <1> (um) ou maior indica que o componente digital foi sub-
+ Nota de           metido a um ou mais processos de compressão, criptografia ou empacotamento e
+ aplicação         que deve ser processado para que o documento possa ser acessado. Por exemplo,
+                   um arquivo A pode ser comprimido e gerar um arquivo B, que por sua vez é cifra-
+                   do e gera um arquivo C. Para se ter acesso ao arquivo A é necessário decifrar o
+                   arquivo C e depois descomprimir o arquivo B.
+
+
+ Exemplos          0, 1, 2, ..., desconhecido
+
+
+ Regra de
+                   Zero, números inteiros positivos ou “desconhecido”.
+ preenchimento
+
+
+ Requisito         Ver capítulo 8 (Preservação)
+
+
+ Equivalência      Premis:CompositionLevel
+

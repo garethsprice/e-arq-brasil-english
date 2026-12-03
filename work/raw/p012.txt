@@ -1,0 +1,65 @@
+                                                                           e-Arq Brasil     12
+
+
+
+
+de tratamento jurídico por parte do Conselho Nacional de Arquivos, vinculado ao Arquivo Nacio-
+nal, órgão do Ministério da Justiça e Segurança Pública, detentor dos direitos autorais.
+
+É proibida a utilização do todo ou de parte do conteúdo deste documento para fins comerciais.
+
+
+3 	 Limites da especificação
+
+O e-ARQ Brasil compreende uma extensa variedade de requisitos para diferentes esferas de atua-
+ção, ramos de atividade e tipos de documentos. No entanto, o e-ARQ Brasil sozinho não abrange
+todos os requisitos necessários para qualquer órgão ou entidade poder criar, manter e dar aces-
+so a documentos digitais. As organizações possuem exigências legais e regulamentares distintas
+que devem ser levadas em conta ao se adotar este modelo. Cada organização deve considerar as
+suas atividades, os documentos que produz, bem como o contexto de produção e manutenção do
+documento e, dependendo da situação, acrescentar requisitos específicos e/ou assegurar que os
+requisitos listados aqui como facultativos ou altamente desejáveis possam ser classificados como
+obrigatórios. Além disso, o sucesso da implementação depende de uma série de decisões, que vão
+exigir a adoção de uma política arquivística abrangente que não se limita, pura e simplesmente, a
+selecionar um software ou adaptar um já existente.
+
+O e-ARQ Brasil, ainda que discorra sobre vários aspectos da gestão arquivística de documentos, deixa
+a critério de cada organização ou grupo de organizações a decisão de como adotá-lo, isto é, se de
+forma modular ou completa. Alguns capítulos ou seções de requisitos não são integralmente obriga-
+tórios para apoiar a realização da gestão arquivística dos documentos, ficando sua adoção a critério
+da organização, de acordo com seu contexto. Cabe ressaltar que o presente documento foi elaborado
+para profissionais das áreas de administração, de arquivo e de tecnologia da informação, requerendo
+a interação entre eles para que a implementação seja bem-sucedida.
+
+Por último, observa-se que a gestão arquivística de documentos imagéticos, audiovisuais e so-
+noros, dentre outros, demandam metadados específicos de gestão e descrição que não estão
+contemplados por esta norma. Apenas para ilustrar, citam-se os seguintes: a) fotografias: cro-
+mia e dimensão expressiva; b) registros sonoros: duração, entrevistador, depoente; c) filmes:
+cromia, direção e duração; d) mapas: escala métrica etc. Quando o SIGAD contemplar esses
+documentos, deverão ser implementados metadados específicos para garantir sua incorporação
+no programa de gestão documental da instituição.
+
+
+4 	 Normas e outras orientações de referência
+
+
+4.1. 	
+     Normas
+
+a. Sobre especificação de requisitos funcionais de segurança:
+
+   • ISO/IEC 15408-1:2009 – Evaluation criteria for IT security.
+
+b. Sobre gestão de documentos:
+
+   • ABNT NBR ISO 15489-1:2018 – Gestão de documentos de arquivo. Parte 1: Conceitos e
+      princípios.
+
+   • ABNT NBR ISO 30300:2016 – Sistema de gestão de documentos de arquivo – Fundamentos
+      e vocabulário.
+
+   • ABNT NBR ISO 30301:2016 – Sistema de gestão de documentos de arquivo – Requisitos.
+
+   • ABNT NBR ISO 30302:2017 – Sistema de gestão de documentos de arquivo – Diretrizes
+      para implementação.
+

@@ -1,0 +1,71 @@
+                                                                                 e-Arq Brasil     75
+
+
+
+
+ Referência    Requisito                                                                          Obrig.
+
+
+ 5.4.8         Um SIGAD tem que assegurar que, ao ser aberto um novo volume, o prece-                 O
+               dente seja automaticamente encerrado.
+               Apenas o volume produzido mais recentemente pode estar aberto; os demais
+               volumes existentes no dossiê/processo têm que estar encerrados.
+
+ 5.4.9         Um SIGAD tem que impedir a reabertura, para acréscimo de documentos, de                O
+               um volume já encerrado.
+
+
+
+
+5.5. 	
+     Gerenciamento de documentos e processos/dossiês arquivísticos não
+     digitais e híbridos
+
+O arquivo de uma organização pode conter documentos ou dossiês/processos digitais e não digitais.
+É altamente desejável que um SIGAD registre os documentos ou dossiês/processos não digitais, que
+devem ser classificados com base no mesmo plano de classificação usado para os digitais, e ainda
+possibilitar a gestão de documentos ou dossiês/processos híbridos. Os documentos ou dossiês/pro-
+cessos híbridos são formados por uma parte digital e outra não digital.
+
+
+
+ Referência    Requisito                                                                          Obrig.
+
+
+ 5.5.1         Um SIGAD tem que capturar documentos ou dossiês/processos não digitais e               O
+               gerenciá-los da mesma forma que os digitais.
+               Para o conceito de captura, ver capítulo 2.
+
+ 5.5.2         Um SIGAD tem que ser capaz de gerenciar a parte não digital e a parte digital          O
+               integrantes de dossiês/processos híbridos, associando-as com o mesmo núme-
+               ro identificador atribuído pelo sistema e o mesmo título, além de indicar que se
+               trata de um documento arquivístico híbrido.
+
+ 5.5.3         Um SIGAD tem que permitir que um conjunto específico de metadados seja                 O
+               configurado para os documentos ou dossiês/processos não digitais e incluir
+               informações sobre o local de arquivamento.
+
+ 5.5.4         Um SIGAD tem que dispor de mecanismos para acompanhar a movimentação                   O
+               do documento arquivístico não digital, de forma que fique evidente para o
+               usuário a localização atual do documento.
+
+ 5.5.5         Um SIGAD tem que ser capaz de oferecer ao usuário funcionalidades para soli-           O
+               citar ou reservar a consulta a um documento arquivístico não digital, enviando
+               uma mensagem para o detentor atual do documento ou para o administrador.
+
+ 5.5.6         Um SIGAD pode incluir mecanismos de impressão e reconhecimento de códi-                 F
+               gos de barras para automatizar a introdução de dados e acompanhar a movi-
+               mentação de documentos ou dossiês/processos não digitais.
+
+ 5.5.7         Um SIGAD tem que assegurar que a recuperação de um documento ou dossiê/                O
+               processo híbrido permita, igualmente, a recuperação dos metadados da parte
+               digital e da não digital.
+
+ 5.5.8         Sempre que os documentos ou dossiês/processos híbridos estiverem classifi-             O
+               cados quanto ao grau de sigilo, um SIGAD tem que garantir que a parte não di-
+               gital e a parte digital correspondente recebam a mesma classificação de sigilo.
+
+ 5.5.9         Um SIGAD tem que poder registrar na trilha de auditoria todas as alterações            O
+               efetuadas nos metadados dos documentos ou dossiês/processos não digitais
+               e híbridos.
+

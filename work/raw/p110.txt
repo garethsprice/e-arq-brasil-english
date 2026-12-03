@@ -1,0 +1,67 @@
+                                                                           e-Arq Brasil     110
+
+
+
+
+14 	Disponibilidade
+
+Requisitos de disponibilidade descrevem as exigências mínimas sobre prontidão de atendimento
+de um sistema.
+
+Os requisitos de disponibilidade devem ser especificados pelo administrador do SIGAD de acordo
+com o nível de serviço a ser fornecido. Por exemplo, os períodos previstos de atendimento (“8x5”
+indica oito horas por dia útil, “24x7” indica atendimento contínuo), bem como o tempo máximo
+tolerável em interrupções previstas. O grau de disponibilidade a ser estabelecido deve levar em
+conta fatores como as regras de negócio da organização, a necessidade de realização de backup,
+manutenções planejadas, entre outros.
+
+
+
+ Referência   Requisito                                                                      Obrig.
+
+
+ 14.1.1       Um SIGAD tem que se adequar ao grau de disponibilidade estabelecido pela           O
+              organização.
+
+
+
+
+15 	Desempenho e escalabilidade
+
+Os requisitos de desempenho enfocam a eficiência no atendimento aos usuários, de acordo com
+suas expectativas quanto ao tempo de resposta. Os tempos de resposta são influenciados por
+fatores externos ao SIGAD, como, por exemplo, infraestrutura de rede, volume de tráfego de
+dados e dimensionamento dos servidores e estações de trabalho.
+
+Em um SIGAD, entende-se escalabilidade como a capacidade de um sistema responder a um
+aumento do número de usuários e do volume de documentos arquivísticos, mantendo o desem-
+penho de suas respostas. Para tanto, faz-se necessário que a cada aumento de hardware corres-
+ponda um aumento de desempenho.
+
+Esses acréscimos de hardware podem se dar pelo aumento de hosts (escalabilidade horizontal) ou
+de memória RAM, ou do poder de processamento dos hosts existentes (escalabilidade vertical).
+
+
+
+ Referência   Requisito                                                                      Obrig.
+
+
+ 15.1.1       É altamente desejável que um SIGAD mantenha estatísticas dos tempos de aten-      AD
+              dimento, discriminadas por tipo de operação.
+
+ 15.1.2       É altamente desejável que um SIGAD seja expansível até comportar um nú-           AD
+              mero máximo, preestabelecido, de usuários simultâneos, provendo a continui-
+              dade efetiva dos serviços.
+
+ 15.1.3       Um SIGAD tem que incluir rotina de manutenção de:                                  O
+              • dados de usuários e de grupos;
+              • perfis de acesso;
+              • plano de classificação;
+              • bases de dados;
+              • tabelas de temporalidade.
+              Essas tarefas devem atender às mudanças planejadas da organização, sem
+              causar grande sobrecarga de administração.
+
+ 15.1.4       É altamente desejável que um SIGAD seja escalável, a fim de permitir adapta-      AD
+              ção a organizações de diferentes tamanhos e complexidades.
+

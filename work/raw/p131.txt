@@ -1,0 +1,50 @@
+                                                                          e-Arq Brasil     131
+
+
+
+
+1.10. 	
+      Identificador de versão
+
+
+
+ Designação       Identificador de versão
+
+
+ Rótulo           earq.documento.versao
+
+
+ Definição        Identificação da versão do documento.
+
+
+                  Identificar a versão do documento e estabelecer a relação entre as versões ante-
+ Objetivo
+                  riores e posteriores.
+
+                       Processo | Dossiê                Volume                     Documento
+ Aplica-se a
+                              NA                          NA                          OA
+
+
+ Repetibilidade                -                           -                      Não repetível
+
+
+                  Registrar informações relativas a: identificador da versão, descrição de alterações,
+ Nota de          data/hora da produção da versão e da transmissão, e o relacionamento entre as
+ aplicação        versões.
+                  Versões de documentos podem integrar processos e/ou dossiês.
+
+
+ Exemplos         --
+
+
+ Regra de
+                  É recomendável que seja gerado automaticamente pelo SIGAD.
+ preenchimento
+
+
+ Requisito        2.1.4 / 2.1.17 / 6.2.2
+
+
+ Equivalência     e-PMG: identificador.versao
+

@@ -1,0 +1,61 @@
+                                                                                e-Arq Brasil     157
+
+
+
+
+ECV6. Restrição de acesso
+
+Registro do procedimento de classificação de sigilo e de marcação de outras hipóteses de sigilo
+e restrição de acesso.
+
+Quanto à classificação de sigilo, registrar no elemento Detalhe do evento informações comple-
+mentares, tais como: grau de sigilo, fundamentação legal, data prevista para desclassificação.
+
+Quanto às demais hipóteses de sigilo, registrar no elemento Detalhe do evento informações
+complementares, tais como: tipo de restrição de acesso (informação pessoal, bancária, fiscal,
+propriedade industrial), previsão de prazo para cessação da restrição (quando for o caso), justi-
+ficativa.
+
+ECV7. Alteração da restrição de acesso
+
+Registro do procedimento de alteração da restrição de acesso, que pode ser a remoção da restri-
+ção ou a reclassificação (no caso da classificação de sigilo).
+
+Quanto à desclassificação ou reclassificação de sigilo, registrar no elemento Detalhe do evento informa-
+ções complementares, tais como: grau de sigilo, nova data prevista para desclassificação, motivação.
+
+Quanto à retirada das demais hipóteses de sigilo, registrar no elemento Detalhe do evento infor-
+mações complementares, tais como: tipo de restrição de acesso (informação pessoal, bancária,
+fiscal, propriedade industrial), justificativa.
+
+
+2.1.1. 	
+       Identificador do evento
+
+
+
+  Designação                    Identificador do evento
+
+
+  Rótulo                        earq.eventoCv.id
+
+
+  Definição                     Identificador do evento de ciclo de vida que está sendo registrado no SIGAD.
+
+
+  Obrigatoriedade                                                    O
+
+
+  Repetibilidade                                               Não repetível
+
+
+  Regra de preenchimento        Deve ser registrado automaticamente pelo SIGAD.
+
+
+                                2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 /
+  Requisito
+                                8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+  Equivalência                  --
+

@@ -1,0 +1,83 @@
+                                                                                         e-Arq Brasil     191
+
+
+
+
+5.14. 	
+      Fixidade
+
+
+
+ Designação                Fixidade
+
+
+ Rótulo                    earq.componente.fixidade
+
+
+                           Informações utilizadas para verificar se o componente digital sofreu mudanças não
+ Definição
+                           documentadas.
+
+                           Verificar se o componente digital foi alterado de forma não documentada ou não
+ Objetivo
+                           autorizada, comprometendo sua autenticidade.
+
+
+ Obrigatoriedade                                                        O
+
+
+ Repetibilidade                                                  Não repetível
+
+
+                           Esse elemento registra informações do código hash68 do componente digital, e de
+                           como este foi gerado, de forma a permitir a verificação da fixidade no futuro. Esse
+                           elemento não se refere à verificação da fixidade, que deve ser registrada no evento
+                           correspondente.
+                           Para se realizar a verificação da fixidade, um código hash deve ser previamente
+                           gerado e armazenado, para ser comparado a outro gerado posteriormente. Se os có-
+                           digos coincidirem, significa que o objeto não foi alterado nesse intervalo de tempo.
+ Nota de
+                           Esse metadado deve ser registrado de forma estruturada, em três subelementos,
+ aplicação
+                           conforme a seguir:
+                           earq.componente.fixidadeAlgoritimo
+                           earq.componente.fixidadeCodigoHash
+                           earq.componente.fixidadeOriginador
+                           Originador refere-se ao agente que fez o cálculo do código hash armazenado, que
+                           pode ser calculado pelo próprio SIGAD ou ter sido enviado junto com o documento.
+
+                           earq.componente.fixidadeAlgoritimo: MD5
+                           earq.componente.fixidadeCodigoHash:
+ Exemplos
+                           da4f2ebd436f1cf88e5a39b3a257edf4a22be3c955ac49da2e2
+                           earq.componente.fixidadeOriginador: MDS
+
+                           Calculado e armazenado automaticamente pelo SIGAD.
+                           Recomenda-se o uso de formas controladas para a designação do algoritmo usado
+                           para gerar o código hash, preferencialmente a tabela sugerida no PREMIS Data
+ Regra de
+                           Dictionary.69
+ preenchimento
+                           O originador deve ser representado por um identificador do agente que realizou o
+                           cálculo hash. Caso o originador seja um agente conhecido do SIGAD, pode se usar
+                           o Id do agente.
+
+
+ Requisito                 Ver capítulo 8 (Preservação)
+
+
+                           Premis: messageDigestAlgorithm
+ Equivalência              Premis: messageDigest
+                           Premis: messageDigestOriginator
+
+
+
+
+68   Note que os termos “código hash” e “checksum” são comumente usados de forma intercambiável. No entanto, o termo
+     “checksum” é mais corretamente utilizado para o produto de uma verificação de redundância cíclica (cyclical redundan-
+     cy check - CRC), enquanto o termo “código hash” se refere ao resultado de uma função de hash criptográfica, que é ao
+     que aqui se refere.
+
+69   Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://id.loc.gov/voca-
+     bulary/preservation/cryptographicHashFunctions.html. Acesso em: 24 jan. 2020.
+

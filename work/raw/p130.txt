@@ -1,0 +1,60 @@
+                                                                         e-Arq Brasil     130
+
+
+
+
+1.9. 	
+     Status
+
+
+
+ Designação       Status
+
+
+ Rótulo           earq.documento.status
+
+
+                  Indicação do grau de formalização do documento:
+                  minuta - versão preliminar do documento;
+ Definição
+                  original – primeiro documento completo e efetivo;
+                  cópia – resultado da reprodução do documento.
+
+                  Identificar o grau de formalização do documento e as relações existentes entre os
+ Objetivo         originais, as minutas e as cópias.
+                  Manter um controle sobre a disposição de cópias.
+
+                       Processo | Dossiê                Volume                    Documento
+ Aplica-se a
+                              NA                          NA                          O
+
+
+ Repetibilidade                -                           -                     Não repetível
+
+
+                  Deverá haver relacionamento entre os vários graus de formalização dos documentos.
+                  A organização deverá ter um plano de organização e registro do status dos docu-
+                  mentos e da forma de relacioná-los.
+                  No caso do SIGAD apoiar a elaboração de documentos, o metadado status registra
+ Nota de
+                  o grau de formalização do documento: minuta, quando ainda está sendo elaborado;
+ aplicação
+                  original, quando se torna completo e efetivo; cópia, quando é feita uma reprodução
+                  a partir do original. Em geral, as minutas não são capturadas, ou seja, não são
+                  registradas e arquivadas no espaço geral. No entanto, em alguns casos, minutas
+                  de documentos avulsos são inseridas em um processo/dossiê, para fins de análise
+                  e prosseguimento da ação.
+
+
+ Exemplos         --
+
+
+ Regra de         Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+ preenchimento    Valores sugeridos: minuta, original, cópia.
+
+
+ Requisito        6.2.1
+
+
+ Equivalência     --
+

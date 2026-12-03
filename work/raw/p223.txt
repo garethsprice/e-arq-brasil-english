@@ -1,0 +1,71 @@
+                                                                                     e-Arq Brasil     223
+
+
+
+
+ver: University of British Columbia, 2000. Disponível em: http://www.interpares.org/documents/
+interpares_symposium_2000.pdf. Acesso em: 17 jan. 2022.
+
+         et al. Preservation of the integrity of electronic records. Dordrecht: Kluwer Academic, 2002.
+
+        (ed.). The long-term preservation of the authentic electronic records: findings of the
+InterPARES Project. San Miniato: Archilab, 2005.
+
+       ; MACNEIL, Heather. The protection of the integrity of electronic records: an overview of
+the UBC-MAS research project. Archivaria, Ottawa, n. 42, p. 46-67, Fall 1996.
+
+ERLANDSSON, Alf. Electronic records management: a literature review. Paris: International Coun-
+cil on Archives / Committee on Electronic Records, 1997. (Studies, 10).
+
+INSTITUTO DOS ARQUIVOS NACIONAIS (Portugal). Torre do Tombo. Instituto de Informática.
+Modelo de requisitos para a gestão de arquivos eletrônicos. v. 2. In:_____. Recomendações para
+a gestão de documentos de arquivo eletrônicos. Lisboa, 2002.
+
+INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO (Brasil). Glossário. 2017. Disponível
+em: https://www.gov.br/iti/pt-br/centrais-de-conteudo/glossario. Acesso em: 31 dez. 2021.
+
+INTERNATIONAL COUNCIL ON ARCHIVES (ICA). Documentos de arquivo electrónico: manual para
+arquivistas. Estudo n. 16, 2005. Disponível em: https://www.ica.org/sites/default/files/ICA_Stu-
+dy-16-Electronic-records_PT.pdf. Acesso em: 24 jan. 2020.
+
+        . Principles and functional requirements for records in electronic office environments. Pa-
+ris: International Council on Archives, 2013. Disponível em: https://www.ica.org/sites/default/
+files/11.%20Recordkeeping%20Requirements%20for%20Multiple%20Functions%20suppor-
+ted%20by%20one%20Business%20System.pdf. Acesso em: 7 jan. 2022.
+
+INTERNATIONAL RESEARCH ON PERMANENT AUTHENTIC RECORDS IN ELECTRONIC SYSTEMS.
+InterPARES Project. Disponível em: http://www.interpares.org. Acesso em: 24 jan. 2020.
+
+INTERPARES 3 PROJECT. Team Canada. Intellectual Framework. v. 2.0, 2008. Disponível em:
+http://www.interpares.org/display_file.cfm?doc=ip3_intellectual_framework.pdf. Acesso em: 31
+dez. 2021.
+
+        . Team Brasil. Terminology database. 2011. Disponível em: http://www.interpares.org/
+ip3/ip3_terminology_db.cfm?letter=f&term=79. Acesso em: 31 dez. 2021.
+
+NATIONAL ARCHIVES AND RECORDS ADMINISTRATION (United States). Disposition of federal re-
+cords: a records management handbook. Washington, 2000 (web edition of 1997 printed publication).
+Disponível em: http://www.archives.gov/records-mgmt/pdf/dfr-2000.pdf. Acesso em: 24 jan. 2020.
+
+       . Electronic records management initiative. Disponível em: http://www.archives.gov/re-
+cords-mgmt/initiatives/erm-overview.html. Acesso em: 14 maio 2010.73
+
+PORTUGAL. Metainformação para interoperabilidade de Portugal – MIP. Lisboa, 2006. Disponível
+em: https://arquivos.dglab.gov.pt/wp-content/uploads/sites/16/2013/10/MIP_v1-0c.pdf. Acesso
+em: 24 jan. 2020.
+
+PREMIS Data Dictionary for Preservation Metadata – version 3. 2015. Disponível em: http://www.
+loc.gov/standards/premis/v3/premis-3-0-final.pdf. Acesso em: 24 jan. 2020.
+
+       . Requirements for electronic records management systems: functional requirements.
+2002. Disponível em: https://www.nationalarchives.gov.uk/documents/requirementsfinal.pdf.
+Acesso em: 14 maio 2010.
+
+RONDINELLI, Rosely Curi. Gerenciamento arquivístico de documentos eletrônicos: uma aborda-
+
+
+
+73   Não se encontra mais disponível no endereço citado. A instituição informa que produziu um novo documento sobre
+     o tema: NARA. Transfer guidance. Disponível em: https://www.archives.gov/records-mgmt/policy/transfer-guidance.
+     html. Acesso em: 24 jan. 2020.
+

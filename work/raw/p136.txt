@@ -1,0 +1,53 @@
+                                                                         e-Arq Brasil     136
+
+
+
+
+1.15. 	
+      Destinatário
+
+
+
+ Designação       Destinatário
+
+
+                  earq.documento.destinatario
+ Rótulo
+                  earq.processo.destinatario
+
+                  Pessoa física e/ou jurídica a quem foi dirigida a informação contida no documento.
+                  Pode ser nominal ou geral:
+ Definição        nominal – pessoas específicas;
+                  geral – refere-se a uma entidade maior, indeterminada. Ex.: cidadãos, povo, estu-
+                  dantes, a quem possa interessar, a todos os envolvidos.
+
+                  Identificar o destinatário do documento.
+ Objetivo         Fornecer informação sobre o contexto de produção do documento.
+                  Demonstrar a autenticidade de um documento, indicando a quem ele é dirigido.
+
+                       Processo/dossiê                 Volume                     Documento
+ Aplica-se a
+                              F                          NA                           O
+
+
+ Repetibilidade           Repetível                          -                     Repetível
+
+
+ Nota de
+                  --
+ aplicação
+
+                  Santos, José ou José Santos
+ Exemplos         Ministério da Economia
+                  Cidadãos brasileiros
+
+ Regra de
+                  As instituições devem estabelecer normas para controlar as entradas de nomes.
+ preenchimento
+
+
+ Requisito        2.1.4
+
+
+ Equivalência     e-PMG: Destinatário (addressee)
+

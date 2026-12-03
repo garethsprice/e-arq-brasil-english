@@ -1,0 +1,69 @@
+                                                                               e-Arq Brasil     79
+
+
+
+
+6.2. 	
+     Controle de versões e do status do documento
+
+Um SIGAD tem que ser capaz de, por meio de seu recurso de fluxo de trabalho, estabelecer o status
+do documento, isto é, se é uma minuta, original ou cópia. No caso dos documentos digitais, esse
+status é estabelecido de acordo com a rota do documento no SIGAD. Assim, por exemplo:
+
+• um documento criado no espaço individual ou do grupo, mas não transmitido, é uma minuta;
+
+• um documento transmitido do espaço individual ou do grupo para o espaço geral, onde não
+  pode mais ser alterado, e deste para fora da instituição, será sempre recebido como um origi-
+  nal e armazenado no espaço de origem (individual, do grupo ou gerencial) como uma última
+  minuta. Isso porque a transmissão acrescenta metadados ao documento (como data e hora da
+  transmissão) que o tornam mais completo;
+
+• um documento enviado do espaço individual para o do grupo, para receber comentários, é uma
+  minuta, que deve ter seu número de versões devidamente controlado;
+
+• quando um usuário autorizado recupera um documento do espaço geral e o armazena em seu
+  próprio espaço, ele cria uma cópia. O mesmo acontece nos casos em que o usuário reencami-
+  nha um documento para outro usuário.
+
+
+
+ Referência    Requisito                                                                        Obrig.
+
+
+ 6.2.1         Um recurso de fluxo de trabalho de um SIGAD tem que ser capaz de registrar           O
+               o status de transmissão do documento, ou seja, se é minuta, original ou cópia.
+
+ 6.2.2         Um SIGAD tem que manter o identificador único do documento, e controlar as           O
+               diversas versões deste documento.
+
+
+
+
+7 	 Segurança
+
+Este capítulo contém um conjunto de requisitos para serviços de segurança: cópias de segurança,
+controle de acesso (tanto baseado em papéis de usuário como em grupos de usuários), classes de
+sigilo, trilhas de auditoria de sistemas, criptografia para sigilo, autenticação de documentos por
+assinatura digital ou outro meio, carimbo digital de tempo, e marcas d’água digitais.
+
+Os requisitos de identificação, autenticação de usuário e trilhas de auditoria devem integrar qualquer
+SIGAD. Políticas de segurança específicas poderão definir o rigor, maior ou menor, do tratamento dos
+demais requisitos.
+
+No que diz respeito ao controle de acesso, esta especificação contempla três tipos de requisitos:
+
+• de controle de acesso baseado em papéis de usuário;
+
+• de controle de acesso por grupos;
+
+• de classificação quanto ao grau de sigilo.
+
+Os três tipos de controle de acesso podem ser combinados e os requisitos de administração de
+controle de acesso devem ser adaptados a cada tipo mencionado antes ou a uma combinação
+deles, de acordo com a legislação vigente.
+
+Quanto ao uso da tecnologia de criptografia, tanto para sigilo como para autenticação, o rigor dos
+requisitos está sujeito à legislação vigente e à política de segurança específica. Muitas vezes, a
+criptografia é usada como mecanismo de apoio ao controle de acesso para reforçar o sigilo das
+informações. Os requisitos de assinatura digital e certificação digital são necessários para aquelas
+

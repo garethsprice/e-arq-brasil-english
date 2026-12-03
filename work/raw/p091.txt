@@ -1,0 +1,68 @@
+                                                                                e-Arq Brasil     91
+
+
+
+
+7.7. 	
+     Marcas d’água digitais
+
+Marcas d’água servem para marcar uma imagem digital com informação sobre sua proveniência
+e características, e são utilizadas para proteger a propriedade intelectual. É um elemento diplo-
+mático de autenticação. As marcas d’água sobrepõem, no mapa de bits de uma imagem, um
+desenho complexo, visível ou invisível, que só pode ser suprimido mediante a utilização de um
+algoritmo ou de uma chave protegida. Tecnologias semelhantes podem ser aplicadas a sons e
+imagens em movimento digitalizadas.
+
+O SIGAD pode manter, recuperar e assimilar novas tecnologias de marcas d’água.
+
+Estes requisitos só são aplicáveis às organizações em que são usadas marcas d’água digitais.
+Assim, esse conjunto de requisitos como um todo é facultativo e a adoção e a obrigatoriedade
+apontadas nesta seção devem ser seguidas quando, e somente quando, um SIGAD apoiar o uso
+de marcas d’água digitais.
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 7.7.1         Um SIGAD tem que ser capaz de recuperar informação contida em marcas                  O
+               d’água digitais.
+
+ 7.7.2         Um SIGAD tem que ser capaz de armazenar documentos arquivísticos digitais             O
+               que contenham marcas d’água digitais.
+
+ 7.7.3         É altamente desejável que um SIGAD possua arquitetura capaz de receber               AD
+               atualizações tecnológicas no que se refere à plataforma de geração e detecção
+               de marca d’água digital.
+
+
+
+
+7.8. 	
+     Assinatura cadastrada mediante identificação do usuário e senha
+
+A assinatura do documento pode dar-se também por meio do registro em metadados da identificação do
+autor. Esse registro deve ser realizado automaticamente pelo SIGAD e requer a validação da senha do
+usuário no momento da assinatura. A identificação do autor pode dar-se por meio do registro em meta-
+dado do seu nome, do seu id no SIGAD ou outra forma de identificação que seja reconhecida pelo SIGAD.
+
+Estes requisitos só são aplicáveis a organizações que permitem a autenticação do documento por
+meio de assinatura cadastrada mediante identificação e senha do usuário. Assim, esse conjunto
+de requisitos como um todo é facultativo e a adoção e a obrigatoriedade apontadas nesta seção
+devem ser seguidas quando, e somente quando, um SIGAD fizer uso desta forma de autenticação.
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 7.8.1         Um SIGAD tem que ser capaz de garantir a autoria de um documento que tenha            O
+               sido autenticado por meio da identificação do autor após confirmação de senha,
+               nos documentos produzidos e mantidos dentro do SIGAD.
+
+ 7.8.2         Um SIGAD tem que registrar a identificação do autor como metadado de au-              O
+               tenticação do documento após verificação da senha do usuário.
+
+ 7.8.3         É altamente desejável que um SIGAD faça uso de checksum para apoiar a verifica-      AD
+               ção da integridade do documento que foi autenticado após confirmação de senha.
+

@@ -1,0 +1,71 @@
+                                                                                            e-Arq Brasil     28
+
+
+
+
+7.1. 	
+     Exigências a serem cumpridas pelo programa de gestão arquivística de
+     documentos
+
+O programa de gestão arquivística de documentos terá que atender a uma série de exigências,
+tanto em relação ao documento arquivístico como ao seu próprio funcionamento.
+
+
+O documento arquivístico deve:
+
+• refletir corretamente o que foi comunicado, decidido ou a ação implementada;
+
+• conter os metadados necessários para documentar a ação;
+
+• ser capaz de apoiar as atividades;
+
+• prestar contas das atividades realizadas.
+
+
+O programa de gestão arquivística de documentos deve:
+
+• contemplar o ciclo de vida dos documentos;
+
+• garantir o acesso aos documentos;
+
+• manter os documentos em ambiente seguro;
+
+• reter os documentos somente pelo período estabelecido na tabela de temporalidade e destinação;
+
+• implementar estratégias de preservação dos documentos desde a sua produção e pelo tempo
+     que for necessário;
+
+• garantir as seguintes características do documento arquivístico: relação orgânica, unicidade,
+     confiabilidade, autenticidade e acessibilidade.
+
+A cada uma das características do documento arquivístico corresponde um novo conjunto de exi-
+gências a serem cumpridas pelo programa de gestão, conforme especificado a seguir:
+
+a. Relação orgânica17
+
+O documento arquivístico se caracteriza pela relação orgânica, ou seja, pelas relações que man-
+tém com os demais documentos do órgão ou entidade e que refletem suas funções e atividades.
+Os documentos arquivísticos não são coletados artificialmente, mas estão ligados uns aos outros
+por um elo que se materializa por meio do registro ou do plano de classificação ou do arquiva-
+mento, que os contextualiza no conjunto ao qual pertencem. Os documentos arquivísticos apre-
+sentam um conjunto de relações que devem ser mantidas.
+
+Exigência: os procedimentos de gestão arquivística devem registrar e manter as relações entre
+os documentos e a sequência das atividades realizadas, por meio da aplicação de um plano de
+classificação.
+
+b. Unicidade
+
+O documento arquivístico é único no conjunto documental ao qual pertence. Podem existir cópias
+em um ou mais grupos de documentos, mas cada cópia é única em seu lugar, porque o conjunto
+de suas relações com os demais documentos do grupo é sempre único.
+
+
+
+
+17    Na primeira versão do e-ARQ Brasil, publicada em 2011, a relação orgânica foi expressa como organicidade. Entretanto,
+      percebeu-se que a utilização do termo relação orgânica era mais adequada. Isto porque esta última se refere à relação
+      que um documento tem com os demais documentos que participam da mesma ação. Já organicidade se refere a uma
+      característica do conjunto documental, ou seja, o fundo. Assim, podemos dizer que os documentos de um fundo pos-
+      suem relação orgânica, logo, ele é dotado de organicidade.
+

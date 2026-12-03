@@ -1,0 +1,51 @@
+                                                                         e-Arq Brasil     150
+
+
+
+
+1.31. 	
+      Previsão de desclassificação
+
+
+
+ Designação       Previsão de desclassificação
+
+
+                  earq.documento.previsaoDesclassificacao
+ Rótulo
+                  earq.processo.nivelDeAcesso
+
+
+ Definição        Indicação da data prevista para término da restrição de acesso.
+
+
+                  Permitir a identificação dos documentos que podem se tornar ostensivos por de-
+ Objetivo
+                  curso de prazo.
+
+                       Processo/dossiê                 Volume                       Documento
+ Aplica-se a
+                              O                          NA                             O
+
+
+ Repetibilidade         Não repetível                     -                     Não repetível
+
+
+ Nota de
+                  --
+ aplicação
+
+
+ Exemplos         --
+
+
+ Regra de
+                  É recomendável seguir o padrão da ISO 8601.
+ preenchimento
+
+
+ Requisito        --
+
+
+ Equivalência     --
+

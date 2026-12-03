@@ -1,0 +1,62 @@
+8    Preservação                                        96
+
+
+
+     8.1   Aspectos físicos                             98
+
+     8.2   Aspectos lógicos                             99
+
+     8.3   Aspectos gerais                             100
+
+
+REQUISITOS NÃO FUNCIONAIS                              100
+
+
+9    Armazenamento                                     100
+
+     9.1   Durabilidade                                101
+
+     9.2   Capacidade                                  102
+
+     9.3   Efetividade de armazenamento                103
+
+10   Funções administrativas                           103
+
+11   Conformidade com a legislação e regulamentações   104
+
+12   Usabilidade                                       105
+
+13   Interoperabilidade                                109
+
+14   Disponibilidade                                   110
+
+15   Desempenho e escalabilidade                       110
+
+
+METADADOS                                              111
+
+
+1    Documento                                         116
+
+2    Eventos de gestão                                 117
+
+3    Classe                                            117
+
+4    Eventos de gerenciamento da classe                118
+
+5    Componente digital                                118
+
+6    Eventos de preservação                            118
+
+7    Agente                                            118
+
+
+
+GLOSSÁRIO                                              200
+
+
+ANEXO                                                  220
+
+
+REFERÊNCIAS                                            222
+

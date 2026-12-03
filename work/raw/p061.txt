@@ -1,0 +1,51 @@
+                                                                              e-Arq Brasil     61
+
+
+
+
+Quando não for possível converter os documentos automodificáveis para um formato estável ou
+visualizá-los por meio de um software que não desencadeie a alteração, a captura desses docu-
+mentos no SIGAD deve ser acompanhada do registro, nos metadados, das informações relativas
+às funções automodificadoras.
+
+
+ Referência   Requisito                                                                        Obrig.
+
+
+ 2.5.1        Um SIGAD tem que possuir a capacidade de capturar documentos com diferen-            O
+              tes formatos de arquivo e estruturas.
+
+ 2.5.2        Um SIGAD tem que capturar documentos que se apresentam com as seguintes              O
+              estruturas:
+              • simples: texto, imagens, mensagens de correio eletrônico, slides digitais,
+                som.
+              • composta: mensagens de correio eletrônico com anexos, publicações ele-
+                trônicas.
+
+ 2.5.3        É altamente desejável que um SIGAD possa capturar, entre outros, os docu-           AD
+              mentos a seguir:
+              • agendas eletrônicas;
+              • informações de outros aplicativos – contabilidade, folha de pagamento, de-
+                senho assistido por computador (CAD);
+              • documentos em papel digitalizados por meio de escâner;
+              • documentos sonoros;
+              • videoclipes;
+              • diagramas e mapas digitais;
+              • dados estruturados (EDI);
+              • bases de dados;
+              • documentos multimídia;
+              • páginas web.
+              A lista de documentos que um SIGAD tem que suportar varia de órgão para
+              órgão.
+              Quando não for viável o SIGAD capturar o objeto digital, ele tem que ser capaz
+              de realizar a captura por meio do registro do documento, para possibilitar seu
+              gerenciamento.
+
+ 2.5.4        Um SIGAD tem que ser capaz de incluir novos formatos de arquivos à medida            O
+              que forem sendo adotados pelo órgão ou entidade.
+
+ 2.5.5        Um SIGAD tem que ser capaz de registrar em metadados as informações re-              O
+              lativas à dependência de software, quando capturar documentos em formatos
+              diferentes dos previstos pelo programa de gestão de documentos do órgão ou
+              entidade.
+

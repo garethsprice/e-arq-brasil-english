@@ -1,0 +1,36 @@
+                                                                             e-Arq Brasil     83
+
+
+
+
+Controle de acesso por grupos de usuários
+
+Grupos são conjuntos de usuários (possivelmente com papéis diferentes) reunidos para a reali-
+zação de alguma atividade em comum, por tempo determinado.
+
+Estes requisitos só são aplicáveis às organizações em que há controle de acesso por grupos de
+usuários.
+
+
+
+ Referência   Requisito                                                                       Obrig.
+
+
+ 7.2.11       Um SIGAD tem que aplicar a política de controle de acesso a documentos por          O
+              grupos de usuários considerando:
+              • a identidade do usuário e sua participação em grupos;
+              • os atributos de segurança, associados ao documento arquivístico digital, às
+                classes e/ou aos dossiês/processos.
+
+ 7.2.12       O acesso a documentos, a dossiês/processos ou classes, tem que ser concedi-         O
+              do se a permissão requerida para a operação estiver associada a pelo menos
+              um dos grupos aos quais pertença o usuário.
+
+ 7.2.13       Um SIGAD tem que permitir que um usuário pertença a mais de um grupo.               O
+
+
+ 7.2.14       Um SIGAD pode permitir que alguns usuários estipulem que outros usuários,            F
+              papéis ou grupos de usuários podem ter acesso aos documentos sob sua res-
+              ponsabilidade. Essa permissão deve ser atribuída pelo administrador, de acor-
+              do com a política de segurança do órgão ou entidade.
+

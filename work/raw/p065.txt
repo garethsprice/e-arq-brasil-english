@@ -1,0 +1,69 @@
+                                                                                         e-Arq Brasil     65
+
+
+
+
+ Referência       Requisito                                                                                    Obrig.
+
+
+ 3.2.10           Um SIGAD tem que gerar listagem para descrever documentos e dossiês/pro-                          O
+                  cessos digitais que estão sendo exportados.
+                  Este requisito se aplica principalmente nos casos em que é feita exportação
+                  para transferência ou recolhimento a uma instituição arquivística pública. Nes-
+                  se caso, a listagem deverá ser produzida na forma documental estabelecida
+                  pela instituição arquivística recebedora.
+
+ 3.2.11           É altamente desejável que um SIGAD possibilite a inclusão de metadados ne-                       AD
+                  cessários à gestão do arquivo permanente nos documentos e dossiês/processos
+                  que serão exportados para recolhimento.
+
+ 3.2.12           Um SIGAD pode possibilitar a ordenação dos documentos e dossiês/processos                          F
+                  digitais a serem exportados de acordo com elementos de metadados selecio-
+                  nados pelo usuário.
+
+ 3.2.13           Quando se exportarem documentos e dossiês/processos híbridos, é altamente                        AD
+                  desejável que um SIGAD exija do usuário autorizado a confirmação de que a
+                  parte na forma não digital dos mesmos documentos e dossiês/processos tenha
+                  passado pelo procedimento de destinação adequado antes de confirmar a ex-
+                  portação da parte na forma digital.
+
+
+
+
+3.3. 	
+     Eliminação
+
+A eliminação de documentos arquivísticos deve ser realizada de acordo com o previsto na tabela
+de temporalidade e destinação de documentos, após a avaliação dos documentos e de acordo
+com a legislação vigente.39
+
+Da mesma forma que a exportação, as ações para eliminação de documentos arquivísticos em um
+SIGAD têm de ser executadas de forma controlada, fazendo-se registro nos metadados e trilha
+de auditoria e verificando-se os documentos relacionados.
+
+Esses requisitos referem-se a funcionalidades que apoiam o responsável pela execução da elimi-
+nação dos documentos.
+
+
+
+ Referência       Requisito                                                                                    Obrig.
+
+
+ 3.3.1            Um SIGAD tem que restringir a função de eliminação de documentos ou dos-                          O
+                  siês/processos somente a usuários autorizados.
+
+ 3.3.2            Um SIGAD tem que pedir confirmação da eliminação a um usuário autorizado                          O
+                  antes que qualquer ação seja tomada com relação ao documento e dossiê/
+                  processo e cancelar o processo de eliminação se a confirmação não for dada.
+
+ 3.3.3            Um SIGAD tem que impedir sempre a eliminação de uma unidade de arquiva-                           O
+                  mento digital ou de qualquer parte de seu conteúdo, a não ser quando estiver
+                  de acordo com a tabela de temporalidade e destinação de documentos.
+                  A eliminação será devidamente registrada em trilha de auditoria.
+
+
+
+
+39   Lei n. 8.159, de 8 de janeiro de 1991 e resoluções do CONARQ n. 5, 7 e 20, bem como a legislação específica das es-
+     feras municipal e estadual e poderes da União.
+

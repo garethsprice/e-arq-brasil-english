@@ -1,0 +1,69 @@
+                                                                             e-Arq Brasil     37
+
+
+
+
+• assegurar que os documentos sejam identificados de forma consistente ao longo do tempo;
+
+• auxiliar a recuperação de todos os documentos arquivísticos relacionados a determinada função ou
+  atividade;
+
+• possibilitar a avaliação de um grupo de documentos de forma que os documentos associados
+  sejam transferidos, recolhidos ou eliminados em conjunto.
+
+• a classificação deve se basear no plano de classificação e envolve os seguintes passos:
+
+• identificar a ação ou atividade registrada no/pelo documento;
+
+• localizar a ação ou atividade no plano de classificação;
+
+• comparar a atividade com a estrutura organizacional para verificar se é apropriada à unidade
+  que gerou o documento;
+
+• aplicar as normas/regras de classificação ao documento.
+
+
+8.1.3. 	Indexação
+
+Indexação é a atribuição de termos à descrição do documento, utilizando vocabulário controlado
+e/ou lista de descritores, tesauro e o próprio plano de classificação.
+
+A seleção dos termos para indexação é feita, normalmente, com base em:
+
+• tipo documental: configuração que assume uma espécie documental, de acordo com a atividade que
+  a gerou. São exemplos de tipos documentais: atestado de frequência de pessoal, atestado de saúde
+  ocupacional, nota fiscal, alvará de licença para construção, alvará de habite-se;
+
+• título ou cabeçalho do documento;
+
+• assunto do documento: palavras-chave ou termos compostos que representem corretamente
+  o conteúdo do documento;
+
+• datas associadas com as transações registradas no documento;
+
+• documentação anexada.
+
+A indexação tem como objetivo ampliar as possibilidades de busca e facilitar a recuperação dos
+documentos, e pode ser feita de forma manual ou automática.
+
+
+8.1.4. 	Atribuição de restrição de acesso
+
+Os documentos também devem ser analisados com relação às precauções de segurança, ou seja,
+se são considerados ostensivos ou sigilosos. No caso dos sigilosos, a legislação vigente estabe-
+lece procedimentos específicos para seu tratamento, incluindo a definição de graus de sigilo e
+demais restrições de acesso a serem atribuídas a cada documento.
+
+Os documentos que dizem respeito à segurança da sociedade e do Estado, a sigilo comercial,
+bancário, industrial, telefônico, segredo de justiça, dentre outros, bem como aqueles necessários
+ao resguardo da inviolabilidade da intimidade, da vida privada, da honra e da imagem das pes-
+soas estarão sujeitos a restrições de acesso, conforme legislação em vigor.
+
+A atribuição de restrições de acesso deve ser feita no momento da captura no SIGAD, com base
+no esquema de classificação de segurança e sigilo elaborado pelo órgão ou entidade, e envolve
+os seguintes passos:
+
+• identificar a ação ou atividade que o documento registra;
+
+• identificar a unidade administrativa à qual o documento pertence;
+

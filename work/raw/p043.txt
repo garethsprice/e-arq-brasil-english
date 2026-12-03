@@ -1,0 +1,57 @@
+                                                                        e-Arq Brasil     43
+
+
+
+
+Cópias de segurança
+
+O SIGAD deve prever controles para proporcionar a salvaguarda regular dos documentos arqui-
+vísticos e dos seus metadados. Deve também poder recuperá-los rapidamente em caso de perda
+devido a sinistro, falhas no sistema, contingência, quebra de segurança ou degradação do supor-
+te. Esses mecanismos devem seguir a política de segurança da informação do órgão ou entidade.
+
+Em sistemas de gestão arquivística de documentos não digitais, pode-se prever a reprodução de
+documentos em outros suportes como medida de segurança, como, por exemplo, pelos processos
+de microfilmagem e digitalização.
+
+Nos sistemas de gestão arquivística de documentos digitais, o SIGAD deve prover meios de rea-
+lização de cópias de segurança (backup). Esse processo consiste na realização de cópias periódi-
+cas das informações com o propósito de restauração posterior, em caso de perda devido a falhas
+de software, hardware ou mesmo de acidentes. O processo reverso ao backup é a restauração
+(restore), que consiste em recuperar as informações para o ambiente de produção do SIGAD em
+um estado consistente.
+
+Como o objetivo é restaurar o sistema em caso de falhas, as informações não são armazenadas
+por períodos muito longos (normalmente, até um ano). Dessa forma, o procedimento de cópias
+de segurança não pode ser confundido com uma estratégia de preservação de longo prazo.
+
+
+Segurança da infraestrutura
+
+A natureza das medidas de segurança da infraestrutura de instalações do acervo digital diz res-
+peito a requisitos operacionais e não é muito diferente daquela do acervo não digital. Essas me-
+didas devem considerar os seguintes aspectos:
+
+• as salas reservadas a computadores servidores, equipamentos de rede e ao armazenamento dos
+  documentos digitais devem ter temperatura ambiente e umidade relativa do ar controladas, e
+  fornecimento estável de energia elétrica. Deve haver controle contínuo para verificar se essas
+  condições estão sendo atendidas;
+
+• equipamentos contra incêndio devem estar presentes em toda a área de instalação e de acordo
+  com as normas de segurança estabelecidas;
+
+• os equipamentos contra incêndio devem ser verificados periodicamente e substituídos antes
+  do término da vida útil prevista;
+
+• o órgão ou entidade tem que prever instalações adequadas de para-raios, com procedimentos
+  de manutenção periódica, seguindo a legislação e as normas técnicas estabelecidas;
+
+• a área reservada à instalação do SIGAD deve ser compartimentada, com o objetivo de controlar
+  o acesso às informações;
+
+• as salas de computadores servidores são de uso exclusivo de pessoal autorizado e devem ter
+  controle eletrônico de acesso;
+
+• para acesso a áreas de segurança, identificações e credenciais de segurança têm de estar de
+  acordo com as atribuições individuais e as regras de segurança do órgão ou entidade.
+

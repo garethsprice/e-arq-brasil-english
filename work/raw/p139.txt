@@ -1,0 +1,61 @@
+                                                                        e-Arq Brasil     139
+
+
+
+
+1.18. 	
+      Interessado
+
+
+
+ Designação       Interessado
+
+
+ Rótulo           earq.documento.interessado
+
+
+                  Nome e/ou identificação da pessoa física ou jurídica que tem envolvimento ou a
+ Definição
+                  quem interessa o assunto do documento.
+
+
+ Objetivo         Facilitar a pesquisa.
+
+
+                       Processo/dossiê                  Volume                   Documento
+ Aplica-se a
+                              O                           NA                        NA
+
+
+ Repetibilidade           Repetível                       -                           -
+
+
+                  O interessado pode ser qualificado como, por exemplo: réu, vítima, inventariante,
+                  inventariado, apelante, apelado, requerente, solicitante.
+
+ Nota de          Esse metadado deve ser registrado de forma estruturada, em dois subelementos,
+ aplicação        conforme a seguir:
+                  interessadoNome
+                  interessadoTipo
+
+                  interessadoId: José da Silva
+                  interessadoTipo: solicitante
+                  interessadoId: 987.745.465-73 (CPF)
+                  interessadoTipo: requerente
+ Exemplos
+                  interessadoId: 59873/0001-38 (CNPJ)
+                  interessadoTipo: apelado
+                  interessadoId: 8783000238 (número de matrícula)
+                  interessadoTipo: vítima
+
+                  As instituições devem estabelecer normas para controlar as entradas de nomes.
+ Regra de         Pode-se fazer o cadastro de interessados internos da organização por categorias
+ preenchimento    para facilitar o registro automático, com dados de identificação. Ex.: número de
+                  matrícula, nome, documento de identificação.
+
+
+ Requisito        2.1.5 / 4.2.6
+
+
+ Equivalência     --
+

@@ -1,0 +1,58 @@
+                                                                             e-Arq Brasil     111
+
+
+
+
+ 15.1.5        É altamente desejável que um SIGAD forneça evidências do grau de escalabi-      AD
+               lidade ao longo do tempo.
+               Avaliações quantitativas devem incluir:
+               • tamanho máximo do repositório que pode ser suportado com desempenho
+                 adequado;
+               • o número máximo de usuários simultâneos que podem ser atendidos com
+                 desempenho adequado;
+               • sobrecarga administrativa prevista para um período de cinco anos, permi-
+                 tindo o crescimento do número de usuários e da quantidade de registros;
+               • quantidade de reconfigurações e indisponibilidades previstas para um perí-
+                 odo de cinco anos, permitindo o crescimento do número de usuários e da
+                 quantidade de registros;
+               • quantidade de reconfigurações e indisponibilidades previstas para um perío-
+                 do de cinco anos, permitindo mudanças substanciais na estrutura da organi-
+                 zação, nos esquemas de classificação e na administração de usuários.
+
+
+
+
+METADADOS
+
+
+A concepção adotada neste trabalho baseou-se na definição do termo metadado como “dados
+estruturados que descrevem e permitem encontrar, gerenciar, compreender e/ou preservar docu-
+mentos arquivísticos ao longo do tempo”.
+
+As premissas que nortearam a elaboração deste esquema de metadados foram:
+
+• a complementação dos requisitos do SIGAD, compreendendo a identificação de documentos
+  (documentos simples, processos ou dossiês, que podem se apresentar em formato não digital,
+  híbrido ou digital) e as ações de gerenciamento do seu ciclo de vida;
+
+• o aproveitamento de elementos de metadados de esquemas similares já consagrados por
+  organismos nacionais e internacionais, visando assegurar a interoperabilidade dos sistemas.
+  Optamos por nos aproximar do modelo em desenvolvimento pelo Grupo de Trabalho de Padrão
+  de Metadados do Governo Eletrônico (e-PMG), integrante dos Padrões de Interoperabilidade de
+  Governo Eletrônico (e-PING).
+
+Nessa segunda versão do e-ARQ Brasil a organização dos metadados foi alterada, principalmente
+com relação aos metadados de classe e no que diz respeito ao registro dos eventos.
+
+Os metadados de classe foram separados em “Identificação da classe” e “Eventos de gerencia-
+mento da classe”. Os primeiros dizem respeito às informações relativas a cada classe, incluindo as
+relacionadas a prazo de guarda e destinação previstos. Os segundos dizem respeito às alterações
+realizadas em cada classe, tais como, mudança de subordinação, mudança de prazo de guarda etc.
+
+Os metadados relativos aos eventos (gestão do ciclo de vida, gestão do processo, gerenciamento
+de classe e preservação) foram estruturados de maneira a registrar um conjunto de informações
+relativas a cada evento realizado/controlado pelo SIGAD, que identificam o evento, o agente res-
+ponsável por ele e os resultados ou consequências do evento. Para cada grupo de eventos foram
+também listados os tipos de eventos previstos para registro em metadados. Essa modelagem
+baseou-se na proposta apresentada no dicionário de dados do PREMIS.
+

@@ -1,0 +1,42 @@
+                                                                                 e-Arq Brasil     84
+
+
+
+
+Controle de acesso por papéis de usuários
+
+Papéis são funções ou cargos com responsabilidades e autoridades bem definidas. Operações
+correspondem a tarefas executadas nos documentos, dossiês/processos e classes. Atribuições de
+usuários são as associações entre usuários e papéis. Um usuário pode estar associado a um ou
+mais papéis e vice-versa. Permissões constituem garantias aprovadas para realização de opera-
+ções em documentos arquivísticos.
+
+Estes requisitos só são aplicáveis aos órgãos e entidades em que há controle de acesso por papéis
+de usuários.
+
+
+
+ Referência    Requisito                                                                           Obrig.
+
+
+ 7.2.15        Um SIGAD tem que usar os seguintes atributos do usuário ao implementar a                O
+               política de controle de acesso aos documentos digitais por papéis de usuários:
+               • identificação do usuário;
+               • papéis associados ao usuário.
+
+ 7.2.16        Um SIGAD tem que usar os seguintes atributos dos documentos digitais ao                 O
+               implementar a política de controle de acesso por papéis:
+               • identificação do documento digital;
+               • operações permitidas aos vários papéis de usuários, sobre as classes ou
+                 unidades de arquivamento a que o documento pertence.
+
+ 7.2.17        O acesso a documentos, dossiês/processos ou classes tem que ser concedido               O
+               somente se a permissão requerida para a operação estiver presente em pelo
+               menos um dos papéis associados ao usuário.
+
+ 7.2.18        Um SIGAD tem que impedir que um usuário assuma papéis com direitos con-                 O
+               flitantes.
+
+ 7.2.19        Um SIGAD pode permitir a criação de hierarquias de papéis e o conceito de herança        F
+               de permissões entre eles.
+

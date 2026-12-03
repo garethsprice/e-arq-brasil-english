@@ -1,0 +1,59 @@
+                                                                              e-Arq Brasil     190
+
+
+
+
+5.13. 	
+      Relação com outros componentes digitais
+
+
+
+ Designação        Relação
+
+
+ Rótulo            earq.componente.relacao
+
+
+ Definição         Registro das relações de um componente digital com outros componentes digitais.
+
+
+                   Tornar explícito o relacionamento entre componentes digitais para possibilitar o proces-
+                   samento e acesso aos documentos.
+ Objetivo
+                   Alguns documentos são formados por diversos componentes digitais relacionados.
+                   Estas relações são estruturais.
+
+
+ Obrigatoriedade                                             OA
+
+
+ Repetibilidade                                           Repetível
+
+
+                   As relações estruturais são fundamentais para apresentar o documento ao usuário.
+                   Devem ser registradas as seguintes informações para cada relacionamento: identi-
+                   ficação dos objetos relacionados, tipo da relação (por exemplo, é parte de).
+                   As instituições devem estabelecer os tipos de relacionamentos mais relevantes,
+ Nota de           que deverão ser controlados nos metadados. Estas relações podem ser expressas
+ aplicação         das seguintes formas:
+                   • tem parte de, é parte de (expressa as relações estruturais);
+                   • tem fonte de (um componente digital é uma versão de outro componente, criado
+                     por uma transformação), é fonte de (um componente derivado de outro compo-
+                     nente por um processo de transformação).
+
+
+ Exemplos          “relat_2009.pdf” é fonte de “relat_2009.zip”
+
+
+ Regra de
+                   --
+ preenchimento
+
+
+ Requisito         Ver capítulo 8 (Preservação)
+
+
+                   Premis:relationshiptype
+ Equivalência      Premis:relationshipSubType
+                   Premis:relatedObjectIdentifier
+

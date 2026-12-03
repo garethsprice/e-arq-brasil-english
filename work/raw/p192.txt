@@ -1,0 +1,76 @@
+                                                                                    e-Arq Brasil     192
+
+
+
+
+5.15. 	
+      Assinatura digital
+
+
+
+ Designação             Assinatura digital
+
+
+ Rótulo                 earq.componente.assinatura
+
+
+ Definição              Informações sobre a assinatura digital aplicada aos componentes digitais.
+
+
+                        Usada para autenticar quem assinou o componente digital e/ou a informação con-
+ Objetivo               tida nele. Também é usado para armazenar as informações relacionadas a essa
+                        assinatura de forma a apoiar validações posteriores.
+
+
+ Obrigatoriedade                                                  OA
+
+
+ Repetibilidade                                                Repetível
+
+
+                        Esse metadado deve ser registrado de forma estruturada, em seis subelementos,
+                        conforme a seguir:
+                        earq.componente.assinaturaCodificacao
+                        earq.signatario
+                        earq.componente.assinaturaMetodo
+                        earq.componente.assinaturaValor
+                        earq.componente.assinaturaRegrasValidacao
+ Nota de                earq.componente.assinaturaChave
+ aplicação
+                        A informação da codificação utilizada é essencial para se interpretar corretamente
+                        o valor da assinatura e a chave.
+                        O signatário é o indivíduo, instituição ou autoridade responsável por gerar a assinatura.
+                        Método refere-se aos algoritmos utilizados para criptografar e calcular o hash na
+                        geração da assinatura digital.
+                        Regras de validação são as operações que devem ser realizadas para validar a
+                        assinatura digital.
+                        Chave refere-se à chave pública do signatário necessária para validar a assinatura.
+
+                        earq.componente.assinaturaCodificacao: Base64
+                        earq.signatario: Ministério da Saúde
+ Exemplos               earq.componente.assinaturaMetodo: DSA-SHAI
+                        earq.componente.assinaturaValor:
+                        da4f2ebd436f1cf88e5a39b3a257edf4a22be3c955ac49
+
+                        Calculado e armazenado automaticamente pelo SIGAD.
+                        Recomenda-se o uso de formas controladas para a designação da codificação, pre-
+                        ferencialmente a tabela sugerida no PREMIS Data Dictionary.70
+                        Caso o signatário seja um agente conhecido do SIGAD, pode se usar o Id do agente.
+ Regra de
+                        Recomenda-se o uso de formas controladas para a designação do método, prefe-
+ preenchimento
+                        rencialmente a tabela sugerida no PREMIS Data Dictionary.71
+                        As regras de validação podem incluir informações tais como: o método de cano-
+                        nização usado antes de calcular o resumo da mensagem ou se o objeto foi nor-
+                        malizado antes de assinar. Esse metadado pode apontar para um arquivo com a
+                        documentação dessas regras.
+
+
+
+
+70   Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://
+     id.loc.gov/vocabulary/preservation/cryptographicHashFunctions.html. Acesso em: 24 jan. 2020.
+
+71   Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://
+     id.loc.gov/vocabulary/preservation/signatureMethod.html. Acesso em: 24 jan. 2020.
+

@@ -1,0 +1,64 @@
+                                                                         e-Arq Brasil     188
+
+
+
+
+5.11. 	
+      Dependência de hardware
+
+
+
+ Designação        Dependência de hardware
+
+
+ Rótulo            earq.componente.hw
+
+
+                   Informações sobre os componentes de hardware necessários para operar o softwa-
+ Definição
+                   re referenciado em earq.componente.sw, incluindo periféricos.
+
+
+ Objetivo          Dar conhecimento do ambiente de hardware necessário para uso do recurso.
+
+
+ Obrigatoriedade                                         OA
+
+
+ Repetibilidade                                       Repetível
+
+
+                   Esse metadado deve ser registrado de forma estruturada, em três subelementos,
+                   conforme a seguir:
+ Nota de           earq.componente.hwNome
+ aplicação
+                   earq.componente.hwTipo
+                   earq.componente.hwOutrasInformacoes
+
+                   earq.componente.hwNome: Intel x86
+                   earq.componente.hwTipo: processador
+                   earq.componente.hwOutrasInformacoes: configuração mínima 60 Mhz
+ Exemplos
+                   earq.componente.hwNome: RAM
+                   earq.componente.hwTipo: memória
+                   earq.componente.hwOutrasInformacoes: configuração mínima 64 Mb
+
+                   Na informação sobre o nome do hardware, deve se registrar o fabricante, o modelo
+                   e a versão, quando pertinente.
+                   Valores sugeridos para tipo de hardware: processador, memória, dispositivos de
+ Regra de
+                   entrada/saída, dispositivo de armazenamento.
+ preenchimento
+                   Outras informações podem incluir a configuração mínima recomendada ou docu-
+                   mentação pertinente. Com relação à documentação, pode se indicar um identificador
+                   persistente que aponte para documentação do hardware, dentro ou fora do SIGAD.
+
+
+ Requisito         Ver capítulo 8 (Preservação)
+
+
+                   Premis:hwName
+ Equivalência
+                   Premis:hwType
+                   Premis:hwOtherInformation
+

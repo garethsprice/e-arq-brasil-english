@@ -1,0 +1,49 @@
+                                                                        e-Arq Brasil     121
+
+
+
+
+ Designação
+
+
+ Rótulo
+
+ Definição
+
+ Obrigatoriedade
+
+ Repetibilidade
+
+ Regra de preenchimento
+
+ Requisito
+
+ Equivalência
+
+
+
+Designação: indicação do nome atribuído ao elemento.
+
+Rótulo: nome padrão que tem que ser utilizado para identificar o elemento a fim de facilitar a
+interoperabilidade de sistemas.
+
+Definição: indica que informação deve ser registrada no elemento de metadado.
+
+Obrigatoriedade: indica a obrigatoriedade da aplicação do elemento. Os valores possíveis são:
+obrigatório (O); obrigatório se aplicável (OA); facultativo (F); ou não se aplica (NA).
+
+Repetibilidade: indica se a informação pode ser registrada mais de uma vez para um mesmo
+documento, volume ou processo/dossiê.
+
+Regra de preenchimento: regra que especifica os valores, a codificação ou a lista de autorida-
+des (lista de valores autorizados) convencionados para o preenchimento do elemento.
+
+Requisito: os requisitos funcionais relacionados com o elemento de metadado.
+
+Equivalência: referências para elementos equivalentes de outros esquemas de metadados.
+
+Nota a respeito do preenchimento de data/hora
+
+Os elementos de metadados referentes à informação de data e hora deverão ser registrados em
+conformidade com a ISO 8601:2019 Date and time - Representations for information interchange.
+

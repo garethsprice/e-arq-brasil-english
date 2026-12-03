@@ -1,0 +1,64 @@
+                                                                           e-Arq Brasil     127
+
+
+
+
+1.6. 	
+     Identificador do volume
+
+
+
+Designação        Identificador do volume
+
+
+ Rótulo           earq.volume.id
+
+
+                  Identificador único atribuído ao volume do processo ou dossiê no ato de sua captura
+ Definição
+                  para o SIGAD.
+
+                  Identificar de forma unívoca o volume do processo ou dossiê para que o SIGAD
+                  possa gerenciá-lo.
+ Objetivo
+                  Estabelecer a relação entre o processo ou dossiê e os volumes e documentos que
+                  os integram.
+
+                       Processo/dossiê
+                                                                                   Documento
+                             NA
+                                                          Volume                       NA
+ Aplica-se a      Ver elemento 1.4 (Iden-
+                                                             O              Ver elemento 1.1 (Iden-
+                   tificador do processo/
+                                                                            tificador do documento)
+                           dossiê)
+
+
+ Repetibilidade               -                         Não repetível                   -
+
+
+                  Aplicável no âmbito do SIGAD. Deve, preferencialmente, ser gerado automatica-
+                  mente pelo SIGAD.
+                  Pode ser um elemento identificador simples e conter um componente para localiza-
+ Nota de          ção em ambiente eletrônico.
+ aplicação
+                  É recomendável que possa se integrar a sistemas de identificadores persistentes.
+                  O identificador de volume não se aplica aos documentos avulsos, ou seja, os que
+                  não foram inseridos em processos ou dossiês.
+
+
+ Exemplos         --
+
+
+                  Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+ Regra de
+ preenchimento    As instituições devem seguir normas específicas em seu âmbito de atuação ou es-
+                  fera de competência.
+
+
+ Requisito        2.1.6 / 2.1.8 / 4.2.6 / 5.4 / 5.5.2
+
+
+ Equivalência     e-PMG: identificador.idDoSistema (identifier.systemID)
+

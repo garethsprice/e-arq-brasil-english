@@ -1,0 +1,53 @@
+                                                                          e-Arq Brasil     144
+
+
+
+
+1.23. 	
+      Idioma
+
+
+
+ Designação       Idioma
+
+
+ Rótulo           dc.language
+
+
+ Definição        Idioma(s) em que é expresso o conteúdo do documento.
+
+
+                  Identificar o(s) idioma(s) do conteúdo do documento.
+ Objetivo
+                  Permitir a pesquisa limitada a um determinado idioma.
+
+                       Processo/dossiê                  Volume                     Documento
+ Aplica-se a
+                             NA                           NA                           F
+
+
+ Repetibilidade               -                            -                        Repetível
+
+
+ Nota de
+                  Pode ser registrado mais de um idioma no caso de documentos multilíngues.
+ aplicação
+
+
+ Exemplos         --
+
+
+                  As instituições devem, preferencialmente, utilizar padrões para identificar idiomas,
+ Regra de
+                  como, por exemplo, a norma ISO 639-2: 1998 – Part 2: alpha-3 code (Codes for
+ preenchimento
+                  the representation of names of languages).
+
+
+ Requisito        --
+
+
+                  Nobrade: 4.3 Idioma
+ Equivalência     e-PMG: Idioma (Language)
+                  Dublin Core: Linguagem (dc.Language)
+

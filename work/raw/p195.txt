@@ -1,0 +1,79 @@
+                                                                         e-Arq Brasil     195
+
+
+
+
+6.2. 	
+     Tipo de evento
+
+
+
+ Designação        Tipo de evento
+
+
+ Rótulo            earq.ePres.tipo
+
+
+ Definição         Categoriza o tipo de evento de preservação.
+
+
+ Obrigatoriedade                                             O
+
+
+ Repetibilidade                                        Não repetível
+
+
+                   Este elemento poderá assumir, no mínimo, os seguintes valores:
+                   • Compressão
+                   • Decifração
+                   • Validação de assinatura digital
+ Regra de          • Cálculo hash
+ preenchimento     • Verificação de fixidade
+                   • Migração
+                   • Replicação
+                   • Verificação de vírus
+                   • Validação
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      Premis: eventType
+
+
+
+
+6.3. 	
+     Componente digital
+
+
+
+ Designação        Componente digital
+
+
+ Rótulo            earq.ePres.componenteId
+
+
+                   Identificador do componente digital afetado pelo evento de preservação que está
+ Definição
+                   sendo registrado.
+
+
+ Obrigatoriedade                                             O
+
+
+ Repetibilidade                                           Repetível
+
+
+ Regra de
+                   O código deve ser obtido no metadado earq.componente.id.
+ preenchimento
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      Premis: linkingObjectIdentifierValue
+

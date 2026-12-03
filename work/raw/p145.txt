@@ -1,0 +1,52 @@
+                                                                         e-Arq Brasil     145
+
+
+
+
+1.24. 	
+      Quantidade de folhas
+
+
+
+ Designação       Quantidade de folhas
+
+
+                  earq.documento.folhaNum
+ Rótulo           earq.volume.folhaNum
+                  earq.processo.folhaNum
+
+
+ Definição        Indicação da quantidade de folhas de um documento.
+
+
+                  Permitir o controle de folhas por processo e por volume.
+ Objetivo         Facilitar o registro e o acesso a um documento específico dentro do processo ou
+                  dossiê.
+
+                       Processo/dossiê                 Volume                   Documento
+ Aplica-se a
+                             OA                          OA                         F
+
+
+ Repetibilidade         Não repetível               Não repetível              Não repetível
+
+
+                  Usado especialmente para gerenciamento de processos não digitais, que limitam a
+ Nota de          quantidade de folhas, sugerindo a abertura de volumes.
+ aplicação
+                  As instituições devem determinar as normas para esse tipo de ação.
+
+
+ Exemplos         --
+
+
+ Regra de
+                  --
+ preenchimento
+
+
+ Requisito        5.3.3 / Ver seção 5.4 (Volumes: abertura, encerramento e metadados)
+
+
+ Equivalência     --
+

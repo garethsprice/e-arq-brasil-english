@@ -1,0 +1,54 @@
+                                                                      e-Arq Brasil     214
+
+
+
+
+Migração
+     Conjunto de procedimentos e técnicas para assegurar a capacidade de os objetos digitais
+     serem acessados frente às mudanças tecnológicas. A migração consiste na transferência de
+     um objeto digital: a) de um suporte que está se tornando obsoleto, fisicamente deteriorado
+     ou instável para um suporte mais novo; b) de um formato obsoleto para um formato mais
+     atual ou padronizado; c) de uma plataforma computacional em vias de descontinuidade
+     para uma outra mais moderna.
+     Ver também: Atualização de suporte, Conversão de formato, Objeto digital, Preservação
+     digital, Reformatação (migração).
+
+Minuta
+     Redação preliminar de documento sujeita à aprovação. (ARQUIVO NACIONAL, 2005, p. 123)
+     Ver também: Original.
+
+Normalização de formato
+     Conversão de formatos de arquivo para um elenco gerenciável de formatos apropriados
+     para preservação e acesso.
+     Ver também: Conversão de formato, Formato de arquivo.
+
+Objeto digital
+     Unidade de informação em formato digital composta de uma ou mais cadeias de bits e de
+     metadados que a identificam e descrevem suas propriedades. (I) Digital Object.
+     Ver também: Arquivo digital, Componente digital, Migração.
+
+OCR (Optical Character Recognition)
+     Técnica de conversão de um objeto digital do formato de imagem para o formato textual,
+     de forma a permitir, por exemplo, edição e pesquisa no conteúdo do texto.
+     Ver também: Digitalização.
+
+Optical Character Recognition
+     Ver OCR.
+
+Organicidade
+     Atributo do conjunto de documentos arquivísticos que mantêm relação orgânica entre si.
+     Essencial para que um determinado conjunto de documentos seja considerado um arquivo.
+     (F) Organicité, (E) Organicidad.
+     Ver também: Arquivo (Fundo), Relação orgânica.
+
+Original
+     Primeiro documento completo e efetivo.
+     Ver também: Documento, Minuta.
+
+Plano de classificação
+     Esquema de distribuição de documentos em classes, de acordo com métodos de arquiva-
+     mento específicos, elaborado a partir do estudo das estruturas e funções de uma institui-
+     ção e da análise do arquivo por ela produzido. Expressão geralmente adotada em arquivos
+     correntes. (ARQUIVO NACIONAL, 2005, p. 132)
+     Ver também: Classe, Classificação arquivística, Código de classificação.
+

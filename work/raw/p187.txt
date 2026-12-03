@@ -1,0 +1,63 @@
+                                                                           e-Arq Brasil     187
+
+
+
+
+5.10. 	
+      Dependência de software
+
+
+
+ Designação        Dependência de software
+
+
+ Rótulo            earq.componente.sw
+
+
+                   Informações sobre o ambiente de software necessário para apresentar e/ou usar
+ Definição
+                   os componentes digitais, incluindo a aplicação e o sistema operacional.
+
+
+ Objetivo          Dar conhecimento do ambiente de software necessário para uso do recurso.
+
+
+ Obrigatoriedade                                          OA
+
+
+ Repetibilidade                                        Repetível
+
+
+                   Esse metadado deve ser registrado de forma estruturada, em quatro subelemen-
+                   tos, conforme a seguir:
+                   earq.componente.swNome
+ Nota de
+ aplicação         earq.componente. swVersao
+                   earq.componente.swTipo
+                   earq.componente.swDocumentacao
+
+                   earq.componente.swNome: Windows
+                   earq.componente.swVersao: XP
+                   earq.componente.swTipo: sistema operacional
+ Exemplos          earq.componente.swDocumentacao: manual do sistema
+                   earq.componente.swNome: Word
+                   earq.componente.swVersao: 7
+                   earq.componente.swTipo: aplicativo/visualizador
+
+                   No caso de não haver uma versão formal do software, pode se indicar o ano em
+                   que foi lançado.
+ Regra de          Valores sugeridos para tipo de software: sistema operacional, aplicativo/visualiza-
+ preenchimento     dor, driver, biblioteca.
+                   Com relação à documentação, pode se indicar um identificador persistente que
+                   aponte para documentação do software, dentro ou fora do SIGAD.
+
+
+ Requisito         Ver capítulo 8 (Preservação)
+
+
+                   Premis:swName
+ Equivalência
+                   Premis:swVersion
+                   Premis:swType
+                   Premis:swOtherInformation
+

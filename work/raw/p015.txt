@@ -1,0 +1,67 @@
+                                                                        e-Arq Brasil     15
+
+
+
+
+Requisitos não funcionais são aqueles que não estão diretamente relacionados à funcionalidade
+do sistema, mas que são relevantes para a sua implementação. Dessa forma, ressalta-se que,
+quando da implantação de um SIGAD, é necessário verificar e observar o cumprimento desses
+requisitos, considerando os contextos jurídico, administrativo e tecnológico de cada instituição
+de maneira a cumprir com os requisitos desta especificação. No e-ARQ Brasil, os requisitos não
+funcionais compreendem sete capítulos, e tratam de armazenamento, funções administrativas,
+conformidade com a legislação e regulamentações, usabilidade, interoperabilidade, disponibilida-
+de, desempenho e escalabilidade.
+
+Cada seção compreende um preâmbulo e a relação dos requisitos correspondentes àquela seção.
+Os requisitos são apresentados em quadros numerados com o enunciado correspondente e a
+classificação dos níveis de obrigatoriedade.
+
+O esquema de metadados apresenta elementos relacionados a documento, classe, componente
+digital, eventos de gestão do ciclo de vida, eventos de gestão do processo, eventos de gerencia-
+mento da classe, eventos de preservação e agente.
+
+
+Obrigatoriedade dos requisitos
+
+Os requisitos foram classificados em obrigatórios, altamente desejáveis e facultativos, de acordo
+com o grau maior ou menor de exigência para que o SIGAD possa desempenhar suas funções.
+
+No e-ARQ Brasil, os requisitos foram considerados:
+
+(O) obrigatórios quando indicados pela frase: “O SIGAD tem que...”
+
+(AD) altamente desejáveis quando indicados pela frase: “É altamente desejável que o SIGAD ...”
+
+(F) facultativos quando indicados pela frase: “O SIGAD pode...”
+
+TEM = o requisito é imprescindível.
+
+ALTAMENTE DESEJÁVEL = podem existir razões válidas em circunstâncias particulares para
+ignorar um determinado item, mas a totalidade das implicações deve ser cuidadosamente exami-
+nada antes de se escolher uma proposta diferente.
+
+PODE = o requisito é opcional.
+
+Tanto para os requisitos considerados altamente desejáveis como para os requisitos facultativos,
+é preciso observar que uma implementação que não inclua determinado item altamente desejá-
+vel ou facultativo deve estar preparada para interoperar com uma outra implementação que inclui
+o item, mesmo tendo funcionalidade reduzida. De forma inversa, uma implementação que inclua
+um item altamente desejável ou facultativo deve estar preparada para interoperar com uma outra
+implementação que não inclui o item.
+
+Alguns capítulos ou seções são integralmente opcionais, e a decisão pela adoção daquele conjunto
+de requisitos como um todo dependerá do contexto da organização, de necessidades identificadas
+e de controles e procedimentos adotados. Esses casos são apontados nos respectivos preâmbulos.
+
+
+Obrigatoriedade dos metadados
+
+Os metadados apresentados neste documento também foram classificados de acordo com o grau
+maior ou menor de exigência para apoiar as funcionalidades do SIGAD.
+
+Cada elemento de metadado é classificado como:
+
+(O) obrigatório
+
+(OA) obrigatório, se aplicável
+

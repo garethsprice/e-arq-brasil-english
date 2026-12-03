@@ -1,0 +1,1212 @@
+= 3 Class
+:title-pt: 3 Classe
+:page-toclevels: 2
+
+[[p165]]
+[.pair]
+====
+[.en]
+--
+This information concerns the configuration and administration of the classification scheme or code and of the retention and disposition schedule.
+--
+
+[.pt]
+[lang=pt]
+--
+Estas informações referem-se à configuração e à administração do plano ou código de classificação e da tabela de temporalidade e destinação de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+These metadata record the descriptive information relating to each of the classes of the classification scheme or code, including the planned retention and disposition.
+--
+
+[.pt]
+[lang=pt]
+--
+Esses metadados registram as informações descritivas relativas a cada uma das classes do plano ou código de classificação, incluindo a temporalidade e a destinação previstas.
+--
+====
+
+== 3.1 Class identifier
+
+[.pt-h]
+3.1 Identificador da classe
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Class identifier
+
+|Label
+|``+earq.classe.id+``
+
+|Definition
+|Unique identifier assigned by the SIGAD to the class when it is created in the system.
+
+|Purpose
+|To identify the class unambiguously so that the SIGAD can manage it.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|Refers to classes, subclasses, groups and subgroups.
+
+|Examples
+|--
+
+|Filling rule
+|Should preferably be generated automatically by the SIGAD.
+
+|Requirement
+|--
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador da classe
+
+|Rótulo
+|``+earq.classe.id+``
+
+|Definição
+|Identificador único atribuído pelo SIGAD à classe no ato de sua criação no sistema.
+
+|Objetivo
+|Identificar de forma unívoca a classe para que o SIGAD possa gerenciá-la.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Refere-se às classes, subclasses, grupos e subgrupos.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Deve, preferencialmente, ser gerado de forma automática pelo SIGAD.
+
+|Requisito
+|--
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p166]]
+== 3.2 Class name
+
+[.pt-h]
+[.pg]#p.{nbsp}166# 3.2 Nome da classe
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Class name
+
+|Label
+|``+earq.classe.nome+``
+
+|Definition
+|Name of a division of a classification scheme or of a classification code.
+
+|Purpose
+|To record the name of the various classesfootnote:[It should be recalled that, for the purposes of this document, a mention of a class refers to all levels of the classification scheme or code: class, subclass, group and subgroup.] of the classification scheme or code adopted.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|Refers to classes, subclasses, groups and subgroups.
+
+|Examples
+|__“Personnel”, “Recruitment and selection”, “Permanent assets” and “Purchasing”.__
+
+|Filling rule
+|Record the specific name of the class, without repeating that of the level above it in the hierarchy.
+
+|Requirement
+|1.1.11
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Nome da classe
+
+|Rótulo
+|``+earq.classe.nome+``
+
+|Definição
+|Nome de uma divisão de um plano ou de um código de classificação.
+
+|Objetivo
+|Registrar a denominação das diversas classes^[62]^ do plano ou código de classificação adotado.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Refere-se às classes, subclasses, grupos e subgrupos.
+
+|Exemplos
+|__“Pessoal”, “Recrutamento e seleção”, “Material permanente” e “Compra”.__
+
+|Regra de preenchimento
+|Registrar a denominação específica da classe, sem repetir a do nível hierárquico superior.
+
+|Requisito
+|1.1.11
+
+|Equivalência
+|--
+
+|===
+
+[.fn-pt]
+^[62]^ Recorda-se que para fins deste documento a menção à classe refere-se a todos os níveis do plano ou código de classificação: classe, subclasse, grupo e subgrupo.
+--
+====
+
+[[p167]]
+== 3.3 Class code
+
+[.pt-h]
+[.pg]#p.{nbsp}167# 3.3 Código da classe
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Class code
+
+|Label
+|``+earq.classe.codigo+``
+
+|Definition
+|Code relating to a division of a classification scheme or of a classification code.
+
+|Purpose
+|To record the code assigned to the respective class.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|Refers to classes, subclasses, groups and subgroups.
+
+|Examples
+|__020, 021, 033.1, 033.11__
+
+|Filling rule
+|--
+
+|Requirement
+|1.1.11
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Código da classe
+
+|Rótulo
+|``+earq.classe.codigo+``
+
+|Definição
+|Código relativo a uma divisão de um plano ou de um código de classificação.
+
+|Objetivo
+|Registrar o código atribuído à classe respectiva.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Refere-se às classes, subclasses, grupos e subgrupos.
+
+|Exemplos
+|__020, 021, 033.1, 033.11__
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|1.1.11
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 3.4 Class subordination
+
+[.pt-h]
+3.4 Subordinação da classe
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Class subordination
+
+|Label
+|``+earq.classe.subordinacao+``
+
+|Definition
+|Subordination of the class within the hierarchy of the classification scheme or of the classification code.
+
+|Purpose
+|To retrieve the hierarchical relationship of the various classes of a classification scheme or code.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|The obligation does not apply to first-level classes.
+
+|Examples
+|__033 (hierarchically superior code to 033.1)__
+
+|Filling rule
+|Record the code of the class immediately above.
+
+|Requirement
+|1.1.13
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Subordinação da classe
+
+|Rótulo
+|``+earq.classe.subordinacao+``
+
+|Definição
+|Subordinação da classe na hierarquia do plano de classificação ou do código de classificação.
+
+|Objetivo
+|Recuperar a relação hierárquica das diversas classes de um plano ou código de classificação.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|A obrigatoriedade não se aplica às classes de primeiro nível.
+
+|Exemplos
+|__033 (código hierárquico superior ao 033.1)__
+
+|Regra de preenchimento
+|Registrar o código da classe imediatamente superior.
+
+|Requisito
+|1.1.13
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p168]]
+== 3.5 Indication of permission for use
+
+[.pt-h]
+[.pg]#p.{nbsp}168# 3.5 Indicação de permissão de uso
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Indication of permission for use
+
+|Label
+|``+earq.classe.indicadorUso+``
+
+|Definition
+|Indication of whether the class may be used to classify documents or is only part of the hierarchical structure of the classification scheme.
+
+|Purpose
+|To support the SIGAD in restricting use to only those classes authorised for classifying documents.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|A class without permission for use in classification must not be subordinate to a class with permission for use.
+
+|Examples
+|--
+
+|Filling rule
+|Allowed values: yes or no.
+
+|Requirement
+|1.1.12
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Indicação de permissão de uso
+
+|Rótulo
+|``+earq.classe.indicadorUso+``
+
+|Definição
+|Indicação se a classe pode ser utilizada para classificar documentos ou se é apenas parte da estrutura hierárquica do plano de classificação.
+
+|Objetivo
+|Apoiar o SIGAD para restringir o uso apenas das classes autorizadas para classificar documentos.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Uma classe sem permissão de uso para classificar não pode ser subordinada a uma classe com permissão de uso.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Valores previstos: sim ou não.
+
+|Requisito
+|1.1.12
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 3.6 Indication of active/inactive class
+
+[.pt-h]
+3.6 Indicação de classe ativa/inativa
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Indication of active/inactive class
+
+|Label
+|``+earq.classe.indicadorAtiva+``
+
+|Definition
+|Indication of whether the class is active or inactive for use.
+
+|Purpose
+|To support the SIGAD in restricting use to only active classes when classifying new documents.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|Inactive classes are those that are no longer used but must not be deleted because there are documents previously classified in them.
+
+|Examples
+|--
+
+|Filling rule
+|Allowed values: active or inactive.
+
+|Requirement
+|1.1.4 / 1.1.7 / 1.1.8
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Indicação de classe ativa/inativa
+
+|Rótulo
+|``+earq.classe.indicadorAtiva+``
+
+|Definição
+|Indicação se a classe está ativa ou inativa para uso.
+
+|Objetivo
+|Apoiar o SIGAD para restringir o uso apenas das classes ativas na classificação de novos documentos.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|As classes inativas são aquelas que não são mais utilizadas, mas que não podem ser eliminadas devido ao fato de existirem documentos nela classificados anteriormente.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Valores previstos: ativa ou inativa.
+
+|Requisito
+|1.1.4 / 1.1.7 / 1.1.8
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p169]]
+== 3.7 Retention period in the current phase
+
+[.pt-h]
+[.pg]#p.{nbsp}169# 3.7 Prazo na idade corrente
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Retention period in the current phase
+
+|Label
+|``+earq.classe.prazoCorrente+``
+
+|Definition
+|Retention period set for the current phase.
+
+|Purpose
+|To support the SIGAD in counting the time the document is retained in the current phase.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|This element is used by the SIGAD together with the element __Counting event in the current phase__ to identify the documents that have already reached the set period.
+
+|Examples
+|__6 months, 2 years, 7 years.__
+
+|Filling rule
+|Fill in according to the period set in the retention and disposition schedule. +
+Where the period set in the retention and disposition schedule is “while in force”, the value of the element __Retention period in the current phase__ will be 0 (zero), associated with the event “end of the document’s validity”.
+
+|Requirement
+|1.2.2
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Prazo na idade corrente
+
+|Rótulo
+|``+earq.classe.prazoCorrente+``
+
+|Definição
+|Prazo de guarda previsto para a idade corrente.
+
+|Objetivo
+|Apoiar o SIGAD na contagem do tempo de guarda do documento na idade corrente.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Esse elemento é utilizado pelo SIGAD em conjunto com o elemento __Evento de contagem na idade corrente__ para identificar os documentos que já atingiram o prazo previsto.
+
+|Exemplos
+|__6 meses, 2 anos, 7 anos.__
+
+|Regra de preenchimento
+|Preencher conforme o prazo previsto na tabela de temporalidade e destinação de documentos. +
+No caso do prazo previsto na tabela de temporalidade e destinação de documentos ser “enquanto vigora”, o valor do elemento __Prazo na idade corrente__ será 0 (zero), associado ao evento “fim da vigência do documento”.
+
+|Requisito
+|1.2.2
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p170]]
+== 3.8 Counting event in the current phase
+
+[.pt-h]
+[.pg]#p.{nbsp}170# 3.8 Evento de contagem na idade corrente
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Counting event in the current phase
+
+|Label
+|``+earq.classe.eventoCorrente+``
+
+|Definition
+|Event that triggers the start of the counting of the retention period in the current phase.
+
+|Purpose
+|To support the SIGAD in counting the time the document is retained in the current phase.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|This element is used by the SIGAD together with the element __Retention period in the current phase__ to identify the documents that have already reached the set period.
+
+|Examples
+|__Events: approval of accounts, end of the document’s validity, the civil servant’s period of service in the institution, conclusion of the case, final and unappealable judgment.__
+
+|Filling rule
+|Fill in as set in the retention and disposition schedule. +
+When the event is not specified, filing is taken as the event that starts the counting of the retention period.
+
+|Requirement
+|1.2.2
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Evento de contagem na idade corrente
+
+|Rótulo
+|``+earq.classe.eventoCorrente+``
+
+|Definição
+|Evento que dispara o início da contagem do prazo de guarda na idade corrente.
+
+|Objetivo
+|Apoiar o SIGAD na contagem do tempo de guarda do documento na idade corrente.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Esse elemento é utilizado pelo SIGAD em conjunto com o elemento __Prazo na idade corrente__ para identificar os documentos que já atingiram o prazo previsto.
+
+|Exemplos
+|__Eventos: aprovação de contas, fim da vigência do documento, permanência do servidor público na instituição, conclusão do caso, trânsito em julgado.__
+
+|Regra de preenchimento
+|Preencher conforme previsto na tabela de temporalidade e destinação de documentos. +
+Quando o evento não for especificado, considera-se o arquivamento como evento de início da contagem do prazo de guarda.
+
+|Requisito
+|1.2.2
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 3.9 Retention period in the intermediate phase
+
+[.pt-h]
+3.9 Prazo na idade intermediária
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Retention period in the intermediate phase
+
+|Label
+|``+earq.classe.prazoIntermediaria+``
+
+|Definition
+|Retention period set for the intermediate phase.
+
+|Purpose
+|To support the SIGAD in counting the time the document is retained in the intermediate phase.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|This element is used by the SIGAD together with the element __Counting event in the intermediate phase__ to identify the documents that have already reached the set period.
+
+|Examples
+|__6 months, 2 years, 7 years.__
+
+|Filling rule
+|Fill in according to the period set in the retention and disposition schedule.
+
+|Requirement
+|1.2.2
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Prazo na idade intermediária
+
+|Rótulo
+|``+earq.classe.prazoIntermediaria+``
+
+|Definição
+|Prazo de guarda previsto para a idade intermediária.
+
+|Objetivo
+|Apoiar o SIGAD na contagem do tempo de guarda do documento na idade intermediária.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Esse elemento é utilizado pelo SIGAD em conjunto com o elemento __Evento de contagem na idade intermediária__ para identificar os documentos que já atingiram o prazo previsto.
+
+|Exemplos
+|__6 meses, 2 anos, 7 anos.__
+
+|Regra de preenchimento
+|Preencher conforme o prazo previsto na tabela de temporalidade e destinação de documentos.
+
+|Requisito
+|1.2.2
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p171]]
+== 3.10 Counting event in the intermediate phase
+
+[.pt-h]
+[.pg]#p.{nbsp}171# 3.10 Evento de contagem na idade intermediária
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Counting event in the intermediate phase
+
+|Label
+|``+earq.classe.eventoIntermediaria+``
+
+|Definition
+|Event that triggers the start of the counting of the retention period in the intermediate phase.
+
+|Purpose
+|To support the SIGAD in counting the time the document is retained in the intermediate phase.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|This element is used by the SIGAD together with the element __Retention period in the intermediate phase__ to identify the documents that have already reached the set period.
+
+|Examples
+|__Events: approval of accounts, term of the contract, the civil servant’s period of service in the institution, conclusion of the case, final and unappealable judgment.__
+
+|Filling rule
+|Fill in as set in the retention and disposition schedule. +
+When the event is not specified, transfer is taken as the event that starts the counting of the retention period.
+
+|Requirement
+|1.2.2
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Evento de contagem na idade intermediária
+
+|Rótulo
+|``+earq.classe.eventoIntermediaria+``
+
+|Definição
+|Evento que dispara o início da contagem do prazo de guarda na idade intermediária.
+
+|Objetivo
+|Apoiar o SIGAD na contagem do tempo de guarda do documento na idade intermediária.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Esse elemento é utilizado pelo SIGAD em conjunto com o elemento __Prazo na idade intermediária__ para identificar os documentos que já atingiram o prazo previsto.
+
+|Exemplos
+|__Eventos: aprovação de contas, vigência do contrato, permanência do servidor público na instituição, conclusão do caso, trânsito em julgado.__
+
+|Regra de preenchimento
+|Preencher conforme previsto na tabela de temporalidade e destinação de documentos. +
+Quando o evento não for especificado, considera-se a transferência como evento de início da contagem do prazo de guarda.
+
+|Requisito
+|1.2.2
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 3.11 Final disposition
+
+[.pt-h]
+3.11 Destinação final
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Final disposition
+
+|Label
+|``+earq.classe.destinacao+``
+
+|Definition
+|Final disposition set for the document: preservation or destruction.
+
+|Purpose
+|To support the SIGAD in producing destruction lists and lists for transfer to permanent custody.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|--
+
+|Examples
+|--
+
+|Filling rule
+|Fill in as set in the retention and disposition schedule. +
+Allowed values: destruction or preservation.
+
+|Requirement
+|1.2.2
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Destinação final
+
+|Rótulo
+|``+earq.classe.destinacao+``
+
+|Definição
+|Destinação final prevista para o documento: preservação ou eliminação.
+
+|Objetivo
+|Apoiar o SIGAD na produção das listagens de eliminação e de recolhimento.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Preencher conforme previsto na tabela de temporalidade e destinação de documentos. +
+Valores previstos: eliminação ou preservação.
+
+|Requisito
+|1.2.2
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p172]]
+== 3.12 Secrecy associated with the class
+
+[.pt-h]
+[.pg]#p.{nbsp}172# 3.12 Sigilo associado à classe
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Secrecy associated with the class
+
+|Label
+|``+earq.classe.sigilo+``
+
+|Definition
+|Access restriction on documents, applied generally to the documents of a class.
+
+|Purpose
+|To automate the assignment of access restrictions to documents that contain personal or sensitive information, or other information provided for in the legislation in force.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|The access restriction applies to documents that contain personal or sensitive information, or other information provided for in the legislation in force. +
+The value set in this class element should be inherited automatically by the document (document identification element – __Access levels__) at the time of classification. +
+Not to be confused with the assignment of a secrecy classification level (confidential, restricted, secret and top secret) to documents.
+
+|Examples
+|__Personal information (in the case of the class Investigation of liability and disciplinary action).__
+
+|Filling rule
+|Use the values provided for the document identification element – __Access levels__, except those relating to the assignment of a secrecy classification level (confidential, restricted, secret and top secret).
+
+|Requirement
+|1.1.12
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Sigilo associado à classe
+
+|Rótulo
+|``+earq.classe.sigilo+``
+
+|Definição
+|Restrição de acesso aos documentos, aplicada de forma geral aos documentos de uma classe.
+
+|Objetivo
+|Automatizar a atribuição de restrição de acesso a documentos que possuam informação pessoal, sensível e outras previstas em legislação vigente.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Aplica-se a restrição de acesso aos documentos que possuam informação pessoal, sensível e outras previstas em legislação vigente. +
+O valor previsto nesse elemento da classe deve ser herdado automaticamente pelo documento (elemento de identificação do documento – __Níveis de acesso__) no momento da classificação. +
+Não confundir com a atribuição de grau de sigilo (confidencial, reservado, secreto e ultrassecreto) a documentos.
+
+|Exemplos
+|__Informação pessoal (no caso da classe Apuração de responsabilidade e ação disciplinar).__
+
+|Regra de preenchimento
+|Utilizar os valores previstos para o elemento de identificação do documento – __Níveis de acesso__, excetuando-se os relativos à atribuição de grau de sigilo (confidencial, reservado, secreto e ultrassecreto).
+
+|Requisito
+|1.1.12
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p173]]
+== 3.13 Remarks
+
+[.pt-h]
+[.pg]#p.{nbsp}173# 3.13 Observação
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Remarks
+
+|Label
+|``+earq.classe.observacao+``
+
+|Definition
+|Records additional information about the class.
+
+|Purpose
+|To record information not otherwise provided for that may be relevant to records management.
+
+|Obligation
+|F
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|--
+
+|Examples
+|__Supplementary information such as: planned conversion of medium, legislation on retention periods.__
+
+|Filling rule
+|--
+
+|Requirement
+|1.2.2
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Observação
+
+|Rótulo
+|``+earq.classe.observacao+``
+
+|Definição
+|Registra informações adicionais sobre a classe.
+
+|Objetivo
+|Registrar informações não previstas que podem ser relevantes para a gestão de documentos.
+
+|Obrigatoriedade
+|F
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|__Informações complementares tais como: previsão de conversão de suporte, legislação sobre os prazos de guarda.__
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|1.2.2
+
+|Equivalência
+|--
+
+|===
+--
+====

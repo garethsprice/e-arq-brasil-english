@@ -1,0 +1,851 @@
+= 6 Preservation events
+:title-pt: 6 Eventos de preservação
+:page-toclevels: 2
+
+[[p193]]
+[.pair]
+====
+[.en]
+--
+This information concerns preservation events that have occurred to the digital component. It should be noted that this list shows the most important events to be recorded. The possibilities have not been exhausted; bodies and entities may include other events they consider necessary.
+--
+
+[.pt]
+[lang=pt]
+--
+Estas informações referem-se a eventos de preservação ocorridos com o componente digital. É importante notar que esta listagem mostra os eventos mais importantes de serem registrados. Não se esgotaram as possibilidades; os órgãos e entidades podem incluir outros eventos que julgarem necessários.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Each event should be recorded by the following set of metadata elements:
+--
+
+[.pt]
+[lang=pt]
+--
+Cada evento deve ser registrado pelo seguinte conjunto de elementos de metadados:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+1 Event identifier
+--
+
+[.pt]
+[lang=pt]
+--
+1 Identificador do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+2 Event type
+--
+
+[.pt]
+[lang=pt]
+--
+2 Tipo de evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+3 Digital component identification
+--
+
+[.pt]
+[lang=pt]
+--
+3 Identificação do componente digital
+--
+====
+
+[.pair]
+====
+[.en]
+--
+4 Event date and time
+--
+
+[.pt]
+[lang=pt]
+--
+4 Data e hora do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+5 Agent responsible for the event
+--
+
+[.pt]
+[lang=pt]
+--
+5 Agente responsável pelo evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+6 Event outcome
+--
+
+[.pt]
+[lang=pt]
+--
+6 Resultado do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+7 Event details
+--
+
+[.pt]
+[lang=pt]
+--
+7 Detalhes do evento
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The preservation events provided for are:
+--
+
+[.pt]
+[lang=pt]
+--
+Os eventos de preservação previstos são:
+--
+====
+
+== EPRES1 Compression
+
+[.pt-h]
+EPRES1 Compressão
+
+[.pair]
+====
+[.en]
+--
+Record of the compression or decompression of digital components.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro da compressão ou descompressão de componentes digitais.
+--
+====
+
+== EPRES2 Decipherment
+
+[.pt-h]
+EPRES2 Decifração
+
+[.pair]
+====
+[.en]
+--
+Record of the decipherment of encrypted digital components.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro da decifração de componentes digitais criptografados.
+--
+====
+
+== EPRES3 Digital signature validation
+
+[.pt-h]
+EPRES3 Validação de assinatura digital
+
+[.pair]
+====
+[.en]
+--
+Record of the validation of the digital signature of a document, at the moment of capture, by checking it against the digital certificate.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro da validação da assinatura digital de um documento, no momento da captura, por meio da conferência com o certificado digital.
+--
+====
+
+== EPRES4 Hash calculation
+
+[.pt-h]
+EPRES4 Cálculo __hash__
+
+[.pair]
+====
+[.en]
+--
+Record of the hash calculation of the file, to be stored in the digital component metadata element __earq.componente.fixidade__, which serves to support fixity checking over time.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro do cálculo __hash__ do arquivo, a ser armazenado no elemento de metadado do componente digital __earq.componente.fixidade__, que serve para apoiar a verificação de fixidade ao longo do tempo.
+--
+====
+
+[[p194]]
+== EPRES5 Fixity checkfootnote:[Fixity checking is a preservation event that consists of verifying the integrity of the bitstream that makes up a digital component. It is carried out by comparing the result of the hash calculation with the value stored in the metadata element __earq.componente.fixidade__. Not to be confused with fixedness of documentary form, which concerns maintaining the form of a document, that is, the guarantee that its documentary appearance or presentation remains the same each time the document is manifested, or can be altered only according to fixed rules (i.e., it has bounded variability). It is important to note that loss of bit integrity does not necessarily imply loss of integrity of the conceptual document, which occurs only when its form and content are altered, lawfully or unlawfully.]
+
+[.pt-h]
+[.pg]#p.{nbsp}194# EPRES5 Verificação de fixidade^[72]^
+
+[.fn-pt]
+^[72]^ A verificação da fixidade é um evento de preservação que consiste em verificar a integridade da cadeia de bits que constitui um componente digital. É realizada por meio da comparação do resultado do cálculo __hash__ com o valor armazenado no metadado __earq.componente.fixidade__. Não confundir com fixidez da forma documental, que diz respeito à manutenção da forma de um documento, ou seja, a garantia de que sua aparência ou apresentação documental permanece a mesma cada vez que o documento é manifestado, ou pode ser alterada segundo regras fixas (i.e., é dotado de variabilidade limitada). É importante notar que a perda da integridade dos bits não implica necessariamente a perda da integridade do documento conceitual, que só se dá quando há alteração na sua forma e conteúdo, de maneira lícita ou ilícita.
+
+[.pair]
+====
+[.en]
+--
+Record of the fixity check of the digital component.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro da verificação da fixidade do componente digital.
+--
+====
+
+== EPRES6 Migration
+
+[.pt-h]
+EPRES6 Migração
+
+[.pair]
+====
+[.en]
+--
+Record of a migration procedure for the digital component.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro de procedimento de migração do componente digital.
+--
+====
+
+== EPRES7 Replication
+
+[.pt-h]
+EPRES7 Replicação
+
+[.pair]
+====
+[.en]
+--
+Record of a replication procedure for the digital component.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro de procedimento de replicação do componente digital.
+--
+====
+
+== EPRES8 Virus check
+
+[.pt-h]
+EPRES8 Verificação de vírus
+
+[.pair]
+====
+[.en]
+--
+Record of a virus check on the digital component.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro de verificação de vírus no componente digital.
+--
+====
+
+== EPRES9 Validation
+
+[.pt-h]
+EPRES9 Validação
+
+[.pair]
+====
+[.en]
+--
+Record of the validation of the document.
+--
+
+[.pt]
+[lang=pt]
+--
+Registro da validação do documento.
+--
+====
+
+== 6.1 Event identifier
+
+[.pt-h]
+6.1 Identificador do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event identifier
+
+|Label
+|``+earq.ePres.id+``
+
+|Definition
+|Identifier of the preservation event that is being recorded in the SIGAD.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|Should be recorded automatically by the SIGAD.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do evento
+
+|Rótulo
+|``+earq.ePres.id+``
+
+|Definição
+|Identificador do evento de preservação que está sendo registrado no SIGAD.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Deve ser registrado automaticamente pelo SIGAD.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p195]]
+== 6.2 Event type
+
+[.pt-h]
+[.pg]#p.{nbsp}195# 6.2 Tipo de evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event type
+
+|Label
+|``+earq.ePres.tipo+``
+
+|Definition
+|Categorises the type of preservation event.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|This element may take, at a minimum, the following values: +
+• Compression +
+• Decipherment +
+• Digital signature validation +
+• Hash calculation +
+• Fixity check +
+• Migration +
+• Replication +
+• Virus check +
+• Validation
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|Premis: eventType
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Tipo de evento
+
+|Rótulo
+|``+earq.ePres.tipo+``
+
+|Definição
+|Categoriza o tipo de evento de preservação.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|Este elemento poderá assumir, no mínimo, os seguintes valores: +
+• Compressão +
+• Decifração +
+• Validação de assinatura digital +
+• Cálculo __hash__ +
+• Verificação de fixidade +
+• Migração +
+• Replicação +
+• Verificação de vírus +
+• Validação
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|Premis: eventType
+
+|===
+--
+====
+
+== 6.3 Digital component
+
+[.pt-h]
+6.3 Componente digital
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Digital component
+
+|Label
+|``+earq.ePres.componenteId+``
+
+|Definition
+|Identifier of the digital component affected by the preservation event that is being recorded.
+
+|Obligation
+|O
+
+|Repeatability
+|Repeatable
+
+|Filling rule
+|The code should be obtained from the metadata element __earq.componente.id__.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|Premis: linkingObjectIdentifierValue
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Componente digital
+
+|Rótulo
+|``+earq.ePres.componenteId+``
+
+|Definição
+|Identificador do componente digital afetado pelo evento de preservação que está sendo registrado.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Repetível
+
+|Regra de preenchimento
+|O código deve ser obtido no metadado __earq.componente.id__.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|Premis: linkingObjectIdentifierValue
+
+|===
+--
+====
+
+[[p196]]
+== 6.4 Event date and time
+
+[.pt-h]
+[.pg]#p.{nbsp}196# 6.4 Data e hora do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event date and time
+
+|Label
+|``+earq.ePres.dataHora+``
+
+|Definition
+|Date and time at which the event was carried out, or at which it began.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Filling rule
+|It is advisable to follow the ISO 8601:2019 standard – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|Premis: eventDateTime
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Data e hora do evento
+
+|Rótulo
+|``+earq.ePres.dataHora+``
+
+|Definição
+|Data e hora que o evento foi realizado, ou de seu início.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Regra de preenchimento
+|É recomendável seguir o padrão da ISO 8601:2019 – __Data elements and interchange formats — Information interchange — Representation of dates and times.__
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|Premis: eventDateTime
+
+|===
+--
+====
+
+== 6.5 Agent responsible for the event
+
+[.pt-h]
+6.5 Agente responsável pelo evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Agent responsible for the event
+
+|Label
+|``+earq.ePres.agenteId+``
+
+|Definition
+|Agent responsible for the event.
+
+|Obligation
+|O
+
+|Repeatability
+|Repeatable
+
+|Filling rule
+|The identifier should be obtained from the metadata element __earq.agente.id__.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|Premis: linkingAgentIdentifierValue
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Agente responsável pelo evento
+
+|Rótulo
+|``+earq.ePres.agenteId+``
+
+|Definição
+|Agente responsável pelo evento.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Repetível
+
+|Regra de preenchimento
+|O identificador deve ser obtido no metadado __earq.agente.id__.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|Premis: linkingAgentIdentifierValue
+
+|===
+--
+====
+
+[[p197]]
+== 6.6 Event outcome
+
+[.pt-h]
+[.pg]#p.{nbsp}197# 6.6 Resultado do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event outcome
+
+|Label
+|``+earq.ePres.Resultado+``
+
+|Definition
+|Outcome of the preservation event.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Example
+|__00 [code to record that the action was completed successfully].__ +
+__CV-01 [code to record that the checksum was validated].__
+
+|Filling rule
+|A table of the possible outcomes is recommended, to standardise how the metadata element is filled in.
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|Premis: eventOutcome
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Resultado do evento
+
+|Rótulo
+|``+earq.ePres.Resultado+``
+
+|Definição
+|Resultado do evento de preservação.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Exemplo
+|__00 [código para registrar que a ação foi completada com sucesso].__ +
+__CV-01 [código para registrar que o__ checksum __foi validado].__
+
+|Regra de preenchimento
+|Recomenda-se o uso de tabela com os resultados possíveis para padronização do preenchimento do elemento de metadado.
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|Premis: eventOutcome
+
+|===
+--
+====
+
+== 6.7 Event details
+
+[.pt-h]
+6.7 Detalhes do evento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Event details
+
+|Label
+|``+earq.ePres.detalhe+``
+
+|Definition
+|Record of additional information about the preservation event.
+
+|Application note
+|The methodology and/or technology (software and hardware) used in the event may be recorded, as well as any consequences for the document.
+
+|Obligation
+|F
+
+|Repeatability
+|Repeatable
+
+|Filling rule
+|--
+
+|Requirement
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalence
+|Premis:eventDetailInformation
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Detalhes do evento
+
+|Rótulo
+|``+earq.ePres.detalhe+``
+
+|Definição
+|Registro de informações adicionais a respeito do evento de preservação.
+
+|Nota de aplicação
+|Pode se registrar a metodologia e/ou tecnologia (__software__ e __hardware__) utilizada no evento, bem como eventuais consequências no documento.
+
+|Obrigatoriedade
+|F
+
+|Repetibilidade
+|Repetível
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 / 8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+|Equivalência
+|Premis:eventDetailInformation
+
+|===
+--
+====

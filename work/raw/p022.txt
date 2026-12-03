@@ -1,0 +1,68 @@
+                                                                                             e-Arq Brasil     22
+
+
+
+
+A literatura sobre GED distingue, geralmente, as seguintes funcionalidades: captura (ou entra-
+da), armazenamento, apresentação (ou saída) e gerenciamento, e cita as tecnologias de digita-
+lização, automação de fluxos de trabalho (workflow) etc. como possibilidades, não como compo-
+nentes obrigatórios.
+
+
+Enterprise Content Management (ECM)
+
+Termo amplo para tecnologia digital, estratégias e métodos utilizados para capturar, gerir, aces-
+sar, integrar, medir e armazenar informação. Pode incluir módulos específicos para documentos
+que apoiam as atividades das organizações e ajudam no processo de tomada de decisão.
+
+Com base nestas definições, podemos tecer as seguintes considerações:
+
+• um sistema de informação pode abarcar todas as fontes de informação existentes no órgão
+     ou entidade, incluindo o sistema de gestão arquivística de documentos, biblioteca, centro de
+     documentação, serviço de comunicação e protocolo, entre outros;
+
+• um GED ou um ECM tratam os documentos de maneira compartimentada, enquanto o SIGAD
+     parte de uma concepção orgânica, qual seja, a de que os documentos possuem uma interrelação
+     que reflete as atividades da instituição que os criou. Além disso, diferentemente do SIGAD, o
+     GED ou o ECM nem sempre incorporam o conceito arquivístico de ciclo de vida9 dos documentos;
+
+• um SIGAD é um sistema informatizado de gestão arquivística de documentos e, como tal, sua con-
+     cepção tem que se dar a partir da implementação de uma política arquivística no órgão ou entidade.
+
+A especificação dos requisitos e dos metadados a serem implementados em um SIGAD será tra-
+tada na Parte II deste documento.
+
+Idealmente, a gestão arquivística dos documentos digitais deve ser realizada a partir da captura
+destes documentos em um SIGAD. No entanto, nem sempre é possível que o SIGAD capture to-
+dos os documentos da organização, que vêm sendo crescentemente produzidos e mantidos em
+sistemas de negócio.
+
+                O que é sistema de negócio?10
+
+
+                É um sistema informatizado cuja principal função é apoiar a realização de atividades es-
+                pecíficas na organização e que produzem e mantêm dados, informações e documentos
+                sobre essas atividades. Alguns exemplos são sistemas de recursos humanos, atividades
+                financeiras, acadêmicos, prontuários e informação geográfica. Tradicionalmente, esses
+                sistemas mantêm o registro das atividades na forma de tabelas de banco de dados, po-
+                dendo, em certos casos, manter documentos em forma manifestada compreensível para
+                os indivíduos, nos formatos mais diversos, como, por exemplo: pdf, txt, jpg, dwg, shp.
+
+Quando da existência de sistemas de negócio que produzem documentos digitais potencialmente
+arquivísticos,11 é fundamental que esses documentos sejam identificados, para que sejam sub-
+
+
+
+9     O ciclo de vida dos documentos se refere “às sucessivas fases por que passam os documentos de um arquivo, da sua pro-
+      dução à guarda permanente ou eliminação” (ARQUIVO NACIONAL, 2005, p. 47).
+
+10    Essa definição tomou como base o International Council on Archives. Principles and functional requirements for records
+      in electronic office environments. Recordkeeping requirements for multiple functions supported by one business system
+      (2013). Disponível em: https://www.ica.org/sites/default/files/11.%20Recordkeeping%20Requirements%20for%20
+      Multiple%20Functions%20supported%20by%20one%20Business%20System.pdf. Acesso em: 24 jan. 2020.
+
+11    Documentos arquivísticos são aqueles que registram as atividades dos órgãos ou entidades. No entanto, o simples
+      registro de ações não é suficiente para que se tenha um documento arquivístico capaz de sustentá-las. É necessário
+      que essa entidade cumpra com todas as características diplomáticas, quais sejam: ação, forma fixa, conteúdo estável,
+      relação orgânica, pessoas e contexto identificável. Eventualmente, os documentos digitais produzidos e mantidos em
+

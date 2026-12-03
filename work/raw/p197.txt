@@ -1,0 +1,77 @@
+                                                                          e-Arq Brasil     197
+
+
+
+
+6.6. 	
+     Resultado do evento
+
+
+
+ Designação        Resultado do evento
+
+
+ Rótulo            earq.ePres.Resultado
+
+
+ Definição         Resultado do evento de preservação.
+
+
+ Obrigatoriedade                                          OA
+
+
+ Repetibilidade                                        Repetível
+
+
+                   00 [código para registrar que a ação foi completada com sucesso].
+ Exemplo
+                   CV-01 [código para registrar que o checksum foi validado].
+
+ Regra de          Recomenda-se o uso de tabela com os resultados possíveis para padronização do
+ preenchimento     preenchimento do elemento de metadado.
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      Premis: eventOutcome
+
+
+
+
+6.7. 	
+     Detalhes do evento
+
+
+
+ Designação        Detalhes do evento
+
+
+ Rótulo            earq.ePres.detalhe
+
+
+ Definição         Registro de informações adicionais a respeito do evento de preservação.
+
+
+ Nota de           Pode se registrar a metodologia e/ou tecnologia (software e hardware) utilizada no
+ aplicação         evento, bem como eventuais consequências no documento.
+
+
+ Obrigatoriedade                                           F
+
+
+ Repetibilidade                                        Repetível
+
+
+ Regra de
+                   --
+ preenchimento
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      Premis:eventDetailInformation
+

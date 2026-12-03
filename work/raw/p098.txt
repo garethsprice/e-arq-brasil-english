@@ -1,0 +1,53 @@
+                                                                                e-Arq Brasil     98
+
+
+
+
+do SIGAD e a escolha de sua base tecnológica. De modo geral, recomenda-se o uso de suportes
+de alta qualidade e com previsão de vida útil adequada aos propósitos de preservação, o moni-
+toramento contínuo dos avanços tecnológicos e da degradação do suporte, a adoção de formatos
+abertos e a busca por soluções independentes de hardware, software e fornecedor.
+
+As estratégias e procedimentos de preservação devem ser bem definidos, documentados e, pe-
+riodicamente, revisados. É importante destacar que as ações de preservação são contínuas e
+devem ser implementadas desde a produção dos documentos até sua destinação final.
+
+O SIGAD pode interoperar com um Repositório Arquivístico Digital Confiável (RDC-Arq) para ar-
+mazenar documentos de guarda longa e os destinados à guarda permanente.
+
+Neste capítulo, não se pretende apresentar procedimentos de preservação preestabelecidos ou
+argumentar em favor de uma técnica específica. Os requisitos foram organizados em aspectos
+físicos, lógicos e gerais. Levando em conta esses aspectos, cada organização deve desenvolver
+e implementar sua própria estratégia de preservação de documentos arquivísticos digitais, da
+forma mais adequada à sua realidade e de acordo com sua política de preservação digital, que
+deve estar em conformidade com as diretrizes fornecidas pela instituição arquivística em sua
+esfera de competência.
+
+Destaca-se que existem requisitos de preservação funcionais e não funcionais. São considerados
+requisitos não funcionais: 8.1.1, 8.2.1, 8.2.7, 8.3.2, 8.3.3, 8.3.4 e 8.3.5.
+
+
+8.1. 	
+     Aspectos físicos
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 8.1.1         Os suportes de armazenamento de um SIGAD têm que ser acondicionados,                       O
+               manipulados e utilizados em condições ambientais compatíveis com sua vida
+               útil prevista e/ou pretendida, de acordo com as especificações técnicas do fa-
+               bricante e de entidades isentas, e com base em estatísticas de uso.
+               A vida útil pretendida de um suporte pode ser menor que sua vida útil prevista,
+               o que permite condições ambientais mais flexíveis.
+
+ 8.1.2         É altamente desejável que um SIGAD permita ao administrador especificar a                  AD
+               vida útil prevista/pretendida dos suportes.
+
+ 8.1.3         Um SIGAD tem que permitir o controle da vida útil dos suportes para auxiliar               O
+               a implementação da estratégia de atualização de suportes.
+
+ 8.1.4         É altamente desejável que um SIGAD informe, automaticamente, quais são os                  AD
+               suportes cuja vida útil se encontra perto do fim.
+

@@ -1,0 +1,58 @@
+                                                                                          e-Arq Brasil     18
+
+
+
+
+senvolvidos nos Estados Unidos, Canadá, Europa e Austrália resultaram na revisão de conceitos
+arquivísticos, na definição de diretrizes de gestão e na especificação de requisitos funcionais e
+metadados para sistemas de gestão arquivística de documentos.
+
+A gestão arquivística compreende a responsabilidade dos órgãos produtores e das instituições ar-
+quivísticas4 em assegurar que a documentação produzida seja o registro fiel das suas atividades
+e que os documentos permanentes sejam devidamente recolhidos às instituições arquivísticas.
+
+A partir da década de 1950, o conceito de gestão arquivística de documentos foi estabelecido
+nos Estados Unidos com o objetivo de racionalizar a produção documental, facilitar o acesso aos
+documentos e regular sua eliminação ou guarda permanente.
+
+No Brasil, a gestão arquivística de documentos ganhou amparo legal a partir da lei n. 8.159, de
+8 de janeiro de 1991, a Lei de Arquivos, e do decreto n. 4.073, de 3 de janeiro de 2002, que
+regulamenta a gestão de documentos na administração pública federal.
+
+O Conselho Nacional de Arquivos, criado pela lei n. 8.159/1991, tem por finalidade definir a po-
+lítica nacional de arquivos públicos e privados, e exercer orientação normativa, visando à gestão
+documental e à proteção especial aos documentos de arquivo.5 É um órgão colegiado, vinculado
+ao Arquivo Nacional, composto por plenário e câmaras técnicas. A sua presidência é do Arquivo
+Nacional, e do plenário participam representantes dos poderes Executivo, Legislativo e Judiciário
+federais, dos arquivos públicos estaduais e do Distrito Federal, dos arquivos municipais, das as-
+sociações de arquivistas, e de instituições de ensino e pesquisa, organizações ou instituições com
+atuação na área de tecnologia da informação e comunicação, arquivologia, história ou ciência da
+informação.
+
+O Sistema Nacional de Arquivos (SINAR) tem o CONARQ como órgão central e é composto pelo
+Arquivo Nacional, pelos arquivos dos poderes Executivo, Legislativo e Judiciário federais, e pelos
+arquivos estaduais, do Distrito Federal e municipais. Podem ainda integrar o SINAR as pessoas
+físicas e jurídicas de direito privado, detentoras de arquivos, mediante acordo com o CONARQ.
+O SINAR tem por finalidade implementar a política nacional de arquivos públicos e privados, em
+conformidade com as diretrizes e normas emanadas pelo CONARQ, promovendo a gestão, a pre-
+servação e o acesso às informações e aos documentos na esfera de competência dos integrantes
+do SINAR.6
+
+Foi, portanto, no âmbito do CONARQ, que a Câmara Técnica de Documentos Eletrônicos (CTDE)
+redigiu e elaborou a primeira versão do Modelo de requisitos para sistemas informatizados de
+gestão arquivística de documentos – e-ARQ Brasil, aprovado em 2009. A segunda versão é resul-
+tante de um trabalho cuidadoso de revisão, realizado no período de 2017 a 2020, no qual foram
+feitas atualizações e reorganização do conteúdo, visando a maior precisão das especificações.
+
+
+
+
+4   Entende-se por instituição arquivística aquela que tem como finalidade a custódia, o processamento técnico, a conser-
+    vação e o acesso a documentos (ARQUIVO NACIONAL, 2005, p. 27).
+
+5   Conforme art. 1º do decreto n. 4.073, de 3 de janeiro de 2002. Disponível em: http://www.planalto.gov.br/ccivil_03/
+    decreto/2002/d4073.htm. Acesso em: 24 jan. 2020.
+
+6   Conforme arts. 10 a 13 do decreto n. 4.073, de 3 de janeiro de 2002. http://www.planalto.gov.br/ccivil_03/decre-
+    to/2002/d4073.htm. Acesso em: 24 jan. 2020.
+

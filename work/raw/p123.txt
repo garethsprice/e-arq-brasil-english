@@ -1,0 +1,54 @@
+                                                                        e-Arq Brasil     123
+
+
+
+
+1.2. 	
+     Número do documento
+
+
+
+ Designação       Número do documento
+
+
+ Rótulo           earq.documento.numero
+
+
+ Definição        Número ou código alfanumérico atribuído ao documento no ato da sua produção.
+
+
+ Objetivo         Permitir a identificação precisa de um documento.
+
+
+                      Processo/dossiê
+                                                       Volume
+                            NA
+                                                         NA                      Documento
+ Aplica-se a         Ver elemento 1.5
+                                                  Ver elemento 1.7                  OA
+                   (Número de protocolo
+                                                (Número do volume)
+                       do processo)
+
+
+ Repetibilidade              -                            -                     Não repetível
+
+
+                  Em geral é uma numeração seriada correspondente a uma espécie documental, tal
+ Nota de          como memorandos, ofícios, avisos, portarias, ordens de serviço e outros.
+ aplicação
+                  Pode ser acrescido da data de produção e da sigla do órgão produtor.
+
+                  Mem.119/COAD/DIRHU;
+ Exemplos         Ofício n. 78/2008/GABIN-AN;
+                  Aviso 123/2008-SCT-PR.
+
+                  Deve, preferencialmente, ser gerado de forma automática pelo SIGAD.
+ Regra de
+ preenchimento    As instituições devem seguir normas específicas em seu âmbito de atuação ou es-
+                  fera de competência para geração desse número.
+
+ Requisito        2.1.9
+
+ Equivalência     --
+

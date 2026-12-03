@@ -1,0 +1,90 @@
+                                                                          e-Arq Brasil     171
+
+
+
+
+3.10. 	
+      Evento de contagem na idade intermediária
+
+
+ Designação        Evento de contagem na idade intermediária
+
+
+ Rótulo            earq.classe.eventoIntermediaria
+
+
+ Definição         Evento que dispara o início da contagem do prazo de guarda na idade intermediária.
+
+
+                   Apoiar o SIGAD na contagem do tempo de guarda do documento na idade inter-
+ Objetivo
+                   mediária.
+
+
+ Obrigatoriedade                                          OA
+
+
+ Repetibilidade                                      Não repetível
+
+
+ Nota de           Esse elemento é utilizado pelo SIGAD em conjunto com o elemento Prazo na idade
+ aplicação         intermediária para identificar os documentos que já atingiram o prazo previsto.
+
+                   Eventos: aprovação de contas, vigência do contrato, permanência do servidor pú-
+ Exemplos
+                   blico na instituição, conclusão do caso, trânsito em julgado.
+
+                   Preencher conforme previsto na tabela de temporalidade e destinação de documentos.
+ Regra de
+ preenchimento     Quando o evento não for especificado, considera-se a transferência como evento
+                   de início da contagem do prazo de guarda.
+
+
+ Requisito         1.2.2
+
+
+ Equivalência      --
+
+
+
+3.11. 	
+      Destinação final
+
+
+ Designação        Destinação final
+
+
+ Rótulo            earq.classe.destinacao
+
+
+ Definição         Destinação final prevista para o documento: preservação ou eliminação.
+
+
+ Objetivo          Apoiar o SIGAD na produção das listagens de eliminação e de recolhimento.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                      Não repetível
+
+
+ Nota de
+                   --
+ aplicação
+
+
+ Exemplos          --
+
+
+                   Preencher conforme previsto na tabela de temporalidade e destinação de docu-
+ Regra de          mentos.
+ preenchimento
+                   Valores previstos: eliminação ou preservação.
+
+
+ Requisito         1.2.2
+
+
+ Equivalência      --
+

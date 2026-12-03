@@ -1,0 +1,1726 @@
+= Metadata
+:title-pt: Metadados
+:page-toclevels: 2
+
+[[p111]]
+[.pair]
+====
+[.en]
+--
+The approach adopted in this work was based on the definition of the term metadata as “structured data that describe and make it possible to find, manage, understand and/or preserve records over time”.
+--
+
+[.pt]
+[lang=pt]
+--
+A concepção adotada neste trabalho baseou-se na definição do termo metadado como “dados estruturados que descrevem e permitem encontrar, gerenciar, compreender e/ou preservar documentos arquivísticos ao longo do tempo”.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The premises that guided the creation of this metadata scheme were:
+
+* complementing the SIGAD requirements, covering the identification of documents (simple documents, case files (__processos__) or dossiers, which may be in non-digital, hybrid or digital format) and the actions for managing their life cycle;
+* reusing metadata elements from similar schemes already established by national and international organisations, with a view to ensuring the interoperability of systems. We chose to align with the model under development by the Working Group on the e-Government Metadata Standard (e-PMG), part of the e-Government Interoperability Standards (e-PING).
+--
+
+[.pt]
+[lang=pt]
+--
+As premissas que nortearam a elaboração deste esquema de metadados foram:
+
+* a complementação dos requisitos do SIGAD, compreendendo a identificação de documentos (documentos simples, processos ou dossiês, que podem se apresentar em formato não digital, híbrido ou digital) e as ações de gerenciamento do seu ciclo de vida;
+* o aproveitamento de elementos de metadados de esquemas similares já consagrados por organismos nacionais e internacionais, visando assegurar a interoperabilidade dos sistemas. Optamos por nos aproximar do modelo em desenvolvimento pelo Grupo de Trabalho de Padrão de Metadados do Governo Eletrônico (e-PMG), integrante dos Padrões de Interoperabilidade de Governo Eletrônico (e-PING).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In this second version of e-ARQ Brasil the organisation of the metadata was changed, mainly with regard to the class metadata and to the recording of events.
+--
+
+[.pt]
+[lang=pt]
+--
+Nessa segunda versão do e-ARQ Brasil a organização dos metadados foi alterada, principalmente com relação aos metadados de classe e no que diz respeito ao registro dos eventos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The class metadata were separated into “Class identification” and “Class management events”. The former concern the information relating to each class, including the information related to the scheduled retention period and disposition. The latter concern the changes made to each class, such as a change of subordination, a change of retention period etc.
+--
+
+[.pt]
+[lang=pt]
+--
+Os metadados de classe foram separados em “Identificação da classe” e “Eventos de gerenciamento da classe”. Os primeiros dizem respeito às informações relativas a cada classe, incluindo as relacionadas a prazo de guarda e destinação previstos. Os segundos dizem respeito às alterações realizadas em cada classe, tais como, mudança de subordinação, mudança de prazo de guarda etc.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The metadata relating to events (life-cycle management, case-file management, class management and preservation) were structured so as to record a set of information about each event carried out/controlled by the SIGAD, which identify the event, the agent responsible for it and the outcomes or consequences of the event. For each group of events, the types of event to be recorded in metadata were also listed. This modelling was based on the proposal presented in the PREMIS data dictionary.
+--
+
+[.pt]
+[lang=pt]
+--
+Os metadados relativos aos eventos (gestão do ciclo de vida, gestão do processo, gerenciamento de classe e preservação) foram estruturados de maneira a registrar um conjunto de informações relativas a cada evento realizado/controlado pelo SIGAD, que identificam o evento, o agente responsável por ele e os resultados ou consequências do evento. Para cada grupo de eventos foram também listados os tipos de eventos previstos para registro em metadados. Essa modelagem baseou-se na proposta apresentada no dicionário de dados do PREMIS.
+--
+====
+
+[[p112]]
+== Methodology
+
+[.pt-h]
+[.pg]#p.{nbsp}112# Metodologia
+
+[.pair]
+====
+[.en]
+--
+The specification of this metadata scheme involved four stages:
+
+* identification of the metadata referred to in e-ARQ Brasil;
+* supplementing the metadata on the basis of standards and bibliographic references from the fields of archival science and diplomatics;
+* comparison of the initial survey with similar national and international metadata schemes, norms and standards;
+* analysis, definition and approval of the scheme.
+--
+
+[.pt]
+[lang=pt]
+--
+A especificação deste esquema de metadados envolveu quatro etapas:
+
+* identificação dos metadados referidos no e-ARQ Brasil;
+* complementação dos metadados a partir de normas e referências bibliográficas das áreas de arquivologia e diplomática;
+* confronto do levantamento inicial com esquemas, normas e padrões de metadados semelhantes, nacionais e internacionais;
+* análise, definição e aprovação do esquema.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The starting point of the initial survey was the identification of the metadata referred to in e-ARQ Brasil itself, in particular in the description of the stages of records management in Part I, and in the functional and non-functional requirements of the SIGAD in Part II. This survey was limited to the functional aspects of the organisation of records (classification scheme and maintenance of documents); routing and workflow; capture; appraisal and disposition of documents; searching, retrieval and presentation of documents; security; storage; preservation; and administrative functions.
+--
+
+[.pt]
+[lang=pt]
+--
+O levantamento inicial teve como ponto de partida a identificação dos metadados referidos no próprio e-ARQ Brasil, em especial na descrição das etapas da gestão arquivística, constante da Parte I, e nos requisitos funcionais e não funcionais do SIGAD, da Parte II. Esse levantamento limitou-se aos aspectos funcionais de organização de documentos arquivísticos (plano de classificação e manutenção dos documentos); tramitação e fluxo de trabalho; captura; avaliação e destinação de documentos; pesquisa, localização e apresentação de documentos; segurança; armazenamento; preservação; e funções administrativas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Research into the Brazilian rules that regulate registry services made it possible to supplement the definition of elements related to the identification and management of case files and dossiers. Bibliographic references from the fields of archival science and diplomatics provided input for the identification and description of metadata elements, such as writer, originator, interested party, joining etc. In the revision of this second version, the following references were consulted:
+
+* __Dicionário brasileiro de terminologia arquivística__ [Brazilian Dictionary of Archival Terminology], National Archives of Brazil, 2005;
+* __Dicionário de terminologia arquivística__ [Dictionary of Archival Terminology], Association of Brazilian Archivists – São Paulo Regional Branch, 1996;
+* __Manual de gestão de processos e de expedientes no âmbito da Universidade Estadual de Campinas__ [Manual for the management of case files and official correspondence at the State University of Campinas], State University of Campinas;
+* Interministerial Ordinance MJ/MP n. 1.677, of 7 October 2015, which defines the general procedures for carrying out registry activities in the bodies and entities of the federal public administration;
+* Requisitos para apoiar a presunção de autenticidade de documentos arquivísticos eletrônicos [Requirements supporting the presumption of authenticity of electronic records], InterPARES, 2006;
+* __Norma geral internacional de descrição arquivística – ISAD(G)__ [General International Standard Archival Description], International Council on Archives, 1999.
+--
+
+[.pt]
+[lang=pt]
+--
+Pesquisas feitas em normas brasileiras que regulamentam serviços de protocolo permitiram complementar a definição de elementos relacionados à identificação e ao gerenciamento de processos e dossiês. Referências bibliográficas das áreas de arquivologia e diplomática forneceram subsídios para a identificação e descrição de elementos de metadados, tais como redator, originador, interessado, juntada etc. Na revisão desta segunda versão, foram consultadas as seguintes referências:
+
+* __Dicionário brasileiro de terminologia arquivística__, Arquivo Nacional, 2005;
+* __Dicionário de terminologia arquivística__, Associação dos Arquivistas Brasileiros – Núcleo Regional de São Paulo, 1996;
+* __Manual de gestão de processos e de expedientes no âmbito da Universidade Estadual de Campinas__, Universidade Estadual de Campinas;
+* Portaria interministerial MJ/MP n. 1.677, de 7 de outubro de 2015, que define os procedimentos gerais para o desenvolvimento das atividades de protocolo no âmbito dos órgãos e entidades da administração pública federal;
+* Requisitos para apoiar a presunção de autenticidade de documentos arquivísticos eletrônicos, InterPARES, 2006;
+* __Norma geral internacional de descrição arquivística – ISAD(G)__, Conselho Internacional de Arquivos, 1999.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+National and international schemes, norms and standards were used as references, and those aimed at records management were compared directly with the initial survey of metadata, in order to identify similarities and the appropriate reuse of definitions. The main ones used were:
+
+* ABNT NBR ISO 23081-1:2019 – Informação e documentação – Processos de gestão de documentos de arquivo – Metadados para documentos de arquivo [Information and documentation – Records management processes – Metadata for records];
+* ISO 15836:2017 – Dublin Core metadata element, set. 2017;
+* e-Government metadata standard – e-GMS, United Kingdom, v. 3.0, 2004;
+* Metainformação para interoperabilidade [Metainformation for Interoperability] of Portugal – MIP, 2006;
+* Model requirements for the management of electronic records – MoReq 2, 2007;
+* {empty}[.pg]##p.{nbsp}113##e-Government Metadata Standard – e-PMG, Brazil;
+* PREMIS – Data dictionary for preservation metadata, version 3, 2015.
+--
+
+[.pt]
+[lang=pt]
+--
+Esquemas, normas e padrões nacionais e internacionais foram usados como referência, e aqueles voltados para a gestão arquivística de documentos, confrontados, diretamente, com o levantamento inicial de metadados, a fim de identificar as semelhanças e o oportuno aproveitamento de definições. Foram utilizados, principalmente:
+
+* ABNT NBR ISO 23081-1:2019 – Informação e documentação – Processos de gestão de documentos de arquivo – Metadados para documentos de arquivo;
+* ISO 15836:2017 – Dublin Core metadata element, set. 2017;
+* e-Government metadata standard – e-GMS, United Kingdom, v. 3.0, 2004;
+* Metainformação para interoperabilidade de Portugal – MIP, 2006;
+* Model requirements for the management of electronic records – MoReq 2, 2007;
+* {empty}[.pg]##p.{nbsp}113##Padrão de Metadados do Governo Eletrônico – e-PMG, Brasil;
+* PREMIS – Data dictionary for preservation metadata, version 3, 2015.
+--
+====
+
+== Organisation of the metadata scheme
+
+[.pt-h]
+Organização do esquema de metadados
+
+[.pair]
+====
+[.en]
+--
+Metadata were defined for the entities: __document__ (document, volume and case file/dossier), __life-cycle management event__, __case file/dossier management event__, __class__, __class management event__, __digital component__, __preservation event__ and __agent__.
+--
+
+[.pt]
+[lang=pt]
+--
+Foram definidos metadados para as entidades: __documento__ (documento, volume e processo/dossiê), __evento de gestão do ciclo de vida__, __evento de gestão de processos/dossiês__, __classe__, __evento de gerenciamento de classe__, __componente digital__, __evento de preservação__ e __agente__.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Below is a model that represents these entities and their relationships in simplified form. The Entity-Relationship Model (MER) drawn up from the metadata scheme, in greater detail, is given in an annex.
+--
+
+[.pt]
+[lang=pt]
+--
+A seguir apresenta-se um modelo que representa estas entidades e seus relacionamentos de forma simplificada. Anexo encontra-se o Modelo de Entidades e Relacionamentos (MER) elaborado, a partir do esquema de metadados, com maior nível de detalhe.
+--
+====
+
+[.pair.fig]
+====
+[.en]
+--
+++++
+<pre class="mermaid">
+flowchart TD
+  en_EGC["Class&lt;br/&gt;management&lt;br/&gt;event"] --- en_CL["CLASS"]
+  en_CL --- en_PROC["Case file"]
+  en_CL --- en_DOC["Document"]
+  en_PROC --- en_VOL["Volume"]
+  en_VOL --- en_DOC
+  en_DOC --- en_CD["Digital component"]
+  en_PROC --- en_EGP["Case file/dossier&lt;br/&gt;management event"]
+  en_DOC --- en_EGP
+  en_PROC --- en_ECV["Life-cycle&lt;br/&gt;management event"]
+  en_DOC --- en_ECV
+  en_CD --- en_EPR["Preservation&lt;br/&gt;event"]
+  en_EGC --- en_AG["CLASS"]
+  en_EGP --- en_AG
+  en_ECV --- en_AG
+  en_EPR --- en_AG
+</pre>
+++++
+--
+
+[.pt]
+[lang=pt]
+--
+++++
+<pre class="mermaid">
+flowchart TD
+  pt_EGC["Evento de&lt;br/&gt;gerenciamento de&lt;br/&gt;classe"] --- pt_CL["CLASSE"]
+  pt_CL --- pt_PROC["Processo"]
+  pt_CL --- pt_DOC["Documento"]
+  pt_PROC --- pt_VOL["Volume"]
+  pt_VOL --- pt_DOC
+  pt_DOC --- pt_CD["Componente digital"]
+  pt_PROC --- pt_EGP["Evento de gestão&lt;br/&gt;do processo/dossiê"]
+  pt_DOC --- pt_EGP
+  pt_PROC --- pt_ECV["Evento de gestão&lt;br/&gt;do ciclo de vida"]
+  pt_DOC --- pt_ECV
+  pt_CD --- pt_EPR["Evento de&lt;br/&gt;preservação"]
+  pt_EGC --- pt_AG["CLASSE"]
+  pt_EGP --- pt_AG
+  pt_ECV --- pt_AG
+  pt_EPR --- pt_AG
+</pre>
+++++
+--
+====
+
+[.pair]
+====
+[.en]
+--
+This model should be understood as follows:footnote:[__Translator’s note:__ In the printed diagram the bottom-left box is labelled “CLASSE” (class), but it is linked to all four event boxes, which is the role the text below gives to the agent; it is probably a misprint for “AGENTE” (agent). It is transcribed as printed.]
+--
+
+[.pt]
+[lang=pt]
+--
+Este modelo deve ser entendido da seguinte maneira:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Document** refers to the document that has been captured by the SIGAD, that is, declared as a record and incorporated into the system by means of registration, classification, filing etc. This is the most important entity of a SIGAD.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento** refere-se ao documento que foi capturado pelo SIGAD, isto é, declarado como arquivístico e incorporado ao sistema por meio de registro, classificação, arquivamento etc. Esta é a entidade mais importante de um SIGAD.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Records are related to one another, forming aggregations called case files or dossiers. Records may be classified and managed in two ways: aggregated in case files or dossiers, or individually (document by document).
+--
+
+[.pt]
+[lang=pt]
+--
+Documentos arquivísticos relacionam-se entre si, formando agregações, denominadas processos ou dossiês. Os documentos arquivísticos podem ser classificados e gerenciados de duas formas: agregados em processos ou dossiês ou individualmente (documento a documento).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Case files/dossiers, in turn, may be divided into volumes. This practice originates in non-digital documents, so that volumes are of a size and weight that are easy to handle. In the case of digital documents, this practice may prove appropriate in situations where division into volumes makes it easier to handle the case files/dossiers, for example in selection, transfer and other activities.
+--
+
+[.pt]
+[lang=pt]
+--
+Os processos/dossiês, por sua vez, podem ser divididos em volumes. Esta prática tem origem nos documentos não digitais, de forma a possibilitar que os volumes tenham tamanho e peso de fácil manejo. No caso dos documentos digitais, tal prática pode se mostrar apropriada em situações em que a divisão em volumes facilite a manipulação dos processos/dossiês, como, por exemplo, nas atividades de seleção, transferência etc.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In general, most __case files/dossiers__ do not have more than one __volume__. In this case, the concept of __volume__ is transparent to users.
+--
+
+[.pt]
+[lang=pt]
+--
+Em geral, a maior parte dos __processos/dossiês__ não apresenta mais de um __volume__. Neste caso, o conceito de __volume__ é transparente para os usuários.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+__Records__ are:
+
+* stored in a __volume__ of a __case file/dossier__; or classified directly in some __class__.
+* Every record must be related to a volume or to a class at the moment of capture into the SIGAD.
+* {empty}[.pg]##p.{nbsp}114##Every digital record is made up of one or more digital components.
+* Over the life cycle, a series of events occurs to the document, and they should be recorded in the SIGAD. Each record is related to a series of life-cycle management events and case-file management events.
+--
+
+[.pt]
+[lang=pt]
+--
+Os __documentos arquivísticos__ são:
+
+* armazenados em um __volume__ de um __processo/dossiê__; ou classificados diretamente em alguma __classe__.
+* Todo documento arquivístico tem que ser relacionado a um volume ou a uma classe no momento da captura para o SIGAD.
+* {empty}[.pg]##p.{nbsp}114##Todo documento arquivístico digital é composto por um ou mais componentes digitais.
+* Ao longo do ciclo de vida, uma série de eventos ocorre no documento, e eles devem ser registrados no SIGAD. Cada documento arquivístico está relacionado a uma série de eventos de gestão do ciclo de vida e eventos de gestão de processos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Life-cycle management event** refers to the management actions that occur to records over their life cycle, such as capture, classification, declassification, destruction, transfer, transfer to permanent custody, among others.
+
+* A life-cycle management event is related to the document and to the agent responsible for the action.
+--
+
+[.pt]
+[lang=pt]
+--
+**Evento de gestão do ciclo de vida** refere-se às ações de gestão que ocorrem com os documentos arquivísticos ao longo de seu ciclo de vida, como captura, classificação, desclassificação, eliminação, transferência, recolhimento, entre outros.
+
+* Evento de gestão do ciclo de vida relaciona-se com o documento e com o agente responsável pela ação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Case file/dossier management event** refers to the registry procedures carried out on case files, such as opening of a volume/case file/dossier, closure of a volume/case file/dossier, routing, joining, detachment, removal of documents, splitting, among others.
+
+* A case file/dossier management event is related to the document (when applicable), to the case file and to the agent responsible for the action.
+--
+
+[.pt]
+[lang=pt]
+--
+**Evento de gestão dos processos/dossiês** refere-se aos procedimentos de protocolo realizados com os processos, como abertura de volume/processo/dossiê, encerramento de volume/processo/dossiê, tramitação, juntada, desapensação, desentranhamento, desmembramento, entre outros.
+
+* Evento de gestão dos processos/dossiês relaciona-se com o documento (quando aplicável), com o processo, e com o agente responsável pela ação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Class** refers to the various levels of aggregation of the classification scheme: classes, subclasses, groups and subgroups, which are organised hierarchically. A classification scheme is made up of a hierarchy of classes, subclasses, groups and subgroups in a tree structure, which may be identified by codes. In the context of e-ARQ Brasil, the class entity refers generically to the levels mentioned. Thus, when a requirement deals with the class, all the levels of the classification scheme are being considered.
+--
+
+[.pt]
+[lang=pt]
+--
+**Classe** refere-se aos diversos níveis de agregação do plano de classificação: classes, subclasses, grupos e subgrupos, que são organizados de forma hierárquica. Um plano de classificação é composto por uma hierarquia de classes, subclasses, grupos, subgrupos numa estrutura de árvore, que podem ser identificados por códigos. No contexto do e-ARQ Brasil, a entidade classe refere-se, de forma genérica, aos níveis citados. Assim, quando um requisito trata da classe, estão sendo considerados todos os níveis do plano de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Each class also has associated with it information about the retention and the scheduled disposition of the documents classified in it.
+--
+
+[.pt]
+[lang=pt]
+--
+Em cada classe estão também associadas informações a respeito da temporalidade e da destinação prevista para os documentos nela classificados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A __class__ that has other __classes__ subordinate to it must not contain __case files/dossiers__ or __records__.
+--
+
+[.pt]
+[lang=pt]
+--
+Uma __classe__ que tenha outras __classes__ a ela subordinadas não pode conter __processos/dossiês__ ou __documentos arquivísticos__.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+All changes made to the classification scheme and to the retention and disposition schedule should be recorded in the class management events.
+--
+
+[.pt]
+[lang=pt]
+--
+Todas as alterações ocorridas no plano de classificação e na tabela de temporalidade e destinação devem ficar registradas nos eventos de gerenciamento de classe.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Classes are related to:
+
+* other __classes__ subordinate to them; or
+* __case file/dossier__; and/or
+* records; and
+* class management event.
+--
+
+[.pt]
+[lang=pt]
+--
+As classes estão relacionadas a:
+
+* outras __classes__ a ela subordinadas; ou
+* __processo/dossiê__; e/ou
+* documentos arquivísticos; e
+* evento de gerenciamento de classe.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Class management event** refers to the actions of maintaining the classification code and the retention and disposition schedule, which involve changing the attributes of classes, such as: change of class name, change of subordination, change of scheduled retention, among others.
+
+* A class management event is related to the class and to the agent responsible for the action.
+--
+
+[.pt]
+[lang=pt]
+--
+**Evento de gerenciamento de classe** refere-se às ações de manutenção do código de classificação e da tabela de temporalidade e destinação de documentos, que implicam a alteração dos atributos das classes, tais como: alteração de nome da classe, alteração de subordinação, alteração de temporalidade prevista, dentre outros.
+
+* Evento de gerenciamento de classe relaciona-se com a classe e o agente responsável pela ação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital component** refers to the digital objects that make up the digital record. In general terms, digital components can be said to be the computer files that contain the information on content, form and composition needed to present the record.
+--
+
+[.pt]
+[lang=pt]
+--
+**Componente digital** refere-se aos objetos digitais que compõem o documento arquivístico digital. De modo geral, pode-se dizer que componentes digitais são os arquivos de computador que contêm as informações de conteúdo, forma e composição necessárias à apresentação do documento arquivístico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A series of preservation events occurs to digital components to allow continued access over time, and it should be recorded by the SIGAD.
+
+* {empty}[.pg]##p.{nbsp}115##Each document is related to one or more digital components.
+* Each digital component is related to a series of preservation events.
+--
+
+[.pt]
+[lang=pt]
+--
+Uma série de eventos de preservação ocorre nos componentes digitais para permitir o acesso continuado ao longo do tempo e deve ser registrada pelo SIGAD.
+
+* {empty}[.pg]##p.{nbsp}115##Cada documento está relacionado a um ou mais componentes digitais.
+* Cada componente digital está relacionado a uma série de eventos de preservação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Preservation event** refers to the preservation actions carried out on digital components, such as migration (refreshing, conversion), compression, validation, decipherment.
+
+* A preservation event is related to the digital component and to the agent responsible for the preservation action.
+--
+
+[.pt]
+[lang=pt]
+--
+**Evento de preservação** refere-se às ações de preservação realizadas nos componentes digitais, tais como migração (atualização, conversão), compressão, validação, decifração.
+
+* Evento de preservação relaciona-se com o componente digital e com o agente responsável pela ação de preservação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Agent** refers to the users who access the SIGAD.
+
+* An agent is related to the life-cycle management event for which it was responsible.
+* An agent is related to the case file/dossier management event for which it was responsible.
+* An agent is related to the preservation event for which it was responsible.
+* An agent is related to the class management event for which it was responsible.
+--
+
+[.pt]
+[lang=pt]
+--
+**Agente** refere-se aos usuários que acessam o SIGAD.
+
+* Agente relaciona-se com o evento de gestão do ciclo de vida pelo qual foi responsável.
+* Agente relaciona-se com o evento de gestão dos processos/dossiês pelo qual foi responsável.
+* Agente relaciona-se com o evento de preservação pelo qual foi responsável.
+* Agente relaciona-se com o evento de gerenciamento de classe pelo qual foi responsável.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The digital record is the presentation, in a format accessible to a human being or to a system, of one or several digital components that are related to one another. In addition, as mentioned above, digital records are related to one another, forming conceptual aggregations, that is, case files and dossiers. A case file or dossier may contain one or more volumes. A volume may contain one or more documents. Each document is made up of one or more digital components.
+--
+
+[.pt]
+[lang=pt]
+--
+O documento arquivístico digital é a apresentação, em formato acessível ao ser humano ou a um sistema, de um ou vários componentes digitais que estão relacionados entre si. Além disso, como mencionado acima, os documentos arquivísticos digitais relacionam-se formando agregações conceituais, isto é, processos e dossiês. Um processo ou dossiê pode conter um ou mais volumes. Um volume pode conter um ou mais documentos. Cada documento é composto por um ou mais componentes digitais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The drawing below illustrates the relationships between records, and between a record and its digital components.
+--
+
+[.pt]
+[lang=pt]
+--
+O desenho a seguir ilustra os relacionamentos entre documentos arquivísticos e entre um documento arquivístico e seus componentes digitais.
+--
+====
+
+[.pair.fig]
+====
+[.en]
+--
+++++
+<pre class="mermaid">
+flowchart TD
+  en_P["CASE FILE/DOSSIER"] --&gt; en_V1["Volume 1"]
+  en_P --&gt; en_V2["Volume 2"]
+  en_P ~~~ en_VX["..."]
+  en_P --&gt; en_V3["Volume 3"]
+  en_V1 --&gt; en_D11["DOC. 1"]
+  en_V1 ~~~ en_D1X["..."]
+  en_V1 --&gt; en_D12["DOC. 2"]
+  en_V2 --&gt; en_D21["DOC. 1"]
+  en_V2 ~~~ en_D2X["..."]
+  en_V2 --&gt; en_D2A["DOC. a"]
+  en_V3 --&gt; en_D31["DOC. 1"]
+  en_V3 ~~~ en_D3X["..."]
+  en_V3 --&gt; en_D3A["DOC. a"]
+  en_D11 --&gt; en_CA["DIGITAL&lt;br/&gt;COMPONENT a"]
+  en_D11 --&gt; en_CB["DIGITAL&lt;br/&gt;COMPONENT b"]
+  en_D21 --&gt; en_CC["DIGITAL&lt;br/&gt;COMPONENT c"]
+  en_D21 --&gt; en_CDd["DIGITAL&lt;br/&gt;COMPONENT d"]
+  en_D2A ~~~ en_CE["DIGITAL&lt;br/&gt;COMPONENT e"]
+  en_D31 --&gt; en_CF["DIGITAL&lt;br/&gt;COMPONENT f"]
+  en_D3A --&gt; en_CH["DIGITAL&lt;br/&gt;COMPONENT h"]
+  en_D3A ~~~ en_CX["..."]
+  en_D3A --&gt; en_CN["DIGITAL&lt;br/&gt;COMPONENT n"]
+</pre>
+++++
+--
+
+[.pt]
+[lang=pt]
+--
+++++
+<pre class="mermaid">
+flowchart TD
+  pt_P["PROCESSO/DOSSIÊ"] --&gt; pt_V1["Volume 1"]
+  pt_P --&gt; pt_V2["Volume 2"]
+  pt_P ~~~ pt_VX["..."]
+  pt_P --&gt; pt_V3["Volume 3"]
+  pt_V1 --&gt; pt_D11["DOC. 1"]
+  pt_V1 ~~~ pt_D1X["..."]
+  pt_V1 --&gt; pt_D12["DOC. 2"]
+  pt_V2 --&gt; pt_D21["DOC. 1"]
+  pt_V2 ~~~ pt_D2X["..."]
+  pt_V2 --&gt; pt_D2A["DOC. a"]
+  pt_V3 --&gt; pt_D31["DOC. 1"]
+  pt_V3 ~~~ pt_D3X["..."]
+  pt_V3 --&gt; pt_D3A["DOC. a"]
+  pt_D11 --&gt; pt_CA["COMPONENTE&lt;br/&gt;DIGITAL a"]
+  pt_D11 --&gt; pt_CB["COMPONENTE&lt;br/&gt;DIGITAL b"]
+  pt_D21 --&gt; pt_CC["COMPONENTE&lt;br/&gt;DIGITAL c"]
+  pt_D21 --&gt; pt_CDd["COMPONENTE&lt;br/&gt;DIGITAL d"]
+  pt_D2A ~~~ pt_CE["COMPONENTE&lt;br/&gt;DIGITAL e"]
+  pt_D31 --&gt; pt_CF["COMPONENTE&lt;br/&gt;DIGITAL f"]
+  pt_D3A --&gt; pt_CH["COMPONENTE&lt;br/&gt;DIGITAL h"]
+  pt_D3A ~~~ pt_CX["..."]
+  pt_D3A --&gt; pt_CN["COMPONENTE&lt;br/&gt;DIGITAL n"]
+</pre>
+++++
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The metadata elements are grouped according to the following structure:
+--
+
+[.pt]
+[lang=pt]
+--
+Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
+--
+====
+
+[[p116]]
+=== 1 Document
+
+[.pt-h]
+[.pg]#p.{nbsp}116# 1 Documento
+
+[.pair]
+====
+[.en]
+--
+* 1.1 Document identifier
+* 1.2 Document number
+* 1.3 Registry number
+* 1.4 Case file/dossier identifier
+* 1.5 Case file registry number
+* 1.6 Volume identifier
+* 1.7 Volume number
+* 1.8 Medium type
+* 1.9 Status
+* 1.10 Version identifier
+* 1.11 Title
+* 1.12 Description
+* 1.13 Subject
+* 1.14 Author
+* 1.15 Addressee
+* 1.16 Originator
+* 1.17 Writer
+* 1.18 Interested party
+* 1.19 Digital component identifier
+* 1.20 Genre
+* 1.21 Species
+* 1.22 Type
+* 1.23 Language
+* 1.24 Number of sheets
+* 1.25 Sequential numbering of documents
+* 1.26 Indication of annexes
+* 1.27 Indication of annotation
+* 1.28 Unit responsible for carrying out the action
+* 1.29 Relationship with other documents
+* 1.30 Access levels
+* 1.31 Expected declassification
+* 1.32 Date of creation
+* 1.33 Place of creation
+* 1.34 Class
+* 1.35 Scheduled disposition
+* 1.36 Retention period
+* 1.37 Location
+--
+
+[.pt]
+[lang=pt]
+--
+* 1.1 Identificador do documento
+* 1.2 Número do documento
+* 1.3 Número do protocolo
+* 1.4 Identificador do processo/dossiê
+* 1.5 Número de protocolo do processo
+* 1.6 Identificador do volume
+* 1.7 Número do volume
+* 1.8 Tipo de meio
+* 1.9 Status
+* 1.10 Identificador de versão
+* 1.11 Título
+* 1.12 Descrição
+* 1.13 Assunto
+* 1.14 Autor
+* 1.15 Destinatário
+* 1.16 Originador
+* 1.17 Redator
+* 1.18 Interessado
+* 1.19 Identificador do componente digital
+* 1.20 Gênero
+* 1.21 Espécie
+* 1.22 Tipo
+* 1.23 Idioma
+* 1.24 Quantidade de folhas
+* 1.25 Numeração sequencial dos documentos
+* 1.26 Indicação de anexos
+* 1.27 Indicação de anotação
+* 1.28 Unidade responsável pela execução da ação
+* 1.29 Relação com outros documentos
+* 1.30 Níveis de acesso
+* 1.31 Previsão de desclassificação
+* 1.32 Data de produção
+* 1.33 Local de produção
+* 1.34 Classe
+* 1.35 Destinação prevista
+* 1.36 Prazo de guarda
+* 1.37 Localização
+--
+====
+
+[[p117]]
+=== 2 Management event
+
+[.pt-h]
+[.pg]#p.{nbsp}117# 2 Evento de gestão
+
+[.pair]
+====
+[.en]
+--
+* 2.1 Life-cycle management events
+** 2.1.1 Event identifier
+** 2.1.2 Event type
+** 2.1.3 Case file/dossier identifier
+** 2.1.4 Document identifier
+** 2.1.5 Batch identifier
+** 2.1.6 Event date and time
+** 2.1.7 Agent responsible for the event
+** 2.1.8 Event detail
+* 2.2 Case file/dossier management events
+** 2.2.1 Event identifier
+** 2.1.2 Event type
+** 2.1.3 Case file identifier
+** 2.1.4 Volume identifier
+** 2.1.5 Event date and time
+** 2.1.6 Agent responsible for the event
+** 2.1.7 Document identifier
+--
+
+[.pt]
+[lang=pt]
+--
+* 2.1 Eventos de gestão do ciclo de vida
+** 2.1.1 Identificador do evento
+** 2.1.2 Tipo de evento
+** 2.1.3 Identificador do processo/dossiê
+** 2.1.4 Identificador do documento
+** 2.1.5 Identificador do lote
+** 2.1.6 Data e hora do evento
+** 2.1.7 Agente responsável pelo evento
+** 2.1.8 Detalhe do evento
+* 2.2 Eventos de gestão do processo/dossiê
+** 2.2.1 Identificador do evento
+** 2.1.2 Tipo do evento
+** 2.1.3 Identificador do processo
+** 2.1.4 Identificador do volume
+** 2.1.5 Data e hora do evento
+** 2.1.6 Agente responsável pelo evento
+** 2.1.7 Identificador do documento
+--
+====
+
+=== 3 Class
+
+[.pt-h]
+3 Classe
+
+[.pair]
+====
+[.en]
+--
+* 3.1 Class identifier
+* 3.2 Class name
+* 3.3 Class code
+* 3.4 Class subordination
+* 3.5 Indication of permission for use
+* 3.6 Indication of active/inactive class
+* 3.7 Retention period in the current phase
+* 3.8 Counting event in the current phase
+* 3.9 Retention period in the intermediate phase
+* 3.10 Counting event in the intermediate phase
+* 3.11 Final disposition
+* 3.12 Secrecy associated with the class
+* 3.13 Remarks
+--
+
+[.pt]
+[lang=pt]
+--
+* 3.1 Identificador da classe
+* 3.2 Nome da classe
+* 3.3 Código da classe
+* 3.4 Subordinação da classe
+* 3.5 Indicação de permissão de uso
+* 3.6 Indicação de classe ativa/inativa
+* 3.7 Prazo na idade corrente
+* 3.8 Evento de contagem na idade corrente
+* 3.9 Prazo na idade intermediária
+* 3.10 Evento de contagem na idade intermediária
+* 3.11 Destinação final
+* 3.12 Sigilo associado à classe
+* 3.13 Observação
+--
+====
+
+[[p118]]
+=== 4 Class management events
+
+[.pt-h]
+[.pg]#p.{nbsp}118# 4 Eventos de gerenciamento de classe
+
+[.pair]
+====
+[.en]
+--
+* 4.1 Event identifier
+* 4.2 Event type
+* 4.3 Affected class identifier
+* 4.4 Event date and time
+* 4.5 Agent responsible for the event
+* 4.6 Previous attribute value
+--
+
+[.pt]
+[lang=pt]
+--
+* 4.1 Identificador do evento
+* 4.2 Tipo do evento
+* 4.3 Identificador da classe afetada
+* 4.4 Data e hora do evento
+* 4.5 Agente responsável pelo evento
+* 4.6 Valor anterior do atributo
+--
+====
+
+=== 5 Digital component
+
+[.pt-h]
+5 Componente digital
+
+[.pair]
+====
+[.en]
+--
+* 5.1 Digital component identifier
+* 5.2 Original name
+* 5.3 Size
+* 5.4 Creating software
+* 5.5 Composition level
+* 5.6 Inhibitor
+* 5.7 File format
+* 5.8 Location
+* 5.9 Medium
+* 5.10 Software dependency
+* 5.11 Hardware dependency
+* 5.12 Other dependencies
+* 5.13 Relationship with other digital components
+* 5.14 Fixity
+* 5.15 Digital signature
+--
+
+[.pt]
+[lang=pt]
+--
+* 5.1 Identificador do componente digital
+* 5.2 Nome original
+* 5.3 Tamanho
+* 5.4 Software de criação
+* 5.5 Nível de composição
+* 5.6 Inibidor
+* 5.7 Formato de arquivo
+* 5.8 Localização
+* 5.9 Suporte
+* 5.10 Dependência de software
+* 5.11 Dependência de hardware
+* 5.12 Outras dependências
+* 5.13 Relação com outros componentes digitais
+* 5.14 Fixidade
+* 5.15 Assinatura digital
+--
+====
+
+=== 6 Preservation event
+
+[.pt-h]
+6 Evento de preservação
+
+[.pair]
+====
+[.en]
+--
+* 6.1 Event identifier
+* 6.2 Event type
+* 6.3 Digital component identification
+* 6.4 Event date and time
+* 6.5 Agent responsible for the event
+* 6.6 Event outcome
+* 6.7 Event details
+--
+
+[.pt]
+[lang=pt]
+--
+* 6.1 Identificador do evento
+* 6.2 Tipo de evento
+* 6.3 Identificação de componente digital
+* 6.4 Data e hora do evento
+* 6.5 Agente responsável pelo evento
+* 6.6 Resultado do evento
+* 6.7 Detalhes do evento
+--
+====
+
+=== 7 Agent
+
+[.pt-h]
+7 Agente
+
+[.pair]
+====
+[.en]
+--
+* 7.1 Agent identifier
+* 7.2 Agent name
+* 7.3 Agent status
+--
+
+[.pt]
+[lang=pt]
+--
+* 7.1 Identificador do agente
+* 7.2 Nome do agente
+* 7.3 Status do agente
+--
+====
+
+[[p119]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}119# For the metadata elements relating to the identification of the __document__, an individual sheet was drawn up that details each element and presents the following information:
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}119# Para os elementos de metadados referentes à identificação do __documento__ foi elaborada uma ficha individual que detalha cada elemento e apresenta as seguintes informações:
+--
+====
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|
+
+|Label
+|
+
+|Definition
+|
+
+|Purpose
+|
+
+|Applies to
+|Case file/Dossier +
+Volume +
+Document
+
+|Repeatability
+|
+
+|Application note
+|
+
+|Examples
+|
+
+|Filling rule
+|
+
+|Requirement
+|
+
+|Equivalence
+|
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|
+
+|Rótulo
+|
+
+|Definição
+|
+
+|Objetivo
+|
+
+|Aplica-se a
+|Processo/Dossiê +
+Volume +
+Documento
+
+|Repetibilidade
+|
+
+|Nota de aplicação
+|
+
+|Exemplos
+|
+
+|Regra de preenchimento
+|
+
+|Requisito
+|
+
+|Equivalência
+|
+
+|===
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Designation:** indication of the name assigned to the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Designação:** indicação do nome atribuído ao elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Label:** standard name that must be used to identify the element, in order to facilitate the interoperability of systems.
+--
+
+[.pt]
+[lang=pt]
+--
+**Rótulo:** nome padrão que tem que ser utilizado para identificar o elemento a fim de facilitar a interoperabilidade de sistemas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Definition:** indicates what information should be recorded in the metadata element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Definição:** indica que informação deve ser registrada no elemento de metadado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Purpose:** the reference for what is intended to be achieved by applying the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Objetivo:** a referência do que se pretende alcançar com a aplicação do elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Applies to:** indicates the obligation to apply the element at each level of aggregation: document, volume, case file/dossier. The possible values are: __mandatory (O); mandatory if applicable (OA); optional (F);__ or __not applicable (NA).__
+--
+
+[.pt]
+[lang=pt]
+--
+**Aplica-se a:** indica a obrigatoriedade da aplicação do elemento para cada nível de agregação: documento, volume, processo/dossiê. Os valores possíveis são: __obrigatório (O); obrigatório se aplicável (OA); facultativo (F);__ ou __não se aplica (NA).__
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Repeatability:** indicates whether the information may be recorded more than once for the same document, volume or case file/dossier.
+--
+
+[.pt]
+[lang=pt]
+--
+**Repetibilidade:** indica se a informação pode ser registrada mais de uma vez para um mesmo documento, volume ou processo/dossiê.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Application note:** suggests ways of applying the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Nota de aplicação:** sugere formas de aplicação do elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Examples: presents some examples of application that explain the element.
+--
+
+[.pt]
+[lang=pt]
+--
+Exemplos: apresenta alguns exemplos de aplicação que explicam o elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Filling rule:** rule that specifies the values, the encoding or the authority list (list of authorised values) agreed for filling in the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Regra de preenchimento:** regra que especifica os valores, a codificação ou a lista de autoridades (lista de valores autorizados) convencionados para o preenchimento do elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Requirement:** the functional requirements related to the metadata element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Requisito:** os requisitos funcionais relacionados com o elemento de metadado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Equivalence:** references to equivalent elements in other metadata schemes.
+--
+
+[.pt]
+[lang=pt]
+--
+**Equivalência:** referências para elementos equivalentes de outros esquemas de metadados.
+--
+====
+
+[[p120]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}120# For the metadata elements relating to the identification __of class, agent__ and __digital component__, an individual sheet was drawn up that details each element and presents the following information:
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}120# Para os elementos de metadados referentes a identificação __de classe, agente__ e __componente digital__ foi elaborada uma ficha individual que detalha cada elemento e apresenta as seguintes informações:
+--
+====
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|
+
+|Label
+|
+
+|Definition
+|
+
+|Purpose
+|
+
+|Obligation
+|
+
+|Repeatability
+|
+
+|Application note
+|
+
+|Examples
+|
+
+|Filling rule
+|
+
+|Requirement
+|
+
+|Equivalence
+|
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|
+
+|Rótulo
+|
+
+|Definição
+|
+
+|Objetivo
+|
+
+|Obrigatoriedade
+|
+
+|Repetibilidade
+|
+
+|Nota de aplicação
+|
+
+|Exemplos
+|
+
+|Regra de preenchimento
+|
+
+|Requisito
+|
+
+|Equivalência
+|
+
+|===
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Designation:** indication of the name assigned to the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Designação:** indicação do nome atribuído ao elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Label:** standard name that must be used to identify the element, in order to facilitate the interoperability of systems.
+--
+
+[.pt]
+[lang=pt]
+--
+**Rótulo:** nome padrão que tem que ser utilizado para identificar o elemento a fim de facilitar a interoperabilidade de sistemas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Definition:** indicates which information should be recorded in the metadata element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Definição:** indica qual informação deve ser registrada no elemento de metadado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Purpose:** the reference for what is intended to be achieved by applying the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Objetivo:** a referência do que se pretende alcançar com a aplicação do elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Obligation:** indicates the obligation to apply the element. The possible values are: __mandatory (O); mandatory if applicable (OA); optional (F); or not applicable (NA).__
+--
+
+[.pt]
+[lang=pt]
+--
+**Obrigatoriedade:** indica a obrigatoriedade da aplicação do elemento. Os valores possíveis são: __obrigatório (O); obrigatório se aplicável (OA); facultativo (F); ou não se aplica (NA).__
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Repeatability:** indicates whether the information may be recorded more than once for the same document, volume or case file/dossier.
+--
+
+[.pt]
+[lang=pt]
+--
+**Repetibilidade:** indica se a informação pode ser registrada mais de uma vez para um mesmo documento, volume ou processo/dossiê.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Application note:** suggests ways of applying the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Nota de aplicação:** sugere formas de aplicação do elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Examples:** presents some examples of application that explain the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Exemplos:** apresenta alguns exemplos de aplicação que explicam o elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Filling rule:** rule that specifies the values, the encoding or the authority list (list of authorised values) agreed for filling in the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Regra de preenchimento:** regra que especifica os valores, a codificação ou a lista de autoridades (lista de valores autorizados) convencionados para o preenchimento do elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Requirement:** the functional requirements related to the metadata element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Requisito:** os requisitos funcionais relacionados com o elemento de metadado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Equivalence:** references to equivalent elements in other metadata schemes.
+--
+
+[.pt]
+[lang=pt]
+--
+**Equivalência:** referências para elementos equivalentes de outros esquemas de metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+For the metadata elements relating to the recording of __events__ (life-cycle management, case file/dossier management, class management and preservation), a sheet was drawn up that specifies the information to be recorded about each event.
+--
+
+[.pt]
+[lang=pt]
+--
+Para os elementos de metadados relativos ao registro de __eventos__ (gestão do ciclo de vida, gestão do processo/dossiê, gerenciamento de classe e de preservação) foi elaborada uma ficha que especifica as informações a serem registradas sobre cada evento.
+--
+====
+
+[[p121]]
+[.pair.tbl]
+====
+[.en]
+--
+[.pg]#p.{nbsp}121#
+
+[cols="1h,3"]
+|===
+|Designation
+|
+
+|Label
+|
+
+|Definition
+|
+
+|Obligation
+|
+
+|Repeatability
+|
+
+|Filling rule
+|
+
+|Requirement
+|
+
+|Equivalence
+|
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}121#
+
+[cols="1h,3"]
+|===
+|Designação
+|
+
+|Rótulo
+|
+
+|Definição
+|
+
+|Obrigatoriedade
+|
+
+|Repetibilidade
+|
+
+|Regra de preenchimento
+|
+
+|Requisito
+|
+
+|Equivalência
+|
+
+|===
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Designation:** indication of the name assigned to the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Designação:** indicação do nome atribuído ao elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Label:** standard name that must be used to identify the element, in order to facilitate the interoperability of systems.
+--
+
+[.pt]
+[lang=pt]
+--
+**Rótulo:** nome padrão que tem que ser utilizado para identificar o elemento a fim de facilitar a interoperabilidade de sistemas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Definition:** indicates what information should be recorded in the metadata element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Definição:** indica que informação deve ser registrada no elemento de metadado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Obligation:** indicates the obligation to apply the element. The possible values are: __mandatory (O); mandatory if applicable (OA); optional (F); or not applicable (NA).__
+--
+
+[.pt]
+[lang=pt]
+--
+**Obrigatoriedade:** indica a obrigatoriedade da aplicação do elemento. Os valores possíveis são: __obrigatório (O); obrigatório se aplicável (OA); facultativo (F); ou não se aplica (NA).__
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Repeatability:** indicates whether the information may be recorded more than once for the same document, volume or case file/dossier.
+--
+
+[.pt]
+[lang=pt]
+--
+**Repetibilidade:** indica se a informação pode ser registrada mais de uma vez para um mesmo documento, volume ou processo/dossiê.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Filling rule:** rule that specifies the values, the encoding or the authority list (list of authorised values) agreed for filling in the element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Regra de preenchimento:** regra que especifica os valores, a codificação ou a lista de autoridades (lista de valores autorizados) convencionados para o preenchimento do elemento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Requirement:** the functional requirements related to the metadata element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Requisito:** os requisitos funcionais relacionados com o elemento de metadado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Equivalence:** references to equivalent elements in other metadata schemes.
+--
+
+[.pt]
+[lang=pt]
+--
+**Equivalência:** referências para elementos equivalentes de outros esquemas de metadados.
+--
+====
+
+== Note on filling in date/time
+
+[.pt-h]
+Nota a respeito do preenchimento de data/hora
+
+[.pair]
+====
+[.en]
+--
+The metadata elements referring to date and time information should be recorded in accordance with ISO 8601:2019 __Date and time - Representations for information interchange.__
+--
+
+[.pt]
+[lang=pt]
+--
+Os elementos de metadados referentes à informação de data e hora deverão ser registrados em conformidade com a ISO 8601:2019 __Date and time - Representations for information interchange.__
+--
+====
+
+
+include::partial$mermaid.adoc[]

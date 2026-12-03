@@ -1,0 +1,66 @@
+                                                                                 e-Arq Brasil     38
+
+
+
+
+• verificar as precauções de segurança, o grau de sigilo ou outras restrições legais de acesso;
+
+• atribuir o grau de sigilo, quando se tratar daqueles documentos produzidos pela instituição;
+
+• identificar o grau de sigilo informado, quando se tratar daqueles recebidos pela instituição, e
+     outras restrições legais de acesso ao documento;
+
+• registrar o grau de sigilo e as restrições de acesso no sistema de gestão arquivística de documentos.
+
+
+8.1.5. 	Arquivamento
+
+Arquivar é a técnica de colocar e conservar numa mesma ordem, devidamente classificados de
+acordo com o plano de classificação, todos os documentos de um órgão ou entidade, utilizando mé-
+todos adequados, de forma que fiquem protegidos e sejam facilmente localizados e manuseados.
+
+No sistema de gestão arquivística de documentos em papel, o documento é arquivado quando
+colocado em uma pasta ou arquivo que contém um título, juntamente com outros a ele relacio-
+nados e ordenados conforme critérios previamente estipulados. Esse agrupamento conecta o
+documento a outros sobre o mesmo assunto, função ou atividade.
+
+Um sistema de gestão arquivística de documentos em papel deve controlar os títulos das pastas.
+Colocar um documento em uma pasta é um processo consciente de determinar sua classificação e
+arquivá-lo em uma sequência predefinida. Os documentos arquivados na pasta podem ser datados
+e numerados sequencialmente como medida de segurança. As condições de acesso e a destinação
+podem ser controladas por mecanismos predefinidos.
+
+A operação de arquivamento dos documentos digitais se diferencia do arquivamento dos docu-
+mentos não digitais porque nestes o arquivamento é ao mesmo tempo uma operação lógica e
+física, como, por exemplo, arquivar um relatório na pasta Relatórios. No documento digital, a
+operação de arquivar significa que o SIGAD irá automaticamente armazenar o(s) arquivo(s) em
+um dispositivo de armazenamento (operação física) e registrar, em metadados, elementos que
+estabeleçam a relação orgânica entre os documentos (operação lógica), como, por exemplo,
+identificador do documento, número do processo/dossiê e código de classificação.
+
+
+8.2. 	
+     Avaliação, temporalidade e destinação
+
+A avaliação é uma atividade vital em um programa de gestão arquivística de documentos, pois
+permite racionalizar o acúmulo de documentos nas fases corrente e intermediária, facilitando a
+constituição dos arquivos permanentes.
+
+A avaliação é o processo de análise dos documentos arquivísticos, visando estabelecer os prazos de
+guarda e a destinação, de acordo com os valores primário e secundário26 que lhes são atribuídos. Os
+prazos de guarda e as ações de destinação deverão estar formalizados na tabela de temporalidade e
+destinação do órgão ou entidade.
+
+Os prazos de guarda referem-se ao tempo necessário para o arquivamento dos documentos nas
+fases corrente e intermediária, visando atender, exclusivamente, às necessidades da administra-
+ção que os gerou, baseado em estimativas de uso. Nesse sentido, nenhum documento deve ser
+conservado por tempo maior que o necessário.
+
+A aplicação dos critérios de avaliação é feita com base na teoria das três idades e efetiva-se, pri-
+meiramente, nos arquivos correntes, a fim de se distinguirem os documentos de valor eventual
+(de eliminação sumária) daqueles de valor probatório e/ou informativo.
+
+
+
+26    Ver capítulo 2 da Parte I, “O que é gestão arquivística de documentos?”.
+

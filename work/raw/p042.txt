@@ -1,0 +1,69 @@
+                                                                          e-Arq Brasil     42
+
+
+
+
+Um sistema de gestão arquivística deve impedir que usuários não autorizados tenham acesso
+aos documentos seja por classificação de sigilo, seja por outras restrições legais. O acesso aos
+metadados dos documentos sigilosos depende de regulamentação interna do órgão ou entidade.
+
+O monitoramento e mapeamento das permissões de acesso devem ser um processo contínuo em
+todos os sistemas de gestão arquivística de documentos.
+
+
+Uso e rastreamento
+
+O uso dos documentos pelos usuários deve ser registrado pelo SIGAD nos seus respectivos me-
+tadados. A gestão desse uso inclui:
+
+• identificação da permissão de acesso dos usuários, isto é, do que cada um pode acessar;
+
+• identificação da precaução de segurança e da categoria de sigilo dos documentos;
+
+• garantia de que somente os indivíduos autorizados tenham acesso aos documentos classifica-
+  dos e aos originalmente sigilosos;
+
+• registro de todos os acessos, tentativas de acesso e uso dos documentos (visualização, im-
+  pressão, transmissão e cópia para a área de transferência), com identificação de usuário, data,
+  hora e, se possível, estação de trabalho;
+
+• revisão periódica das classificações de acesso a fim de garantir sua atualização.
+
+O rastreamento dos documentos em trilhas de auditoria é uma medida de segurança que tem por
+objetivo verificar a ocorrência de acesso e uso indevidos aos documentos. O grau de controle de
+acesso e o detalhamento do registro na trilha de auditoria dependem da natureza do órgão ou
+entidade e dos documentos produzidos.
+
+
+Trilha de auditoria
+
+A trilha de auditoria é o conjunto de informações registradas que permite o rastreamento de in-
+tervenções ou tentativas de intervenção no documento arquivístico digital ou no SIGAD.
+
+A trilha de auditoria registra o movimento e o uso dos documentos arquivísticos dentro de um SIGAD
+(captura, registro, classificação, indexação, arquivamento, armazenamento, recuperação da infor-
+mação, acesso e uso, preservação e destinação), informando quem operou, a data e a hora, e as
+ações realizadas. A trilha de auditoria tem o objetivo de fornecer informações sobre o cumprimento
+das políticas e regras da gestão arquivística de documentos do órgão ou entidade, e serve para:
+
+• identificar quem executou cada ação realizada nos documentos;
+
+• prevenir a perda de documentos;
+
+• monitorar todas as operações realizadas no SIGAD;
+
+• garantir a segurança e a integridade do SIGAD.
+
+No caso de procedimentos que exijam prazo a ser cumprido pelo órgão ou entidade, devem ser
+implementadas ações de rastreamento, de forma a:
+
+• determinar os passos a serem dados em resposta às atividades ou ações registradas no documento;
+
+• atribuir a uma pessoa a responsabilidade por cada ação;
+
+• registrar a data em que uma ação deve ser executada e a data em que ocorreu.
+
+A trilha de auditoria é também um documento arquivístico, que serve para apoiar a autenticida-
+de dos documentos gerenciados pelo SIGAD. Como tal, tem que ser avaliada e ter um tempo de
+guarda e destinação previstos.
+

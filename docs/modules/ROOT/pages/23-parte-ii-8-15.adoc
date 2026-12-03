@@ -1,0 +1,1960 @@
+= Requirements (continued)
+:title-pt: Requisitos (continuação)
+:page-toclevels: 2
+
+[[p96]]
+== 8 Preservation
+
+[.pt-h]
+8 Preservação
+
+[.pair]
+====
+[.en]
+--
+Exactly as in the case of non-digital documents, the preservation of digital records is not an end in itself. The reason for preserving a given document may be its evidential and/or informational value.
+--
+
+[.pt]
+[lang=pt]
+--
+Exatamente como no caso dos documentos não digitais, a preservação de documentos arquivísticos digitais não é um fim em si mesmo. A razão para se preservar um determinado documento pode ser seu valor probatório e/ou informativo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Digital records managed by a SIGAD should be preserved throughout the whole period set for their retention, as determined in the retention and disposition schedule. It should be stressed that the characteristics of these documents call for specific attention, above all with regard to those that will be kept for more than five years, which, in the technological context, is already considered long-term preservation.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos arquivísticos digitais gerenciados por um SIGAD devem ser preservados durante todo o período previsto para sua guarda, conforme determinado na tabela de temporalidade e destinação de documentos. Ressalte-se que as características desses documentos demandam atenção específica, sobretudo em relação àqueles que serão mantidos por mais de cinco anos, o que, no contexto tecnológico, já se considera preservação de longo prazo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+__Media degradation__ and __technological obsolescence__ are the main factors that compromise the preservation of digital documents, since they threaten their authenticity, integrity and access.
+--
+
+[.pt]
+[lang=pt]
+--
+A __degradação do suporte__ e a __obsolescência tecnológica__ são os principais fatores de comprometimento da preservação dos documentos digitais, uma vez que ameaçam sua autenticidade, integridade e acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Media degradation is caused by factors such as lack of control of temperature, humidity, light, aggressive chemical and biological agents, as well as by inappropriate handling or low/poor quality of the medium used. Besides respecting the environmental conditions specified by the manufacturer, the media must be replaced before the end of their service life, a technique known as media refreshing (__refreshing__).
+--
+
+[.pt]
+[lang=pt]
+--
+A degradação do suporte é causada por fatores como falta de controle de temperatura, umidade, luminosidade, agentes químicos e biológicos agressores, bem como pela manipulação inadequada ou baixa/má qualidade do suporte utilizado. Além de respeitar as condições ambientais especificadas pelo fabricante, é preciso realizar a substituição dos suportes antes do fim de sua vida útil, técnica conhecida como atualização de suporte (__refreshing__).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Technological obsolescence concerns __hardware__ as well as __software__ and formats. It results from the changes caused by the development of new technologies and their rise in the market.
+--
+
+[.pt]
+[lang=pt]
+--
+A obsolescência tecnológica refere-se tanto a __hardware__ como a __software__ e formatos. É resultado das mudanças causadas pelo desenvolvimento de novas tecnologias e sua ascensão no mercado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Obsolete __hardware__ may be, for example, a particular type of medium (such as optical disc, magnetic tape), hard disk drives, magnetic tape drives or even the processors [.pg]##p.{nbsp}97##and components used to run programs (__software__). In some cases manufacturers try to maintain compatibility with old __hardware__, ensuring that old __software__ and formats can still be used. However, this situation does not last indefinitely, since compatibility is generally maintained only with recently replaced __hardware__.
+--
+
+[.pt]
+[lang=pt]
+--
+O __hardware__ obsoleto pode ser, por exemplo, um determinado tipo de suporte (como o disco óptico, fita magnética), unidades de disco rígido, unidades de fita magnética ou mesmo os processadores [.pg]##p.{nbsp}97##e componentes utilizados na execução de programas (__software__). Em alguns casos, os fabricantes procuram manter a compatibilidade com o antigo __hardware__, assegurando que __software__ e formatos antigos continuem sendo utilizados. No entanto, essa situação não persiste indefinidamente, pois a compatibilidade geralmente é mantida apenas em relação aos __hardware__s recém-substituídos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Changes in __software__ – including operating systems, database management systems and applications such as word processors, spreadsheets, image editors, among others – tend to be frequent. __Software__ may simply be discontinued, replaced by other equivalent, supposedly better products, or have their version updated to fix __bugs__ or add new functionality. It is important to note that __software__ suppliers stop providing support for older versions of their products.
+--
+
+[.pt]
+[lang=pt]
+--
+As mudanças em __software__ – incluindo sistemas operacionais, sistemas de gerenciamento de banco de dados e aplicativos como editores de texto, planilhas eletrônicas, editores de imagem, entre outros – costumam ser frequentes. Os __softwares__ podem ser, simplesmente, descontinuados, substituídos por outros equivalentes, supostamente melhores, ou, ainda, ter sua versão atualizada para correção de __bugs__ ou acréscimo de novas funcionalidades. É importante notar que os fornecedores de __software__ deixam de prestar suporte a versões mais antigas de seus produtos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Formats also undergo changes, often owing to changes in the programs (__software__) with which they are associated. New programs (__software__) may be compatible with old formats, but may produce errors when reading and writing data in those formats.
+--
+
+[.pt]
+[lang=pt]
+--
+Os formatos também sofrem alterações, muitas vezes devido a mudanças ocorridas nos programas (__software__) aos quais estão associados. Novos programas (__software__) podem ser compatíveis com os formatos antigos, mas podem apresentar incorreções durante operações de leitura e escrita de dados nesses formatos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+These are some of the techniques commonly used to avoid the risks arising from technological obsolescence:
+
+* technology preservation: the maintenance of a set of equipment and programs to replicate an older configuration. It allows access to the original documents in the environment in which they were created; however, maintenance and integration with other systems may become problematic over time. Preserving __hardware__, in particular, is an expensive alternative, even where it is shared by more than one user. Moreover, this alternative is not feasible in the long term, since the __hardware__ may be irreversibly damaged and become completely unavailable;
+* emulation: a process that allows, by means of __software__, the imitation of __software and hardware__ in another computing environment. It enables a modern computer, possibly cheaper and easy to maintain, to run old programs (__software__) originally developed for another platform. To avoid possible loss of information and functionality, it should be carried out very rigorously. The probability of loss of information and functionality increases as several layers of emulation are used, as a result of applying this technique repeatedly;
+* migration: the periodic transfer of documents from one computing environment to another. In the preservation of digital documents, migration is currently carried out by means of media refreshing and/or format conversion;
+* media refreshing: consists of copying documents from one medium to another, without changing their encoding, to avoid losses resulting from the deterioration of the medium. It is widely used and causes no loss or alteration in the document, since the bit stream copied to the other medium is strictly identical to the original;
+* format conversion: the conversion from one format to another, motivated mainly by the need to get round technological obsolescence. Documents in obsolete formats are converted to new formats, supported by more current __hardware__ and __software__. This process is not free of problems and may result in loss of information and functionality. Conversion may also be used to reduce the number of formats used and, consequently, of systems to be maintained and managed, so as to make preservation actions easier. In this case it is called format normalisation.
+--
+
+[.pt]
+[lang=pt]
+--
+Estas são algumas das técnicas comumente utilizadas para evitar os riscos provenientes da obsolescência tecnológica:
+
+* preservação da tecnologia: é a manutenção de um parque de equipamentos e programas para replicação de uma configuração mais antiga. Possibilita o acesso aos documentos originais no ambiente em que foram produzidos, porém, a manutenção e a integração com outros sistemas podem tornar-se problemáticas ao longo do tempo. A preservação do __hardware__, em especial, é uma alternativa cara, mesmo nas situações em que é compartilhado por mais de um usuário. Além disso, essa alternativa não é exequível no longo prazo, uma vez que o __hardware__ pode ser danificado de forma irreversível, ficando completamente indisponível;
+* emulação: é um processo que permite, por meio de __software__, a imitação de __software e hardware__ em outro ambiente computacional. Permite que um computador moderno, possivelmente mais barato e de fácil manutenção, possa executar programas (__software__) antigos, desenvolvidos, originalmente, para outra plataforma. Para evitar possíveis perdas de informação e funcionalidades, deve ser realizada com bastante rigor. A probabilidade de perda de informações e funcionalidades aumenta à medida que são utilizadas diversas camadas de emulação, como resultado da aplicação desta técnica repetidas vezes;
+* migração: é a transferência periódica dos documentos de um ambiente computacional para outro. Na preservação de documentos digitais a migração é correntemente realizada por meio da atualização de suporte e/ou conversão de formatos;
+* atualização de suporte: consiste em copiar os documentos de um suporte para outro, sem mudar sua codificação, para evitar perdas decorrentes da deterioração do suporte. É amplamente utilizada e não provoca nenhuma perda ou alteração no documento, uma vez que a cadeia de bits copiada para o outro suporte é rigorosamente idêntica à inicial;
+* conversão de formatos: é a conversão de um formato para outro, motivada principalmente para contornar a obsolescência tecnológica. Os documentos em formatos obsoletos são convertidos para novos formatos, apoiados em __hardware__ e __software__ mais atuais. Esse processo não está livre de problemas, podendo resultar em perda de informações e funcionalidades. A conversão também pode ser utilizada para reduzir a quantidade de formatos utilizados e, consequentemente, de sistemas a serem mantidos e gerenciados, de modo a facilitar as ações de preservação. Neste caso é chamada de normalização de formatos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Although the problems of media degradation and technological obsolescence can be overcome with technical knowledge and the use of preservation methods, solving them can be very costly. For this reason, concern with preservation should exist from the design [.pg]##p.{nbsp}98##of the SIGAD and the choice of its technological base. In general, it is recommended to use high-quality media with an expected service life suited to preservation purposes, to monitor technological advances and media degradation continuously, to adopt open formats and to seek solutions that are independent of __hardware__, __software__ and supplier.
+--
+
+[.pt]
+[lang=pt]
+--
+Embora os problemas de degradação dos suportes e obsolescência tecnológica possam ser contornados com conhecimento técnico e uso de métodos de preservação, sua solução pode ser muito dispendiosa. Por isso, a preocupação com a preservação deve existir desde a concepção [.pg]##p.{nbsp}98##do SIGAD e a escolha de sua base tecnológica. De modo geral, recomenda-se o uso de suportes de alta qualidade e com previsão de vida útil adequada aos propósitos de preservação, o monitoramento contínuo dos avanços tecnológicos e da degradação do suporte, a adoção de formatos abertos e a busca por soluções independentes de __hardware__, __software__ e fornecedor.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Preservation strategies and procedures should be well defined, documented and periodically reviewed. It is important to stress that preservation actions are continuous and should be implemented from the creation of the documents until their final disposition.
+--
+
+[.pt]
+[lang=pt]
+--
+As estratégias e procedimentos de preservação devem ser bem definidos, documentados e, periodicamente, revisados. É importante destacar que as ações de preservação são contínuas e devem ser implementadas desde a produção dos documentos até sua destinação final.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The SIGAD may interoperate with a trustworthy digital archival repository (RDC-Arq) to store documents with long retention periods and those intended for permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+O SIGAD pode interoperar com um Repositório Arquivístico Digital Confiável (RDC-Arq) para armazenar documentos de guarda longa e os destinados à guarda permanente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+This chapter does not aim to present pre-established preservation procedures or to argue in favour of a specific technique. The requirements have been organised into physical, logical and general aspects. Taking these aspects into account, each organisation should develop and implement its own strategy for preserving digital records, in the way best suited to its circumstances and in accordance with its digital preservation policy, which should comply with the guidelines provided by the archival institution in its sphere of competence.
+--
+
+[.pt]
+[lang=pt]
+--
+Neste capítulo, não se pretende apresentar procedimentos de preservação preestabelecidos ou argumentar em favor de uma técnica específica. Os requisitos foram organizados em aspectos físicos, lógicos e gerais. Levando em conta esses aspectos, cada organização deve desenvolver e implementar sua própria estratégia de preservação de documentos arquivísticos digitais, da forma mais adequada à sua realidade e de acordo com sua política de preservação digital, que deve estar em conformidade com as diretrizes fornecidas pela instituição arquivística em sua esfera de competência.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Note that there are functional and non-functional preservation requirements. The following are considered non-functional requirements: 8.1.1, 8.2.1, 8.2.7, 8.3.2, 8.3.3, 8.3.4 and 8.3.5.
+--
+
+[.pt]
+[lang=pt]
+--
+Destaca-se que existem requisitos de preservação funcionais e não funcionais. São considerados requisitos não funcionais: 8.1.1, 8.2.1, 8.2.7, 8.3.2, 8.3.3, 8.3.4 e 8.3.5.
+--
+====
+
+=== 8.1 Physical aspects
+
+[.pt-h]
+8.1 Aspectos físicos
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.1.1# [.ob.ob-o]#O#{nbsp} The storage media of a SIGAD must be housed, handled and used in environmental conditions compatible with their expected and/or intended service life, in accordance with the technical specifications of the manufacturer and of independent bodies, and on the basis of usage statistics. +
+__The intended service life of a medium may be shorter than its expected service life, which allows more flexible environmental conditions.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.1.1# [.ob.ob-o]#O#{nbsp} Os suportes de armazenamento de um SIGAD têm que ser acondicionados, manipulados e utilizados em condições ambientais compatíveis com sua vida útil prevista e/ou pretendida, de acordo com as especificações técnicas do fabricante e de entidades isentas, e com base em estatísticas de uso. +
+__A vida útil pretendida de um suporte pode ser menor que sua vida útil prevista, o que permite condições ambientais mais flexíveis.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.1.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the administrator to specify the expected/intended service life of the media.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.1.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita ao administrador especificar a vida útil prevista/pretendida dos suportes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.1.3# [.ob.ob-o]#O#{nbsp} A SIGAD must allow control of the service life of the media, to support the implementation of the media refreshing strategy.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.1.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir o controle da vida útil dos suportes para auxiliar a implementação da estratégia de atualização de suportes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.1.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD report automatically which media are nearing the end of their service life.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.1.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD informe, automaticamente, quais são os suportes cuja vida útil se encontra perto do fim.
+--
+====
+
+[[p99]]
+=== 8.2 Logical aspects
+
+[.pt-h]
+[.pg]#p.{nbsp}99# 8.2 Aspectos lógicos
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.1# [.ob.ob-o]#O#{nbsp} A SIGAD must keep backups. +
+__Backups should be stored in secure environments, in locations other than where the original information is held.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que manter cópias de segurança. +
+__As cópias de segurança devem ser guardadas em ambientes seguros, em locais diferentes de onde se encontra a informação original.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.2# [.ob.ob-o]#O#{nbsp} A SIGAD must have functionality for periodic checking of the stored data and documents, with a view to detecting possible errors. +
+__In this case, the use of a robust__ checksum __is recommended, that is, one that allows the integrity of the data to be verified and is secure against fraud.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que possuir funcionalidades para verificação periódica dos dados e documentos armazenados, visando à detecção de possíveis erros. +
+__Nesse caso, recomenda-se o uso de um__ checksum __robusto, ou seja, que permita a constatação da integridade dos dados e seja seguro quanto a fraudes.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.3# [.ob.ob-o]#O#{nbsp} A SIGAD must allow stored data and documents that show errors to be replaced.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir a substituição dos dados e documentos armazenados que apresentarem erros.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.4# [.ob.ob-f]#F#{nbsp} A SIGAD may allow errors detected in the stored data and documents to be corrected. +
+__In this context, error correction refers to the restoration of corrupted data.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.4# [.ob.ob-f]#F#{nbsp} Um SIGAD pode permitir a correção dos erros detectados nos dados e documentos armazenados. +
+__Nesse contexto, a correção de erros refere-se à restauração de dados corrompidos.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.5# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD report the results of the periodic checking of the stored data, including the errors detected, as well as the replacements and corrections of data carried out.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.5# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD informe os resultados da verificação periódica dos dados armazenados, incluindo os erros detectados, bem como as substituições e correções de dados realizadas.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.6# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD keep a history of the results of the periodic checking of the stored data and documents.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.6# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD mantenha um histórico dos resultados da verificação periódica dos dados e documentos armazenados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.7# [.ob.ob-o]#O#{nbsp} Preservation actions must be carried out whenever the obsolescence of the technology used by the SIGAD becomes evident or foreseeable.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.7# [.ob.ob-o]#O#{nbsp} Ações de preservação têm que ser efetivadas sempre que se torne patente ou previsível a obsolescência da tecnologia utilizada pelo SIGAD.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.2.8# [.ob.ob-o]#O#{nbsp} A SIGAD must support the bulk transfer of documents (including the other information associated with each document) to other media and/or systems, in accordance with the standards applicable to the formats used.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.2.8# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que suportar a transferência em bloco de documentos (incluindo as demais informações associadas a cada documento) para outros suportes e/ou sistemas, de acordo com as normas aplicáveis aos formatos utilizados.
+--
+====
+
+[[p100]]
+=== 8.3 General aspects
+
+[.pt-h]
+[.pg]#p.{nbsp}100# 8.3 Aspectos gerais
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.3.1# [.ob.ob-o]#O#{nbsp} A SIGAD must record in audit trails the preservation operations carried out.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.3.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que registrar, em trilhas de auditoria, as operações de preservação realizadas.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.3.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD use storage media and __hardware__ and __software__ resources that are mature, stable in the market and widely available.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.3.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD utilize suportes de armazenamento e recursos de __hardware__ e __software__ que sejam maduros, estáveis no mercado e amplamente disponíveis.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.3.3# [.ob.ob-o]#O#{nbsp} Modifications to a SIGAD and to its technological base must be verified in an environment dedicated to that purpose, so as to ensure that, after the changes are deployed, the data can still be accessed without alteration of content.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.3.3# [.ob.ob-o]#O#{nbsp} As modificações em um SIGAD e em sua base tecnológica têm que ser verificadas num ambiente exclusivo para essa finalidade, de modo a garantir que, após a implantação das alterações, os dados continuem sendo acessados sem alteração de conteúdo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.3.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD use widely accepted standards, described in open and publicly available specifications, with regard to structures for encoding, storage and databases.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.3.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD utilize normas amplamente aceitas, descritas em especificações abertas e disponíveis publicamente, no que se refere a estruturas para codificação, armazenamento e banco de dados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.3.5# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD avoid the use of proprietary structures for encoding, storage or databases. If it does use them, they should be fully documented, and that documentation available to the administrator.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.3.5# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD evite o uso de estruturas proprietárias para codificação, armazenamento ou banco de dados. Caso venha a utilizá-las, devem estar plenamente documentadas, e essa documentação, disponível para o administrador.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#8.3.6# [.ob.ob-o]#O#{nbsp} A SIGAD must manage metadata relating to the preservation of documents and their respective components.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#8.3.6# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que gerir metadados relativos à preservação dos documentos e seus respectivos componentes.
+--
+====
+
+== Non-functional requirements
+
+[.pt-h]
+Requisitos não funcionais
+
+== 9 Storage
+
+[.pt-h]
+9 Armazenamento
+
+[.pair]
+====
+[.en]
+--
+The storage structure in a SIGAD should be part of a technological architecture that allows the long-term preservation and retrieval of records. For this reason, this structure should hold the documents, their metadata, the system metadata (information on security, access rights and users, among others), audit trails and backups. From the physical point of view, this information resides on electronic, magnetic and optical storage devices.
+--
+
+[.pt]
+[lang=pt]
+--
+A estrutura de armazenamento em um SIGAD deve fazer parte de uma arquitetura tecnológica que permita a preservação e a recuperação de longo prazo dos documentos arquivísticos. Por isso, essa estrutura deve abrigar os documentos, seus metadados, os metadados do sistema (informações sobre segurança, direitos de acesso e usuários, entre outros), trilhas de auditoria e cópias de segurança. Do ponto de vista físico, tais informações residem em dispositivos de armazenamento eletrônicos, magnéticos e ópticos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The technological architecture for managing digital documents should be planned and sized according to the mission and competences of the organisation. In addition, the equipment should be suited to the on-line or off-line nature of the operations. On-line operations are those that can only be carried out through the SIGAD, whereas off-line operations can be executed on other computer systems, since they are independent of the operation of the SIGAD.
+--
+
+[.pt]
+[lang=pt]
+--
+A arquitetura tecnológica para gerenciamento de documentos digitais deve ser planejada e dimensionada de acordo com a missão e as competências da organização. Além disso, os equipamentos devem adequar-se às características on-line ou off-line das operações. Operações on-line são aquelas que só podem ser realizadas através do SIGAD, ao passo que operações off-line podem ser executadas em outros sistemas computacionais, pois estão desvinculadas do funcionamento do SIGAD.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A SIGAD should use storage devices and techniques that ensure the integrity of digital records.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD deve utilizar dispositivos e técnicas de armazenamento que garantam a integridade dos documentos arquivísticos digitais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The following items list storage requirements organised according to the criteria of durability, capacity and storage effectiveness.
+--
+
+[.pt]
+[lang=pt]
+--
+Os itens a seguir enumeram requisitos de armazenamento organizados segundo os critérios de durabilidade, capacidade e efetividade de armazenamento.
+--
+====
+
+[[p101]]
+=== 9.1 Durability
+
+[.pt-h]
+[.pg]#p.{nbsp}101# 9.1 Durabilidade
+
+[.pair]
+====
+[.en]
+--
+The storage devices of a SIGAD and the documents stored on them should be subject to preservation actions that ensure their longevity.
+--
+
+[.pt]
+[lang=pt]
+--
+Os dispositivos de armazenamento de um SIGAD e os documentos neles armazenados devem estar sujeitos a ações de preservação que garantam sua longevidade.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.1# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD use, preferably, storage devices and standards that are mature, stable in the market and widely available. +
+__A SIGAD should preferably use open storage standards.__ +
+__The choice of storage devices should take into account stable market standards and established suppliers.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.1# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD utilize, preferencialmente, dispositivos e padrões de armazenamento maduros, estáveis no mercado e amplamente disponíveis. +
+__Um SIGAD deve utilizar, preferencialmente, padrões abertos de armazenamento.__ +
+__A escolha dos dispositivos de armazenamento deve contemplar padrões estáveis de mercado e fornecedores consolidados.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.2# [.ob.ob-o]#O#{nbsp} The choice of devices must be reviewed whenever technological developments indicate significant changes.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.2# [.ob.ob-o]#O#{nbsp} A escolha de dispositivos tem que ser revista sempre que a evolução tecnológica indicar mudanças importantes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.3# [.ob.ob-o]#O#{nbsp} Migration activities must be carried out preventively whenever the obsolescence of the current standard becomes evident or foreseeable.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.3# [.ob.ob-o]#O#{nbsp} Atividades de migração têm que ser efetivadas, preventivamente, sempre que se torne patente ou previsível a obsolescência do padrão corrente.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.4# [.ob.ob-o]#O#{nbsp} For secondary storage, a SIGAD must keep a record of MTBF (__mean time between failure__),footnote:[MTBF (__mean time between failure__), or mean time between failures, is a value relating to the average period between failures of a system or device, which allows its reliability or service life to be assessed.] as well as the dates of acquisition.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.4# [.ob.ob-o]#O#{nbsp} Para as memórias secundárias, um SIGAD tem que manter registro de MTBF (__mean time between failure__),^[48]^ bem como suas datas de aquisição.
+
+[.fn-pt]
+^[48]^ MTBF (__mean time between failure__), ou tempo médio entre falhas, é um valor relativo ao período médio entre as falhas de um sistema ou dispositivo, que permite a avaliação de sua confiabilidade ou vida útil.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.5# [.ob.ob-o]#O#{nbsp} For secondary and tertiary storage, a SIGAD must manage the media by recording expected durability, date of acquisition and usage history. +
+__The technical information on the predictability of media lifespan referred to in requirement 9.1.3 should preferably be obtained from independent bodies. Where this is not possible, suppliers’ information may be used.__ +
+__In both cases the source of the information should be recorded.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.5# [.ob.ob-o]#O#{nbsp} Para as memórias secundárias e terciárias, um SIGAD tem que fazer o gerenciamento das mídias por meio do registro de durabilidade prevista, data de aquisição e histórico de utilização. +
+__As informações técnicas sobre previsibilidade de duração de mídias referidas no requisito 9.1.3 devem ser obtidas, preferencialmente, a partir de órgãos independentes. Quando isso não for possível, podem ser utilizadas informações de fornecedores.__ +
+__Em ambos os casos deve ficar registrada a origem da informação.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.6# [.ob.ob-ad]#AD#{nbsp} For secondary and tertiary storage, it is highly desirable that a SIGAD keep statistics on the durability actually observed.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.6# [.ob.ob-ad]#AD#{nbsp} Para as memórias secundárias e terciárias, é altamente desejável que um SIGAD mantenha estatísticas da durabilidade efetivamente observada.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.7# [.ob.ob-ad]#AD#{nbsp} Access to information stored in tertiary storage should preferably be via a data network. +
+__The aim is to minimise physical access to the media, so as to reduce wear. Direct handling of the media should be restricted to the SIGAD administrators, and not to ordinary users.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.7# [.ob.ob-ad]#AD#{nbsp} O acesso às informações armazenadas em memória terciária deve ser efetuado, preferencialmente, mediante o uso de rede de dados. +
+__O objetivo é minimizar o acesso físico às mídias, visando à diminuição do desgaste. A manipulação direta das mídias deve ser restrita aos administradores do SIGAD, e não aos usuários comuns.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.1.8# [.ob.ob-o]#O#{nbsp} When documents are destroyed, the storage media must be duly “sanitised”, that is, have their information effectively made unavailable. +
+__This requirement applies mainly to secondary and tertiary storage, because of their non-volatile nature. The information should be destroyed irreversibly, including, in the case of tertiary storage, the possibility of physical destruction of the media.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.1.8# [.ob.ob-o]#O#{nbsp} Quando se proceder à eliminação de documentos, as memórias de suporte têm que ser, devidamente, “sanitizadas”, isto é, ter suas informações, efetivamente, indisponibilizadas. +
+__Este requisito aplica-se, principalmente, às memórias secundária e terciária, por sua característica não volátil. As informações devem ser eliminadas de forma irreversível, incluindo, no caso de memória terciária, a possibilidade de destruição física das mídias.__
+--
+====
+
+[[p102]]
+=== 9.2 Capacity
+
+[.pt-h]
+[.pg]#p.{nbsp}102# 9.2 Capacidade
+
+[.pair]
+====
+[.en]
+--
+A SIGAD should ensure storage scalability, allowing unlimited expansion of the storage devices.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD deve garantir escalabilidade no armazenamento, permitindo a expansão ilimitada dos dispositivos de armazenamento.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.2.1# [.ob.ob-o]#O#{nbsp} A SIGAD must have enough storage capacity to accommodate all the documents and their backups. +
+__For large volumes of data, it is advisable to use devices with greater storage capacity per unit, in order to reduce the operational overhead.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.2.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que possuir capacidade de armazenamento suficiente para acomodação de todos os documentos e suas cópias de segurança. +
+__Para grandes volumes de dados, é conveniente o uso de dispositivos com maior capacidade unitária de armazenamento, a fim de reduzir a sobrecarga operacional.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.2.2# [.ob.ob-o]#O#{nbsp} In a SIGAD, provision must be made for the possibility of expanding the storage structure. +
+__The amount of primary memory should be overestimated at the time of acquisition, in order to minimise the unavailability of the SIGAD when this type of memory is expanded.__ +
+__When acquiring__ disk arrays, __the expansion possibilities of the controller equipment should be considered.__ +
+__For__ backups __on magnetic tape, in systems with a large volume of information, automatic tape selection, changing and control systems__ (robots) __should be used.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.2.2# [.ob.ob-o]#O#{nbsp} Em um SIGAD, tem que ser prevista a possibilidade de expansão da estrutura de armazenamento. +
+__A quantidade de memória primária deve ser superestimada no momento da aquisição, a fim de minimizar as indisponibilidades do SIGAD nas situações de expansão desse tipo de memória.__ +
+__Quando da aquisição de__ disk arrays, __as possibilidades de expansão dos equipamentos de controle devem ser consideradas.__ +
+__Para__ backups __em fita magnética, em sistemas com grande volume de informação, devem ser utilizados sistemas automáticos de seleção, troca e controle de fitas__ (robots).
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.2.3# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the administrator to configure the storage capacity limits of the various devices.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.2.3# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita ao administrador configurar os limites de capacidade de armazenamento dos diversos dispositivos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.2.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD offer the administrator facilities for monitoring storage capacity. +
+__This control indicates, for example, capacity used, capacity available and occupancy rate. Such information is useful to support timely expansion actions.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.2.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD ofereça ao administrador facilidades para monitoração da capacidade de armazenamento. +
+__Esse controle indica, por exemplo, capacidade utilizada, capacidade disponível e taxa de ocupação. Tais informações são úteis para subsidiar ações de expansão em tempo hábil.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.2.5# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD automatically inform the administrator when on-line storage devices reach critical levels of occupancy.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.2.5# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD informe, automaticamente, ao administrador quando os dispositivos de armazenamento on-line atingirem níveis críticos de ocupação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.2.6# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD keep statistics on the growth rate of use of secondary and tertiary storage, in order to give the administrator forecasts of resource exhaustion. +
+__This type of estimate enables the administrator to take expansion actions before use reaches critical levels.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.2.6# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD mantenha estatísticas de taxa de crescimento de utilização de memória secundária e terciária para informar ao administrador previsões de exaustão de recursos. +
+__Este tipo de estimativa possibilita ao administrador antecipar ações de expansão antes que a utilização atinja níveis críticos.__
+--
+====
+
+[[p103]]
+=== 9.3 Storage effectiveness
+
+[.pt-h]
+[.pg]#p.{nbsp}103# 9.3 Efetividade de armazenamento
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.3.1# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the storage devices of a SIGAD support error detection methods for reading and writing data.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.3.1# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que os dispositivos de armazenamento de um SIGAD suportem métodos de detecção de erros para leitura e escrita de dados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.3.2# [.ob.ob-o]#O#{nbsp} A SIGAD must use data restoration techniques in the event of failures.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.3.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que utilizar técnicas de restauração de dados em caso de falhas.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.3.3# [.ob.ob-o]#O#{nbsp} A SIGAD must use write-protection mechanisms that prevent improper alterations and maintain the integrity of the stored data.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.3.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que utilizar mecanismos de proteção contra escrita, que previnam alterações indevidas e mantenham a integridade dos dados armazenados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.3.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the infrastructure of a SIGAD provide for the use of techniques to ensure greater reliability and performance. +
+The recommended techniques include:
+
+* mirroring (__mirroring__) on secondary storage for greater reliability;
+* data striping (__data stripping__) on secondary storage for greater performance.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.3.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que a infraestrutura de um SIGAD preveja o uso de técnicas para garantir maior confiabilidade e desempenho. +
+As técnicas recomendadas incluem:
+
+* espelhamento (__mirroring__) nas memórias secundárias para maior confiabilidade;
+* partição de dados (__data stripping__) nas memórias secundárias para maior desempenho.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#9.3.5# [.ob.ob-o]#O#{nbsp} The integrity of the storage devices must be checked periodically.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#9.3.5# [.ob.ob-o]#O#{nbsp} A integridade dos dispositivos de armazenamento tem que ser, periodicamente, verificada.
+--
+====
+
+== 10 Administrative functions
+
+[.pt-h]
+10 Funções administrativas
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#10.1.1# [.ob.ob-o]#O#{nbsp} A SIGAD must allow administrators, in a controlled way and without excessive effort, to retrieve, view and reconfigure the system parameters and the user attributes.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#10.1.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que os administradores, de maneira controlada e sem esforço excessivo, recuperem, visualizem e reconfigurem os parâmetros do sistema e os atributos dos usuários.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#10.1.2# [.ob.ob-o]#O#{nbsp} A SIGAD must provide flexible reports so that the administrator can manage the documents and their use. These reports should present, at least:
+
+* the number of dossiers/case files, volumes and items based on defined parameters or attributes (time, class, administrative unit etc.);
+* statistics of transactions relating to dossiers/case files, volumes and items;
+* activities by user.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#10.1.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que fornecer relatórios flexíveis para que o administrador possa gerenciar os documentos e seu uso. Esses relatórios devem apresentar, no mínimo:
+
+* quantidade de dossiês/processos, volumes e itens a partir de parâmetros ou atributos definidos (tempo, classe, unidade administrativa etc.);
+* estatísticas de transações relativas a dossiês/processos, volumes e itens;
+* atividades por usuário.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#10.1.3# [.ob.ob-o]#O#{nbsp} A SIGAD must have documentation on aspects of system administration. The documentation should include all the information needed for the correct management of the system.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#10.1.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que dispor de documentação referente a aspectos de administração do sistema. A documentação deve incluir todas as informações necessárias para o correto gerenciamento do sistema.
+--
+====
+
+[[p104]]
+== 11 Compliance with legislation and regulations
+
+[.pt-h]
+[.pg]#p.{nbsp}104# 11 Conformidade com a legislação e regulamentações
+
+[.pair]
+====
+[.en]
+--
+A SIGAD must comply with the legislation and regulations in force. Different sectors of activity have different legislative and regulatory requirements. Thus, all the requirements in this section are generic and must be adapted to the circumstances of each body that creates records.footnote:[For information on Brazilian archival legislation, see the Archival Legislation section (Legislação Arquivística) on the CONARQ website, available at: https://www.gov.br/conarq/pt-br/legislacao-arquivistica.]
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD tem que cumprir a legislação e as regulamentações vigentes. Setores de atividades distintos apresentam requisitos legislativos e regulamentares diferenciados. Assim, todos os requisitos desta seção são genéricos e têm que ser adaptados à realidade de cada órgão produtor de documentos arquivísticos.^[49]^
+
+[.fn-pt]
+^[49]^ Para obter informações sobre a legislação arquivística brasileira, consulte a seção Legislação Arquivística, no sítio do CONARQ, disponível em: https://www.gov.br/conarq/pt-br/legislacao-arquivistica.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#11.1# [.ob.ob-o]#O#{nbsp} A SIGAD must comply with the relevant legislation and standards, with a view to the legal admissibility and evidential value of records.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#11.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que estar de acordo com a legislação e as normas pertinentes, tendo em vista a admissibilidade legal e o valor probatório dos documentos arquivísticos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#11.2# [.ob.ob-o]#O#{nbsp} A SIGAD must comply with the specific legislation and standards for the management of and access to records.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#11.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que estar de acordo com a legislação e as normas específicas para gestão e acesso de documentos arquivísticos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#11.3# [.ob.ob-o]#O#{nbsp} A SIGAD must comply with specific regulatory requirements and codes of good practice needed to carry out certain activities. +
+__This requirement may be customised for each context, such as, for example, health, justice, education, social security.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#11.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que estar em conformidade com requisitos regulamentares específicos e códigos de boa prática necessários para a execução de determinadas atividades. +
+__Este requisito pode ser personalizado para cada contexto, como, por exemplo, saúde, justiça, educação, previdência.__
+--
+====
+
+[[p105]]
+== 12 Usability
+
+[.pt-h]
+[.pg]#p.{nbsp}105# 12 Usabilidade
+
+[.pair]
+====
+[.en]
+--
+A __software__ system with good usability should support carrying out simple, direct and objective tasks that ensure the user’s productivity and work quality goals. If the users of a SIGAD encounter numerous operating difficulties, its effective deployment may fail, resulting in wasted resources.
+--
+
+[.pt]
+[lang=pt]
+--
+Um sistema de __software__ com boa usabilidade deve apoiar a realização de tarefas simples, diretas e objetivas, que garantam as metas de produtividade e qualidade de trabalho do usuário. Se os usuários de um SIGAD encontrarem inúmeras dificuldades de operação, sua efetiva implantação pode fracassar, ocasionando desperdício de recursos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+To achieve a higher degree of usability, one should think of the user and their usage needs, which means creating a system that is easy to understand and to operate, and that follows already known and well-established standards of good technical practice. Usability depends directly on the specific tasks that users carry out by means of the system, as well as on the level of knowledge of that system among the users involved.
+--
+
+[.pt]
+[lang=pt]
+--
+Para se obter maior grau de usabilidade, deve-se pensar no usuário e em suas necessidades de utilização, o que significa criar um sistema fácil de entender, de operar, e que siga padrões de boas práticas técnicas já conhecidas e bem estabelecidas. A usabilidade depende, diretamente, das tarefas específicas que os usuários realizam por meio do sistema, bem como do nível de conhecimento desse sistema pelos usuários envolvidos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Recommendations for good usability are associated with the operational context of the system, the different types of users, tasks, and physical and organisational environments. When preparing the description of the characteristics of a SIGAD, one should consider the ease of use of the interface, types of users, ease of carrying out tasks, use of suitable equipment, ergonomics, environment and context of use.
+--
+
+[.pt]
+[lang=pt]
+--
+As recomendações para boa usabilidade estão associadas ao contexto operacional do sistema, aos diferentes tipos de usuários, tarefas, ambientes físicos e organizacionais. Ao se elaborar a descrição das características de um SIGAD, deve-se considerar a facilidade de utilização da interface, tipos de usuários, facilidade na execução de tarefas, uso de equipamentos adequados, ergonomia, ambiente e contexto de uso.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.1# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD have complete, clear, intelligible and organised documentation for installing and using the __software__.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.1# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD possua documentação completa, clara, inteligível e organizada para instalação e uso do __software__.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD have an on-line help system.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD possua sistema de ajuda on-line.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.3# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the on-line help system provided by the SIGAD be linked to the function or task being carried out, throughout the system. +
+__Example: if the user is performing an editing operation, once help is invoked, it should point to the help topic on editing.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.3# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que o sistema de ajuda on-line fornecido pelo SIGAD seja vinculado à função ou tarefa executada, em todo o sistema. +
+__Exemplo: se o usuário estiver executando uma operação de edição, uma vez acionada a ajuda, ela deve remeter ao tópico de ajuda sobre edição.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the content of the on-line help to be customised by adding text or editing the existing text. +
+__Example: the person responsible for administering the help content may add clarifications or change the content of the descriptions, so as to make the functions easier to understand.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a personalização de conteúdo de ajuda on-line por adição de texto ou edição do texto existente. +
+__Exemplo: o responsável pela administração do conteúdo da ajuda pode adicionar esclarecimentos ou alterar o conteúdo das descrições, de modo a facilitar o entendimento das funções.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.5# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that every error message produced by the SIGAD be clear and meaningful, so as to allow the user to recover from the error or cancel the operation.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.5# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que toda mensagem de erro produzida pelo SIGAD seja clara e significativa, de modo a permitir que o usuário se recupere do erro ou cancele a operação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.6# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the interface of a SIGAD follow pre-established standards consolidated as good practice in graphic design. +
+__Interface standards or rules may concern the use of a visual identity standard (linked to the institution’s “brand” or to some specific legislation of the state, municipality or federal body), as well as style guides for implementing and checking the standardisation of the interface.__ +
+__Example: in 2000, the National Archives Council (CONARQ) prepared the document “Diretrizes gerais para a construção de websites de instituições arquivísticas” [General guidelines for building websites of archival institutions], which seeks to provide a basic reference for entities interested in creating or redesigning their websites.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.6# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que a interface de um SIGAD siga padrões preestabelecidos e consolidados como boas práticas de projeto gráfico. +
+__Normas ou regras de interface podem ser relativas à utilização de padrão de identidade visual (ligado à “marca” da instituição ou a alguma legislação específica do estado, município ou órgão federal), bem como de guias de estilo para implementação e verificação da padronização da interface.__ +
+__Exemplo: em 2000, o Conselho Nacional de Arquivos (CONARQ) elaborou o documento “Diretrizes gerais para a construção de websites de instituições arquivísticas”, que procura fornecer um referencial básico às entidades interessadas em criar ou redefinir seus sítios na internet.__
+--
+====
+
+[[p106]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}106# [.req-id]#12.1.7# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD employ a simple and consistent set of interface rules, favouring ease of learning of the operations by its users. +
+__Using a set of rules consistent with the operating environment in which the SIGAD will run allows it to present menus, commands and other facilities consistently throughout the application.__ +
+__These interface rules, when compatible with other main applications already installed, lead to standardisation of the terminology used for functions, labels and actions in the system.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}106# [.req-id]#12.1.7# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD empregue um conjunto simples e consistente de regras de interface, privilegiando a facilidade de aprendizado das operações pelos seus usuários. +
+__O uso de um conjunto de regras em conformidade com o ambiente operacional em que o SIGAD será executado permite que ele apresente menus, comandos e outras facilidades consistentes em toda a aplicação.__ +
+__Essas regras de interface, quando compatíveis com outras aplicações principais já instaladas, levam à padronização da terminologia utilizada para funções, rótulos e ações no sistema.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.8# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the interface for viewing records provide a drag-and-drop feature, if appropriate in the operating environment of the SIGAD.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.8# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que a interface de visualização dos documentos arquivísticos forneça o recurso de arrastar e soltar, se for apropriado no ambiente operacional do SIGAD.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.9# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the SIGAD allow its structure of classes and dossiers/case files to be viewed in different forms of presentation.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.9# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que o SIGAD permita que sua estrutura de classes e dossiês/processos possa ser visualizada em diferentes formas de apresentação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.10# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the user be able to customise the graphical interface of a SIGAD. Customisation should include at least the following possibilities:
+
+* menu content;
+* screen formats;
+* use of function keys;
+* change of colour, font and font size in screens and windows;
+* sound alerts.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.10# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que o usuário possa personalizar a interface gráfica de um SIGAD. A personalização deve incluir, pelo menos, as seguintes possibilidades:
+
+* conteúdo de menus;
+* formatos de tela;
+* utilização de teclas de função;
+* alteração de cor, fonte e tamanho de letra em telas e janelas;
+* avisos sonoros.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.11# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD, whenever it uses __pop-up__ windows and toolbars, offer the user the possibility of configuring and enabling/disabling this type of feature. +
+__However, the recommendation to use a simple and consistent set of interface rules must not be infringed.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.11# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD, sempre que utilizar janelas __pop-up__ e barras de ferramentas, ofereça ao usuário a possibilidade de configurar e habilitar/desabilitar esse tipo de recurso. +
+__Porém, é preciso não infringir a recomendação de uso de um conjunto simples e consistente de regras de interface.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.12# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that, whenever a SIGAD allows the use of windows, it admit their movement, resizing and the saving of changes to their appearance, allowing customisation by user profile.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.12# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que, sempre que um SIGAD permitir o uso de janelas, admita sua movimentação, redimensionamento a gravação das modificações da aparência, possibilitando a personalização por perfil de usuário.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.13# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the selection of sound alerts and the customisation of tone and volume, as well as the saving of these choices in the user profile.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.13# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a seleção de avisos sonoros e a personalização de tom e volume, bem como a gravação dessas escolhas no perfil do usuário.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.14# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow __default__ options to be saved for entering configuration data, such as:
+
+* values of user-defined variables;
+* values equal to those of a previous item;
+* values that can be selected from a configurable list;
+* values derived from the context, such as date, dossier/case file reference, user identifier;
+* values predefined by an administrator (for metadata fields such as, for example, the name of the organisation using the system).
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.14# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a gravação de opções __default__ para entrada de dados de configuração, como:
+
+* valores de variáveis definidas pelo usuário;
+* valores iguais aos de um item anterior;
+* valores que possam ser selecionados em uma lista configurável;
+* valores derivados do contexto, como data, referência do dossiê/processo, identificador do usuário;
+* valores predefinidos por um administrador (para campos de metadados como, por exemplo, o nome da organização que está utilizando o sistema).
+--
+====
+
+[[p107]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}107# [.req-id]#12.1.15# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the user interface of the SIGAD lend itself to adaptations and customisations that allow its use by users with disabilities or reduced mobility, in accordance with the organisation’s inclusion policies. These options should be compatible with specialised __software__ that may be attached (for example, screen readers for the blind), and should follow specific interface accessibility guidelines. +
+__For web-based environments and sites, it is important to follow specific accessibility guidelines.__footnote:[Examples: “eMAG – Modelo de Acessibilidade em Governo Eletrônico” [eMAG – Electronic Government Accessibility Model\], available at: https://www.gov.br/governodigital/pt-br/acessibilidade-digital/modelo-de-acessibilidade; Decree n. 5.296, of 2 December 2004, which “establishes general rules and basic criteria for promoting accessibility for persons with disabilities or reduced mobility”; “Guia de acessibilidade – PRODAM” [Accessibility guide – PRODAM\], available at: http://prodam.sp.gov.br/acessibilidade; “W3C – Markup Validation Service”, available at: https://validator.w3.org/; Law n. 13.146, of 6 July 2012, which “establishes the Brazilian law on the inclusion of persons with disabilities”.] +
+__It is desirable that the standard adopted can be verified by applying manual or automatic validation, preferably with a view to obtaining accessibility certification.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}107# [.req-id]#12.1.15# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que a interface do SIGAD com o usuário seja adequada a adaptações e personalizações que permitam sua utilização por usuários com deficiência ou mobilidade reduzida, de acordo com as políticas de inclusão da organização. Essas opções devem ser compatíveis com __software__ especializado que possa vir a ser acoplado (por exemplo, leitores de tela para cegos), bem como seguir orientações específicas de acessibilidade de interface. +
+__Para ambientes e sítios apoiados na web, é importante seguir orientações específicas de acessibilidade.__^[50]^ +
+__É desejável que o padrão considerado possa ser verificado por meio da aplicação de uma validação manual ou automática, de preferência visando à obtenção de certificação de acessibilidade.__
+
+[.fn-pt]
+^[50]^ Exemplos: “eMAG – Modelo de Acessibilidade em Governo Eletrônico”, disponível em: https://www.gov.br/governodigital/pt-br/acessibilidade-digital/modelo-de-acessibilidade; decreto n. 5.296, de 2 de dezembro de 2004, que “estabelece normas gerais e critérios básicos para a promoção da acessibilidade das pessoas portadoras de deficiência ou com mobilidade reduzida”; “Guia de acessibilidade – PRODAM”, disponível em: http://prodam.sp.gov.br/acessibilidade; “W3C – Markup Validation Service”, disponível em: https://validator.w3.org/; lei n. 13.146, de 6 de julho de 2012, que “institui a lei brasileira de inclusão da pessoa com deficiência”.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.16# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the most frequently performed transactions or tasks to be carried out with a small number of interactions (for example, __mouse__ clicks) and without excessive changes of context.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.16# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a realização de transações ou tarefas mais frequentemente executadas com um pequeno número de interações (por exemplo, cliques de __mouse__) e sem mudanças excessivas de contexto.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.17# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be closely integrated with the organisation’s email system, so as to allow messages to be generated with the possibility of handling digital documents, without the need to leave the SIGAD. +
+__This requirement should comply with the security rules.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.17# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD esteja fortemente integrado ao sistema de correio eletrônico da organização, de forma a permitir a geração de mensagens com possibilidade de manipular documentos digitais, sem necessidade de sair do SIGAD. +
+__Este requisito deve estar de acordo com as normas de segurança.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.18# [.ob.ob-ad]#AD#{nbsp} Where the SIGAD is integrated with the email system, it is highly desirable that it be possible to make references to records without the need to send additional copies.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.18# [.ob.ob-ad]#AD#{nbsp} Em caso de integração do SIGAD com o sistema de correio eletrônico, é altamente desejável que seja possível fazer referências a documentos arquivísticos sem necessidade de envio de cópias adicionais.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.19# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be integrated with the standard document editing system, so that it can make use of its saving facility.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.19# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD esteja integrado com o sistema padrão de edição de documentos, de modo que possa fazer uso da facilidade de gravação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.20# [.ob.ob-f]#F#{nbsp} A SIGAD may provide features that enable optical character recognition (such as, for example, OCR – __optical character recognition__ and ICR – __intelligent character recognition__), when metadata need to be entered from images of printed documents or document identification labels.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.20# [.ob.ob-f]#F#{nbsp} Um SIGAD pode fornecer recursos que possibilitem o reconhecimento óptico de caracteres (como, por exemplo, OCR – __optical character recognition__ e ICR – __intelligent character recognition__), quando for necessária a introdução de metadados a partir de imagens de documentos impressos ou etiquetas identificadoras de documentos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.21# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the definition and use of cross-references between related digital records, as well as easy navigation between them, including through the use of __hyperlinks__. +
+__The use of__ hyperlinks __should be limited to documents within the same case file/dossier.__ Hyperlinks __to documents outside the environment, or even in other case files/dossiers, may become obsolete over time, compromising the completeness of the case file/dossier.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.21# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a definição e utilização de referências cruzadas entre documentos arquivísticos digitais correlacionados, bem como a fácil navegação entre eles, inclusive com o uso de __hyperlinks__. +
+__O uso de__ hiperlinks __deve ser limitado a documentos dentro do mesmo processo/dossiê.__ Hiperlinks __com documentos externos ao ambiente, ou mesmo em outros processos/dossiês, podem ficar obsoletos ao longo do tempo, comprometendo a completitude do processo/dossiê.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.22# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide at least two distinct access roles, one for the end user and another for the system administrator.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.22# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD disponibilize pelo menos dois papéis de acesso diferenciados, um para usuário final e outro para administrador de sistema.
+--
+====
+
+[[p108]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}108# [.req-id]#12.1.23# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide end users and administrators with intuitive, easy-to-use functions that require few actions to complete a standard task. +
+Above all during its normal operation, a SIGAD should be able to:
+
+* capture and declare a record with at most three __mouse__ clicks or keystrokes;
+* present all the mandatory metadata elements for capturing the document with minimal demand on the user;
+* present the content of a record, from a search list, with at most three __mouse__ clicks or keystrokes;
+* present the metadata of a record with at most three __mouse__ clicks or keystrokes.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}108# [.req-id]#12.1.23# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD forneça a usuários finais e administradores funções intuitivas e fáceis de usar, que requeiram poucas ações para completar uma tarefa padrão. +
+Sobretudo durante sua operação normal, um SIGAD deve ser capaz de:
+
+* capturar e declarar um documento arquivístico com no máximo três cliques de __mouse__ ou acionamentos de tecla;
+* apresentar todos os elementos de metadados obrigatórios para a captura do documento com mínima demanda para o usuário;
+* apresentar o conteúdo de um documento arquivístico, a partir de uma lista de pesquisa, com no máximo três cliques de __mouse__ ou acionamentos de tecla;
+* apresentar os metadados de um documento arquivístico com no máximo três cliques de __mouse__ ou acionamentos de tecla.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.24# [.ob.ob-o]#O#{nbsp} A SIGAD must restrict access to administrative functionality and prevent it from being viewed by the end user. +
+__Examples: unavailable operations appear in a dimmed font in the menus and have no effect when selected.__ +
+__Access to unavailable operations is restricted by the configuration of the menus, which do not present these operations to users without permission to execute them.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.24# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que restringir o acesso às funcionalidades administrativas e impossibilitar sua visualização pelo usuário final. +
+__Exemplos: as operações não disponíveis aparecem com fonte atenuada nos menus e possuem efeito nulo quando acionadas.__ +
+__O acesso às operações indisponíveis é restringido pela configuração dos menus, que não apresentam essas operações ao usuário sem permissão para executá-las.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#12.1.25# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD take into account operating conditions, such as noise, lighting, the need for speed in completing the task, specific demands for mobile devices, __desktop/web__ environment and the need for automatic installation, in configuring the forms of interaction with the user. +
+__Example: audible menus should not be used in environments with a high level of noise near the user terminals.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#12.1.25# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD leve em consideração as condições de operação, como ruído, luminosidade, necessidade de rapidez na conclusão da tarefa, demandas específicas para dispositivos móveis, ambiente __desktop/web__ e necessidade de instalação automática, para configurar as formas de interação com o usuário. +
+__Exemplo: não devem ser utilizados menus audíveis em ambientes que apresentam alto volume de ruído próximo aos terminais de usuários.__
+--
+====
+
+[[p109]]
+== 13 Interoperability
+
+[.pt-h]
+[.pg]#p.{nbsp}109# 13 Interoperabilidade
+
+[.pair]
+====
+[.en]
+--
+The adoption of already consolidated communication rules and standards allows queries between heterogeneous systems without the user being aware of the operations involved, converging towards a synergistic relationship between the parties.
+--
+
+[.pt]
+[lang=pt]
+--
+A adoção de regras e padrões de comunicação já consolidados permite a consulta entre sistemas heterogêneos sem que o usuário perceba as operações envolvidas, convergindo para uma relação sinérgica entre as partes.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+This chapter sets out minimum requirements for a SIGAD to be able to interoperate with other information systems, including legacy systems, respecting security rules in accordance with open interoperability standards.
+--
+
+[.pt]
+[lang=pt]
+--
+Este capítulo estabelece requisitos mínimos para que um SIGAD possa interoperar com outros sistemas de informação, inclusive sistemas legados, respeitando normas de segurança de acordo com padrões abertos de interoperabilidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Interoperability is understood as the coherent exchange of information and services between systems. Interoperability should make it possible to replace any component or product used at the interconnection points with another of similar specification, without compromising the functionality of the SIGAD. This is done through the use of communication rules and standards.
+--
+
+[.pt]
+[lang=pt]
+--
+Por interoperabilidade, entende-se o intercâmbio coerente de informações e serviços entre sistemas. A interoperabilidade deve possibilitar a substituição de qualquer componente ou produto usado nos pontos de interligação por outro de especificação similar, sem comprometimento das funcionalidades do SIGAD. Isto se faz por meio do uso de regras e padrões de comunicação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The Brazilian government has defined the ePING architecture – Electronic Government Interoperability Standards, with a view to interoperability across the various spheres of public authority.footnote:[The e-PING architecture of the Brazilian government is available at: http://eping.governoeletronico.gov.br/. Accessed: 24 Jan. 2020.] In the bodies and entities of the federal public administration, the SIGAD must adopt the ePING architecture in order to increase technical feasibility in the exchange of information between systems.
+--
+
+[.pt]
+[lang=pt]
+--
+O governo brasileiro definiu a arquitetura ePING – Padrões de Interoperabilidade de Governo Eletrônico, visando à interoperabilidade nas diversas esferas do poder público.^[51]^ Nos órgãos e entidades da administração pública federal, o SIGAD tem que adotar a arquitetura ePING a fim de aumentar a viabilidade técnica no intercâmbio de informações entre sistemas.
+
+[.fn-pt]
+^[51]^ A arquitetura e-PING do governo brasileiro está disponível em: http://eping.governoeletronico.gov.br/. Acesso em: 24 jan. 2020.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#13.1.1# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be able to interoperate with other computerised systems, allowing at least query, retrieval, import and export of documents and their metadata. +
+__Interoperability operations should respect the legislation in force and the security policy.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#13.1.1# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD seja capaz de interoperar com outros sistemas informatizados, permitindo, pelo menos, consulta, recuperação, importação e exportação de documentos e seus metadados. +
+__As operações de interoperabilidade devem respeitar a legislação vigente e a política de segurança.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#13.1.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be able to interoperate with other systems by means of open interoperability standards. +
+For example, open standards such as those established by e-PING, XML and Dublin Core.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#13.1.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD seja capaz de interoperar com outros sistemas por meio de padrões abertos de interoperabilidade. +
+Por exemplo, padrões abertos como os estabelecidos pela e-PING, XML e Dublin Core.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#13.1.3# [.ob.ob-o]#O#{nbsp} A SIGAD must apply the security requirements described in this document when executing interoperability operations. +
+__This is essential so that operations carried out in an interoperable environment do not affect the integrity of the documents and prevent unauthorised access.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#13.1.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que aplicar os requisitos de segurança descritos neste documento para executar operações de interoperabilidade. +
+__Isso é fundamental para que as operações, feitas em ambiente com interoperabilidade, não afetem a integridade dos documentos e impossibilitem acessos não autorizados.__
+--
+====
+
+[[p110]]
+== 14 Availability
+
+[.pt-h]
+[.pg]#p.{nbsp}110# 14 Disponibilidade
+
+[.pair]
+====
+[.en]
+--
+Availability requirements describe the minimum demands on the service readiness of a system.
+--
+
+[.pt]
+[lang=pt]
+--
+Requisitos de disponibilidade descrevem as exigências mínimas sobre prontidão de atendimento de um sistema.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Availability requirements should be specified by the SIGAD administrator according to the level of service to be provided. For example, the scheduled service periods (“8x5” indicates eight hours per working day, “24x7” indicates continuous service), as well as the maximum tolerable time for scheduled interruptions. The degree of availability to be established should take into account factors such as the organisation’s business rules, the need to carry out __backup__, planned maintenance, among others.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos de disponibilidade devem ser especificados pelo administrador do SIGAD de acordo com o nível de serviço a ser fornecido. Por exemplo, os períodos previstos de atendimento (“8x5” indica oito horas por dia útil, “24x7” indica atendimento contínuo), bem como o tempo máximo tolerável em interrupções previstas. O grau de disponibilidade a ser estabelecido deve levar em conta fatores como as regras de negócio da organização, a necessidade de realização de __backup__, manutenções planejadas, entre outros.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#14.1.1# [.ob.ob-o]#O#{nbsp} A SIGAD must conform to the degree of availability established by the organisation.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#14.1.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que se adequar ao grau de disponibilidade estabelecido pela organização.
+--
+====
+
+== 15 Performance and scalability
+
+[.pt-h]
+15 Desempenho e escalabilidade
+
+[.pair]
+====
+[.en]
+--
+Performance requirements focus on efficiency in serving users, in line with their expectations regarding response time. Response times are influenced by factors external to the SIGAD, such as, for example, network infrastructure, volume of data traffic and the sizing of servers and workstations.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos de desempenho enfocam a eficiência no atendimento aos usuários, de acordo com suas expectativas quanto ao tempo de resposta. Os tempos de resposta são influenciados por fatores externos ao SIGAD, como, por exemplo, infraestrutura de rede, volume de tráfego de dados e dimensionamento dos servidores e estações de trabalho.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In a SIGAD, scalability is understood as the capacity of a system to respond to an increase in the number of users and in the volume of records while maintaining the performance of its responses. To that end, each increase in __hardware__ needs to correspond to an increase in performance.
+--
+
+[.pt]
+[lang=pt]
+--
+Em um SIGAD, entende-se escalabilidade como a capacidade de um sistema responder a um aumento do número de usuários e do volume de documentos arquivísticos, mantendo o desempenho de suas respostas. Para tanto, faz-se necessário que a cada aumento de __hardware__ corresponda um aumento de desempenho.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+These additions of __hardware__ may take the form of more __hosts__ (horizontal scalability) or more RAM, or more processing power in the existing __hosts__ (vertical scalability).
+--
+
+[.pt]
+[lang=pt]
+--
+Esses acréscimos de __hardware__ podem se dar pelo aumento de __hosts__ (escalabilidade horizontal) ou de memória RAM, ou do poder de processamento dos __hosts__ existentes (escalabilidade vertical).
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#15.1.1# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD keep statistics of service times, broken down by type of operation.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#15.1.1# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD mantenha estatísticas dos tempos de atendimento, discriminadas por tipo de operação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#15.1.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be expandable up to a pre-established maximum number of simultaneous users, providing effective continuity of services.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#15.1.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD seja expansível até comportar um número máximo, preestabelecido, de usuários simultâneos, provendo a continuidade efetiva dos serviços.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#15.1.3# [.ob.ob-o]#O#{nbsp} A SIGAD must include a maintenance routine for:
+
+* user and group data;
+* access profiles;
+* classification scheme;
+* databases;
+* retention schedules.
+
+__These tasks should accommodate the planned changes in the organisation without causing a large administrative overhead.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#15.1.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que incluir rotina de manutenção de:
+
+* dados de usuários e de grupos;
+* perfis de acesso;
+* plano de classificação;
+* bases de dados;
+* tabelas de temporalidade.
+
+__Essas tarefas devem atender às mudanças planejadas da organização, sem causar grande sobrecarga de administração.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#15.1.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be scalable, so as to allow adaptation to organisations of different sizes and complexities.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#15.1.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD seja escalável, a fim de permitir adaptação a organizações de diferentes tamanhos e complexidades.
+--
+====
+
+[[p111]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}111# [.req-id]#15.1.5# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide evidence of its degree of scalability over time. +
+Quantitative assessments should include:
+
+* the maximum repository size that can be supported with adequate performance;
+* the maximum number of simultaneous users who can be served with adequate performance;
+* the expected administrative overhead over a five-year period, allowing for growth in the number of users and the quantity of records;
+* the number of reconfigurations and periods of unavailability expected over a five-year period, allowing for growth in the number of users and the quantity of records;
+* the number of reconfigurations and periods of unavailability expected over a five-year period, allowing for substantial changes in the structure of the organisation, the classification schemes and user administration.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}111# [.req-id]#15.1.5# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD forneça evidências do grau de escalabilidade ao longo do tempo. +
+Avaliações quantitativas devem incluir:
+
+* tamanho máximo do repositório que pode ser suportado com desempenho adequado;
+* o número máximo de usuários simultâneos que podem ser atendidos com desempenho adequado;
+* sobrecarga administrativa prevista para um período de cinco anos, permitindo o crescimento do número de usuários e da quantidade de registros;
+* quantidade de reconfigurações e indisponibilidades previstas para um período de cinco anos, permitindo o crescimento do número de usuários e da quantidade de registros;
+* quantidade de reconfigurações e indisponibilidades previstas para um período de cinco anos, permitindo mudanças substanciais na estrutura da organização, nos esquemas de classificação e na administração de usuários.
+--
+====

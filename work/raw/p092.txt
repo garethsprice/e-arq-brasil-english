@@ -1,0 +1,67 @@
+                                                                                   e-Arq Brasil     92
+
+
+
+
+7.9. 	
+     Criptografia
+
+Criptografia é um método de codificação de documentos segundo um código secreto (chave), de modo
+que não possam ser apresentados de forma legível ou inteligível por uma aplicação e somente usuários
+autorizados sejam capazes de restabelecer sua forma original.
+
+Esta seção trata dos serviços de segurança apoiados em criptografia. Estes requisitos só são apli-
+cáveis a organizações em que há elevada necessidade de garantia de sigilo. Assim, esse conjunto
+de requisitos como um todo é facultativo e a adoção e a obrigatoriedade apontadas nesta seção
+devem ser seguidas quando, e somente quando, um SIGAD fizer uso de criptografia.
+
+É importante salientar que, no uso de criptografia em documentos que apresentam longa tem-
+poralidade, devem ser tomadas medidas administrativas para garantir a manutenção do sigilo e
+do acesso. Esses documentos não devem ser armazenados criptografados. Alguns fatores que
+põem em risco a criptografia no longo prazo são o comprometimento ou obsolescência da chave,
+indisponibilidade do portador da chave e evoluções tecnológicas.
+
+É importante lembrar mais uma vez que o Conselho Internacional de Arquivos define como longo
+prazo para documentos digitais um período de mais de cinco anos contados a partir da data de
+produção.47
+
+
+
+ Referência     Requisito                                                                            Obrig.
+
+
+ 7.9.1          Um SIGAD tem que usar criptografia no armazenamento, na transmissão e na apre-           O
+                sentação de documentos arquivísticos digitais ao implementar a política de sigilo.
+
+ 7.9.2          Um SIGAD tem que limitar o acesso aos documentos cifrados somente àqueles                O
+                usuários portadores da chave de decifração.
+
+ 7.9.3          Um SIGAD tem que registrar os seguintes metadados sobre um documento                     O
+                cifrado:
+                • indicação sobre se está cifrado ou não;
+                • algoritmos usados na cifração;
+                • identificação do remetente;
+                • identificação do destinatário.
+
+ 7.9.4          É altamente desejável que um SIGAD possa assegurar a captura de docu-                   AD
+                mentos cifrados, diretamente, de uma aplicação de software que disponha da
+                funcionalidade de cifração.
+
+ 7.9.5          Somente usuários autorizados têm que ser capazes de realizar as operações                O
+                a seguir:
+                • incluir, remover ou alterar parâmetros dos algoritmos criptográficos instala-
+                  dos no SIGAD;
+                • incluir, remover ou substituir chaves criptográficas de programas ou usuários
+                  do SIGAD;
+                • cifrar e alterar a criptografia de documentos;
+                • remover a criptografia de um documento.
+                A remoção da cifração pode ocorrer quando sua manutenção resultar na in-
+                disponibilidade do documento. Por exemplo, se a chave de cifração/decifração
+                estiver embarcada em hardware inviolável cuja vida útil esteja prestes a se
+                esgotar ou se o documento for desclassificado.
+
+
+
+
+47   Ver CONSELHO INTERNACIONAL DE ARQUIVOS, 2005, p. 41.
+

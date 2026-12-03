@@ -1,0 +1,67 @@
+                                                                                e-Arq Brasil     59
+
+
+
+
+2.2. 	
+     Captura em lote
+
+
+
+ Referência     Requisito                                                                        Obrig.
+
+
+ 2.2.1          Um SIGAD tem que proporcionar a captura em lote de documentos gerados                O
+                por outros sistemas. Esse procedimento tem que:
+                • permitir a importação de transações predefinidas de arquivos em lote;
+                • registrar, automaticamente, cada um dos documentos importados contidos
+                  no lote;
+                • permitir e controlar a edição do registro dos documentos importados;
+                • validar a integridade dos metadados.
+                Exemplos de lotes de documento: mensagens de correio eletrônico, corres-
+                pondência digitalizada por meio de escâner, documentos provenientes de um
+                departamento, grupo ou indivíduo, transações de aplicações de um computa-
+                dor ou, ainda, documentos oriundos de um sistema de gestão de documentos
+                ou sistema de negócio.
+
+
+
+
+2.3. 	
+     Captura de mensagens de correio eletrônico
+
+O correio eletrônico é um sistema usado para criar, transmitir e receber mensagens eletrônicas
+e outros documentos digitais por meio de redes de computadores. As características do correio
+eletrônico podem dificultar o seu gerenciamento. Assim, um SIGAD tem que permitir controles
+de gestão para dotar os usuários da capacidade de capturar mensagens e anexos previamente
+selecionados.
+
+Observação: este último procedimento requer que os usuários avaliem a pertinência e importân-
+cia dos itens, bem como a possibilidade de eles não serem capturados.
+
+
+
+ Referência     Requisito                                                                        Obrig.
+
+
+ 2.3.1          Um SIGAD tem que capturar mensagens de correio eletrônico após seleciona-            O
+                das quais serão objeto de registro.
+
+ 2.3.2          Um SIGAD pode permitir que os usuários tratem e capturem as mensagens de              F
+                chegada a partir do seu próprio sistema de correio eletrônico. O usuário deve
+                poder tratar cada mensagem na caixa de entrada, como se segue:
+                • visualizar cada mensagem de correio e uma indicação dos respectivos ane-
+                  xos, caso existam;
+                • visualizar os conteúdos dos anexos utilizando um dispositivo para visualiza-
+                  ção de documentos em diferentes formatos;
+                • registrar no SIGAD a mensagem de correio e respectivos anexos como um novo
+                  documento de arquivo;
+                • relacionar a mensagem e respectivos anexos a um documento existente no
+                  SIGAD;
+                • capturar automaticamente metadados de data e hora da transmissão da
+                  mensagem e todos os destinatários.
+
+ 2.3.3          É altamente desejável que um SIGAD assegure a captura do nome, e não                AD
+                somente do endereço, do originador do correio eletrônico. Por exemplo, “Luís
+                Santos”, além de “lsa25@ab.br”.
+

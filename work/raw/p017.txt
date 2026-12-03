@@ -1,0 +1,62 @@
+                                                                                      e-Arq Brasil     17
+
+
+
+
+PARTE I
+
+Gestão arquivística de documentos
+
+
+1 	 Considerações iniciais
+
+Após a Segunda Guerra Mundial, a tecnologia do computador extrapolou os limites do uso militar,
+e começou uma expansão pelas instituições públicas e privadas dos países do capitalismo central.
+Até a década de 1970, o uso do computador era limitado aos especialistas devido à necessidade
+de domínio de estruturas complexas de hardware (componentes físicos do sistema computacio-
+nal) e de software (programas). Eram os tempos do CPD – Centro de Processamento de Dados,
+cujos profissionais atuavam completamente separados do restante da instituição.
+
+Os anos 1980 trouxeram duas grandes novidades: os computadores pessoais e as redes de
+trabalho. Os primeiros marcaram o início da descentralização das atividades informatizadas. O
+desenvolvimento de programas amigáveis e a redução dos custos da tecnologia levaram à disse-
+minação do uso dos microcomputadores. Essa disseminação foi potencializada com o advento da
+tecnologia de rede, que evoluiu, rapidamente, das redes locais (local area network – LAN) para
+as metropolitanas, nacionais e globais, sendo a internet a maior delas.
+
+O avanço das tecnologias de informação e comunicação (TIC), a partir dos anos 1990, muda
+radicalmente os mecanismos de registro e comunicação da informação nas instituições públicas
+e privadas. Os documentos produzidos no decorrer das atividades dessas instituições, até então
+em meio não digital, assumem novas características, isto é, passam a ser gerados em ambientes
+eletrônicos, armazenados em suportes magnéticos e ópticos, em formato digital, e deixam de ser
+apenas entidades físicas para se tornarem entidades lógicas. Além disso, o gerenciamento dos
+documentos, tanto os digitais como os não digitais, começa a ser feito por meio de um sistema
+informatizado conhecido como gerenciamento eletrônico de documentos (GED).
+
+Os documentos digitais trouxeram uma série de vantagens no que se refere à produção, trans-
+missão, armazenamento e acesso que, por sua vez, acarretaram alguns problemas. A simplicida-
+de de criação e transmissão de documentos traz como consequência a informalidade na lingua-
+gem, nos procedimentos administrativos, bem como o esvaziamento das posições hierárquicas.
+A facilidade de acesso acarreta, às vezes, intervenções não autorizadas que podem resultar na
+adulteração ou perda dos documentos. A rápida obsolescência tecnológica (software, hardware
+e formatos) e a degradação das mídias digitais dificultam a preservação de longo prazo3 dos
+documentos e seu acesso contínuo. Estes e outros problemas requerem a adoção de medidas
+preventivas para minimizá-los.
+
+Ao considerar que os documentos arquivísticos se constituem, primeiramente, em instrumentos
+fundamentais para a tomada de decisão e para a prestação de contas de órgãos ou entidades,
+e, num segundo momento, em fontes de prova, garantia de direitos aos cidadãos e testemunhos
+de ação, faz-se necessária a adoção de procedimentos rigorosos de controle para garantir a con-
+fiabilidade e a autenticidade desses documentos, bem como o acesso contínuo a eles. Isso só é
+possível com a implantação de um programa de gestão arquivística de documentos.
+
+Com a difusão dos documentos digitais, a gestão arquivística desses documentos tornou-se o
+principal foco de estudo da comunidade arquivística internacional. Nos últimos anos, projetos de-
+
+
+
+
+3   Há que esclarecer que preservação de longo prazo abrange tanto os documentos de valor permanente como aqueles
+    que, embora desprovidos de valor permanente, precisam ser mantidos no arquivo corrente e intermediário por longo
+    tempo, conforme estabelecido em tabela de temporalidade e destinação, como, por exemplo, as pastas funcionais.
+

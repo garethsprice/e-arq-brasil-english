@@ -1,0 +1,71 @@
+                                                                                            e-Arq Brasil     74
+
+
+
+
+ Referência         Requisito                                                                            Obrig.
+
+
+ 5.3.8              Um SIGAD tem que prever procedimentos para desmembramento de docu-                       O
+                    mentos integrantes de um processo, segundo norma específica na devida es-
+                    fera e âmbito de competência.
+                    Esse procedimento deve ser registrado nos metadados do processo.
+
+ 5.3.9              Um SIGAD tem que prever o encerramento44 dos processos incluídos seus                    O
+                    volumes e metadados.
+
+ 5.3.10             Um SIGAD tem que prever o desarquivamento para reativação dos processos,                 O
+                    por usuário autorizado e obedecendo a procedimentos legais e administrativos.
+                    Para manter a integridade do processo, somente o último volume receberá
+                    novos documentos ou peças.
+
+
+
+
+5.4. 	
+     Volumes: abertura, encerramento e metadados
+
+Em alguns casos os dossiês/processos são compartimentados em volumes ou partes, de acordo
+com normas e instruções estabelecidas. Essa divisão não se baseia no conteúdo intelectual dos
+dossiês/processos, mas em outros critérios, como dimensão, número de documentos, períodos
+de tempo etc. A prática tem como objetivo facilitar o gerenciamento físico dos dossiês/processos.
+
+Os requisitos desta seção referem-se à utilização de volumes para subdividir dossiês/processos.
+
+
+
+ Referência         Requisito                                                                            Obrig.
+
+
+ 5.4.1              É altamente desejável que um SIGAD seja capaz de gerenciar volumes para                 AD
+                    subdividir dossiês/processos, fazendo a distinção entre dossiês/processos e
+                    volumes.
+
+ 5.4.2              É altamente desejável que um SIGAD permita a associação de metadados aos                AD
+                    volumes e restrinja a inclusão e alteração desses metadados apenas a usuários
+                    autorizados.
+
+ 5.4.3              Um SIGAD tem que permitir que um volume herde, automaticamente, do                       O
+                    dossiê/processo ao qual pertence, alguns metadados predefinidos, como, por
+                    exemplo, classes e temporalidade.
+
+ 5.4.4              Um SIGAD tem que permitir a abertura de volumes para qualquer dossiê/pro-                O
+                    cesso que não esteja encerrado.
+
+ 5.4.5              É altamente desejável que um SIGAD permita o registro de metadados corres-              AD
+                    pondentes às datas de abertura e encerramento de volumes.
+
+ 5.4.6              Um SIGAD tem que assegurar que um volume conterá somente documentos. Não                 O
+                    é permitido que um volume contenha outro volume ou outro dossiê/processo.
+                    Em caso de juntada por anexação de processo a processo, o sistema deverá
+                    encerrar o último volume do processo principal e, na sequência, incluir cada
+                    um dos volumes do processo anexado.
+
+ 5.4.7              Um SIGAD tem que permitir que um volume seja encerrado por meio de pro-                  O
+                    cedimentos regulamentares e apenas por usuários autorizados.
+
+
+
+
+44   Na administração pública federal, o processo é arquivado; o que se encerra é a ação.
+

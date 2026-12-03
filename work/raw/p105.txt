@@ -1,0 +1,61 @@
+                                                                             e-Arq Brasil     105
+
+
+
+
+12 	Usabilidade
+
+Um sistema de software com boa usabilidade deve apoiar a realização de tarefas simples, diretas
+e objetivas, que garantam as metas de produtividade e qualidade de trabalho do usuário. Se os
+usuários de um SIGAD encontrarem inúmeras dificuldades de operação, sua efetiva implantação
+pode fracassar, ocasionando desperdício de recursos.
+
+Para se obter maior grau de usabilidade, deve-se pensar no usuário e em suas necessidades de
+utilização, o que significa criar um sistema fácil de entender, de operar, e que siga padrões de
+boas práticas técnicas já conhecidas e bem estabelecidas. A usabilidade depende, diretamente,
+das tarefas específicas que os usuários realizam por meio do sistema, bem como do nível de co-
+nhecimento desse sistema pelos usuários envolvidos.
+
+As recomendações para boa usabilidade estão associadas ao contexto operacional do sistema,
+aos diferentes tipos de usuários, tarefas, ambientes físicos e organizacionais. Ao se elaborar a
+descrição das características de um SIGAD, deve-se considerar a facilidade de utilização da in-
+terface, tipos de usuários, facilidade na execução de tarefas, uso de equipamentos adequados,
+ergonomia, ambiente e contexto de uso.
+
+
+
+ Referência   Requisito                                                                         Obrig.
+
+
+ 12.1.1       É altamente desejável que um SIGAD possua documentação completa, clara,              AD
+              inteligível e organizada para instalação e uso do software.
+
+ 12.1.2       É altamente desejável que um SIGAD possua sistema de ajuda on-line.                  AD
+
+
+ 12.1.3       É altamente desejável que o sistema de ajuda on-line fornecido pelo SIGAD            AD
+              seja vinculado à função ou tarefa executada, em todo o sistema.
+              Exemplo: se o usuário estiver executando uma operação de edição, uma vez
+              acionada a ajuda, ela deve remeter ao tópico de ajuda sobre edição.
+
+ 12.1.4       É altamente desejável que um SIGAD permita a personalização de conteúdo de           AD
+              ajuda on-line por adição de texto ou edição do texto existente.
+              Exemplo: o responsável pela administração do conteúdo da ajuda pode adicionar
+              esclarecimentos ou alterar o conteúdo das descrições, de modo a facilitar o en-
+              tendimento das funções.
+
+ 12.1.5       É altamente desejável que toda mensagem de erro produzida pelo SIGAD seja            AD
+              clara e significativa, de modo a permitir que o usuário se recupere do erro ou
+              cancele a operação.
+
+ 12.1.6       É altamente desejável que a interface de um SIGAD siga padrões preestabele-          AD
+              cidos e consolidados como boas práticas de projeto gráfico.
+              Normas ou regras de interface podem ser relativas à utilização de padrão de
+              identidade visual (ligado à “marca” da instituição ou a alguma legislação es-
+              pecífica do estado, município ou órgão federal), bem como de guias de estilo
+              para implementação e verificação da padronização da interface.
+              Exemplo: em 2000, o Conselho Nacional de Arquivos (CONARQ) elaborou o
+              documento “Diretrizes gerais para a construção de websites de instituições
+              arquivísticas”, que procura fornecer um referencial básico às entidades inte-
+              ressadas em criar ou redefinir seus sítios na internet.
+

@@ -1,0 +1,60 @@
+                                                                               e-Arq Brasil     53
+
+
+
+
+ Referência   Requisito                                                                         Obrig.36
+
+
+ 1.1.17       Um SIGAD tem que prover funcionalidades para elaboração de relatórios de apoio          O
+              à gestão do plano de classificação, incluindo a capacidade de:
+              • gerar relatório completo do plano de classificação;
+              • gerar relatório parcial do plano de classificação a partir de um ponto deter-
+                minado na hierarquia;
+              • gerar relatório dos documentos ou dossiês/processos classificados em uma
+                ou mais classes do plano de classificação;
+              • gerar relatório de documentos classificados por unidade administrativa.
+
+ 1.1.18       É altamente desejável que um SIGAD possibilite a consulta ao plano de clas-            AD
+              sificação a partir de qualquer atributo ou combinação de atributos, e emita
+              relatório com os resultados obtidos.
+
+
+
+
+1.2. 	
+     Configuração da tabela de temporalidade e destinação de documentos
+
+Estes requisitos referem-se à criação e manutenção de tabelas de temporalidade em um SIGAD.
+
+
+
+ Referência   Requisito                                                                          Obrig.
+
+
+ 1.2.1        Um SIGAD tem que prover funcionalidades para definição e manutenção de                  O
+              tabela de temporalidade e destinação de documentos, associada ao plano de
+              classificação do órgão ou entidade.
+
+ 1.2.2        Um SIGAD tem que manter tabela de temporalidade e destinação de documen-                O
+              tos com as seguintes informações:
+              • identificador da classe;
+              • prazo de guarda na idade corrente;
+              • evento que determina o início de contagem do prazo de retenção na idade
+                corrente;
+              • prazo de guarda na idade intermediária;
+              • evento que determina o início de contagem do prazo de retenção na idade
+                intermediária;
+              • destinação final;
+              • sigilo associado à classe;
+              • observações.
+              A tabela de temporalidade e destinação de documentos dos integrantes do
+              SINAR deve estar de acordo com a legislação e ser aprovada pela instituição
+              arquivística na específica esfera de competência.
+
+ 1.2.3        Um SIGAD tem que prever, pelo menos, as seguintes situações para destinação:            O
+              • apresentação dos documentos para reavaliação em data futura;
+              • eliminação;
+              • exportação para transferência;
+              • exportação para recolhimento (guarda permanente).
+

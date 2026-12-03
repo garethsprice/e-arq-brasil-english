@@ -1,0 +1,52 @@
+                                                                                   e-Arq Brasil     82
+
+
+
+
+Aspectos gerais de controle de acesso
+
+Os requisitos desta seção são aplicáveis a qualquer organização para condução de suas funções e ativida-
+des, independentemente do modelo de controle de acesso adotado, de acordo com a política de segurança.
+
+
+
+ Referência     Requisito                                                                            Obrig.
+
+
+ 7.2.5          Um SIGAD tem que permitir acesso a funções do sistema somente a usuários au-             O
+                torizados e sob controle rigoroso da administração do sistema, a fim de proteger
+                a autenticidade dos documentos arquivísticos digitais.
+
+ 7.2.6          Se o usuário solicitar o acesso ou pesquisa de um documento arquivístico, volu-         AD
+                me ou dossiê/processo específico a que não tenha direito de acesso, é altamente
+                desejável que um SIGAD forneça uma das seguintes respostas (estabelecidas
+                durante a configuração):
+                • mostrar o título e os metadados do documento;
+                • demonstrar a existência do dossiê/processo ou documento, mas não o res-
+                  pectivo título nem outro metadado;
+                • não mostrar qualquer informação do documento, nem indicar a sua existência.
+                Essas opções são apresentadas em ordem crescente de segurança. O requisito
+                da terceira opção (isto é, a mais rigorosa) implica que um SIGAD tem que ex-
+                cluir esses documentos de qualquer listagem de resultados de pesquisa. Esse
+                procedimento é, normalmente, adequado para documentos que requeiram ele-
+                vado grau de segurança e sigilo.
+                O SIGAD deve ser capaz de registrar e informar tentativas indevidas de acesso.
+                Este requisito se aplica tanto a pesquisas em metadados quanto a pesquisas
+                no próprio documento (texto livre).
+
+ 7.2.7          Somente administradores autorizados têm que ser capazes de criar, alterar,               O
+                remover ou revogar permissões associadas a papéis de usuários, grupos de
+                usuários ou usuários individuais.
+
+ 7.2.8          É altamente desejável que um SIGAD aplique, imediatamente, alterações ou                AD
+                revogações dos atributos de segurança de usuários e de documentos digitais.
+
+ 7.2.9          É altamente desejável que um SIGAD ofereça ferramentas de aumento de produti-           AD
+                vidade ao administrador, tais como a realização de operações sobre lotes ou grupos
+                de usuários e lotes de documentos digitais, agenda de tarefas, análises de trilhas
+                e geração de alarmes.
+
+ 7.2.10         Quando um SIGAD controlar o acesso por grupos de usuários, papéis de usuários e         AD
+                usuários individuais, é altamente desejável que obedeça a uma hierarquia de per-
+                missões preestabelecida na política de segurança.
+

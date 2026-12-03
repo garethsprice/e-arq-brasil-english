@@ -1,0 +1,58 @@
+                                                                                  e-Arq Brasil     89
+
+
+
+
+7.5. 	
+     Assinatura digital
+
+O documento digital pode ser assinado por meio do uso de assinatura digital baseada em chave
+pública ou assinatura cadastrada mediante identificação do usuário e senha.
+
+Assinatura digital é usada comumente como um elemento de autenticação. A autenticação é
+uma declaração de autenticidade por meio da adição de elementos ou afirmações. No caso dos
+documentos digitais esses elementos ou afirmações podem ser, por exemplo: assinatura digital
+baseada em chave pública, selo digital de tempo e marca d’água digital.
+
+A assinatura digital baseada em chave pública é uma sequência de bits que usa algoritmos es-
+pecíficos, chaves criptográficas e certificados digitais para autenticar a identidade do assinante e
+confirmar a integridade de um documento. Certificação digital é uma técnica, baseada em uma
+infraestrutura de chaves públicas, de garantia da validade de assinaturas digitais.
+
+O uso de assinaturas digitais e de certificação digital na administração pública foi padronizado e
+normalizado com a criação da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil).
+
+Os requisitos só são aplicáveis quando há necessidade de utilizar assinaturas digitais para asse-
+gurar autenticação, imputabilidade e irretratabilidade (ou irrefutabilidade). Assim, esse conjunto
+de requisitos como um todo é facultativo e a obrigatoriedade apontada nesta seção deve ser
+seguida quando, e somente quando, um SIGAD fizer uso de assinaturas digitais.
+
+
+
+ Referência    Requisito                                                                            Obrig.
+
+
+ 7.5.1         É altamente desejável que um SIGAD seja capaz de prover meios para se veri-             AD
+               ficar a origem e a integridade dos documentos com assinatura digital.
+
+ 7.5.2         Somente administradores autorizados têm que ser capazes de incluir, remover              O
+               ou atualizar no SIGAD os certificados digitais de computadores ou de usuários.
+
+ 7.5.3         Um SIGAD tem que ser capaz de verificar a validade da assinatura digital no              O
+               momento da captura do documento.
+
+ 7.5.4         Um SIGAD, no processo de verificação da assinatura digital, tem que ser capaz            O
+               de registrar, como metadado, o seguinte:
+               • validade da assinatura verificada;
+               • registro da verificação da assinatura;
+               • data e hora em que ocorreu a verificação.
+
+ 7.5.5         É altamente desejável que um SIGAD seja capaz de armazenar, juntamente                  AD
+               com o componente digital, conforme os metadados do e-ARQ Brasil, as infor-
+               mações de certificação a seguir:
+               • assinatura digital;
+               • certificado digital (cadeia de certificação) usado na verificação da assinatura.
+
+ 7.5.6         É altamente desejável que um SIGAD seja capaz de receber atualizações tec-              AD
+               nológicas quanto à plataforma criptográfica de assinatura digital.
+

@@ -1,0 +1,56 @@
+                                                                             e-Arq Brasil     198
+
+
+
+
+7 	 Agente
+
+Os metadados dessa seção identificam os agentes envolvidos na captura e no acesso aos docu-
+mentos, bem como em todos os eventos de gestão do ciclo de vida, gestão de processos, geren-
+ciamento do plano de classificação e de preservação.
+
+Em geral esses elementos são controlados pelo sistema de controle de acesso utilizado pelo SI-
+GAD. Abaixo são apresentados apenas os elementos básicos de identificação do agente, necessá-
+rios para representar a relação com os demais metadados.
+
+
+7.1. 	
+     Identificador do agente
+
+
+
+ Designação          Identificador do agente
+
+
+ Rótulo              earq.agente.id
+
+
+ Definição           Código que identifica univocamente o agente no SIGAD.
+
+
+ Objetivo            Identificar univocamente o agente no SIGAD.
+
+
+ Obrigatoriedade                                             O
+
+
+ Repetibilidade                                        Não repetível
+
+
+ Nota de             Recomenda-se utilizar o código identificador já utilizado na instituição, tais como
+ aplicação           o número de matrícula, CPF etc.
+
+                     999.999.999-99
+ Exemplos
+                     65418932
+
+ Regra de
+                     --
+ preenchimento
+
+
+ Requisito           7.2.1 / 7.2.3
+
+
+ Equivalência        --
+

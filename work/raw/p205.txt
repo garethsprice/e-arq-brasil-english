@@ -1,0 +1,53 @@
+                                                                      e-Arq Brasil     205
+
+
+
+
+Confiabilidade
+     Credibilidade de um documento arquivístico enquanto uma afirmação do fato. Existe quan-
+     do um documento arquivístico pode sustentar o fato ao qual se refere, e é estabelecida pelo
+     exame da completeza, da forma do documento e do grau de controle exercido no processo
+     de sua produção. (I) Reliability.
+     Ver também: Completeza.
+
+Confidencialidade
+     Propriedade de certos dados ou informações que não podem ser disponibilizadas ou divul-
+     gadas sem autorização.
+
+Conteúdo estável
+     Característica de um documento arquivístico em que os dados e a mensagem nele contidos
+     mantêm-se inalterados e inalteráveis, isto é, não podem ser sobrescritos, alterados, apa-
+     gados ou acrescentados (INTERPARES 3 PROJECT, Team Canada, 2008). (I) Stable content.
+     Ver também: Fixidez, Forma fixa.
+Contexto
+     Ambiente em que ocorre a ação registrada no documento. Na análise do contexto de um
+     documento arquivístico, o foco deixa de ser o documento em si e passa a abranger toda
+     a estrutura que o envolve, ou seja, seu contexto documental, jurídico-administrativo, de
+     procedimentos, de proveniência e tecnológico.
+     Ver também: Contexto de procedimentos, Contexto de proveniência, Contexto documental,
+     Contexto jurídico-administrativo, Contexto tecnológico.
+
+Contexto de procedimentos
+     Conjunto de normas internas que regulam a produção, tramitação, uso e arquivamento dos
+     documentos da instituição.
+     Ver também: Contexto, Contexto de proveniência, Contexto documental, Contexto jurídi-
+     co-administrativo, Contexto tecnológico.
+
+Contexto de proveniência
+     Organogramas, regimentos e regulamentos internos que identificam a instituição produtora
+     de documentos.
+     Ver também: Contexto, Contexto de procedimentos, Contexto documental, Contexto jurí-
+     dico-administrativo, Contexto tecnológico.
+
+Contexto documental
+     Código de classificação, guias, índices e outros instrumentos que situam o documento den-
+     tro do conjunto a que pertence, ou seja, do fundo.
+     Ver também: Contexto, Contexto de procedimentos, Contexto de proveniência, Contexto
+     jurídico-administrativo, Contexto tecnológico.
+
+Contexto jurídico-administrativo
+     Conjunto de leis e normas externas à instituição produtora de documentos as quais contro-
+     lam a condução das atividades dessa mesma instituição.
+     Ver também: Contexto, Contexto de procedimentos, Contexto de proveniência, Contexto
+     documental, Contexto tecnológico.
+

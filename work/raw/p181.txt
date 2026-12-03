@@ -1,0 +1,54 @@
+                                                                          e-Arq Brasil     181
+
+
+
+
+5.4. 	
+     Software de criação
+
+
+
+ Designação        Software de criação
+
+
+ Rótulo            earq.componente.softwareCriacao
+
+
+ Definição         Informação a respeito do software utilizado para criar o componente digital.
+
+
+                   Fornecer informações a respeito do software que criou o componente, para identi-
+ Objetivo          ficação de um software compatível para apresentação do documento ou para fins
+                   de conversão visando à preservação.
+
+
+ Obrigatoriedade                                            F
+
+
+ Repetibilidade                                        Não repetível
+
+
+                   Devem ser informados o nome do software, a versão e a data da criação do com-
+                   ponente digital.
+                   Esse metadado deve ser registrado de forma estruturada, em três subelementos,
+ Nota de           conforme a seguir:
+ aplicação
+                   earq.componente.SoftwareCriacaoNome
+                   earq.componente.SoftwareCriacaoVersao
+                   earq.componente.SoftwareCriacaoData
+
+                   earq.componente.SoftwareCriacaoNome: MS Word
+ Exemplos          earq.componente.SoftwareCriacaoVersao: 7
+                   earq.componente.SoftwareCriacaoVersao: 2009-10-06
+
+ Regra de          Pode ser extraído automaticamente do arquivo no momento da captura, uma vez
+ preenchimento     que esse metadado é comumente registrado internamente no arquivo.
+
+
+ Requisito         Ver capítulo 8 (Preservação)
+
+
+                   Premis:creatingApplicationName
+ Equivalência      Premis:creatingApplicationVersion
+                   Premis:dateCreatedByApplication
+

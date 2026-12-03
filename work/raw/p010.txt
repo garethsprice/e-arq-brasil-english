@@ -1,0 +1,62 @@
+                                                                                        e-Arq Brasil     10
+
+
+
+
+INTRODUÇÃO
+
+
+A elaboração do e-ARQ Brasil foi baseada em documentos similares já publicados no início dos
+anos 2000, por diferentes instituições europeias e americanas. Na ocasião, o documento base
+utilizado foi o Modelo de requisitos para a gestão de arquivos eletrônicos – MoReq, publicado em
+2001 pelo DLM Forum e Comissão Europeia. A decisão de se elaborar um modelo de requisitos
+próprio, diferenciado do MoReq, foi em razão da necessidade de se introduzirem procedimentos
+e conceitos que fossem compreensíveis e adequados à legislação brasileira, bem como à nossa
+tradição administrativa e arquivística, que se diferencia, em muitos aspectos, do contexto euro-
+peu e norte-americano. Além disso, considerou-se necessário apresentar conceitos, métodos e
+diretrizes, que fundamentassem o planejamento das ações de gestão de documentos, a fim de
+auxiliar os profissionais em programas e projetos específicos. Outras referências importantes que
+subsidiaram a primeira versão foram a norma DOD 5015.2-STD – Design criteria standard for
+electronic records management software applications (USA, Department of Defense, 2002), os
+Requirements for electronic records management systems: functional requirements (UK, Public
+Record Office, 2020), bem como os resultados e publicações do InterPARES Project2 e a norma
+AS ISO 15.489/2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002).
+
+O e-ARQ Brasil considerou a existência de um importante acervo de documentos digitais que
+vem sendo tratado por especialistas de diversas áreas, entre as quais arquivologia e tecnologia
+da informação. O documento partiu da definição dos conceitos de documento arquivístico e do-
+cumento arquivístico digital, tendo como base os fundamentos da diplomática e da arquivologia,
+enfatizando os conceitos e a prática de gestão de documentos, para fornecer um conjunto de
+requisitos que seja amplo, rigoroso e de qualidade.
+
+             O que é e-ARQ Brasil?
+
+
+             É uma especificação de requisitos a serem cumpridos pela organização produtora/
+             recebedora de documentos, pelo sistema de gestão arquivística e pelos próprios
+             documentos, a fim de garantir sua confiabilidade e autenticidade, assim como seu
+             acesso, pelo tempo que for necessário.
+
+             Além disso, o e-ARQ Brasil pode ser usado para orientar a identificação de documen-
+             tos arquivísticos digitais.
+
+O e-ARQ Brasil estabelece requisitos mínimos para um Sistema Informatizado de Gestão Ar-
+quivística de Documentos (SIGAD), independentemente da plataforma tecnológica em que for
+desenvolvido e/ou implantado.
+
+Os requisitos dirigem-se a todos que fazem uso de sistemas informatizados como parte do seu
+trabalho rotineiro de produzir, receber, armazenar e acessar documentos arquivísticos. Um SI-
+GAD pode incluir um sistema de protocolo informatizado, entre outras funções da gestão arqui-
+vística de documentos.
+
+O e-ARQ Brasil especifica todas as atividades e operações técnicas da gestão arquivística de do-
+cumentos. Todas essas atividades poderão ser desempenhadas pelo SIGAD, o qual, tendo sido
+desenvolvido em conformidade com os requisitos aqui apresentados, conferirá credibilidade à
+produção e à manutenção de documentos arquivísticos.
+
+
+
+
+2   International Research on Permanent Authentic Records in Electronic Systems. Disponível em: http://www.interpares.
+    org. Acesso em: 30 mar. 2018.
+

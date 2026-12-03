@@ -1,0 +1,59 @@
+SUMÁRIO
+
+
+
+
+│ PREFÁCIO                                                                  8
+
+
+INTRODUÇÃO                                                                 10
+
+
+1   Objetivos                                                              11
+
+2   Âmbito e utilização                                                    11
+
+3   Limites da especificação                                               12
+
+4   Normas e outras orientações de referência                              12
+
+    4.1     Normas                                                         12
+
+    4.2     Resoluções do Conselho Nacional de Arquivos                    13
+
+    4.3     Normas e modelos de requisitos para sistemas informatizados
+            de gestão arquivística de documentos                           14
+
+    4.4     Padrões, modelos e esquemas de metadados                       14
+
+    4.5     Orientações para gestão e preservação de documentos digitais   14
+
+5   Organização da especificação                                           14
+
+
+│ PARTE I
+│ Gestão arquivística de documentos			 17
+
+
+1   Considerações iniciais                                                 17
+
+2   Base conceitual                                                        19
+
+3   Aspectos essenciais da gestão arquivística de documentos               23
+
+4   Definição da política arquivística                                     25
+
+5   Designação de responsabilidades                                        26
+
+6   Planejamento do programa de gestão arquivística de documentos          26
+
+7   Implantação do programa de gestão arquivística de documentos           27
+
+    7.1     Exigências a serem cumpridas pelo programa de gestão
+            arquivística de documentos                                     28
+
+    7.2     Metodologia do planejamento e da implantação
+            do programa de gestão                                          30
+
+    7.3     Suspensão ou extinção do SIGAD                                 33
+

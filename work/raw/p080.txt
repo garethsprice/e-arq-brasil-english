@@ -1,0 +1,69 @@
+                                                                               e-Arq Brasil     80
+
+
+
+
+organizações em que documentos são assinados digitalmente ou para as verificações eletrônicas
+de autenticidade.
+
+Esses requisitos não esgotam o tema segurança da informação, pois a segurança integral é sis-
+têmica e abrange não somente a tecnologia, mas também as pessoas, processos e legislação.
+
+
+7.1. 	
+     Cópias de segurança
+
+As cópias de segurança têm por objetivo prevenir a perda de informações e garantir a disponibili-
+dade do sistema. Os procedimentos de backup devem ser feitos regularmente e pelo menos uma
+cópia deve ser armazenada, preferencialmente off-site.
+
+Podem-se distinguir vários tipos de informação necessários ao funcionamento de um SIGAD.
+Essas informações compreendem os documentos digitais, metadados e informações de controle
+associadas às camadas de software relacionadas ao SIGAD (sistema operacional, gerenciador de
+bancos de dados, software aplicativo). Todas essas informações devem ser incluídas nos proce-
+dimentos de cópias de segurança.
+
+Os requisitos de cópias de segurança não são necessariamente funcionalidades do SIGAD. Na
+maior parte das vezes os procedimentos são realizados independentemente do sistema informa-
+tizado, pela área de infraestrutura de TI. Destaca-se, ainda, que os requisitos 7.1.2, 7.1.3, 7.1.4
+e 7.1.9 são considerados não funcionais.
+
+
+
+ Referência    Requisito                                                                        Obrig.
+
+
+ 7.1.1         Um SIGAD tem que permitir que, sob controle do seu administrador, mecanis-           O
+               mos de backup criem cópias de todas as informações nele contidas (documen-
+               tos arquivísticos, metadados e parâmetros do sistema).
+
+ 7.1.2         O administrador do SIGAD tem que manter o controle das cópias de seguran-            O
+               ça, prevendo testes de restauração.
+
+ 7.1.3         É altamente desejável que as mídias removíveis tenham cópias em suportes            AD
+               equivalentes e armazenamento off-site.
+
+
+ 7.1.4         É altamente desejável que os discos rígidos tenham backups armazenados em           AD
+               pelo menos dois locais diferentes e fisicamente distantes.
+
+
+ 7.1.5         É altamente desejável que um SIGAD seja capaz de agendar, automaticamen-            AD
+               te, os backups com periodicidade estipulada pelo administrador. Deve permitir
+               cópias incrementais ou completas.
+
+ 7.1.6         É altamente desejável que um SIGAD disponha de mecanismos que garantam              AD
+               a integridade das cópias de segurança, bem como a identificação do respon-
+               sável pelo procedimento.
+
+ 7.1.7         Um SIGAD tem que incluir funções para restituir os documentos de arquivo e           O
+               metadados a um estado conhecido, utilizando uma combinação de cópias res-
+               tauradas e rotinas de auditoria.
+
+ 7.1.8         É altamente desejável que dados críticos de configuração e controle do sistema      AD
+               operacional e do gerenciador de bancos de dados sejam especialmente protegi-
+               dos. Mecanismos especiais de backup devem ser previstos para dados críticos.
+
+ 7.1.9         É altamente desejável que as trilhas de auditoria sejam copiadas com frequên-       AD
+               cia, prevendo-se cópias a serem armazenadas em pelo menos um local off-site.
+

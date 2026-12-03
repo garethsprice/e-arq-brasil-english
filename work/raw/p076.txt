@@ -1,0 +1,54 @@
+                                                                           e-Arq Brasil     76
+
+
+
+
+6 	 Tramitação e fluxo de trabalho
+
+Os requisitos deste capítulo tratam apenas dos casos em que o SIGAD inclui recursos de auto-
+mação de fluxo de trabalho (workflow). Assim, esse conjunto de requisitos como um todo é fa-
+cultativo e a adoção e a obrigatoriedade apontadas neste capítulo devem ser seguidas quando, e
+somente quando, um SIGAD apoiar a automação de fluxo de trabalho.
+
+Os requisitos abrangem funções para controle do fluxo de trabalho e atribuição de metadados para re-
+gistro da tramitação dos documentos, incluindo-se o status do documento (minuta, original ou cópia).
+
+Os recursos de um SIGAD para controle do fluxo de trabalho podem compreender:
+
+• tramitação do documento antes do seu registro/captura ou
+
+• tramitação após seu registro/captura.
+
+Há que ressaltar que fluxo de trabalho não é a mesma coisa que tramitação de documentos con-
+trolada pelo sistema de protocolo, o qual realiza registro e autuação para formação de processos.
+O fluxo de trabalho tem uma amplitude maior, podendo incluir a produção e o trâmite de docu-
+mentos, mas não os procedimentos de controle de protocolo.
+
+As tecnologias de fluxo de trabalho transferem documentos digitais entre participantes sob o
+controle automatizado de um programa. São geralmente usadas para:
+
+• gestão de processos ou tarefas, tais como registro e destinação de documentos e dossiês/
+  processos;
+
+• verificação e aprovação de documentos ou dossiês/processos antes do registro;
+
+• encaminhamento de documentos ou dossiês/processos, de forma controlada, de um usuário
+  para outro, com a identificação das ações a serem realizadas, como: “verificar documento” e
+  “aprovar nova versão”;
+
+• comunicação aos usuários sobre a disponibilidade de um documento arquivístico;
+
+• distribuição de documentos ou dossiês/processos;
+
+• publicação de documentos ou dossiês/processos na web.
+
+Um participante de um fluxo de trabalho pode ser um indivíduo específico, um grupo de trabalho
+ou mesmo um software. Um participante é o responsável pela realização de uma tarefa estabele-
+cida ao longo de um fluxo de trabalho predefinido. Caso o participante seja um indivíduo, a tarefa
+é direcionada a um usuário com uma identificação específica. Se o participante for um grupo de
+trabalho, a tarefa é dirigida ao grupo (formado por vários usuários, cada um com sua identifica-
+ção no SIGAD). A tarefa tem que ser distribuída entre os usuários do grupo, e, após ser cumprida
+por um membro desse grupo, o documento segue o fluxo previsto. Quando o participante é um
+software, a tarefa é direcionada a uma função de programa, que a realiza automaticamente e
+reencaminha o documento ao fluxo previsto.
+

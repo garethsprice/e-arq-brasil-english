@@ -1,0 +1,30 @@
+                                                                         e-Arq Brasil     9
+
+
+
+
+cionados na primeira versão do e-ARQ Brasil foram divididos em dois grupos, um que diz respeito
+aos eventos de gestão ocorridos ao longo do ciclo de vida do documento e outro que concentra
+os procedimentos de protocolo. Os metadados relativos aos instrumentos de gestão (Código de
+classificação e Tabela de temporalidade e destinação de documentos) foram reorganizados em
+dois grupos: identificação da classe e gerenciamento da classe. Os metadados do primeiro grupo
+registram informações oriundas do plano de classificação e da tabela de temporalidade relativas
+a uma determinada classe/subclasse/grupo/subgrupo, e o segundo grupo refere-se aos eventos
+de gerenciamento dos instrumentos de gestão.
+
+Alguns conceitos foram revistos, objetivando maior rigor e precisão. Nesse sentido, há que se
+ressaltar o uso dos termos “relação orgânica” e “organicidade” ao longo do documento. A relação
+orgânica diz respeito à relação de um documento com os demais que registram a mesma ação,
+nesse sentido é uma característica dos documentos arquivísticos. Já a organicidade está relacio-
+nada ao conjunto documental como um todo, sendo, portanto, uma característica do arquivo e
+não do documento. Nessa perspectiva, foram feitos alguns ajustes no uso desses dois termos ao
+longo do documento, bem como reformulados e inseridos outros tantos considerados relevantes.
+
+Por fim, de forma geral, a versão 2 do e-ARQ Brasil trouxe adequação terminológica, alinhamento
+com padrões, especificações e legislação mais atuais e aprimorou a organização dos requisitos e
+a especificação dos metadados. Com isso, a CTDE espera oferecer um documento atual, rigoroso
+e útil para a comunidade arquivística brasileira.
+
+                         Claudia Lacombe Rocha
+                         Presidente da Câmara Técnica de Documentos Eletrônicos (2004-2019)
+

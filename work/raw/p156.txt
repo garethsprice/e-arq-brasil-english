@@ -1,0 +1,67 @@
+                                                                        e-Arq Brasil     156
+
+
+
+
+2 	 Eventos de gestão
+
+Estas informações referem-se às informações relacionadas ao controle do ciclo de vida e aos pro-
+cedimentos de protocolo para controle dos documentos, avulsos e processos.
+
+
+2.1. 	
+     Eventos de gestão do ciclo de vida
+
+Registra os eventos de captura, movimentação e controle do ciclo de vida do documento e proces-
+so/dossiê. Cada evento deve ser registrado pelo seguinte conjunto de elementos de metadados:
+
+1. Identificador do evento
+2. Tipo de evento
+3. Identificador do processo/dossiê
+4. Identificador do documento
+5. Identificador do lote
+6. Data e hora do evento
+7. Agente responsável pelo evento
+8. Detalhe do evento
+
+Os eventos de gestão do ciclo de vida previstos são:
+
+ECV1. Captura
+
+Descreve a captura do documento.
+
+ECV2. Transferência – Envio
+
+Registro do envio de transferência de documentos.
+
+Registrar no elemento Detalhe do evento informações complementares, tais como: método utili-
+zado para o envio, localização, suporte, número do termo de transferência.
+
+Deve ser feito um registro para cada lote transferido.
+
+ECV3. Transferência – Recebimento
+
+Registro do recebimento da transferência de documentos.
+
+Registrar no elemento Detalhe do evento informações complementares, tais como: localização,
+suporte, identificador do ECV2 correspondente.
+
+Deve ser feito um registro para cada lote transferido.
+
+ECV4. Recolhimento – Envio
+
+Registro do envio de recolhimento de documentos.
+
+Registrar no elemento Detalhe do evento informações complementares, tais como: método utili-
+zado para o envio, localização, suporte, número do termo de recolhimento.
+
+ECV5. Eliminação
+
+Registro do procedimento de eliminação.
+
+Registrar no elemento Detalhe do evento informações complementares, tais como: tipo de procedimento
+(fragmentação, desmagnetização, doação etc.), número do termo de eliminação, número do edital.
+
+Nota: a eliminação é precedida por uma avaliação, feita fora do sistema e que subsidia a decisão
+de eliminação.
+

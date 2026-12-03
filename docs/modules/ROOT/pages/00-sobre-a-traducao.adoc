@@ -1,0 +1,96 @@
+= About this translation
+:title-pt: Sobre a tradução
+:page-role: essay
+:page-toclevels: 1
+
+[.lead]
+This is an unofficial English translation of e-ARQ Brasil version 2. As far as I could find, CONARQ has never published e-ARQ Brasil in English, in any version. The 2022 PDF is born-digital and licensed CC BY 4.0, which permits translation with attribution. Only the Portuguese is authoritative: where they differ, the Portuguese wins.
+
+== What is kept exactly
+
+* Every requirement keeps its number and its obligation level (O, AD, F).
+* Metadata element labels such as `earq.documento.numero`, event codes (ECV6, EPROC7, EPRES5), metadata obligation codes (O, OA, F, NA), equivalences to other schemes, law numbers and URLs are left as printed. They are identifiers, not prose.
+* The References are left in their original form.
+* The diagrams have been redrawn as Mermaid charts, with English labels on the English side and the printed labels on the Portuguese side. The entity-relationship model in the Annex keeps its database identifiers in both languages.
+
+== Obligation verbs
+
+e-ARQ signals each requirement's obligation level by its wording (Introduction, “Obligation of the requirements”). The translation keeps that mapping fixed throughout:
+
+[cols="1,2,1"]
+|===
+|Portuguese |English |Level
+
+|_tem que_
+|must
+|O (mandatory)
+
+|_é altamente desejável que_
+|it is highly desirable that
+|AD (highly desirable)
+
+|_pode_
+|may
+|F (optional)
+
+|_deve_
+|should
+|in explanatory text and notes
+|===
+
+== Key terms
+
+The English follows the established terms of ISO 15489, MoReq, ICA-Req (ISO 16175), InterPARES and PREMIS where they exist. The main choices:
+
+[cols="1,1"]
+|===
+|Portuguese |English
+
+|SIGAD (sistema informatizado de gestão arquivística de documentos)
+|SIGAD (computerised archival records management system). The acronym is kept. A SIGAD is close to an ERMS in MoReq terms, but it also manages non-digital and hybrid records.
+
+|gestão arquivística de documentos
+|records management
+
+|documento arquivístico
+|record
+
+|processo / dossiê
+|case file / dossier. A Brazilian _processo_ is a formally constituted administrative file with a registry number, formed (_autuado_) and managed by the registry (_protocolo_).
+
+|plano de classificação · código de classificação
+|classification scheme · classification code
+
+|tabela de temporalidade e destinação
+|retention and disposition schedule
+
+|avaliação · destinação · eliminação
+|appraisal · disposition · destruction
+
+|transferência · recolhimento
+|transfer (to intermediate archives) · transfer to permanent custody (to an archival institution)
+
+|unidade de arquivamento · item documental
+|filing unit · documentary item
+
+|grau de sigilo (reservado, secreto, ultrassecreto)
+|secrecy classification level (restricted, secret, top secret)
+
+|carimbo do tempo · trilha de auditoria
+|timestamp · audit trail
+
+|idade corrente · idade intermediária
+|current phase · intermediate phase (but _teoria das três idades_ → theory of the three ages)
+
+|sigiloso · ostensivo
+|classified · unclassified
+
+|truncar · cópia truncada
+|redact · redacted copy
+|===
+
+The full working glossary used for the translation is in the project's `work/glossary.md`.
+
+== Source errors
+
+The Portuguese is transcribed exactly, typos included, and the English translates what is printed. Where the print is evidently wrong (a diagram box labelled CLASSE that behaves like AGENTE, cross-references that point to the wrong element, a law dated 2012 that is from 2015), a translator's note says so only where it affects the meaning.

@@ -1,0 +1,2310 @@
+= Part I — Records management
+:title-pt: Parte I — Gestão arquivística de documentos
+:page-toclevels: 2
+
+[[p17]]
+== 1 Introductory considerations
+
+[.pt-h]
+1 Considerações iniciais
+
+[.pair]
+====
+[.en]
+--
+After the Second World War, computer technology went beyond the limits of military use and began to spread through the public and private institutions of the countries at the centre of capitalism. Until the 1970s, the use of computers was limited to specialists, because of the need to master complex structures of __hardware__ (the physical components of the computer system) and __software__ (programs). These were the days of the CPD – Data Processing Centre, whose staff worked completely apart from the rest of the institution.
+--
+
+[.pt]
+[lang=pt]
+--
+Após a Segunda Guerra Mundial, a tecnologia do computador extrapolou os limites do uso militar, e começou uma expansão pelas instituições públicas e privadas dos países do capitalismo central. Até a década de 1970, o uso do computador era limitado aos especialistas devido à necessidade de domínio de estruturas complexas de __hardware__ (componentes físicos do sistema computacional) e de __software__ (programas). Eram os tempos do CPD – Centro de Processamento de Dados, cujos profissionais atuavam completamente separados do restante da instituição.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The 1980s brought two great novelties: personal computers and networks. The former marked the beginning of the decentralisation of computerised activities. The development of user-friendly programs and the fall in the cost of technology led to the widespread use of microcomputers. This spread was boosted by the advent of network technology, which evolved rapidly from local networks (__local area network__ – LAN) to metropolitan, national and global networks, the largest of them being the internet.
+--
+
+[.pt]
+[lang=pt]
+--
+Os anos 1980 trouxeram duas grandes novidades: os computadores pessoais e as redes de trabalho. Os primeiros marcaram o início da descentralização das atividades informatizadas. O desenvolvimento de programas amigáveis e a redução dos custos da tecnologia levaram à disseminação do uso dos microcomputadores. Essa disseminação foi potencializada com o advento da tecnologia de rede, que evoluiu, rapidamente, das redes locais (__local area network__ – LAN) para as metropolitanas, nacionais e globais, sendo a internet a maior delas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The advance of information and communication technologies (ICT) from the 1990s onwards radically changes the mechanisms for recording and communicating information in public and private institutions. The documents created in the course of the activities of these institutions, until then on non-digital media, take on new characteristics: that is, they come to be generated in electronic environments and stored on magnetic and optical media in digital format, and they cease to be merely physical entities and become logical entities. In addition, the management of documents, both digital and non-digital, begins to be carried out by means of a computerised system known as electronic document management (GED).footnote:[__Translator’s note:__ __Gerenciamento eletrônico de documentos__, the usual Brazilian term for electronic document management (EDM) systems. The Portuguese acronym is kept.]
+--
+
+[.pt]
+[lang=pt]
+--
+O avanço das tecnologias de informação e comunicação (TIC), a partir dos anos 1990, muda radicalmente os mecanismos de registro e comunicação da informação nas instituições públicas e privadas. Os documentos produzidos no decorrer das atividades dessas instituições, até então em meio não digital, assumem novas características, isto é, passam a ser gerados em ambientes eletrônicos, armazenados em suportes magnéticos e ópticos, em formato digital, e deixam de ser apenas entidades físicas para se tornarem entidades lógicas. Além disso, o gerenciamento dos documentos, tanto os digitais como os não digitais, começa a ser feito por meio de um sistema informatizado conhecido como gerenciamento eletrônico de documentos (GED).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Digital documents brought a series of advantages with regard to creation, transmission, storage and access, which in turn gave rise to some problems. The ease of creating and transmitting documents leads to informality in language and in administrative procedures, as well as to the hollowing out of hierarchical positions. Ease of access sometimes leads to unauthorised interventions that may result in the tampering with or loss of documents. Rapid technological obsolescence (__software__, __hardware__ and formats) and the degradation of digital media make the long-term preservationfootnote:[It should be made clear that long-term preservation covers both documents of permanent value and those that, although lacking permanent value, need to be kept in the current and intermediate archives for a long time, as established in the retention and disposition schedule, such as, for example, personnel files.] of documents and continued access to them difficult. These and other problems call for preventive measures to minimise them.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos digitais trouxeram uma série de vantagens no que se refere à produção, transmissão, armazenamento e acesso que, por sua vez, acarretaram alguns problemas. A simplicidade de criação e transmissão de documentos traz como consequência a informalidade na linguagem, nos procedimentos administrativos, bem como o esvaziamento das posições hierárquicas. A facilidade de acesso acarreta, às vezes, intervenções não autorizadas que podem resultar na adulteração ou perda dos documentos. A rápida obsolescência tecnológica (__software__, __hardware__ e formatos) e a degradação das mídias digitais dificultam a preservação de longo prazo^[3]^ dos documentos e seu acesso contínuo. Estes e outros problemas requerem a adoção de medidas preventivas para minimizá-los.
+
+[.fn-pt]
+^[3]^ Há que esclarecer que preservação de longo prazo abrange tanto os documentos de valor permanente como aqueles que, embora desprovidos de valor permanente, precisam ser mantidos no arquivo corrente e intermediário por longo tempo, conforme estabelecido em tabela de temporalidade e destinação, como, por exemplo, as pastas funcionais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Considering that records are, first, fundamental instruments for decision-making and for the accountability of bodies or entities, and, second, sources of evidence, guarantees of citizens' rights and testimonies of action, it is necessary to adopt rigorous control procedures to guarantee the reliability and authenticity of these records, as well as continued access to them. This is only possible by implementing a records management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+Ao considerar que os documentos arquivísticos se constituem, primeiramente, em instrumentos fundamentais para a tomada de decisão e para a prestação de contas de órgãos ou entidades, e, num segundo momento, em fontes de prova, garantia de direitos aos cidadãos e testemunhos de ação, faz-se necessária a adoção de procedimentos rigorosos de controle para garantir a confiabilidade e a autenticidade desses documentos, bem como o acesso contínuo a eles. Isso só é possível com a implantação de um programa de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+With the spread of digital documents, the management of these records became the main focus of study of the international archival community. In recent years, projects [.pg]##p.{nbsp}18##carried out in the United States, Canada, Europe and Australia have resulted in the revision of archival concepts, the definition of management guidelines and the specification of functional requirements and metadata for records management systems.
+--
+
+[.pt]
+[lang=pt]
+--
+Com a difusão dos documentos digitais, a gestão arquivística desses documentos tornou-se o principal foco de estudo da comunidade arquivística internacional. Nos últimos anos, projetos [.pg]##p.{nbsp}18##desenvolvidos nos Estados Unidos, Canadá, Europa e Austrália resultaram na revisão de conceitos arquivísticos, na definição de diretrizes de gestão e na especificação de requisitos funcionais e metadados para sistemas de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Records management comprises the responsibility of creating bodies and archival institutionsfootnote:[An archival institution is understood as one whose purpose is the custody, technical processing, conservation of and access to documents (ARQUIVO NACIONAL, 2005, p. 27).] for ensuring that the documentation created is a faithful record of their activities and that permanent records are duly transferred to permanent custody in archival institutions.
+--
+
+[.pt]
+[lang=pt]
+--
+A gestão arquivística compreende a responsabilidade dos órgãos produtores e das instituições arquivísticas^[4]^ em assegurar que a documentação produzida seja o registro fiel das suas atividades e que os documentos permanentes sejam devidamente recolhidos às instituições arquivísticas.
+
+[.fn-pt]
+^[4]^ Entende-se por instituição arquivística aquela que tem como finalidade a custódia, o processamento técnico, a conservação e o acesso a documentos (ARQUIVO NACIONAL, 2005, p. 27).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+From the 1950s, the concept of records management was established in the United States with the aim of rationalising the creation of documents, facilitating access to documents and regulating their destruction or permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+A partir da década de 1950, o conceito de gestão arquivística de documentos foi estabelecido nos Estados Unidos com o objetivo de racionalizar a produção documental, facilitar o acesso aos documentos e regular sua eliminação ou guarda permanente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In Brazil, records management gained legal support from Law n. 8.159, of 8 January 1991, the Archives Law, and from Decree n. 4.073, of 3 January 2002, which regulates records management in the federal public administration.
+--
+
+[.pt]
+[lang=pt]
+--
+No Brasil, a gestão arquivística de documentos ganhou amparo legal a partir da lei n. 8.159, de 8 de janeiro de 1991, a Lei de Arquivos, e do decreto n. 4.073, de 3 de janeiro de 2002, que regulamenta a gestão de documentos na administração pública federal.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The National Archives Council, created by Law n. 8.159/1991, has the purpose of defining the national policy for public and private archives and of providing normative guidance, with a view to records management and the special protection of archival documents.footnote:[In accordance with art. 1º of Decree n. 4.073, of 3 January 2002. Available at: http://www.planalto.gov.br/ccivil_03/decreto/2002/d4073.htm. Accessed: 24 Jan. 2020.] It is a collegiate body, attached to the National Archives of Brazil, made up of a plenary and technical chambers. It is chaired by the National Archives, and the plenary includes representatives of the federal Executive, Legislative and Judiciary branches, of the state public archives and the archives of the Federal District, of the municipal archives, of the associations of archivists, and of teaching and research institutions and organisations or institutions working in the fields of information and communication technology, archival science, history or information science.
+--
+
+[.pt]
+[lang=pt]
+--
+O Conselho Nacional de Arquivos, criado pela lei n. 8.159/1991, tem por finalidade definir a política nacional de arquivos públicos e privados, e exercer orientação normativa, visando à gestão documental e à proteção especial aos documentos de arquivo.^[5]^ É um órgão colegiado, vinculado ao Arquivo Nacional, composto por plenário e câmaras técnicas. A sua presidência é do Arquivo Nacional, e do plenário participam representantes dos poderes Executivo, Legislativo e Judiciário federais, dos arquivos públicos estaduais e do Distrito Federal, dos arquivos municipais, das associações de arquivistas, e de instituições de ensino e pesquisa, organizações ou instituições com atuação na área de tecnologia da informação e comunicação, arquivologia, história ou ciência da informação.
+
+[.fn-pt]
+^[5]^ Conforme art. 1º do decreto n. 4.073, de 3 de janeiro de 2002. Disponível em: http://www.planalto.gov.br/ccivil_03/decreto/2002/d4073.htm. Acesso em: 24 jan. 2020.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The National Archives System (SINAR) has CONARQ as its central body and is made up of the National Archives, the archives of the federal Executive, Legislative and Judiciary branches, and the state, Federal District and municipal archives. Natural and legal persons under private law that hold archives may also join SINAR, by agreement with CONARQ. The purpose of SINAR is to implement the national policy for public and private archives, in accordance with the guidelines and rules issued by CONARQ, promoting the management and preservation of, and access to, information and documents within the sphere of competence of the members of SINAR.footnote:[In accordance with arts. 10 to 13 of Decree n. 4.073, of 3 January 2002. http://www.planalto.gov.br/ccivil_03/decreto/2002/d4073.htm. Accessed: 24 Jan. 2020.]
+--
+
+[.pt]
+[lang=pt]
+--
+O Sistema Nacional de Arquivos (SINAR) tem o CONARQ como órgão central e é composto pelo Arquivo Nacional, pelos arquivos dos poderes Executivo, Legislativo e Judiciário federais, e pelos arquivos estaduais, do Distrito Federal e municipais. Podem ainda integrar o SINAR as pessoas físicas e jurídicas de direito privado, detentoras de arquivos, mediante acordo com o CONARQ. O SINAR tem por finalidade implementar a política nacional de arquivos públicos e privados, em conformidade com as diretrizes e normas emanadas pelo CONARQ, promovendo a gestão, a preservação e o acesso às informações e aos documentos na esfera de competência dos integrantes do SINAR.^[6]^
+
+[.fn-pt]
+^[6]^ Conforme arts. 10 a 13 do decreto n. 4.073, de 3 de janeiro de 2002. http://www.planalto.gov.br/ccivil_03/decreto/2002/d4073.htm. Acesso em: 24 jan. 2020.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It was therefore within CONARQ that the Technical Chamber on Electronic Documents (CTDE) wrote and prepared the first version of the __Modelo de requisitos para sistemas informatizados de gestão arquivística de documentos – e-ARQ Brasil__ [Model of requirements for computerised archival records management systems], approved in 2009. The second version is the result of careful revision work, carried out from 2017 to 2020, in which the content was updated and reorganised with a view to greater precision in the specifications.
+--
+
+[.pt]
+[lang=pt]
+--
+Foi, portanto, no âmbito do CONARQ, que a Câmara Técnica de Documentos Eletrônicos (CTDE) redigiu e elaborou a primeira versão do __Modelo de requisitos para sistemas informatizados de gestão arquivística de documentos – e-ARQ Brasil__, aprovado em 2009. A segunda versão é resultante de um trabalho cuidadoso de revisão, realizado no período de 2017 a 2020, no qual foram feitas atualizações e reorganização do conteúdo, visando a maior precisão das especificações.
+--
+====
+
+[[p19]]
+== 2 Conceptual basis
+
+[.pt-h]
+[.pg]#p.{nbsp}19# 2 Base conceitual
+
+[.pair]
+====
+[.en]
+--
+To begin with, it is important to set out the definitions of record and digital record established by the CTDE. These definitions, like other concepts used here, are found in the attached glossary.
+--
+
+[.pt]
+[lang=pt]
+--
+Inicialmente, é importante explicitar as definições de documento arquivístico e documento arquivístico digital estabelecidas pela CTDE. Essas definições, assim como outros conceitos aqui utilizados, encontram-se no glossário anexo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**What is a document?** +
+It is a unit for recording information, whatever its format or medium. (ARQUIVO NACIONAL, 2005)
+--
+
+[.pt]
+[lang=pt]
+--
+**O que é documento?** +
+É uma unidade de registro de informações, qualquer que seja o formato ou o suporte. (ARQUIVO NACIONAL, 2005)
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**What is a record?** +
+It is a document created (drawn up or received) in the course of a practical activity, as an instrument or result of that activity, and retained for action or reference. (CONARQ/CTDE, 2020, p. 24)
+--
+
+[.pt]
+[lang=pt]
+--
+**O que é documento arquivístico?** +
+É um documento produzido (elaborado ou recebido), no curso de uma atividade prática, como instrumento ou resultado de tal atividade, e retido para ação ou referência. (CONARQ/CTDE, 2020, p. 24)
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**What is a digital document?** +
+It is recorded information, encoded in binary digits, accessible and interpretable by means of a computer system. (CONARQ/CTDE, 2020, p. 25)
+--
+
+[.pt]
+[lang=pt]
+--
+**O que é documento digital?** +
+É a informação registrada, codificada em dígitos binários, acessível e interpretável por meio de sistema computacional. (CONARQ/CTDE, 2020, p. 25)
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**What is a digital record?** +
+It is a digital document recognised and treated as a record. (CONARQ/CTDE, 2020, p. 25) +
+In other words: it is a document encoded in binary digits, accessible and interpretable by means of a computer system, which was created (drawn up or received) in the course of a practical activity, as an instrument or result of that activity, and retained for action or reference.
+--
+
+[.pt]
+[lang=pt]
+--
+**O que é documento arquivístico digital?** +
+É um documento digital reconhecido e tratado como um documento arquivístico. (CONARQ/CTDE, 2020, p. 25) +
+Em outras palavras: é um documento codificado em dígitos binários, acessível e interpretável por meio de sistema computacional, que foi produzido (elaborado ou recebido), no curso de uma atividade prática, como instrumento ou resultado de tal atividade, e retido para ação ou referência.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**And non-digital documents?** +
+They are all documents whose medium, format and encoding differ from those of digital documents, such as: paper documents, documents on film and analogue electronic documents.
+--
+
+[.pt]
+[lang=pt]
+--
+**E os documentos não digitais?** +
+São todos os documentos que se apresentam em suporte, formato e codificação diferentes dos digitais, tais como: documentos em papel, documentos em películas e documentos eletrônicos analógicos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Next, it is necessary to clarify the concept of a SIGAD and to distinguish it from other computerised systems that deal with information and documents, but with a focus different from records management.
+--
+
+[.pt]
+[lang=pt]
+--
+Em seguida, é preciso esclarecer o conceito de SIGAD e diferenciá-lo de outros sistemas informatizados, que tratam de informações e de documentos, porém com foco diferente da gestão arquivística.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**What is a SIGAD?** +
+It is a computerised system that supports records management. +
+The success of a SIGAD will depend, fundamentally, on the prior implementation of a records management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+**O que é SIGAD?** +
+É um sistema informatizado que apoia a gestão arquivística de documentos. +
+O sucesso do SIGAD dependerá, fundamentalmente, da implementação prévia de um programa de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A SIGAD should be able to manage digital and non-digital documents simultaneously. In the case of non-digital documents, the system records only references to the documents. For digital documents, on the other hand, storage and access are carried out through the [.pg]##p.{nbsp}20##SIGAD or managed by it. Hybrid documents, made up of digital and non-digital parts, should also be considered, with each of these parts managed appropriately.
+--
+
+[.pt]
+[lang=pt]
+--
+O SIGAD deve ser capaz de gerenciar, simultaneamente, os documentos digitais e os não digitais. No caso dos documentos não digitais, o sistema registra apenas as referências sobre os documentos. Já para os documentos digitais o armazenamento e o acesso são feitos por meio do [.pg]##p.{nbsp}20##SIGAD ou por ele geridos. Deve-se também considerar os documentos híbridos, compostos por partes digitais e não digitais, gerenciando cada uma dessas partes adequadamente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The creation of digital documents led to the development of __computerised document management systems__. However, to ensure that digital records are reliable and authentic and can be preserved with these characteristics, it is essential that the systems referred to above incorporate archival concepts and their implications for the management of digital documents.
+--
+
+[.pt]
+[lang=pt]
+--
+A produção de documentos digitais levou à criação de __sistemas informatizados de gerenciamento de documentos__. Entretanto, para se assegurar que documentos arquivísticos digitais sejam confiáveis e autênticos e possam ser preservados com essas características, é fundamental que os sistemas acima referidos incorporem os conceitos arquivísticos e suas implicações no gerenciamento dos documentos digitais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In this respect, it is important to define the term system and then to present the characteristics of information system, computerised system, records management, records management system and computerised archival records management system (SIGAD) adopted in e-ARQ Brasil.
+--
+
+[.pt]
+[lang=pt]
+--
+Nesse sentido, é importante conceituar o termo sistema e, então, apresentar as características de sistema de informação, sistema informatizado, gestão arquivística de documentos, sistema de gestão arquivística de documentos e sistema informatizado de gestão arquivística de documentos (SIGAD), assumidas no e-ARQ Brasil.
+--
+====
+
+=== System
+
+[.pt-h]
+Sistema
+
+[.pair]
+====
+[.en]
+--
+A set of interdependent elements distributed across inputs (resources), outputs (results), feedback (control) and environment. The last of these, although it is an element external to the system, exerts some influence on it and is responsible for marking out its boundaries.
+--
+
+[.pt]
+[lang=pt]
+--
+Conjunto de elementos interdependentes distribuído por entradas (recursos), saídas (resultados), realimentação (controle) e meio ambiente. Este último, embora se constitua em um elemento externo ao sistema, exerce alguma influência sobre ele e é responsável pela demarcação de suas fronteiras.
+--
+====
+
+=== Information system
+
+[.pt-h]
+Sistema de informação
+
+[.pair]
+====
+[.en]
+--
+An organised set, not necessarily computerised, of policies, procedures, people and equipment that create, process, store and provide access to information from internal and external sources to support the performance of the activities of a body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+Conjunto organizado, não necessariamente informatizado, de políticas, procedimentos, pessoas e equipamentos que produzem, processam, armazenam e proveem acesso à informação proveniente de fontes internas e externas para apoiar o desempenho das atividades de um órgão ou entidade.
+--
+====
+
+=== Computerised system
+
+[.pt-h]
+Sistema informatizado
+
+[.pair]
+====
+[.en]
+--
+A system that supports access to and management of data, information and/or documents in a computer environment. Most systems do not have records management functionality.
+--
+
+[.pt]
+[lang=pt]
+--
+Sistema que apoia o acesso e a gestão de dados, informação e/ou documentos em um ambiente computacional. A maioria dos sistemas não possui funcionalidades de gestão arquivística de documentos.
+--
+====
+
+=== Records management
+
+[.pt-h]
+Gestão arquivística de documentos
+
+[.pair]
+====
+[.en]
+--
+A set of procedures and technical operations relating to the creation, routing, use, appraisal and filing of documents in the current and intermediate phases, with a view to their destruction or transfer to permanent custody for permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+Conjunto de procedimentos e operações técnicas referentes à produção, tramitação, uso, avaliação e arquivamento dos documentos em idades corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente.
+--
+====
+
+=== Records management system
+
+[.pt-h]
+Sistema de gestão arquivística de documentos
+
+[.pair]
+====
+[.en]
+--
+A set of procedures and technical operations whose interaction enables records management to be efficient and effective.
+--
+
+[.pt]
+[lang=pt]
+--
+Conjunto de procedimentos e operações técnicas, cuja interação permite a eficiência e a eficácia da gestão arquivística de documentos.
+--
+====
+
+=== Computerised archival records management system (SIGAD)
+
+[.pt-h]
+Sistema informatizado de gestão arquivística de documentos (SIGAD)
+
+[.pair]
+====
+[.en]
+--
+It is a computerised solution that aims to control the life cycle of documents, from creation to final disposition, following the principles of records management. It may comprise a particular piece of __software__ or a number of integrated pieces of __software__, acquired or custom-developed.
+--
+
+[.pt]
+[lang=pt]
+--
+É uma solução informatizada que visa o controle do ciclo de vida dos documentos, desde a produção até a destinação final, seguindo os princípios da gestão arquivística de documentos. Pode compreender um __software__ particular ou um determinado número de __softwares__ integrados, adquiridos ou desenvolvidos por encomenda.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A SIGAD must be able to maintain the organic relationship between documents and to guarantee the reliability and authenticity of records, and access to them, over time; that is, their value as a source of evidence of the activities of the creating body.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD tem que ser capaz de manter a relação orgânica entre os documentos e de garantir a confiabilidade, a autenticidade e o acesso, ao longo do tempo, aos documentos arquivísticos, ou seja, seu valor como fonte de prova das atividades do órgão produtor.
+--
+====
+
+[[p21]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}21# A SIGAD is applicable in environments that manage digital, non-digital and hybrid documents.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}21# O SIGAD é aplicável em ambientes que gerenciam documentos digitais, não digitais e híbridos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A SIGAD includes operations such as: capture of documents, application of the classification scheme, control over retention periods and disposition, secure storage, and procedures that guarantee access to, and the medium- and long-term preservation of, digital and non-digital records.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD inclui operações como: captura de documentos, aplicação do plano de classificação, controle sobre os prazos de guarda e destinação, armazenamento seguro e procedimentos que garantam o acesso e a preservação em médio e longo prazos de documentos arquivísticos digitais e não digitais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In the case of digital documents, a SIGAD should cover all the digital records of the body or entity, that is, texts, films, photographs, sound recordings, email messages, web pages, databases, among others.
+--
+
+[.pt]
+[lang=pt]
+--
+No caso dos documentos digitais, um SIGAD deve abranger todos os documentos arquivísticos digitais do órgão ou entidade, ou seja, textos, filmes, fotografias, registros sonoros, mensagens de correio eletrônico, páginas web, bases de dados, dentre outros.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Archival requirements that characterise a SIGAD**
+
+* capture, storage, indexing and retrieval of all types of records;
+* capture, storage, indexing and retrieval of all the digital components of the record as a complex unit;footnote:[A digital record may consist of several digital components, such as, for example, a report accompanied by spreadsheets, photographs or plans, stored in several digital files. In addition, the organic relationship of records has to be taken into account.]
+* management of documents on the basis of the classification scheme, to maintain the organic relationship between documents;
+* recording of metadata associated with the documents to describe the contexts of those documents (juridical-administrative, provenance, procedural, documentary and technological);footnote:[See the Glossary.]
+* establishment of relationships between digital, non-digital and hybrid documents;
+* maintenance of the authenticity of documents;
+* application of the retention and disposition schedule, allowing documents to be selected for destruction or for permanent retention;
+* export of documents to support transfer and transfer to permanent custody;
+* support for the preservation of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+**Requisitos arquivísticos que caracterizam um SIGAD**
+
+* captura, armazenamento, indexação e recuperação de todos os tipos de documentos arquivísticos;
+* captura, armazenamento, indexação e recuperação de todos os componentes digitais do documento arquivístico como uma unidade complexa;^[7]^
+* gestão dos documentos a partir do plano de classificação para manter a relação orgânica entre os documentos;
+* registro de metadados associados aos documentos para descrever os contextos desses mesmos documentos (jurídico-administrativo, de proveniência, de procedimentos, documental e tecnológico);^[8]^
+* estabelecimento de relacionamento entre documentos digitais, não digitais e híbridos;
+* manutenção da autenticidade dos documentos;
+* aplicação de tabela de temporalidade e destinação de documentos, permitindo a seleção dos documentos para eliminação ou para guarda permanente;
+* exportação de documentos para apoiar a transferência e o recolhimento;
+* apoio à preservação dos documentos.
+
+[.fn-pt]
+^[7]^ Um documento arquivístico digital pode ser constituído por vários componentes digitais, como, por exemplo, um relatório acompanhado de planilhas, fotografias ou plantas, armazenados em diversos arquivos digitais. Além disso, há que se considerar a relação orgânica dos documentos arquivísticos.
+[.fn-pt]
+^[8]^ Ver Glossário.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It must be made clear that a SIGAD differs from Electronic Document Management (GED) and __Enterprise Content Management__ (ECM) systems, which also carry out document management, but not necessarily with an archival approach. The characteristics of GED and ECM are presented below.
+--
+
+[.pt]
+[lang=pt]
+--
+É preciso esclarecer que um SIGAD se diferencia de sistemas de Gerenciamento Eletrônico de Documentos (GED) e de __Enterprise Content Management__ (ECM), que também realizam gerenciamento de documentos, mas não necessariamente com abordagem arquivística. A seguir apresentam-se as características de GED e ECM.
+--
+====
+
+=== Electronic Document Management (GED)
+
+[.pt-h]
+Gerenciamento Eletrônico de Documentos (GED)
+
+[.pair]
+====
+[.en]
+--
+A set of technologies used to organise the unstructured information of a body or entity, which may be divided into the following functionalities: capture, management, storage and distribution. Unstructured information is understood as information that is not stored in a database, such as email messages, text files, image or sound files, spreadsheets etc.
+--
+
+[.pt]
+[lang=pt]
+--
+Conjunto de tecnologias utilizadas para organização da informação não estruturada de um órgão ou entidade, que pode ser dividido nas seguintes funcionalidades: captura, gerenciamento, armazenamento e distribuição. Entende-se por informação não estruturada aquela que não está armazenada em banco de dados, como mensagens de correio eletrônico, arquivo de texto, imagem ou som, planilhas etc.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+GED may encompass technologies for digitisation, workflow automation (__workflow__), forms processing, indexing, document management, repositories, among others.
+--
+
+[.pt]
+[lang=pt]
+--
+O GED pode englobar tecnologias de digitalização, automação de fluxos de trabalho (__workflow__), processamento de formulários, indexação, gestão de documentos, repositórios, entre outras.
+--
+====
+
+[[p22]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}22# The literature on GED generally distinguishes the following functionalities: capture (or input), storage, presentation (or output) and management, and cites technologies for digitisation, workflow automation (__workflow__) etc. as possibilities, not as mandatory components.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}22# A literatura sobre GED distingue, geralmente, as seguintes funcionalidades: captura (ou entrada), armazenamento, apresentação (ou saída) e gerenciamento, e cita as tecnologias de digitalização, automação de fluxos de trabalho (__workflow__) etc. como possibilidades, não como componentes obrigatórios.
+--
+====
+
+=== Enterprise Content Management (ECM)
+
+[.pt-h]
+Enterprise Content Management (ECM)
+
+[.pair]
+====
+[.en]
+--
+A broad term for digital technology, strategies and methods used to capture, manage, access, integrate, measure and store information. It may include specific modules for documents that support the activities of organisations and help in the decision-making process.
+--
+
+[.pt]
+[lang=pt]
+--
+Termo amplo para tecnologia digital, estratégias e métodos utilizados para capturar, gerir, acessar, integrar, medir e armazenar informação. Pode incluir módulos específicos para documentos que apoiam as atividades das organizações e ajudam no processo de tomada de decisão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+On the basis of these definitions, we can make the following observations:
+
+* an information system may encompass all the sources of information that exist in the body or entity, including the records management system, library, documentation centre, communication and registry service, among others;
+* a GED or an ECM treats documents in a compartmentalised way, whereas a SIGAD starts from an organic conception, namely that documents have an interrelationship that reflects the activities of the institution that created them. In addition, unlike a SIGAD, a GED or an ECM does not always incorporate the archival concept of the life cyclefootnote:[The life cycle of documents refers “to the successive phases through which the documents of an archive pass, from their creation to permanent retention or destruction” (ARQUIVO NACIONAL, 2005, p. 47).] of documents;
+* a SIGAD is a computerised archival records management system and, as such, its conception must be based on the implementation of an archival policy in the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+Com base nestas definições, podemos tecer as seguintes considerações:
+
+* um sistema de informação pode abarcar todas as fontes de informação existentes no órgão ou entidade, incluindo o sistema de gestão arquivística de documentos, biblioteca, centro de documentação, serviço de comunicação e protocolo, entre outros;
+* um GED ou um ECM tratam os documentos de maneira compartimentada, enquanto o SIGAD parte de uma concepção orgânica, qual seja, a de que os documentos possuem uma interrelação que reflete as atividades da instituição que os criou. Além disso, diferentemente do SIGAD, o GED ou o ECM nem sempre incorporam o conceito arquivístico de ciclo de vida^[9]^ dos documentos;
+* um SIGAD é um sistema informatizado de gestão arquivística de documentos e, como tal, sua concepção tem que se dar a partir da implementação de uma política arquivística no órgão ou entidade.
+
+[.fn-pt]
+^[9]^ O ciclo de vida dos documentos se refere “às sucessivas fases por que passam os documentos de um arquivo, da sua produção à guarda permanente ou eliminação” (ARQUIVO NACIONAL, 2005, p. 47).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The specification of the requirements and metadata to be implemented in a SIGAD will be dealt with in Part II of this document.
+--
+
+[.pt]
+[lang=pt]
+--
+A especificação dos requisitos e dos metadados a serem implementados em um SIGAD será tratada na Parte II deste documento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Ideally, the management of digital records should be carried out from the moment these documents are captured into a SIGAD. However, it is not always possible for the SIGAD to capture all the documents of the organisation, which are increasingly being created and kept in business systems.
+--
+
+[.pt]
+[lang=pt]
+--
+Idealmente, a gestão arquivística dos documentos digitais deve ser realizada a partir da captura destes documentos em um SIGAD. No entanto, nem sempre é possível que o SIGAD capture todos os documentos da organização, que vêm sendo crescentemente produzidos e mantidos em sistemas de negócio.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**What is a business system?**footnote:[This definition was based on International Council on Archives. __Principles and functional requirements for records in electronic office environments__. Recordkeeping requirements for multiple functions supported by one business system (2013). Available at: https://www.ica.org/sites/default/files/11.%20Recordkeeping%20Requirements%20for%20Multiple%20Functions%20supported%20by%20one%20Business%20System.pdf. Accessed: 24 Jan. 2020.] +
+It is a computerised system whose main function is to support the carrying out of specific activities in the organisation and which create and keep data, information and documents about those activities. Some examples are systems for human resources, financial activities, academic affairs, medical records and geographic information. Traditionally, these systems keep the record of activities in the form of database tables, and may, in certain cases, keep documents in a manifested form understandable to individuals, in the most diverse formats, such as: pdf, txt, jpg, dwg, shp.
+--
+
+[.pt]
+[lang=pt]
+--
+**O que é sistema de negócio?**^[10]^ +
+É um sistema informatizado cuja principal função é apoiar a realização de atividades específicas na organização e que produzem e mantêm dados, informações e documentos sobre essas atividades. Alguns exemplos são sistemas de recursos humanos, atividades financeiras, acadêmicos, prontuários e informação geográfica. Tradicionalmente, esses sistemas mantêm o registro das atividades na forma de tabelas de banco de dados, podendo, em certos casos, manter documentos em forma manifestada compreensível para os indivíduos, nos formatos mais diversos, como, por exemplo: pdf, txt, jpg, dwg, shp.
+
+[.fn-pt]
+^[10]^ Essa definição tomou como base o International Council on Archives. __Principles and functional requirements for records in electronic office environments__. Recordkeeping requirements for multiple functions supported by one business system (2013). Disponível em: https://www.ica.org/sites/default/files/11.%20Recordkeeping%20Requirements%20for%20Multiple%20Functions%20supported%20by%20one%20Business%20System.pdf. Acesso em: 24 jan. 2020.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Where there are business systems that create potentially archival digital documents,footnote:[Records are those documents that record the activities of bodies or entities. However, the mere recording of actions is not enough to have a record capable of standing for them. That entity must fulfil all the diplomatic characteristics, namely: action, fixed form, stable content, organic relationship, persons and identifiable context. Sometimes the digital documents created and kept in business systems do not fulfil all the diplomatic characteristics, and are thus potentially archival documents. In that case, the business system should be altered so that the documents come to have all these characteristics, becoming, in fact, records.] it is essential that these documents be identified, so that they are [.pg]##p.{nbsp}23##subjected appropriately to records management procedures (registration, classification and disposition). The management of digital records created in business systems may be done in three ways:
+
+* implementation of functionality so that the business systems export the records and their metadata to a SIGAD (in this case the documents are kept and managed in the SIGAD);
+* integration of the business systems with a SIGAD (in this case the documents are kept in the business system and records management is carried out by the SIGAD through the interaction between the two systems);
+* implementation of records management functionality in the business system itself (in this case the documents are kept and managed in the business system until final disposition, that is, destruction or permanent retention).
+--
+
+[.pt]
+[lang=pt]
+--
+Quando da existência de sistemas de negócio que produzem documentos digitais potencialmente arquivísticos,^[11]^ é fundamental que esses documentos sejam identificados, para que sejam [.pg]##p.{nbsp}23##submetidos aos procedimentos de gestão arquivística (registro, classificação e destinação) de maneira adequada. A gestão arquivística de documentos digitais produzidos em sistemas de negócio pode ser feita de três maneiras:
+
+* implementação de funcionalidades para que os sistemas de negócio exportem os documentos arquivísticos e seus metadados para um SIGAD (nesse caso os documentos são mantidos e gerenciados no SIGAD);
+* integração dos sistemas de negócio com um SIGAD (nesse caso os documentos são mantidos no sistema de negócio e a gestão arquivística é realizada pelo SIGAD por meio da interação entre os dois sistemas);
+* implementação de funcionalidades de gestão arquivística de documentos no próprio sistema de negócio (nesse caso os documentos são mantidos e gerenciados no sistema de negócio até a destinação final, ou seja, eliminação ou guarda permanente).
+
+[.fn-pt]
+^[11]^ Documentos arquivísticos são aqueles que registram as atividades dos órgãos ou entidades. No entanto, o simples registro de ações não é suficiente para que se tenha um documento arquivístico capaz de sustentá-las. É necessário que essa entidade cumpra com todas as características diplomáticas, quais sejam: ação, forma fixa, conteúdo estável, relação orgânica, pessoas e contexto identificável. Eventualmente, os documentos digitais produzidos e mantidos em sistemas de negócio não cumprem com todas as características diplomáticas, configurando-se como documentos potencialmente arquivísticos. Nesse caso, o sistema de negócio deverá ser alterado para que os documentos passem a ter todas essas características, tornando-se, de fato, arquivísticos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The requirements for these options will be the subject of a document complementary to e-ARQ Brasil.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos para estas opções serão objeto de um documento complementar ao e-ARQ Brasil.
+--
+====
+
+== 3 Essential aspects of records management
+
+[.pt-h]
+3 Aspectos essenciais da gestão arquivística de documentos
+
+[.pair]
+====
+[.en]
+--
+The documents created and received in the course of the activities of a body or entity, whatever the medium on which they are presented, record its policies, functions, procedures and decisions. In this sense, they are records, which, according to the ISO 15.489 standard, give bodies and entities the capacity to:
+
+* conduct activities transparently, enabling governance and social oversight of information;
+* support and document policy-making and the decision-making process;
+* enable the continuity of activities in the event of a disaster;
+* provide evidence in the event of litigation;
+* protect the interests of the body or entity and the rights of employees and of users or clients;
+* ensure and document research, development and innovation activities, as well as historical research;
+* maintain corporate and collective memory.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos produzidos e recebidos no decorrer das atividades de um órgão ou entidade, independentemente do suporte em que se apresentam, registram suas políticas, funções, procedimentos e decisões. Nesse sentido, são documentos arquivísticos, os quais, de acordo com a norma ISO 15.489, conferem aos órgãos e entidades a capacidade de:
+
+* conduzir as atividades de forma transparente, possibilitando a governança e o controle social das informações;
+* apoiar e documentar a elaboração de políticas e o processo de tomada de decisão;
+* possibilitar a continuidade das atividades em caso de sinistro;
+* fornecer evidência em caso de litígio;
+* proteger os interesses do órgão ou entidade e os direitos dos funcionários e dos usuários ou clientes;
+* assegurar e documentar as atividades de pesquisa, desenvolvimento e inovação, bem como a pesquisa histórica;
+* manter a memória corporativa e coletiva.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+To have this capacity, records need to be reliable, authentic, accessible and understandable, which is only possible through the implementation of a records management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+Para que tenham essa capacidade, os documentos arquivísticos precisam ser confiáveis, autênticos, acessíveis e compreensíveis, o que só é possível por meio da implantação de um programa de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The Technical Chamber on Electronic Documents (CTDE) defines records managementfootnote:[__Gestão arquivística de documentos__ (archival records management) is understood as a synonym of __gestão de documentos__ (records management), the archival character of this management being stressed to distinguish it from other kinds of document management.] as the set of procedures and technical operations relating to the creation, routing, use, appraisal and filing of records in the current and intermediate ages, with a view to their destruction or transfer to permanent custody for permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+A Câmara Técnica de Documentos Eletrônicos (CTDE) define gestão arquivística de documentos^[12]^ como o conjunto de procedimentos e operações técnicas referentes à produção, tramitação, uso, avaliação e arquivamento de documentos arquivísticos em idades corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente.
+
+[.fn-pt]
+^[12]^ Entende-se gestão arquivística de documentos como sinônimo de gestão de documentos, ressaltando a característica arquivística desta gestão para diferenciá-la de outros tipos de gerenciamento de documentos.
+--
+====
+
+[[p24]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}24# At the heart of the concept of records management lie the life cycle and the theory of the three ages.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}24# No bojo do conceito de gestão arquivística de documentos, estão o ciclo vital e a teoria das três idades.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The life cycle is understood as the successive phases through which the documents of an archive pass, from creation to permanent retention or destruction, that is, creation, use and final disposition, as detailed below:
+
+* creation: consists of the drawing up, receipt and retention of documents in the course of carrying out the activities of a body or entity.
+* use: consists of the routing of the document to fulfil the administrative function, as well as its filing once routing has ceased.
+* disposition: consists of applying the decision, after an appraisal process, as to which documents will be destroyed and which will be sent for permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+Entende-se por ciclo vital as sucessivas fases por que passam os documentos de um arquivo, desde a produção até a guarda permanente ou eliminação, isto é, produção, utilização e destinação final, conforme detalhado abaixo:
+
+* produção: consiste na elaboração, recebimento e retenção dos documentos em razão da execução das atividades de um órgão ou entidade.
+* utilização: consiste na tramitação do documento para o cumprimento da função administrativa, bem como seu arquivamento após cessar o trâmite.
+* destinação: consiste na aplicação da decisão, após processo de avaliação, de quais documentos serão eliminados e quais serão encaminhados para a guarda permanente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+As for the theory of the three ages, it holds that records pass through distinct periods according to the frequency and type of use, namely:
+
+* current: documents that are in progress, that is, being routed, or that have been filed but are frequently consulted, and are kept in the places where they were created under the responsibility of the creating body;
+* intermediate: documents that are no longer in current use but which, because they still retain some administrative interest, await in the intermediate archive the expiry of the period set in the retention and disposition schedule, to be destroyed or transferred to permanent custody in the permanent archive;
+* permanent: documents that should be preserved definitively because of their historical, evidential or informational value.
+--
+
+[.pt]
+[lang=pt]
+--
+Em relação à teoria das três idades, esta preconiza que os documentos arquivísticos passam por períodos distintos de acordo com a frequência e tipo de uso, a saber:
+
+* corrente: documentos que estão em curso, isto é, tramitando ou que foram arquivados, mas são objeto de consultas frequentes, sendo conservados nos locais onde foram produzidos sob a responsabilidade do órgão produtor;
+* intermediária: documentos que não são mais de uso corrente, mas que, por ainda conservarem algum interesse administrativo, aguardam, no arquivo intermediário, o cumprimento do prazo estabelecido em tabela de temporalidade e destinação, para serem eliminados ou recolhidos ao arquivo permanente;
+* permanente: documentos que devem ser definitivamente preservados em razão de seu valor histórico, probatório ou informativo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The passage of documents from one age to another is determined by the appraisal process, which takes into account how often the documents are used by their creators and the identification of their primary and secondary value. Primary value is attributed to documents in view of their immediate administrative usefulness, that is, the reasons for which these documents were created. Secondary value, on the other hand, refers to the value attributed to documents because of their usefulness for purposes other than those for which they were originally created, for example as sources of evidence in judicial and administrative matters, and in academic research. In this connection, we recall that, according to Rousseau and Couture (1994, p. 118), “while all documents have a primary value that lasts a longer or shorter time depending on the case, not all of them have or necessarily acquire a secondary value”. Documents that have fulfilled their primary value but do not have secondary value will be destroyed. Those that are no longer needed for the routine activities of the body or entity that created them, but that have secondary value, will be assigned to permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+A passagem dos documentos de uma idade para outra é definida pelo processo de avaliação, que leva em conta a frequência de uso dos documentos por seus produtores e a identificação de seu valor primário e secundário. O valor primário é atribuído aos documentos considerando sua utilidade administrativa imediata, isto é, as razões pelas quais esses documentos foram produzidos. Já o valor secundário refere-se ao valor atribuído aos documentos em função de sua utilidade para fins diferentes daqueles para os quais foram originalmente produzidos, como, por exemplo, fontes de prova em questões judiciais e administrativas, bem como em pesquisas acadêmicas. A propósito, lembramos que, segundo Rousseau e Couture (1994, p. 118), “enquanto todos os documentos têm um valor primário que dura mais ou menos tempo conforme o caso, nem todos têm ou adquirem necessariamente um valor secundário”. Os documentos que cumpriram valor primário, mas não apresentam valor secundário serão eliminados. Já aqueles que não são mais necessários às atividades rotineiras do órgão ou entidade que os criou, mas apresentam valor secundário, serão destinados a guarda permanente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The implementation of a records management programme presupposes the existence of two fundamental instruments, namely the classification code for archival documents and the retention and disposition schedule for archival documents.
+--
+
+[.pt]
+[lang=pt]
+--
+A implementação de um programa de gestão arquivística de documentos pressupõe a existência de dois instrumentos fundamentais, quais sejam o código de classificação de documentos de arquivo e a tabela de temporalidade e destinação de documentos de arquivo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+CONARQ has established criteria for preparing these records management instruments, regulating in its resolutions classification, appraisal and the procedures for destruction, transfer and transfer to permanent custody.
+--
+
+[.pt]
+[lang=pt]
+--
+O CONARQ estabeleceu critérios para elaboração desses instrumentos de gestão arquivística, regulamentando em suas resoluções a classificação, avaliação e os procedimentos de eliminação, transferência e recolhimento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Bodies and entities should establish, document, institute and maintain policies, procedures and practices for records management, based on the guidelines established by CONARQ.
+--
+
+[.pt]
+[lang=pt]
+--
+Os órgãos e entidades devem estabelecer, documentar, instituir e manter políticas, procedimentos e práticas para a gestão arquivística de documentos, com base nas diretrizes estabelecidas pelo CONARQ.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+According to the AS ISO 15.489:2002 standard, records management comprises:
+
+* {empty}[.pg]##p.{nbsp}25##definition of the archival policy;
+* assignment of responsibilities;
+* planning of the management programme;
+* implementation of the management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+De acordo com a norma AS ISO 15.489:2002, a gestão arquivística de documentos compreende:
+
+* {empty}[.pg]##p.{nbsp}25##definição da política arquivística;
+* designação de responsabilidades;
+* planejamento do programa de gestão;
+* implantação do programa de gestão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+At the end of the 20th century, the need to implement records management programmes was reinforced by the growing creation of records exclusively in digital format – texts, email messages, databases, spreadsheets, images, sound recordings, graphic material, web pages etc.
+--
+
+[.pt]
+[lang=pt]
+--
+No final do século XX, a necessidade da implantação de programas de gestão arquivística de documentos foi reforçada pela produção crescente de documentos arquivísticos exclusivamente em formato digital – textos, mensagens de correio eletrônico, bases de dados, planilhas, imagens, gravações sonoras, material gráfico, páginas da web etc.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The digital document has specific features that may compromise its authenticity, since it is susceptible to the physical degradation of its media, to the technological obsolescence of __hardware__, __software__ and formats, and to unauthorised interventions, which may lead to tampering and destruction. Only with records management procedures is it possible to ensure the authenticity of digital records.
+--
+
+[.pt]
+[lang=pt]
+--
+O documento digital apresenta especificidades que podem comprometer sua autenticidade, uma vez que é suscetível à degradação física dos seus suportes, à obsolescência tecnológica de __hardware__, __software__ e de formatos, e a intervenções não autorizadas, que podem ocasionar adulteração e destruição. Somente com procedimentos de gestão arquivística é possível assegurar a autenticidade dos documentos arquivísticos digitais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The records management programme should be based on the archival policy and the assignment of responsibilities, as well as on the juridical-administrative context, so that it is in line with the institutional mission and current legislation.
+--
+
+[.pt]
+[lang=pt]
+--
+O programa de gestão arquivística de documentos deve ter como base a política arquivística e a designação de responsabilidades, além do contexto jurídico-administrativo, de forma que esteja de acordo com a missão institucional e a legislação vigente.
+--
+====
+
+== 4 Definition of the archival policyfootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1).]
+
+[.pt-h]
+4 Definição da política arquivística^[13]^
+
+[.fn-pt]
+^[13]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1).
+
+[.pair]
+====
+[.en]
+--
+Bodies and entities should define a records management policy whose aim is to create, maintain and preserve reliable, authentic, accessible and understandable documents, so as to support their functions and activities.
+--
+
+[.pt]
+[lang=pt]
+--
+Órgãos e entidades devem definir uma política de gestão arquivística de documentos que tenha por objetivo produzir, manter e preservar documentos confiáveis, autênticos, acessíveis e compreensíveis, de maneira a apoiar suas funções e atividades.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+This policy begins with an official statement of intent that specifies, in summary form, how management will be carried out in the body or entity. The statement may include the outline of the management programme, as well as the procedures needed for these intentions to be achieved. It should also be communicated and implemented at all levels of the bodies and entities. However, a statement on its own does not guarantee good records management. For the policy to succeed, the support of senior management and the allocation of the resources needed to implement it are essential. In addition, a working group linked to the highest levels of the hierarchy of the body or entity needs to be formed, with a person designated as responsible for compliance with the policy and for the implementation of the records management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+Essa política é iniciada com uma declaração oficial de intenções que especifica, de forma resumida, como será realizada a gestão no órgão ou entidade. A declaração pode incluir as linhas gerais do programa de gestão, bem como os procedimentos necessários para que essas intenções sejam alcançadas. Deve também ser comunicada e implementada em todos os níveis dos órgãos e entidades. No entanto, uma declaração por si só não garante uma boa gestão arquivística de documentos. Para a política ser bem-sucedida, são fundamentais o apoio da direção superior e a alocação dos recursos necessários para sua implementação. Além disso, é necessária a formação de um grupo de trabalho ligado aos níveis mais altos da hierarquia do órgão ou entidade, com a designação de um responsável pelo cumprimento da política e pela implementação do programa de gestão arquivística.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The records management policy should be formulated on the basis of an analysis of the institutional profile, that is, of its juridical-administrative context, organisational structure, mission, competences, functions and activities, so that the documents created are the most appropriate, complete and necessary. In addition, it should be linked to the other information policies that exist in the body or entity, such as systems and information security policies.
+--
+
+[.pt]
+[lang=pt]
+--
+A política de gestão arquivística de documentos deve ser formulada com base na análise do perfil institucional, isto é, de seu contexto jurídico-administrativo, estrutura organizacional, missão, competências, funções e atividades, de forma que os documentos produzidos sejam os mais adequados, completos e necessários. Além disso, deve estar articulada às demais políticas informacionais existentes no órgão ou entidade, tais como políticas de sistemas e de segurança da informação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It is essential that all employees be involved in the records management policy to be implemented in the institution. To this end, awareness-raising work should be done on the importance of this management and on the role of each person in creating and maintaining reliable and authentic documents.
+--
+
+[.pt]
+[lang=pt]
+--
+É fundamental que todos os funcionários estejam envolvidos na política de gestão arquivística de documentos a ser implantada na instituição. Para tanto, deve ser feito um trabalho de conscientização sobre a relevância dessa gestão e sobre o papel de cada um na produção e manutenção de documentos confiáveis e autênticos.
+--
+====
+
+[[p26]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}26# The records management policy should set out the responsibilities and designate the authorities involved in the management programme so that, for example, when the need to create and capture documents is identified, it is clear who is responsible for those actions.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}26# A política de gestão arquivística de documentos deve explicitar as responsabilidades e designar as autoridades envolvidas no programa de gestão, de forma que, por exemplo, quando for identificada a necessidade de produzir e capturar documentos, esteja claro quem é o responsável por essas ações.
+--
+====
+
+== 5 Assignment of responsibilitiesfootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1-2).]
+
+[.pt-h]
+5 Designação de responsabilidades^[14]^
+
+[.fn-pt]
+^[14]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 1-2).
+
+[.pair]
+====
+[.en]
+--
+The assignment of responsibilities is one of the factors that guarantee the success of records management. In this respect, the responsible authorities will have the duty of ensuring compliance with the rules and procedures laid down in the management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+A designação de responsabilidades é um dos fatores que garantem o êxito da gestão arquivística de documentos. Nesse sentido, as autoridades responsáveis terão o dever de assegurar o cumprimento das normas e dos procedimentos previstos no programa de gestão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Responsibilities should be distributed to all employees according to the function and hierarchical position of each, and should involve the following categories:
+
+* senior management: the highest authority, responsible for the viability of the records management policy. It will be responsible for fully supporting the implementation of this policy, allocating human, material and financial resources, and promoting everyone's involvement in the records management programme;
+* archival professionals: they are responsible for planning and implementing the records management programme, as well as for evaluating and controlling the work carried out within the programme. In addition, archival professionals are also responsible for disseminating archival techniques and culture;
+* managers of units or working groups: they are responsible for ensuring that the members of their teams create and maintain documents as part of their tasks, in accordance with the records management programme;
+* end users: they are responsible, at all levels, for creating and using records in their routine activities, as established by the management programme;
+* information systems and information technology managers: the teams responsible for the design, development and maintenance of the information systems in which digital records are generated and used, and for operating the computer and communication systems.
+--
+
+[.pt]
+[lang=pt]
+--
+As responsabilidades devem ser distribuídas a todos os funcionários de acordo com a função e a posição hierárquica de cada um e envolver as seguintes categorias:
+
+* direção superior: é a autoridade máxima responsável pela viabilidade da política de gestão arquivística de documentos. A ela caberá apoiar, integralmente, a implantação dessa política, alocando recursos humanos, materiais e financeiros, e promovendo o envolvimento de todos no programa de gestão arquivística;
+* profissionais de arquivo: são os responsáveis pelo planejamento e implantação do programa de gestão arquivística, assim como pela avaliação e controle dos trabalhos executados no âmbito do programa. Além disso, os profissionais de arquivo são responsáveis também pela disseminação das técnicas e da cultura arquivística;
+* gerentes de unidades ou grupos de trabalho: são os responsáveis por garantir que os membros de suas equipes produzam e mantenham documentos como parte de suas tarefas, de acordo com o programa de gestão arquivística de documentos;
+* usuários finais: são os responsáveis, em todos os níveis, pela produção e uso dos documentos arquivísticos em suas atividades rotineiras, conforme estabelecido pelo programa de gestão;
+* gestores dos sistemas de informação e de tecnologia da informação: são as equipes responsáveis pelo projeto, desenvolvimento e manutenção de sistemas de informação nos quais os documentos arquivísticos digitais são gerados e usados, e pela operacionalização dos sistemas de computação e de comunicação.
+--
+====
+
+== 6 Planning the records management programmefootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).]
+
+[.pt-h]
+6 Planejamento do programa de gestão arquivística de documentos^[15]^
+
+[.fn-pt]
+^[15]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).
+
+[.pair]
+====
+[.en]
+--
+Planning involves surveying and analysing the institutional situation, establishing the guidelines and procedures to be followed by the body or entity, designing the records management system, and preparing instruments and manuals.
+--
+
+[.pt]
+[lang=pt]
+--
+O planejamento envolve o levantamento e a análise da realidade institucional, o estabelecimento das diretrizes e procedimentos a serem cumpridos pelo órgão ou entidade, o desenho do sistema de gestão arquivística de documentos e a elaboração de instrumentos e manuais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In planning the management programme, some fundamental tasks should be carried out:
+
+* survey of the organisational structure and of the activities performed;
+* survey of document creation, distinguishing records from non-records;
+* survey of any systems used internally for handling documents and information;
+* {empty}[.pg]##p.{nbsp}27##definition, on the basis of the survey of document creation, of the types of documents that should be kept and created, and of the information they should contain;
+* definition and/or improvement of the form of these documents;
+* analysis and review of the flow of documents;
+* preparation and/or review of the classification scheme and the retention and disposition schedule;
+* definition of the metadata to be created at the moment the document is created and throughout its life cycle;
+* definition and/or improvement of registry and filing procedures for documents;
+* definition and/or improvement of procedures for access to, and use and transmission of, documents;
+* definition of the technological environment, comprising the systems (__hardware__ and __software__), formats, standards and protocols that will underpin the procedures for managing and preserving documents, integrating legacy systems where possible;
+* definition of the infrastructure for storing non-digital documents, comprising physical space, furniture and accessories;
+* definition of the archives and information technology work teams;
+* definition of staff training programmes;
+* preparation and/or review of manuals and normative instructions;
+* definition of the means of dissemination and of staff training;
+* definition of the action plan of the management programme, with its objectives, targets and strategies for implementation, dissemination and monitoring, with a view to continuous improvement.
+--
+
+[.pt]
+[lang=pt]
+--
+No planejamento do programa de gestão, algumas tarefas fundamentais devem ser cumpridas:
+
+* levantamento da estrutura organizacional e das atividades desempenhadas;
+* levantamento da produção documental, diferenciando os documentos arquivísticos dos não arquivísticos;
+* levantamento, caso existam, dos sistemas utilizados, internamente, para tratamento de documentos e informações;
+* {empty}[.pg]##p.{nbsp}27##definição, a partir do levantamento da produção documental, dos tipos de documentos que devem ser mantidos e produzidos, e das informações que devem conter;
+* definição e/ou aperfeiçoamento da forma desses documentos;
+* análise e revisão do fluxo dos documentos;
+* elaboração e/ou revisão do plano de classificação e da tabela de temporalidade e destinação;
+* definição dos metadados a serem criados no momento da produção do documento e ao longo do seu ciclo de vida;
+* definição e/ou aperfeiçoamento dos procedimentos de protocolo e de arquivamento dos documentos;
+* definição e/ou aperfeiçoamento dos procedimentos para acesso, uso e transmissão dos documentos;
+* definição do ambiente tecnológico que compreende os sistemas (__hardware__ e __software__), formatos, padrões e protocolos que darão sustentação aos procedimentos de gestão e preservação de documentos, integrando, quando possível, os sistemas legados;
+* definição da infraestrutura para armazenamento dos documentos não digitais, que compreende espaço físico, mobiliário e acessórios;
+* definição das equipes de trabalho de arquivo e de tecnologia de informação;
+* definição de programas de capacitação de pessoal;
+* elaboração e/ou revisão de manuais e instruções normativas;
+* definição dos meios de divulgação e de capacitação de pessoal;
+* definição do plano de ação do programa de gestão, com seus objetivos, metas e estratégias de implantação, divulgação e acompanhamento, visando a melhoria contínua.
+--
+====
+
+== 7 Implementation of the records management programmefootnote:[This chapter used the AS ISO 15.489.2:2002 standard as its base text (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).]
+
+[.pt-h]
+7 Implantação do programa de gestão arquivística de documentos^[16]^
+
+[.fn-pt]
+^[16]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 2–7).
+
+[.pair]
+====
+[.en]
+--
+The implementation of the records management programme involves the execution and monitoring of actions and projects, carried out simultaneously. It should meet the objectives defined in the planning of the programme as regards staff training, implementation of records management systems, and integration with the existing information systems and administrative processes of the body or entity. This stage may include the suspension of current activities and procedures that are considered inadequate.
+--
+
+[.pt]
+[lang=pt]
+--
+A implantação do programa de gestão arquivística de documentos envolve a execução e o acompanhamento de ações e projetos, efetuados simultaneamente. Deve atender aos objetivos definidos no planejamento do programa no que se refere à capacitação de pessoal, implantação de sistemas de gestão arquivística, integração com os sistemas de informação existentes e os processos administrativos do órgão ou entidade. Essa etapa pode incluir a suspensão de atividades e procedimentos vigentes que forem considerados inadequados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Execution proper means putting the approved action plans and projects into practice.
+--
+
+[.pt]
+[lang=pt]
+--
+A execução propriamente dita significa pôr em prática os planos de ação e os projetos aprovados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Implementation is monitored by means of reports, summaries, charts, meetings and interviews, among others. Monitoring runs through the whole implementation process and may involve operational and strategic review and corrections.
+--
+
+[.pt]
+[lang=pt]
+--
+O acompanhamento da implantação ocorre por meio de relatórios, sumários, gráficos, reuniões e entrevistas, entre outros. O acompanhamento percorre todo o processo de implantação e pode implicar revisão e correções operacionais e estratégicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The review should produce decisions, actions and improvement measures for the next planning cycle of records management.
+--
+
+[.pt]
+[lang=pt]
+--
+A revisão deve gerar decisões, providências e medidas de aperfeiçoamento do próximo ciclo do planejamento da gestão arquivística de documentos.
+--
+====
+
+[[p28]]
+=== 7.1 Requirements to be met by the records management programme
+
+[.pt-h]
+[.pg]#p.{nbsp}28# 7.1 Exigências a serem cumpridas pelo programa de gestão arquivística de documentos
+
+[.pair]
+====
+[.en]
+--
+The records management programme must meet a series of requirements, both with regard to the record and with regard to its own operation.
+--
+
+[.pt]
+[lang=pt]
+--
+O programa de gestão arquivística de documentos terá que atender a uma série de exigências, tanto em relação ao documento arquivístico como ao seu próprio funcionamento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**The record should:**
+
+* correctly reflect what was communicated or decided or the action implemented;
+* contain the metadata needed to document the action;
+* be able to support activities;
+* provide accountability for the activities carried out.
+--
+
+[.pt]
+[lang=pt]
+--
+**O documento arquivístico deve:**
+
+* refletir corretamente o que foi comunicado, decidido ou a ação implementada;
+* conter os metadados necessários para documentar a ação;
+* ser capaz de apoiar as atividades;
+* prestar contas das atividades realizadas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**The records management programme should:**
+
+* cover the life cycle of documents;
+* guarantee access to documents;
+* keep documents in a secure environment;
+* retain documents only for the period established in the retention and disposition schedule;
+* implement strategies for preserving documents from their creation and for as long as necessary;
+* guarantee the following characteristics of the record: organic relationship, uniqueness, reliability, authenticity and accessibility.
+--
+
+[.pt]
+[lang=pt]
+--
+**O programa de gestão arquivística de documentos deve:**
+
+* contemplar o ciclo de vida dos documentos;
+* garantir o acesso aos documentos;
+* manter os documentos em ambiente seguro;
+* reter os documentos somente pelo período estabelecido na tabela de temporalidade e destinação;
+* implementar estratégias de preservação dos documentos desde a sua produção e pelo tempo que for necessário;
+* garantir as seguintes características do documento arquivístico: relação orgânica, unicidade, confiabilidade, autenticidade e acessibilidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Each of the characteristics of the record corresponds to a new set of requirements to be met by the management programme, as specified below:
+--
+
+[.pt]
+[lang=pt]
+--
+A cada uma das características do documento arquivístico corresponde um novo conjunto de exigências a serem cumpridas pelo programa de gestão, conforme especificado a seguir:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**a. Organic relationship**footnote:[In the first version of e-ARQ Brasil, published in 2011, the __organic relationship__ was expressed as __organicity__. However, it was realised that using the term organic relationship was more appropriate. This is because the latter refers to the relationship that a document has with the other documents that take part in the same action. Organicity, on the other hand, refers to a characteristic of the body of documents, that is, the fonds. Thus we can say that the documents of a fonds have an organic relationship; hence the fonds is endowed with organicity.]
+--
+
+[.pt]
+[lang=pt]
+--
+**a. Relação orgânica**^[17]^
+
+[.fn-pt]
+^[17]^ Na primeira versão do e-ARQ Brasil, publicada em 2011, a __relação orgânica__ foi expressa como __organicidade__. Entretanto, percebeu-se que a utilização do termo relação orgânica era mais adequada. Isto porque esta última se refere à relação que um documento tem com os demais documentos que participam da mesma ação. Já organicidade se refere a uma característica do conjunto documental, ou seja, o fundo. Assim, podemos dizer que os documentos de um fundo possuem relação orgânica, logo, ele é dotado de organicidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A record is characterised by its organic relationship, that is, by the relationships it maintains with the other documents of the body or entity, which reflect its functions and activities. Records are not collected artificially, but are linked to one another by a bond that takes concrete form through registration, the classification scheme or filing, which places them in the context of the whole to which they belong. Records present a set of relationships that should be maintained.
+--
+
+[.pt]
+[lang=pt]
+--
+O documento arquivístico se caracteriza pela relação orgânica, ou seja, pelas relações que mantém com os demais documentos do órgão ou entidade e que refletem suas funções e atividades. Os documentos arquivísticos não são coletados artificialmente, mas estão ligados uns aos outros por um elo que se materializa por meio do registro ou do plano de classificação ou do arquivamento, que os contextualiza no conjunto ao qual pertencem. Os documentos arquivísticos apresentam um conjunto de relações que devem ser mantidas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+__Requirement__: records management procedures should record and maintain the relationships between documents and the sequence of the activities carried out, through the application of a classification scheme.
+--
+
+[.pt]
+[lang=pt]
+--
+__Exigência__: os procedimentos de gestão arquivística devem registrar e manter as relações entre os documentos e a sequência das atividades realizadas, por meio da aplicação de um plano de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**b. Uniqueness**
+--
+
+[.pt]
+[lang=pt]
+--
+**b. Unicidade**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A record is unique within the body of documents to which it belongs. Copies may exist in one or more groups of documents, but each copy is unique in its place, because the set of its relationships with the other documents in the group is always unique.
+--
+
+[.pt]
+[lang=pt]
+--
+O documento arquivístico é único no conjunto documental ao qual pertence. Podem existir cópias em um ou mais grupos de documentos, mas cada cópia é única em seu lugar, porque o conjunto de suas relações com os demais documentos do grupo é sempre único.
+--
+====
+
+[[p29]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}29# __Requirement__: the records management programme should provide for the identification of each document individually, without losing sight of the set of relationships that surrounds it.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}29# __Exigência__: o programa de gestão arquivística deve prever a identificação de cada documento individualmente, sem perder de vista o conjunto de relações que o envolve.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**c. Reliability**footnote:[__Confiabilidade__ (reliability) is a synonym of __fidedignidade__ (trustworthiness), the translation of the English term __reliability__. “Reliability is conferred to records by the controls exercised on the creation and by the completeness of their form.” DURANTI, Luciana. The InterPARES Project. In: __Authentic records in the electronic age__. Vancouver: University of British Columbia, 2000, p. 12, note 2.]
+--
+
+[.pt]
+[lang=pt]
+--
+**c. Confiabilidade**^[18]^
+
+[.fn-pt]
+^[18]^ Confiabilidade é sinônimo de fidedignidade, tradução do termo em inglês __reliability__. “Reliability is conferred to records by the controls exercised on the creation and by the completeness of their form.” DURANTI, Luciana. The InterPARES Project. In: __Authentic records in the electronic age__. Vancouver: University of British Columbia, 2000, p. 12, nota 2.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A reliable record is one that is capable of standing for the facts to which it attests. Reliability is related to the moment at which the document is created and to the truthfulness of its content. To this end, it has to possess completenessfootnote:[Completeness refers to the presence, in the record, of all the intrinsic and extrinsic elements required by the creating organisation and by the juridical-administrative system to which it belongs, so that the document is capable of producing consequences (see the Glossary).] and its creation procedures have to be well controlled. The truthfulness of the content of a document can hardly be assured; it is inferred from its completeness and from the creation procedures. Reliability is a matter of degree; that is, a document may be more or less reliable.
+--
+
+[.pt]
+[lang=pt]
+--
+Um documento arquivístico confiável é aquele que tem a capacidade de sustentar os fatos que atesta. A confiabilidade está relacionada ao momento em que o documento é produzido e à veracidade do seu conteúdo. Para tanto, há que ser dotado de completeza^[19]^ e ter seus procedimentos de produção bem controlados. Dificilmente, pode-se assegurar a veracidade do conteúdo de um documento; ela é inferida da completeza e dos procedimentos de produção. A confiabilidade é uma questão de grau, ou seja, um documento pode ser mais ou menos confiável.
+
+[.fn-pt]
+^[19]^ Completeza se refere à presença, no documento arquivístico, de todos os elementos intrínsecos e extrínsecos exigidos pela organização produtora e pelo sistema jurídico-administrativo ao qual pertence, de maneira que esse mesmo documento possa ser capaz de gerar consequências (ver Glossário).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+__Requirement__: to guarantee reliability, the records management programme of bodies and entities should ensure that records are created at the moment the action takes place, or immediately afterwards, by persons directly involved in conducting the activities and duly authorised; and with the degree of completeness required both by the body or entity itself and by the legal system.
+--
+
+[.pt]
+[lang=pt]
+--
+__Exigência__: para garantir a confiabilidade, o programa de gestão arquivística dos órgãos e entidades deve assegurar que os documentos arquivísticos sejam produzidos no momento em que ocorre a ação, ou imediatamente após, por pessoas diretamente envolvidas na condução das atividades e devidamente autorizadas; e com o grau de completeza requerido tanto pelo próprio órgão ou entidade como pelo sistema jurídico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**d. Authenticity**
+--
+
+[.pt]
+[lang=pt]
+--
+**d. Autenticidade**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+An authentic record is one that is what it claims to be, whether it is a draft, an original or a copy, and that is free from tampering or any other kind of corruption. While reliability is related to the moment of creation, authenticity is linked to the transmission of the document and to its preservation and custody. An authentic document is one that remains in the form in which it was created and therefore has the same degree of reliability that it had at the moment of its creation. Thus a document that is not completely reliable, but that has been transmitted and preserved without tampering or any other kind of corruption, is authentic.
+--
+
+[.pt]
+[lang=pt]
+--
+Um documento arquivístico autêntico é aquele que é o que diz ser, independentemente de se tratar de minuta, original ou cópia, e que é livre de adulterações ou qualquer outro tipo de corrupção. Enquanto a confiabilidade está relacionada ao momento da produção, a autenticidade está ligada à transmissão do documento e à sua preservação e custódia. Um documento autêntico é aquele que se mantém da forma como foi produzido e, portanto, apresenta o mesmo grau de confiabilidade que tinha no momento de sua produção. Assim, um documento não completamente confiável, mas transmitido e preservado sem adulteração ou qualquer outro tipo de corrupção, é autêntico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+__Requirement__: to ensure the authenticity of records, the records management programme must guarantee their identityfootnote:[This refers to the attributes that characterise the record and distinguish it from others. These attributes consist of the intrinsic elements of the documentary form and the annotations.] and integrity.footnote:[This refers to the state of documents that are complete and have not suffered any kind of corruption or unauthorised or undocumented alteration.] To this end, it should implement and document policies and procedures that control the transmission, maintenance, appraisal, disposition and preservation of documents, ensuring that they are protected against improper addition, deletion, alteration, use and concealment.
+--
+
+[.pt]
+[lang=pt]
+--
+__Exigência__: para assegurar a autenticidade dos documentos arquivísticos, o programa de gestão arquivística tem que garantir sua identidade^[20]^ e integridade.^[21]^ Para tanto, deve implementar e documentar políticas e procedimentos que controlem a transmissão, manutenção, avaliação, destinação e preservação dos documentos, garantindo que eles estejam protegidos contra acréscimo, supressão, alteração, uso e ocultação indevidos.
+
+[.fn-pt]
+^[20]^ Refere-se a atributos que caracterizam o documento arquivístico e o distinguem dos demais. Esses atributos se constituem nos elementos intrínsecos da forma documental e nas anotações.
+[.fn-pt]
+^[21]^ Refere-se ao estado dos documentos que se encontram completos e não sofreram nenhum tipo de corrupção ou alteração não autorizada nem documentada.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**e. Accessibility**
+--
+
+[.pt]
+[lang=pt]
+--
+**e. Acessibilidade**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+An accessible record is one that can be located, retrieved, presented and interpreted.
+--
+
+[.pt]
+[lang=pt]
+--
+Um documento arquivístico acessível é aquele que pode ser localizado, recuperado, apresentado e interpretado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+__Requirement__: to ensure access, the records management programme should guarantee the transmission of documents to other systems without loss of information or functionality. The SIGAD should be able to retrieve any document at any time and to present it in the same form that it had at the moment of its creation.
+--
+
+[.pt]
+[lang=pt]
+--
+__Exigência__: para assegurar o acesso, o programa de gestão arquivística deve garantir a transmissão de documentos para outros sistemas sem perda de informação e de funcionalidade. O SIGAD deve ser capaz de recuperar qualquer documento, a qualquer tempo, e de apresentá-lo com a mesma forma que tinha no momento de sua produção.
+--
+====
+
+[[p30]]
+=== 7.2 Methodology for planning and implementing the management programme
+
+[.pt-h]
+[.pg]#p.{nbsp}30# 7.2 Metodologia do planejamento e da implantação do programa de gestão
+
+[.pair]
+====
+[.en]
+--
+The methodology for planning and implementing a records management programme establishes eight steps that are not linear; that is, they may be carried out at different stages, interactively, partially or gradually, according to the needs of the body or entity. The methodology also establishes cycles of application, and the tasks laid down for steps C to H should be carried out periodically.
+--
+
+[.pt]
+[lang=pt]
+--
+A metodologia do planejamento e da implantação de um programa de gestão arquivística de documentos estabelece oito passos que não são lineares, isto é, podem ser desenvolvidos em diferentes estágios, interativa, parcial ou gradualmente, de acordo com as necessidades do órgão ou entidade. A metodologia estabelece, ainda, ciclos de aplicação, e as tarefas previstas para os passos C a H devem ser realizadas periodicamente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The eight steps mentioned above are:
+--
+
+[.pt]
+[lang=pt]
+--
+Os oito passos citados acima são:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**a. Preliminary survey**
+--
+
+[.pt]
+[lang=pt]
+--
+**a. Levantamento preliminar**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of identifying and recording normative acts, legislation, internal rules and regulations.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste em identificar e registrar atos normativos, legislação, regimento e regulamento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The aim of this first step is to build the necessary knowledge of the mission, the organisational structure and the juridical-administrative context in which the body or entity operates, so that the requirements for creating and keeping documents can be identified.
+--
+
+[.pt]
+[lang=pt]
+--
+O objetivo deste primeiro passo é gerar o conhecimento necessário sobre a missão, a estrutura organizacional e o contexto jurídico-administrativo no qual o órgão ou entidade opera, de forma que se possam identificar as exigências para produzir e manter documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The preliminary survey also involves a general assessment of the strengths and weaknesses of the existing records management practices in the body or entity. This assessment will be the basis for defining the scope of the management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+O levantamento preliminar também implica uma apreciação geral dos pontos fortes e fracos das práticas de gestão de documentos existentes no órgão ou entidade. Essa apreciação será a base para a definição do escopo do programa de gestão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+This step is fundamental for defining which documents should be created and captured, as well as for preparing the classification scheme and the retention and disposition schedule, which should be based on the functions and activities carried out by the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+Este passo é fundamental para a definição de quais documentos devem ser produzidos e capturados, bem como para a elaboração do plano de classificação e da tabela de temporalidade e destinação, que devem ter como base as funções e atividades desenvolvidas pelo órgão ou entidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**b. Analysis of the functions, the activities carried out and the documents created**
+--
+
+[.pt]
+[lang=pt]
+--
+**b. Análise das funções, das atividades desenvolvidas e dos documentos produzidos**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of identifying, documenting and classifying each function and activity, as well as identifying and documenting the workflows and the documents created.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste em identificar, documentar e classificar cada função e atividade, bem como em identificar e documentar os fluxos de trabalho e os documentos produzidos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The aim of this step is to develop a conceptual model of what the body or entity does and how it does it, showing how the documents relate to its mission and its activities. The model will support the definition of the procedures for the creation, capture, control, storage, access and disposition of documents. This definition is particularly important in electronic environments, where the appropriate documents are not captured and kept if the system is not designed to do so.
+--
+
+[.pt]
+[lang=pt]
+--
+O objetivo deste passo é desenvolver um modelo conceitual sobre o que o órgão ou entidade faz e como faz, demonstrando como os documentos se relacionam com sua missão e suas atividades. O modelo subsidiará a definição dos procedimentos de produção, captura, controle, armazenamento, acesso e destinação dos documentos. Essa definição é particularmente importante em ambientes eletrônicos, onde os documentos adequados não são capturados e mantidos se o sistema não for projetado para isso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The products of this step may include:
+
+* a classification scheme of functions and activities;
+* a map of the workflows showing which documents are created or received, and when, as a result of the activities carried out by the body.
+--
+
+[.pt]
+[lang=pt]
+--
+Os produtos resultantes deste passo podem incluir:
+
+* esquema de classificação das funções e atividades;
+* mapa dos fluxos de trabalho que mostre quais e quando os documentos são produzidos ou recebidos como resultado das atividades desenvolvidas pelo órgão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The analysis of functions and activities provides the basis for developing records management tools, which may include:
+
+* a thesaurus/controlled vocabulary for identifying and indexing the documents of a specific activity;
+* a classification code to place the documents created and received in context;
+* a retention and disposition schedule that defines the retention periods and the disposition actions for documents.
+--
+
+[.pt]
+[lang=pt]
+--
+A análise das funções e atividades fornece a base para desenvolver ferramentas de gestão arquivística de documentos, que podem incluir:
+
+* tesauro/vocabulário controlado para identificar e indexar documentos de uma atividade específica;
+* código de classificação para contextualizar os documentos produzidos e recebidos;
+* tabela de temporalidade e destinação que define os prazos de guarda e as ações de destinação dos documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**c. Identification of the requirements to be met for the creation of documents**
+--
+
+[.pt]
+[lang=pt]
+--
+**c. Identificação das exigências a serem cumpridas para a produção de documentos**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of identifying which documents should be created, determining the documentary form that best suits each function or activity performed, and defining who is authorised to create each document. These requirements should be based on current legislation, internal rules and the risks arising from failure to record an activity in a record.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste em identificar que documentos devem ser produzidos, determinar a forma documental que melhor satisfaça cada função ou atividade desempenhada e definir quem está autorizado a produzir cada documento. Essas exigências devem tomar por base a legislação vigente, as normas internas e os riscos decorrentes da falta de registro de uma atividade em documento arquivístico.
+--
+====
+
+[[p31]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}31# The aim of this step is to ensure that only the documents that are actually needed are created, that their creation is mandatory and that they are made completely and correctly.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}31# O objetivo deste passo é assegurar que somente os documentos de fato necessários sejam produzidos, que sua produção seja obrigatória e sejam feitos de forma completa e correta.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The products of this step may include:
+
+* a list of the requirements to be met for the creation and keeping of documents;
+* a report assessing the risks arising from failure to record an activity in a record;
+* a formal document regulating the requirements to be met for the creation and keeping of documents, that is, defining which documents should be created, what documentary form they should have and the levels of access permission.
+--
+
+[.pt]
+[lang=pt]
+--
+Os produtos resultantes deste passo podem incluir:
+
+* lista das exigências a serem cumpridas para a produção e manutenção de documentos;
+* relatório de avaliação dos riscos decorrentes da falta de registro de uma atividade em documento arquivístico;
+* documento formal, regulamentando as exigências a serem cumpridas para a produção e manutenção de documentos, ou seja, definindo quais documentos devem ser produzidos, que forma documental devem apresentar e os níveis de permissão de acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**d. Analysis of existing systems**
+--
+
+[.pt]
+[lang=pt]
+--
+**d. Análise dos sistemas existentes**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of identifying and analysing the records management system and other information and communication systems that exist in the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste em identificar e analisar o sistema de gestão arquivística de documentos e outros sistemas de informação e comunicação existentes no órgão ou entidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The aim of this step is to identify the gaps between the requirements for the creation and keeping of documents and the performance of the existing records management system and information and communication systems. This will provide the basis for developing new systems or for changes to the current systems so as to meet the requirements identified and agreed in the previous steps.
+--
+
+[.pt]
+[lang=pt]
+--
+O objetivo deste passo é identificar as lacunas entre as exigências para a produção e manutenção de documentos e o desempenho do sistema de gestão arquivística de documentos e dos sistemas de informação e comunicação existentes. Isso fornecerá a base para o desenvolvimento de novos sistemas ou para alterações nos sistemas vigentes de forma a atender às exigências identificadas e acordadas nos passos anteriores.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The products of this step may be:
+
+* an inventory of the records management system and of the information and communication systems that exist in the body or entity;
+* a report on the existing records management system and information systems, assessing the extent to which they meet the requirements to be met for the creation and keeping of records.
+--
+
+[.pt]
+[lang=pt]
+--
+Os produtos resultantes deste passo podem ser:
+
+* inventário do sistema de gestão arquivística de documentos e dos sistemas de informação e comunicação existentes no órgão ou entidade;
+* relatório sobre o sistema de gestão arquivística de documentos e os sistemas de informação existentes, avaliando até que ponto atendem às exigências a serem cumpridas para a produção e manutenção de documentos arquivísticos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**e. Identification of strategies to satisfy the requirements to be met for the creation of records**
+--
+
+[.pt]
+[lang=pt]
+--
+**e. Identificação das estratégias para satisfazer as exigências a serem cumpridas para a produção de documentos arquivísticos**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of determining the strategies (standards, procedures, practices and tools) that will lead to the requirements for the creation of records being met. The aim of this step is to assess the potential of each strategy to achieve the desired result and the risk in the event of failure.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste em determinar as estratégias (padrões, procedimentos, práticas e ferramentas) que levem ao cumprimento das exigências para a produção de documentos arquivísticos. O objetivo deste passo é avaliar o potencial de cada estratégia em alcançar o resultado desejado e o risco em caso de falha.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The choice of strategies should take into account:
+
+* the nature of the body or entity, including its mission and history;
+* the types of activities carried out;
+* the way in which activities are conducted;
+* the existing technological environment;
+* technological trends;
+* the institutional culture.
+--
+
+[.pt]
+[lang=pt]
+--
+A escolha das estratégias deve levar em conta:
+
+* a natureza do órgão ou entidade, incluindo sua missão e história;
+* os tipos de atividades desenvolvidas;
+* a forma como as atividades são conduzidas;
+* o ambiente tecnológico existente;
+* as tendências tecnológicas;
+* a cultura institucional.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The products of this step may include:
+
+* a list of the strategies selected to satisfy the requirements for the creation of records;
+* a document to be sent to the administration recommending the preparation of a records management project and listing the strategies to be adopted, with the appropriate justifications.
+--
+
+[.pt]
+[lang=pt]
+--
+Os produtos resultantes deste passo podem incluir:
+
+* lista das estratégias selecionadas de modo a satisfazer as exigências para produção dos documentos arquivísticos;
+* documento a ser encaminhado à administração recomendando a elaboração de um projeto de gestão arquivística de documentos e relacionando as estratégias a serem adotadas, com as devidas justificativas.
+--
+====
+
+[[p32]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}32#
+
+**f. Design of the records management system**
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}32#
+
+**f. Projeto do sistema de gestão arquivística de documentos**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of designing a records management system that incorporates the strategies selected in the previous step, meets the requirements identified and documented in step C and corrects any deficiencies identified in step D, redesigning the existing procedures and information and communication systems and integrating them into the records management system.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste em projetar um sistema de gestão arquivística de documentos que incorpore as estratégias selecionadas no passo anterior, atenda às exigências identificadas e documentadas no passo C e corrija quaisquer deficiências identificadas no passo D, redesenhando os procedimentos e os sistemas de informação e comunicação existentes e integrando-os ao sistema de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The design of a records management system aims to:
+
+* plan changes or adaptations to computerised systems, processes and current practices;
+* determine how to incorporate these changes or adaptations to improve the management of records in the body or entity;
+* adapt or adopt technological solutions, taking into account, as far as possible/to the greatest extent possible, a strategic evolution plan that aims to minimise the effects of technological obsolescence.
+--
+
+[.pt]
+[lang=pt]
+--
+O projeto de um sistema de gestão arquivística de documentos objetiva:
+
+* planejar mudanças ou adaptações para sistemas informatizados, processos e práticas correntes;
+* determinar como incorporar essas mudanças ou adaptações para melhorar a gestão dos documentos arquivísticos no órgão ou entidade;
+* adaptar ou adotar soluções tecnológicas, considerando, na medida do possível/o máximo possível, um plano estratégico de evolução que vise minimizar os efeitos da obsolescência tecnológica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+To achieve these objectives, the design of a computerised archival records management system should include:
+
+* definition of tasks, responsibilities and schedule;
+* diagrams representing the architecture and components of the system;
+* models representing different views of the system, such as processes, data flows and data entities;
+* detailed specifications for building or acquiring technological components such as __software__ and __hardware__, taking into account the maturity of the technology and the availability of technical support, bearing in mind that the system should be modular, evolvable and expandable;
+* an information security plan (physical and logical) and a contingency plan, including a __backup__ system, access control and appropriate and secure infrastructure;
+* audit methodology and procedures;
+* plans showing how the project will integrate the existing systems and processes;
+* provision for staff training;
+* test plans;
+* a SIGAD implementation plan;
+* details of the periodic reviews of the project, in accordance with the strategic evolution plan and with changes in technology and in the market.
+--
+
+[.pt]
+[lang=pt]
+--
+Para alcançar esses objetivos, o projeto de um sistema informatizado de gestão arquivística de documentos deve incluir:
+
+* definição de tarefas, responsabilidades e cronograma;
+* diagramas representando a arquitetura e os componentes do sistema;
+* modelos representando visões diferentes do sistema, tais como processos, fluxos de dados e entidades de dados;
+* especificações detalhadas para construir ou adquirir componentes tecnológicos como __software__ e __hardware__, levando em conta a maturidade de tecnologia e a disponibilidade de suporte técnico, considerando que o sistema deve ser modular, evolutivo e expansível;
+* plano de segurança da informação (física e lógica) e de contingência, incluindo sistema de __backup__, controle de acesso e infraestrutura adequada e segura;
+* metodologia e procedimentos de auditoria;
+* planos mostrando como o projeto integrará os sistemas e os processos existentes;
+* previsão de treinamento de pessoal;
+* planos de teste;
+* plano de implementação do SIGAD;
+* detalhamento das revisões periódicas do projeto, em conformidade com o plano estratégico de evolução e com as mudanças na tecnologia e no mercado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**g. Implementation of the records management system**
+--
+
+[.pt]
+[lang=pt]
+--
+**g. Implementação do sistema de gestão arquivística de documentos**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of executing the project by means of:
+
+* staff training;
+* introduction of the records management system or adaptation of the existing one;
+* integration of the records management system with the existing procedures and information and communication systems.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste na execução do projeto por meio de:
+
+* treinamento de pessoal;
+* introdução do sistema de gestão arquivística de documentos ou adaptação do já existente;
+* integração do sistema de gestão arquivística de documentos com os procedimentos e os sistemas de informação e comunicação existentes.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The implementation of a records management system is a complex undertaking, which should be carried out with minimum disruption to the activities of the body or entity, and which involves risks and the need for accountability. These risks can be minimised by careful planning and documentation of the implementation processes.
+--
+
+[.pt]
+[lang=pt]
+--
+A implementação de um sistema de gestão arquivística de documentos é um empreendimento complexo, que deve ser realizado com o mínimo de interrupção das atividades do órgão ou entidade e envolve riscos e a necessidade de prestação de contas. Esses riscos podem ser minimizados com o planejamento cuidadoso e a documentação dos processos de implementação.
+--
+====
+
+[[p33]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}33# The products of this step may include:
+
+* regulation of policies, guidelines and procedures, by means of rules and manuals;
+* training material;
+* documentation of the system conversion and migration processes;
+* reports on the evaluation of the performance of the records management system.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}33# Os produtos resultantes deste passo podem incluir:
+
+* regulamentação das políticas, diretrizes e procedimentos, por meio de normas e manuais;
+* material de treinamento;
+* documentação dos processos de conversão e migração dos sistemas;
+* relatórios sobre avaliação de desempenho do sistema de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**h. Monitoring and adjustment of the records management system**
+--
+
+[.pt]
+[lang=pt]
+--
+**h. Monitoramento e ajustes do sistema de gestão arquivística de documentos**
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It consists of systematically gathering information on the performance of the records management system.
+--
+
+[.pt]
+[lang=pt]
+--
+Consiste em recolher, de forma sistemática, informação sobre o desempenho do sistema de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Performance is checked by assessing whether documents are being created and organised in accordance with the needs of the body or entity and whether they are appropriately related to the processes of which they form part.
+--
+
+[.pt]
+[lang=pt]
+--
+Verifica-se o desempenho avaliando se os documentos estão sendo produzidos e organizados de acordo com as necessidades do órgão ou entidade e se estão relacionados, apropriadamente, aos processos dos quais fazem parte.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The aim of this step is to evaluate the performance of the system, detect possible deficiencies and make the necessary adjustments.
+--
+
+[.pt]
+[lang=pt]
+--
+O objetivo deste passo é avaliar o desempenho do sistema, detectar possíveis deficiências e fazer os ajustes necessários.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+This step involves:
+
+* interviews with the administration, staff and other partners;
+* questionnaires to measure the performance of the records management system;
+* examination of the documentation (procedure manuals, training material) developed during the implementation of the records management system;
+* observation, analysis and audit of the information and procedures implemented.
+--
+
+[.pt]
+[lang=pt]
+--
+Este passo envolve:
+
+* entrevistas com a administração, equipe e outros parceiros;
+* aplicação de questionários para medir o desempenho do sistema de gestão arquivística de documentos;
+* exame da documentação (manuais de procedimentos, material de treinamento) desenvolvida durante a implementação do sistema de gestão arquivística de documentos;
+* observação, análise e auditoria das informações e dos procedimentos implementados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Monitoring will ensure a continuous return on the investment in the records management programme, as well as providing objective information on the capacity of the body or entity to create and manage appropriate records, ensuring that they are stored securely.
+--
+
+[.pt]
+[lang=pt]
+--
+O monitoramento garantirá o retorno contínuo dos investimentos no programa de gestão arquivística de documentos, além de fornecer informação objetiva sobre a capacidade do órgão ou entidade em produzir e gerenciar documentos arquivísticos apropriados, garantindo o seu armazenamento de maneira segura.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Monitoring will minimise the degree of exposure to risks from failure of the records management system. In addition, it will anticipate the identification of significant changes in the requirements for the creation and keeping of records, as well as the need for a new development cycle of the management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+O monitoramento minimizará o grau de exposição a riscos por falha do sistema de gestão arquivística de documentos. Além disso, antecipará a identificação de mudanças significativas nas exigências para a produção e manutenção de documentos arquivísticos, bem como a necessidade de um novo ciclo de desenvolvimento do programa de gestão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The products of this step may include:
+
+* development and application of a methodology for objectively evaluating the records management system;
+* documentation of the performance of the records management system;
+* a report to the administration, with conclusions and recommendations.
+--
+
+[.pt]
+[lang=pt]
+--
+Os produtos resultantes deste passo podem incluir:
+
+* desenvolvimento e aplicação de uma metodologia para avaliar, objetivamente, o sistema de gestão arquivística de documentos;
+* documentação do desempenho do sistema de gestão arquivística de documentos;
+* relatório para a administração, com conclusões e recomendações.
+--
+====
+
+=== 7.3 Suspension or discontinuation of a SIGAD
+
+[.pt-h]
+7.3 Suspensão ou extinção do SIGAD
+
+[.pair]
+====
+[.en]
+--
+When a SIGAD, or a business system that keeps records, is suspended or discontinued, it should remain accessible for consultation and new documents should not be added. As for the documents already entered, they may be removed in accordance with the disposition guidelines or transferred to other systems.
+--
+
+[.pt]
+[lang=pt]
+--
+Quando um SIGAD, ou um sistema de negócios que mantém documentos arquivísticos, é suspenso ou extinto, deve ficar acessível para consulta e novos documentos não devem ser incluídos. Quanto aos documentos já inseridos, eles poderão ser removidos de acordo com as diretrizes de destinação ou transferidos para outros sistemas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The process of suspending or discontinuing a SIGAD should be documented, including the data conversion or mapping plans, because this detailed information will be needed to verify authenticity and to maintain access to the documents entered in the suspended or discontinued system.
+--
+
+[.pt]
+[lang=pt]
+--
+O processo de suspensão ou extinção de SIGAD deve ser documentado, inclusive os planos de conversão ou mapeamento dos dados, pois essas informações detalhadas serão necessárias à verificação de autenticidade e manutenção do acesso aos documentos inseridos no sistema suspenso ou extinto.
+--
+====

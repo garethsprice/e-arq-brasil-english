@@ -1,0 +1,37 @@
+++++
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: 'base',
+    securityLevel: 'strict',
+    fontFamily: 'Georgia, "Times New Roman", serif',
+    themeVariables: {
+      primaryColor: '#EEF2F7', primaryBorderColor: '#1B3A5C', primaryTextColor: '#1a1a1a',
+      lineColor: '#52596B', secondaryColor: '#FBF4EA', tertiaryColor: '#F6F7F9',
+      clusterBkg: '#F6F7F9', clusterBorder: '#C9CED8', fontSize: '15px',
+      pie1: '#1B3A5C', pie2: '#2E6DA4', pie3: '#9A5B13', pie4: '#C98A2E', pie5: '#5B7F4A',
+      pie6: '#8A6FA8', pie7: '#3F8C8C', pie8: '#B5525B', pie9: '#6B7A8F', pie10: '#A39171', pie11: '#D8DAE0',
+      xyChart: { plotColorPalette: '#1B3A5C' },
+      cScale0: '#DCE6F0', cScale1: '#F3E3CC', cScale2: '#E1EBD9', cScale3: '#E9E1F0', cScale4: '#D9ECEC', cScale5: '#F2DADC',
+      cScaleLabel0: '#1a1a1a', cScaleLabel1: '#1a1a1a', cScaleLabel2: '#1a1a1a', cScaleLabel3: '#1a1a1a', cScaleLabel4: '#1a1a1a', cScaleLabel5: '#1a1a1a'
+    },
+    flowchart: { htmlLabels: true, curve: 'basis' },
+    mindmap: { padding: 12 },
+    timeline: { useMaxWidth: false },
+    er: { useMaxWidth: false },
+    xyChart: { width: 760, height: 460 }
+  });
+  // Render one diagram at a time with an explicit id: mermaid's default ids come from the clock,
+  // so diagrams rendered in the same millisecond (EN and PT side by side) overwrite each other.
+  const pres = [...document.querySelectorAll('pre.mermaid')];
+  for (const [i, pre] of pres.entries()) {
+    const code = pre.textContent;
+    try {
+      const { svg } = await mermaid.render('earq-mmd-' + i, code);
+      pre.innerHTML = svg;
+      pre.setAttribute('data-processed', 'true');
+    } catch (e) { console.error('mermaid', i, e); }
+  }
+</script>
+++++

@@ -1,0 +1,83 @@
+                                                                                       e-Arq Brasil     122
+
+
+
+
+1 	 Documento
+
+Estas informações referem-se à identidade e à integridade (componentes da autenticidade) do
+documento e apoiam sua identificação no sistema de gestão arquivística de documentos.
+
+Alguns elementos de metadados de identificação devem ser aplicados nos três, em dois ou em
+apenas um dos níveis de agregação (processo/dossiê, volume e documento). A tabela descritiva
+a seguir indica o nível de agregação a ser aplicado.
+
+
+1.1. 	
+     Identificador do documento
+
+
+
+ Designação               Identificador do documento
+
+
+ Rótulo                   earq.documento.id
+
+
+                          Identificador único atribuído pelo SIGAD ao documento no ato de sua captura52
+ Definição
+                          para o sistema.
+
+
+ Objetivo                 Identificar de forma unívoca o documento para que o SIGAD possa gerenciá-lo.
+
+
+                               Processo/dossiê                      Volume
+                                     NA                               NA
+                                                                                                Documento
+ Aplica-se a                  Ver elemento 1.4                 Ver elemento 1.6
+                                                                                                    O
+                          (Identificador do proces-         (Identificador do volu-
+                                  so/dossiê)                          me)
+
+
+ Repetibilidade                         -                               -                      Não repetível
+
+
+                          Aplicável no âmbito do SIGAD.
+                          Esse identificador tem de ser unívoco e persistente.
+                          Esse metadado deve ser registrado de forma estruturada, em dois subelementos,
+                          conforme a seguir:
+ Nota de                  documento.idTipo
+ aplicação
+                          documento.idValor
+                          Caso seja utilizado somente um tipo de identificador no SIGAD, não é necessário
+                          explicitá-lo, bastando registrar o valor do identificador.
+                          Pode ser um elemento identificador simples e conter um componente para localiza-
+                          ção em ambiente eletrônico.
+
+                          documento.idTipo: handle53
+                          documento.idValor: loc.music/gottlieb.09601
+ Exemplos
+                          documento.idTipo: identificador institucional
+                          documento.idValor: CD269/CD269/70/10596.PCD
+
+                          Deve, preferencialmente, ser gerado de forma automática pelo SIGAD.
+ Regra de
+ preenchimento            As instituições devem seguir normas específicas em seu âmbito de atuação ou es-
+                          fera de competência para geração desse identificador.
+
+
+ Requisito                2.1.4 / 2.1.6 / 2.1.8 / 4.2.6 / 5.5.2 / 7.10.3
+
+
+ Equivalência             e-PMG: identificador.idDoSistema (identifier.systemID)
+
+
+
+
+52   Observar a definição de captura na Parte I, seção 8.1 do e-ARQ Brasil.
+
+53   O Handle System é um serviço de informação que provê um identificador persistente em redes como a internet. Dispo-
+     nível em: www.handle.net.
+

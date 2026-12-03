@@ -1,0 +1,84 @@
+                                                                                            e-Arq Brasil     51
+
+
+
+
+Diagrama de organização dos documentos
+
+
+                  CLASSE                     CLASSE                    CLASSE                     CLASSE
+                 CLASSE                     CLASSE                    CLASSE                     CLASSE
+
+
+
+
+                 CLASSE                     CLASSE                    CLASSE                     CLASSE
+               SUBCLASSE                  SUBCLASSE                 SUBCLASSE                  SUBCLASSE
+
+
+
+
+                                            CLASSE                                               CLASSE
+                                            GRUPO                                                GRUPO
+
+
+
+
+                                                                                                 CLASSE
+                                                                                               SUBGRUPO
+
+
+
+
+                 CLASSE
+              UNIDADE DE                    CLASSE
+                                         UNIDADE DE                                             CLASSE
+                                                                                             UNIDADE DE
+             ARQUIVAMENTO               ARQUIVAMENTO                                        ARQUIVAMENTO
+
+
+
+                  CLASSE                    CLASSE                                               CLASSE
+            ITEM DOCUMENTAL           ITEM DOCUMENTAL                                      ITEM DOCUMENTAL
+
+
+
+
+1.1. 	
+     Configuração e administração do plano de classificação no SIGAD
+
+Os requisitos desta seção referem-se às funcionalidades do SIGAD para apoiar a configuração do pla-
+no de classificação no SIGAD, ou seja, como criar e manter um plano de classificação em um SIGAD.
+
+
+
+ Referência       Requisito                                                                                      Obrig.36
+
+
+ 1.1.1            Um SIGAD tem que incluir e ser compatível com o plano de classificação do                             O
+                  órgão ou entidade, com as seguintes informações:
+                  • identificador da classe;
+                  • nome da classe;
+                  • código da classe;
+                  • subordinação da classe;
+                  • indicação de permissão de uso;
+                  • indicação de classe ativa/inativa.
+                  O plano de classificação dos integrantes do SINAR deve estar de acordo com
+                  a legislação e ser aprovado pela instituição arquivística na esfera de compe-
+                  tência específica.
+
+ 1.1.2            Um SIGAD tem que garantir a criação de classes, subclasses, grupos e subgru-                          O
+                  pos nos níveis do plano de classificação de acordo com o método de codificação
+                  adotado.
+
+ 1.1.3            Um SIGAD tem que permitir a usuários autorizados acrescentar novas classes                            O
+                  sempre que necessário.
+
+ 1.1.4            Um SIGAD tem que registrar a data de abertura de uma nova classe no res-                              O
+                  pectivo metadado.
+
+
+
+
+36   O campo obrigatoriedade apresenta a seguinte classificação: O – obrigatório; AD – altamente desejável; F – facultativo.
+

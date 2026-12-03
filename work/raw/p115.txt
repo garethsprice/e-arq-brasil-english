@@ -1,0 +1,91 @@
+                                                                                        e-Arq Brasil     115
+
+
+
+
+     • Cada documento está relacionado a um ou mais componentes digitais.
+
+     • Cada componente digital está relacionado a uma série de eventos de preservação.
+
+     Evento de preservação refere-se às ações de preservação realizadas nos componentes digitais,
+     tais como migração (atualização, conversão), compressão, validação, decifração.
+
+     • Evento de preservação relaciona-se com o componente digital e com o agente responsável pela
+        ação de preservação.
+
+     Agente refere-se aos usuários que acessam o SIGAD.
+
+     • Agente relaciona-se com o evento de gestão do ciclo de vida pelo qual foi responsável.
+
+     • Agente relaciona-se com o evento de gestão dos processos/dossiês pelo qual foi responsável.
+
+     • Agente relaciona-se com o evento de preservação pelo qual foi responsável.
+
+     • Agente relaciona-se com o evento de gerenciamento de classe pelo qual foi responsável.
+
+     O documento arquivístico digital é a apresentação, em formato acessível ao ser humano ou a um
+     sistema, de um ou vários componentes digitais que estão relacionados entre si. Além disso, como
+     mencionado acima, os documentos arquivísticos digitais relacionam-se formando agregações
+     conceituais, isto é, processos e dossiês. Um processo ou dossiê pode conter um ou mais volumes.
+     Um volume pode conter um ou mais documentos. Cada documento é composto por um ou mais
+     componentes digitais.
+
+     O desenho a seguir ilustra os relacionamentos entre documentos arquivísticos e entre um docu-
+     mento arquivístico e seus componentes digitais.
+
+
+                                                      CLASSE
+                                                 PROCESSO/DOSSIÊ
+
+
+
+
+              CLASSE                                    CLASSE                                   CLASSE
+             Volume 1                                  Volume 2                ...              Volume 3
+
+
+
+
+   CLASSE
+   DOC. 1      ...      CLASSE
+                        DOC. 2
+                                              CLASSE
+                                              DOC. 1     ...      CLASSE
+                                                                  DOC. a
+                                                                                       CLASSE
+                                                                                       DOC. 1     ...      CLASSE
+                                                                                                           DOC. a
+
+
+
+
+  CLASSE
+COMPONENTE
+ DIGITAL a
+                 CLASSE
+               COMPONENTE
+                DIGITAL b
+                                   CLASSE
+                                 COMPONENTE
+                                  DIGITAL c
+                                                  CLASSE
+                                                COMPONENTE
+                                                 DIGITAL d
+                                                                    CLASSE
+                                                                  COMPONENTE
+                                                                   DIGITAL e
+                                                                                   CLASSE
+                                                                                COMPONENTE
+                                                                                  DIGITAL f
+                                                                                                  CLASSE
+                                                                                                COMPONENTE
+                                                                                                 DIGITAL h
+                                                                                                             ... COMPONENTE
+                                                                                                                   CLASSE
+                                                                                                                  DIGITAL n
+
+
+
+
+     Os elementos de metadados estão reunidos de acordo com a estrutura a seguir:
+

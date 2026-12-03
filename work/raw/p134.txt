@@ -1,0 +1,52 @@
+                                                                             e-Arq Brasil     134
+
+
+
+
+1.13. 	
+      Assunto
+
+
+
+ Designação       Assunto
+
+
+ Rótulo           dc.subject
+
+
+                  Palavras-chave que representam o conteúdo do documento.
+ Definição
+                  Diferente do já estabelecido no código de classificação.
+
+
+ Objetivo         Referir de forma sucinta o teor geral do documento.
+
+
+                       Processo/dossiê                  Volume                    Documento
+ Aplica-se a
+                              F                           NA                          F
+
+
+ Repetibilidade           Repetível                        -                       Repetível
+
+
+ Nota de
+                  As instituições devem definir sua política de indexação.
+ aplicação
+
+
+ Exemplos         --
+
+
+ Regra de
+                  Pode ser de preenchimento livre ou com o uso de vocabulário controlado ou tesauro.
+ preenchimento
+
+
+ Requisito        2.1.4 / 2.1.10 / 4.2.6
+
+
+                  e-PMG: Assunto.palavra-chave (subject.keyword)
+ Equivalência
+                  Dublin Core: Assunto (dc.subject)
+

@@ -1,0 +1,54 @@
+                                                                           e-Arq Brasil     209
+
+
+
+
+ECM
+      Ver Entreprise Content Management.
+
+Elemento extrínseco
+      Parte integrante do documento arquivístico que constitui sua forma externa. Exemplo: tipo,
+      cor e tamanho da letra; apresentação (textual, gráfica, sonora ou multimídia); selo, logo-
+      marca; assinatura digital; links; e outros.
+      Ver também: Completeza, Documento arquivístico, Elemento intrínseco, Forma documen-
+      tal, Marca d’água digital.
+
+Elemento intrínseco
+      Parte integrante do documento arquivístico que constitui sua forma interna e que transmite
+      a ação da qual o documento participa, bem como seu contexto imediato. Exemplo: autor,
+      destinatário, data, local, assinatura autógrafa, assunto e outros.
+      Ver também: Completeza, Documento arquivístico, Elemento extrínseco, Forma documental.
+
+Eliminação
+      Destruição de documentos que, na avaliação, foram considerados sem valor para a guarda
+      permanente (ARQUIVO NACIONAL, 2005, p. 81), impedindo qualquer possiblidade de re-
+      construção.
+      Ver também: Destinação.
+
+Emulação
+      Estratégia de preservação digital que se baseia na utilização de recursos computacionais
+      para fazer uma tecnologia atual funcionar com as características de uma obsoleta, aceitan-
+      do as mesmas entradas e produzindo as mesmas saídas.
+      Ver também: Preservação digital.
+
+Endereço de correio eletrônico
+      Nome único de uma caixa postal eletrônica, de uma pessoa, grupo ou organização, associa-
+      do a um serviço de correio eletrônico. É formado por um identificador (nome, apelido, sigla
+      ou código), um sinal “@” e o domínio do provedor do serviço. (I) E-mail Address.
+      Ver também: Correio eletrônico, Mensagem de correio eletrônico.
+
+Entreprise Content Management (ECM)
+      Termo amplo para tecnologia digital, estratégias e métodos utilizados para capturar, gerir,
+      acessar, integrar, medir e armazenar informação. Pode incluir módulos específicos para
+      documentos que apoiam as atividades das organizações e ajudam no processo de tomada
+      de decisão.
+      Ver também: Gerenciamento eletrônico de documentos.
+
+Esquema de codificação de metadados
+      Definição dos valores ou da sintaxe de um elemento de metadados. Exemplo: pode ser
+      uma lista controlada dos valores aceitos para um elemento de metadados em linguagem
+      natural, um vocabulário controlado ou uma tabela de classificação. Pode também ser um
+      esquema de codificação que define a estrutura ou sintaxe dos valores, como por exemplo, o
+      formato DDMMAAAA para data e o formato hh:mm:ss±hh para hora. (I) Encoding Scheme.
+      Ver também: Esquema de metadados, Metadados.
+

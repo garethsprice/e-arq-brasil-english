@@ -1,0 +1,68 @@
+                                                                                          e-Arq Brasil     40
+
+
+
+
+Transferência
+
+Transferência é a passagem de documentos do arquivo corrente para o arquivo intermediário,
+onde aguardarão o cumprimento dos prazos de guarda e a destinação final. Ao serem transferi-
+dos, os documentos devem ser acompanhados de listagem de transferência.
+
+A transferência pode ser realizada de duas formas:
+
+• transferência para uma área de armazenamento apropriada sob controle do órgão ou entidade
+     que produziu o documento;
+
+• transferência para uma instituição arquivística, que ficará responsável pela custódia do docu-
+     mento.
+
+Quando os documentos transferidos ficam sob custódia de um órgão ou entidade diferente da-
+quele que os produziu, a organização responsável pela custódia tem a obrigação de mantê-los e
+gerenciá-los de forma adequada, garantindo sua destinação final, preservação e acesso. Todas
+essas obrigações devem estar formalizadas em um contrato firmado entre o órgão ou entidade
+que produziu os documentos e o responsável por sua custódia.
+
+
+Recolhimento
+
+Recolhimento é a entrada de documentos em arquivos permanentes de acordo com a jurisdição
+arquivística a que pertencem. Os documentos a serem recolhidos devem ser acompanhados de
+instrumentos que permitam sua identificação e controle, segundo a legislação vigente.27
+
+Não deverão ser encaminhados ao recolhimento documentos com classificação em grau de sigilo
+e/ou submetidos à criptografia, antes de sua desclassificação e/ou remoção da criptografia.
+
+Os procedimentos de transferência e recolhimento de documentos digitais para instituição ar-
+quivística que impliquem a transposição desses documentos de um SIGAD para outro sistema
+informatizado devem adotar providências no que diz respeito a:
+
+• compatibilidade de suporte e formato, de acordo com as normas previstas pela instituição ar-
+     quivística recebedora;
+
+• documentação técnica necessária para interpretar o documento digital (processamento e es-
+     trutura dos dados);
+
+• instrumento descritivo que inclua os metadados atribuídos aos documentos digitais e informa-
+     ções que possibilitem a presunção de autenticidade dos documentos recolhidos à instituição
+     arquivística;
+
+• informações sobre as migrações realizadas no órgão produtor.
+
+
+8.3. 	
+     Pesquisa, localização e apresentação dos documentos
+
+O sistema de gestão arquivística deve prever funções de recuperação e acesso aos documentos
+e às informações neles contidas, de forma a facilitar a condução das atividades e satisfazer os
+requisitos relativos à transparência do órgão ou entidade. A recuperação inclui pesquisa, locali-
+zação e apresentação dos documentos.
+
+Em um SIGAD, a apresentação dos documentos consiste em exibi-los por meio de um ou mais
+dispositivos de apresentação, como monitor de vídeo, impressora, caixa de som etc. No âmbito
+
+
+
+27    Legislação que regula o recolhimento no âmbito do poder Executivo federal: lei n. 8.159, de 8 de janeiro de 1991, e
+      resolução do CONARQ n. 2, de 1995. Disponível em: www.gov.br/conarq/pt-br. Acesso em: 24 jan. 2020.
+

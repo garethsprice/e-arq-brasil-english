@@ -1,0 +1,62 @@
+                                                                                         e-Arq Brasil     135
+
+
+
+
+1.14. 	
+      Autor
+
+
+
+ Designação               Autor
+
+
+                          earq.documento.autor
+ Rótulo
+                          earq.processo.autor
+
+                          Pessoa física ou jurídica com autoridade para emitir o documento e em cujo nome
+ Definição
+                          ou sob cuja ordem ou responsabilidade o documento é emitido.
+
+                          Identificar o autor do documento.
+                          Fornecer informação sobre o contexto de produção do documento.
+ Objetivo
+                          Demonstrar a autenticidade de um documento, indicando o responsável direto pela
+                          sua produção.
+
+                               Processo/dossiê                      Volume                        Documento
+ Aplica-se a
+                                      O                               NA                              O
+
+
+ Repetibilidade                    Repetível                            -                          Repetível
+
+
+ Nota de
+                          Não confundir com autor de processo judicial (autor x réu).
+ aplicação
+
+                          Santos, José ou José Santos
+ Exemplos
+                          Ministério da Justiça
+
+ Regra de
+                          As instituições devem estabelecer normas para controlar as entradas de nomes.
+ preenchimento
+
+
+ Requisito                2.1.4 / 4.2.6
+
+
+                          Nobrade: 1.2 Título54
+ Equivalência
+                          e-PMG: criador.autor (creator.autor)
+
+
+
+
+54   De acordo com a Norma brasileira de descrição arquivística – Nobrade (2006), o autor deve ser registrado como um su-
+     belemento do título. Disponível em: https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/nobrade.pdf.
+     Acesso em: 4 fev. 2022.
+

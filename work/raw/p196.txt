@@ -1,0 +1,69 @@
+                                                                           e-Arq Brasil     196
+
+
+
+
+6.4. 	
+     Data e hora do evento
+
+
+
+ Designação        Data e hora do evento
+
+
+ Rótulo            earq.ePres.dataHora
+
+
+ Definição         Data e hora que o evento foi realizado, ou de seu início.
+
+
+ Obrigatoriedade                                            O
+
+
+ Repetibilidade                                      Não repetível
+
+
+ Regra de          É recomendável seguir o padrão da ISO 8601:2019 – Data elements and inter-
+ preenchimento     change formats — Information interchange — Representation of dates and times.
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      Premis: eventDateTime
+
+
+
+
+6.5. 	
+     Agente responsável pelo evento
+
+
+
+ Designação        Agente responsável pelo evento
+
+
+ Rótulo            earq.ePres.agenteId
+
+
+ Definição         Agente responsável pelo evento.
+
+
+ Obrigatoriedade                                            O
+
+
+ Repetibilidade                                          Repetível
+
+
+ Regra de
+                   O identificador deve ser obtido no metadado earq.agente.id.
+ preenchimento
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      Premis: linkingAgentIdentifierValue
+

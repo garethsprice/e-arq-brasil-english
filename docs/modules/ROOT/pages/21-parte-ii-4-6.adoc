@@ -1,0 +1,2151 @@
+= Functional requirements (continued)
+:title-pt: Requisitos funcionais (continuação)
+:page-toclevels: 2
+
+[[p67]]
+== 4 Searching, retrieval and presentation of documents
+
+[.pt-h]
+[.pg]#p.{nbsp}67# 4 Pesquisa, localização e apresentação dos documentos
+
+[.pair]
+====
+[.en]
+--
+A SIGAD needs to provide functionality for searching, retrieving and presenting records, in order to allow access to them.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD precisa prover funcionalidades para pesquisa, localização e apresentação dos documentos arquivísticos com o objetivo de permitir o acesso a eles.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+All these functions must be subject to the access controls described in chapter 7 – Security.
+--
+
+[.pt]
+[lang=pt]
+--
+Todas essas funcionalidades têm de ser submetidas aos controles de acesso descritos no capítulo 7 – Segurança.
+--
+====
+
+=== 4.1 General aspects
+
+[.pt-h]
+4.1 Aspectos gerais
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.1.1# [.ob.ob-o]#O#{nbsp} A SIGAD must provide facilities for searching, retrieving and presenting documents.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.1.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que fornecer facilidades para pesquisa, localização e apresentação dos documentos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.1.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide other, optional, forms of search, retrieval and presentation interface via a web environment.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.1.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD forneça outras formas de interface de pesquisa, localização e apresentação opcionais via ambiente web.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.1.3# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide for graphical navigation of the classification scheme, direct navigation from a class to the records created in that class, and the direct selection, retrieval and presentation of the records and their content by means of this mechanism.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.1.3# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD preveja a navegação gráfica no plano de classificação, a navegação direta de uma classe para os documentos arquivísticos produzidos nesta classe e a seleção, recuperação e apresentação direta dos documentos arquivísticos e de seus conteúdos por meio desse mecanismo.
+--
+====
+
+[[p68]]
+=== 4.2 Searching and retrieval
+
+[.pt-h]
+[.pg]#p.{nbsp}68# 4.2 Pesquisa e localização
+
+[.pair]
+====
+[.en]
+--
+Searching is the process of identifying records by means of parameters defined by the user in order to confirm, locate and retrieve those records, together with their corresponding metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+A pesquisa é o processo de identificação de documentos arquivísticos por meio de parâmetros definidos pelo usuário com o objetivo de confirmar, localizar e recuperar esses documentos, bem como seus respectivos metadados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.1# [.ob.ob-o]#O#{nbsp} A SIGAD must provide a flexible range of functions that operate on the metadata related to the various levels of aggregation (document, filing unit and class) and on the content of the records, by means of parameters defined by the user, in order to locate and access the documents and/or metadata, whether individually or gathered in a group.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que fornecer uma série flexível de funções que atuem sobre os metadados relacionados com os diversos níveis de agregação (documento, unidade de arquivamento e classe) e sobre os conteúdos dos documentos arquivísticos por meio de parâmetros definidos pelo usuário, com o objetivo de localizar e acessar os documentos e/ou metadados, seja individualmente ou reunidos em grupo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.2# [.ob.ob-o]#O#{nbsp} A SIGAD must carry out searches in an integrated way, that is, present all the documents and dossiers/case files (__processos__), whether digital, hybrid or non-digital, that satisfy the search parameters.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que executar pesquisa de forma integrada, isto é, apresentar todos os documentos e dossiês/processos, sejam eles digitais, híbridos ou não digitais, que satisfaçam aos parâmetros da pesquisa.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.3# [.ob.ob-o]#O#{nbsp} A SIGAD must allow all the management metadatafootnote:[Management metadata are those that support the records management of the document, such as retention and intended disposition, classification code, among others.] of a document or dossier/case file to be searched.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que todos os metadados de gestão^[40]^ de um documento ou dossiê/processo possam ser pesquisados.
+
+[.fn-pt]
+^[40]^ Os metadados de gestão são aqueles que apoiam a gestão arquivística do documento, tais como temporalidade e destinação prevista, código de classificação, entre outros.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the content of documents in text form to be searched.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita que o conteúdo dos documentos em forma de texto possa ser pesquisado.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.5# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a document or dossier/case file to be retrieved by means of an identifier number.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.5# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que um documento ou dossiê/processo possa ser recuperado por meio de um número identificador.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.6# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a document or dossier/case file to be retrieved by means of all the forms of identification implemented, including, at a minimum:
+
+* identifier;
+* title;
+* subject;
+* dates;
+* interested party;
+* author/writer/originator;
+* classification according to the classification scheme or code.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.6# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que um documento ou dossiê/processo possa ser recuperado por meio de todas as formas de identificação implementadas, incluindo, no mínimo:
+
+* identificador;
+* título;
+* assunto;
+* datas;
+* interessado;
+* autor/redator /originador;
+* classificação de acordo com plano ou código de classificação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.7# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide an interface that enables a combined search of metadata and document content by means of the __Boolean__ operators “and”, “or” and “not”.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.7# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD forneça uma interface que possibilite a pesquisa combinada de metadados e de conteúdo do documento por meio dos operadores __booleanos__ “e”, “ou” e “não”.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.8# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the terms used in the search to be qualified, by specifying a metadata element or the document content as the source to be searched.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.8# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita que os termos utilizados na pesquisa possam ser qualificados, especificando-se um metadado ou o conteúdo do documento como fonte de busca.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.9# [.ob.ob-f]#F#{nbsp} A SIGAD may allow the use of typical search-request periods in date fields, such as, for example, “previous week”, “current month”.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.9# [.ob.ob-f]#F#{nbsp} Um SIGAD pode permitir o uso de períodos típicos de pedidos de pesquisa nos campos de data, como, por exemplo, “semana anterior”, “mês corrente”.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.10# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the use of wildcard characters and right truncation for searching metadata. +
+__For example, the search argument “Bra{asterisk}il“ may retrieve “Brasil“ and “Brazil“, and the search argument “Arq{asterisk}” may retrieve “Arquivo”, “Arquivística”.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.10# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a utilização de caracteres curinga e de truncamento à direita para pesquisa de metadados. +
+__Por exemplo, o argumento de pesquisa “Bra{asterisk}il“ pode recuperar “Brasil“ e “Brazil“, e o argumento de pesquisa “Arq{asterisk}” pode recuperar “Arquivo”, “Arquivística”.__
+--
+====
+
+[[p69]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}69# [.req-id]#4.2.11# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the use of wildcard characters and right truncation for searching the content of the document.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}69# [.req-id]#4.2.11# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a utilização de caracteres curinga e de truncamento à direita para pesquisa no conteúdo do documento.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.12# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide proximity searching, that is, that one word appear in the content of the document within a maximum distance of another.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.12# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD proporcione pesquisa por proximidade, isto é, que uma palavra apareça no conteúdo do documento a uma distância máxima de outra.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.13# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow users to save searches for later reuse.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.13# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita que os usuários armazenem pesquisas para reutilização posterior.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.14# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow users to refine searches already carried out.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.14# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita que os usuários refinem pesquisas já realizadas.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.15# [.ob.ob-ad]#AD#{nbsp} When the body or entity uses thesauri or a controlled vocabulary, it is highly desirable that a SIGAD be able to search documents and dossiers/case files by navigating these instruments.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.15# [.ob.ob-ad]#AD#{nbsp} Quando o órgão ou entidade utilizar tesauros ou vocabulário controlado, é altamente desejável que um SIGAD seja capaz de realizar pesquisa dos documentos e dossiês/processos por meio da navegação nesses instrumentos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.16# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow searching for terms that are no longer in use, relating them to the updated terms, with the support of a thesaurus or controlled vocabulary, if these exist.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.16# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a pesquisa de termos já em desuso, fazendo relação com os termos atualizados, com o apoio de um tesauro ou vocabulário controlado, caso existam.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.17# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow authorised users to configure and change the __default__ search fields so as to define metadata elements as search fields.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.17# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita que usuários autorizados configurem e alterem os campos __default__ de pesquisa de forma a definir metadados como campos de pesquisa.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.18# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a complete filing unit to be searched for and retrieved, and display the list of all the documents that make it up, as a unit and in a single retrieval process.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.18# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir a pesquisa e recuperação de uma unidade de arquivamento completa e exibir a lista de todos os documentos que a compõem, como uma unidade e num único processo de recuperação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.2.19# [.ob.ob-o]#O#{nbsp} A SIGAD must limit access to any information (metadata or content of a record) if access restrictions and security issues so require.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.2.19# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que limitar o acesso a qualquer informação (metadado ou conteúdo de um documento arquivístico) se restrições de acesso e questões de segurança assim determinarem.
+--
+====
+
+[[p70]]
+=== 4.3 Presentation: viewing, printing, sound output
+
+[.pt-h]
+[.pg]#p.{nbsp}70# 4.3 Apresentação: visualização, impressão, emissão de som
+
+[.pair]
+====
+[.en]
+--
+A SIGAD may contain records in the most diverse formats and structures, and should be able to present these documents to the user without altering them, whether by displaying them on the computer screen, printing them or outputting them as sound.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD pode conter documentos arquivísticos com os mais diversos formatos e estruturas, e deve ter a capacidade de apresentar esses documentos ao usuário sem adulterá-los, seja exibindo-os na tela do computador, imprimindo ou emitindo som.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The SIGAD should be able to operate/run the additional programs (__software__) required and the appropriate configuration, such as, for example, a __plug-in__ and browser configuration.
+--
+
+[.pt]
+[lang=pt]
+--
+O SIGAD deve ter a capacidade de operar/executar os programas (__software__) adicionais necessários e a configuração adequada, como, por exemplo, __plug-in__ e configuração de navegador.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.1# [.ob.ob-o]#O#{nbsp} A SIGAD must present the search result as a list of digital, non-digital or hybrid documents and dossiers/case files that meet the query parameters, and should notify the user if the result is empty.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que apresentar o resultado da pesquisa como uma lista de documentos e dossiês/processos digitais, não digitais ou híbridos que cumpram os parâmetros da consulta e deve notificar o usuário se o resultado for nulo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.2# [.ob.ob-f]#F#{nbsp} When the result of a search is empty, the SIGAD may suggest other, approximate parameters that could be satisfied. +
+__For example:__ +
+__Initial search with the parameter “Arquivo Naiconal”.__ +
+__The SIGAD displays the following message: Did you mean “Arquivo Nacional”?__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.2# [.ob.ob-f]#F#{nbsp} Quando o resultado de uma pesquisa for nulo, o SIGAD pode sugerir outros parâmetros aproximados que possam ser satisfeitos. +
+__Por exemplo:__ +
+__Pesquisa inicial com o parâmetro “Arquivo Naiconal”.__ +
+__O SIGAD apresenta a seguinte mensagem: Você não quis dizer “Arquivo Nacional”?__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.3# [.ob.ob-o]#O#{nbsp} After presenting the search result, a SIGAD must offer the user the options to:
+
+* view the documents and dossiers/case files resulting from the search;
+* redefine the search parameters and run a new query.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.3# [.ob.ob-o]#O#{nbsp} Após apresentar o resultado da pesquisa, um SIGAD tem que oferecer ao usuário as opções:
+
+* visualizar os documentos e dossiês/processos resultantes da pesquisa;
+* redefinir os parâmetros de pesquisa e fazer nova consulta.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the documents and dossiers/case files presented in a list of results to be selected and then opened with a click, a screen tap or a keystroke.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita que os documentos e dossiês/processos apresentados em uma lista de resultados sejam selecionados e, em seguida, abertos por meio de um clique ou toque de tela ou acionamento de tecla.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.5# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the format of the search results list to be configured by the user or administrator, including features and functions such as:
+
+* selecting the order in which the search results are presented;
+* setting the number of search results displayed on each screen;
+* setting the maximum number of results for a search;
+* saving the results of a search;
+* defining the metadata to be displayed in the search results lists.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.5# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a configuração do formato da lista de resultados de pesquisa pelo usuário ou administrador, incluindo recursos e funções como:
+
+* seleção da ordem em que os resultados de pesquisa são apresentados;
+* determinação do número de resultados de pesquisa exibidos em cada tela;
+* estabelecimento do número máximo de resultados para uma pesquisa;
+* armazenamento dos resultados de uma pesquisa;
+* definição dos metadados a serem exibidos nas listas de resultados de pesquisa.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.6# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide features that allow the user to “navigate” to the level of aggregation immediately above or below, such as, for example:
+
+* from a document to the filing unit in which it is included;
+* from a filing unit to the documents included in it;
+* from a filing unit to the corresponding class;
+* from a class to the filing units related to it.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.6# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD forneça recursos que permitam ao usuário “navegar” para o nível de agregação imediatamente superior ou inferior, como, por exemplo:
+
+* de um documento para a unidade de arquivamento em que está incluído;
+* de uma unidade de arquivamento para os documentos nela incluídos;
+* de uma unidade de arquivamento para a respectiva classe;
+* de uma classe para as unidades de arquivamento a ela relacionadas.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.7# [.ob.ob-o]#O#{nbsp} A SIGAD must be able to present the content of all the digital records defined by the records management programme, in such a way that it:
+
+* preserves the visual display and format characteristics presented by the originating application;
+* displays all the components of the digital document together, as a unit.
+
+__Where documents need to be captured in file formats not provided for in the records management programme, the SIGAD must allow the__ download __of the document so that it can be viewed in another environment.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.7# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que ser capaz de apresentar o conteúdo de todos os documentos arquivísticos digitais definidos pelo programa de gestão de documentos, de forma que:
+
+* preserve as características de exibição visual e de formato apresentados pela aplicação geradora;
+* exiba todos os componentes do documento digital em conjunto, como uma unidade.
+
+__No caso de necessidade de captura de documentos em formatos de arquivo não previstos no programa de gestão de documentos, o SIGAD tem que permitir o__ download __do documento para que possa ser visualizado em outro ambiente.__
+--
+====
+
+[[p71]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}71# [.req-id]#4.3.8# [.ob.ob-o]#O#{nbsp} Where the SIGAD prints documents, it must maintain the documentary form presented by the originating applications. +
+__Where documents need to be captured in file formats not provided for in the records management programme, the SIGAD must allow the__ download __of the document so that it can be viewed in another environment.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}71# [.req-id]#4.3.8# [.ob.ob-o]#O#{nbsp} Em caso do SIGAD imprimir os documentos, tem que manter a forma documental apresentada pelas aplicações geradoras. +
+__No caso de necessidade de captura de documentos em formatos de arquivo não previstos no programa de gestão de documentos, o SIGAD tem que permitir o__ download __do documento para que possa ser visualizado em outro ambiente.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.9# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the SIGAD be able to display/play back the content of documents that include still images, moving images and sound.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.9# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que o SIGAD seja capaz de exibir/reproduzir o conteúdo de documentos que incluam imagem fixa, imagem em movimento e som.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.10# [.ob.ob-f]#F#{nbsp} A SIGAD may allow the metadata to be printed to be defined.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.10# [.ob.ob-f]#F#{nbsp} Um SIGAD pode possibilitar a definição dos metadados a serem impressos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.11# [.ob.ob-o]#O#{nbsp} A SIGAD must be able to display on screen all the metadata associated with the documents and dossiers/case files resulting from a search.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.11# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que ser capaz de exibir em tela todos os metadados associados aos documentos e dossiês/processos resultantes de uma pesquisa.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.12# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a list of the documents and dossiers/case files resulting from a search to be printed.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.12# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir a impressão de uma lista dos documentos e dossiês/processos resultantes de uma pesquisa.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.13# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a list of the documents that make up a dossier/case file to be printed.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.13# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir a impressão de uma lista dos documentos que compõem um dossiê/processo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.14# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the metadata displayed in the lists referred to in requirements 4.3.12 and 4.3.13 to be defined by the user.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.14# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita que os metadados exibidos nas listas a que se referem os requisitos 4.3.12 e 4.3.13 possam ser definidos pelo usuário.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.15# [.ob.ob-o]#O#{nbsp} A SIGAD must allow all the documents in a dossier/case file to be printed in one or more operations.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.15# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que todos os documentos de um dossiê/processo sejam impressos em uma ou mais operações.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.16# [.ob.ob-o]#O#{nbsp} A SIGAD must have mechanisms for exporting, for reproduction purposes, documents that cannot be printed, such as sound documents, videos and multimedia.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.16# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que ter mecanismos destinados a exportar, para fins de reprodução, documentos que não possam ser impressos, tais como documentos sonoros, vídeos e multimídia.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.17# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be able to present records in formats other than the native one, such as:
+
+* __.xml__ format suitable for publication;
+* __.html__ format suitable for publication;
+* a format approved by standards bodies in their sphere of competence.
+
+__With regard to interoperability with other systems, see chapter 13 – Interoperability.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.17# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD seja capaz de apresentar os documentos arquivísticos em outros formatos além do nativo, tais como:
+
+* formato __.xml__ adequado para publicação;
+* formato __.html__ adequado para publicação;
+* formato aprovado por organismos padronizadores na sua esfera de competência.
+
+__No que se refere à interoperabilidade com outros sistemas, ver capítulo 13 – Interoperabilidade.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.18# [.ob.ob-o]#O#{nbsp} A SIGAD must be able to search for and display documents and dossiers/case files simultaneously for several users.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.18# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que ser capaz de realizar pesquisa e exibição de documentos e dossiês/processos, simultaneamente, para diversos usuários.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#4.3.19# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the administrator to determine that all paper copies of documents and dossiers/case files be printed together with preselected metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#4.3.19# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita ao administrador determinar que todas as cópias em papel de documentos e dossiês/processos sejam impressas junto com metadados pré-selecionados.
+--
+====
+
+[[p72]]
+== 5 Creation of documents
+
+[.pt-h]
+[.pg]#p.{nbsp}72# 5 Elaboração de documentos
+
+[.pair]
+====
+[.en]
+--
+The requirements in this chapter concern functionality that supports the creation of documents, that is, the drafting and configuration of these documents, as well as the formation of dossiers/ case files.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos deste capítulo referem-se a funcionalidades que apoiam a elaboração de documentos, ou seja, a redação e a configuração destes documentos, bem como a formação de dossiês/ processos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It is optional for a SIGAD to support the creation of documents. Accordingly, the adoption and obligation of the requirements set out in this chapter should be met when, and only when, a SIGAD supports the creation of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+É facultativo que um SIGAD apoie a elaboração de documentos. Assim, a adoção e a obrigatoriedade dos requisitos apontados neste capítulo devem ser atendidas quando, e somente quando, um SIGAD apoiar a elaboração de documentos.
+--
+====
+
+=== 5.1 General procedures
+
+[.pt-h]
+5.1 Procedimentos gerais
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.1.1# [.ob.ob-f]#F#{nbsp} A SIGAD may automate the creation of documents by displaying forms and templates predefined by the records management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.1.1# [.ob.ob-f]#F#{nbsp} Um SIGAD pode automatizar a produção de documentos por meio da exibição de formulários e modelos predefinidos pelo programa de gestão arquivística de documentos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.1.2# [.ob.ob-f]#F#{nbsp} A SIGAD may link the following to the automated creation of documents:
+
+* automatic numbering by documentary species;
+* archival classification;
+* marking of legal secrecy;
+* formation (__autuação__)footnote:[__Translator’s note:__ The formal act by which a __processo__ is constituted in Brazilian public administration: it is registered, given its registry number and assembled with a cover sheet and numbered pages.] of a case file;
+* others.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.1.2# [.ob.ob-f]#F#{nbsp} Um SIGAD pode vincular à automatização da produção de documentos:
+
+* numeração automática por espécie documental;
+* classificação arquivística;
+* marcação de sigilo legal;
+* autuação de processo;
+* outras.
+--
+====
+
+=== 5.2 Management of dossiers/case files
+
+[.pt-h]
+5.2 Gerenciamento dos dossiês/processos
+
+[.pair]
+====
+[.en]
+--
+These requirements concern the management of records with regard to controls on the opening and closure of dossiers/case files and their corresponding volumes, and on the inclusion of new documents in these dossiers/case files and their volumes.
+--
+
+[.pt]
+[lang=pt]
+--
+Esses requisitos referem-se ao gerenciamento dos documentos arquivísticos no que diz respeito a controles de abertura e encerramento de dossiês/processos e seus respectivos volumes, e à inclusão de novos documentos nesses dossiês/processos e seus volumes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.2.1# [.ob.ob-o]#O#{nbsp} A SIGAD must record in the metadata the opening and closure dates of the dossier/case file. +
+__This date may serve as a parameter for applying the retention periods and disposition of the dossier/case file.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.2.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que registrar nos metadados as datas de abertura e de encerramento do dossiê/processo. +
+__Essa data pode servir de parâmetro para aplicação dos prazos de guarda e destinação do dossiê/processo.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.2.2# [.ob.ob-o]#O#{nbsp} A SIGAD must issue a warning if the user adds a document that has already been added to the same dossier/case file.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.2.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que emitir um aviso caso o usuário anexe um documento que já tenha sido anexado no mesmo dossiê/processo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.2.3# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a dossier/case file to be closed by means of the regulatory procedures and only by authorised users.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.2.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que um dossiê/processo seja encerrado por meio de procedimentos regulamentares e somente por usuários autorizados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.2.4# [.ob.ob-o]#O#{nbsp} A SIGAD must allow authorised users to consult dossiers/case files that have already been closed.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.2.4# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir a consulta aos dossiês/processos já encerrados por usuários autorizados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.2.5# [.ob.ob-o]#O#{nbsp} A SIGAD must prevent new documents from being added to dossiers/case files that have already been closed. +
+__Closed dossiers/case files should be reopened in order to receive new documents__.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.2.5# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que impedir o acréscimo de novos documentos a dossiês/processos já encerrados. +
+__Dossiês/processos encerrados devem ser reabertos para receber novos documentos__.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.2.6# [.ob.ob-o]#O#{nbsp} A SIGAD must always guarantee the integrity of the hierarchical relationship between class, dossier/case file, volume and document, regardless of maintenance activities, user actions or failure of SIGAD components. +
+__The SIGAD must under no circumstances allow a user action or a failure of the SIGAD__ to give rise to an inconsistency in its database.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.2.6# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que garantir sempre a integridade da relação hierárquica entre classe, dossiê/processo, volume e documento, independentemente de atividades de manutenção, ações do usuário ou falha de componentes do SIGAD. +
+__Em hipótese alguma pode o SIGAD permitir que uma ação do usuário ou falha do SIGAD__ dê origem a inconsistência em sua base de dados.
+--
+====
+
+[[p73]]
+=== 5.3 Additional requirements for the management of case files
+
+[.pt-h]
+[.pg]#p.{nbsp}73# 5.3 Requisitos adicionais para o gerenciamento de processos
+
+[.pair]
+====
+[.en]
+--
+The formation and maintenance of case files in the public sector follow specific rules, which distinguish them from dossiers and support the preservation of their authenticity. The details of these rules are laid down in specific regulations and legislation, which should be observed by the body or entity according to its sphere and field of action.
+--
+
+[.pt]
+[lang=pt]
+--
+A formação e manutenção de processos no setor público obedecem a regras específicas, que os diferenciam dos dossiês e apoiam a preservação de sua autenticidade. O detalhamento dessas regras está previsto em normas e legislação específica, que deverão ser respeitadas pelo órgão ou entidade, de acordo com sua esfera e âmbito de atuação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+This section includes specific requirements for the management of case files, applicable if the SIGAD captures this type of document.
+--
+
+[.pt]
+[lang=pt]
+--
+Esta seção inclui requisitos específicos para a gestão dos processos, aplicáveis caso o SIGAD capture esse tipo de documento.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.1# [.ob.ob-o]#O#{nbsp} A SIGAD must provide for the formation/__autuação__ of case files,footnote:[See Glossary.] by an authorised user as established in specific legislation.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever a formação/autuação de processos,^[41]^ por usuário autorizado conforme estabelecido em legislação específica.
+
+[.fn-pt]
+^[41]^ Ver Glossário.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD provide functionality to support the identification of case files relating to the same action or interested party, and issue a warning. +
+__This functionality may be used on demand by the user, to identify the existence of specific case files, or to support system controls/restrictions when carrying out a specific activity, such as, for example, the joining of case files by annexation.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD preveja funcionalidades para apoiar a identificação de processos relativos à mesma ação ou interessado, e emita um aviso. +
+__Essa funcionalidade pode ser utilizada sob demanda do usuário, para identificar a existência de processos específicos, ou para apoiar controles/restrições do sistema na execução de atividade específica, como, por exemplo, juntada de processos por anexação.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.3# [.ob.ob-o]#O#{nbsp} A SIGAD must ensure that the documents making up the digital case file receive sequential numbering without gaps, and must not allow different documents to receive the same number.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever que os documentos integrantes do processo digital recebam numeração sequencial sem falhas, não se admitindo que documentos diferentes recebam a mesma numeração.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.4# [.ob.ob-o]#O#{nbsp} A SIGAD must prevent the renumbering of the documents making up a digital case file. +
+__The purpose of this requirement is to prevent the unauthorised deletion of documents from a case file. Special cases that authorise renumbering, such as the documents of the accessory case file in joining by annexation, should comply with the specific legislation in the relevant sphere and field of competence.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.4# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que impedir a renumeração dos documentos integrantes de um processo digital. +
+__Este requisito tem por objetivo impedir a exclusão não autorizada de documentos de um processo. Casos especiais que autorizem a renumeração, como no caso dos documentos do processo acessório na juntada por anexação, devem obedecer à legislação específica na devida esfera e âmbito de competência.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.5# [.ob.ob-o]#O#{nbsp} A SIGAD must provide procedures for the joining of case files in accordance with the specific legislation in the relevant sphere and field of competence. Joining may be by __annexation__footnote:[Joining by annexation is the permanent and irreversible union of one or more case files or documents with another case file considered the main one, provided that they belong to the same interested party and concern the same subject.] or __attachment__.footnote:[Joining by attachment is the provisional union of one or more case files with an older case file, each keeping its own numbering, for the purpose of study and of uniform treatment of similar matters, whether or not they have the same interested party.] +
+This procedure should be recorded in the metadata of the case file.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.5# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever procedimentos para juntada de processos segundo a legislação específica na devida esfera e âmbito de competência. A juntada pode ser por __anexação__^[42]^ ou __apensação__.^[43]^ +
+Este procedimento deve ser registrado nos metadados do processo.
+
+[.fn-pt]
+^[42]^ Juntada por anexação é a união definitiva e irreversível de um ou mais processos ou documentos a outro processo considerado principal, desde que pertençam ao mesmo interessado e contenham o mesmo assunto.
+[.fn-pt]
+^[43]^ Juntada por apensação é a união provisória de um ou mais processos a um processo mais antigo, mantendo cada um a sua numeração específica, destinada ao estudo e à uniformidade de tratamento em matérias semelhantes, tendo ou não o mesmo interessado.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.6# [.ob.ob-o]#O#{nbsp} A SIGAD must provide procedures for the detachment of case files in accordance with the specific legislation in the relevant sphere and field of competence. +
+This procedure should be recorded in the metadata of the case file.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.6# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever procedimentos para desapensação de processos segundo a legislação específica na devida esfera e âmbito de competência. +
+Esse procedimento deve ser registrado nos metadados do processo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.7# [.ob.ob-o]#O#{nbsp} A SIGAD must provide procedures for the removal of documents making up a case file, in accordance with the specific regulations in the relevant sphere and field of competence. +
+This procedure should be recorded in the metadata of the case file.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.7# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever procedimentos para desentranhamento de documentos integrantes de um processo, segundo norma específica na devida esfera e âmbito de competência. +
+Esse procedimento deve ser registrado nos metadados do processo.
+--
+====
+
+[[p74]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}74# [.req-id]#5.3.8# [.ob.ob-o]#O#{nbsp} A SIGAD must provide procedures for the splitting of documents making up a case file, in accordance with the specific regulations in the relevant sphere and field of competence. +
+This procedure should be recorded in the metadata of the case file.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}74# [.req-id]#5.3.8# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever procedimentos para desmembramento de documentos integrantes de um processo, segundo norma específica na devida esfera e âmbito de competência. +
+Esse procedimento deve ser registrado nos metadados do processo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.9# [.ob.ob-o]#O#{nbsp} A SIGAD must provide for the closurefootnote:[In the federal public administration, the case file is filed; what is closed is the action.] of case files, including their volumes and metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.9# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever o encerramento^[44]^ dos processos incluídos seus volumes e metadados.
+
+[.fn-pt]
+^[44]^ Na administração pública federal, o processo é arquivado; o que se encerra é a ação.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.3.10# [.ob.ob-o]#O#{nbsp} A SIGAD must provide for the unfiling of case files for reactivation, by an authorised user and in compliance with legal and administrative procedures. +
+__To maintain the integrity of the case file, only the last volume will receive new documents or items.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.3.10# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que prever o desarquivamento para reativação dos processos, por usuário autorizado e obedecendo a procedimentos legais e administrativos. +
+__Para manter a integridade do processo, somente o último volume receberá novos documentos ou peças.__
+--
+====
+
+=== 5.4 Volumes: opening, closure and metadata
+
+[.pt-h]
+5.4 Volumes: abertura, encerramento e metadados
+
+[.pair]
+====
+[.en]
+--
+In some cases dossiers/case files are divided into volumes or parts, in accordance with established rules and instructions. This division is not based on the intellectual content of the dossiers/case files but on other criteria, such as size, number of documents, time periods, etc. The purpose of the practice is to make the physical management of dossiers/case files easier.
+--
+
+[.pt]
+[lang=pt]
+--
+Em alguns casos os dossiês/processos são compartimentados em volumes ou partes, de acordo com normas e instruções estabelecidas. Essa divisão não se baseia no conteúdo intelectual dos dossiês/processos, mas em outros critérios, como dimensão, número de documentos, períodos de tempo etc. A prática tem como objetivo facilitar o gerenciamento físico dos dossiês/processos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The requirements in this section concern the use of volumes to subdivide dossiers/case files.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos desta seção referem-se à utilização de volumes para subdividir dossiês/processos.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.1# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD be able to manage volumes to subdivide dossiers/case files, distinguishing between dossiers/case files and volumes.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.1# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD seja capaz de gerenciar volumes para subdividir dossiês/processos, fazendo a distinção entre dossiês/processos e volumes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.2# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow metadata to be associated with volumes and restrict the entry and change of these metadata to authorised users only.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.2# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita a associação de metadados aos volumes e restrinja a inclusão e alteração desses metadados apenas a usuários autorizados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.3# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a volume to inherit automatically, from the dossier/case file to which it belongs, certain predefined metadata, such as, for example, classes and retention.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que um volume herde, automaticamente, do dossiê/processo ao qual pertence, alguns metadados predefinidos, como, por exemplo, classes e temporalidade.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.4# [.ob.ob-o]#O#{nbsp} A SIGAD must allow volumes to be opened for any dossier/case file that has not been closed.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.4# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir a abertura de volumes para qualquer dossiê/processo que não esteja encerrado.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.5# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD allow the recording of metadata corresponding to the opening and closure dates of volumes.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.5# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD permita o registro de metadados correspondentes às datas de abertura e encerramento de volumes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.6# [.ob.ob-o]#O#{nbsp} A SIGAD must ensure that a volume will contain only documents. A volume is not allowed to contain another volume or another dossier/case file. +
+__In the case of joining by annexation of one case file to another, the system should close the last volume of the main case file and then include each of the volumes of the annexed case file.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.6# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que assegurar que um volume conterá somente documentos. Não é permitido que um volume contenha outro volume ou outro dossiê/processo. +
+__Em caso de juntada por anexação de processo a processo, o sistema deverá encerrar o último volume do processo principal e, na sequência, incluir cada um dos volumes do processo anexado.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.7# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a volume to be closed by means of the regulatory procedures and only by authorised users.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.7# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que um volume seja encerrado por meio de procedimentos regulamentares e apenas por usuários autorizados.
+--
+====
+
+[[p75]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}75# [.req-id]#5.4.8# [.ob.ob-o]#O#{nbsp} A SIGAD must ensure that, when a new volume is opened, the preceding one is automatically closed. +
+__Only the most recently created volume may be open; the other existing volumes in the dossier/case file must be closed.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}75# [.req-id]#5.4.8# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que assegurar que, ao ser aberto um novo volume, o precedente seja automaticamente encerrado. +
+__Apenas o volume produzido mais recentemente pode estar aberto; os demais volumes existentes no dossiê/processo têm que estar encerrados.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.4.9# [.ob.ob-o]#O#{nbsp} A SIGAD must prevent a volume that has already been closed from being reopened to add documents.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.4.9# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que impedir a reabertura, para acréscimo de documentos, de um volume já encerrado.
+--
+====
+
+=== 5.5 Management of non-digital and hybrid records and case files/dossiers
+
+[.pt-h]
+5.5 Gerenciamento de documentos e processos/dossiês arquivísticos não digitais e híbridos
+
+[.pair]
+====
+[.en]
+--
+An organisation’s archive may contain digital and non-digital documents or dossiers/case files. It is highly desirable that a SIGAD register non-digital documents or dossiers/case files, which should be classified on the basis of the same classification scheme used for digital ones, and also allow the management of hybrid documents or dossiers/case files. Hybrid documents or dossiers/case files consist of a digital part and a non-digital part.
+--
+
+[.pt]
+[lang=pt]
+--
+O arquivo de uma organização pode conter documentos ou dossiês/processos digitais e não digitais. É altamente desejável que um SIGAD registre os documentos ou dossiês/processos não digitais, que devem ser classificados com base no mesmo plano de classificação usado para os digitais, e ainda possibilitar a gestão de documentos ou dossiês/processos híbridos. Os documentos ou dossiês/processos híbridos são formados por uma parte digital e outra não digital.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.1# [.ob.ob-o]#O#{nbsp} A SIGAD must capture non-digital documents or dossiers/case files and manage them in the same way as digital ones. +
+__For the concept of capture, see chapter 2.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.1# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que capturar documentos ou dossiês/processos não digitais e gerenciá-los da mesma forma que os digitais. +
+__Para o conceito de captura, ver capítulo 2.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.2# [.ob.ob-o]#O#{nbsp} A SIGAD must be able to manage the non-digital part and the digital part that make up hybrid dossiers/case files, associating them with the same identifier number assigned by the system and the same title, as well as indicating that it is a hybrid record.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que ser capaz de gerenciar a parte não digital e a parte digital integrantes de dossiês/processos híbridos, associando-as com o mesmo número identificador atribuído pelo sistema e o mesmo título, além de indicar que se trata de um documento arquivístico híbrido.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.3# [.ob.ob-o]#O#{nbsp} A SIGAD must allow a specific set of metadata to be configured for non-digital documents or dossiers/case files, and include information on the filing location.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.3# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que permitir que um conjunto específico de metadados seja configurado para os documentos ou dossiês/processos não digitais e incluir informações sobre o local de arquivamento.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.4# [.ob.ob-o]#O#{nbsp} A SIGAD must have mechanisms for tracking the movement of the non-digital record, so that the current location of the document is evident to the user.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.4# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que dispor de mecanismos para acompanhar a movimentação do documento arquivístico não digital, de forma que fique evidente para o usuário a localização atual do documento.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.5# [.ob.ob-o]#O#{nbsp} A SIGAD must be able to offer the user functionality to request or reserve the consultation of a non-digital record, by sending a message to the current holder of the document or to the administrator.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.5# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que ser capaz de oferecer ao usuário funcionalidades para solicitar ou reservar a consulta a um documento arquivístico não digital, enviando uma mensagem para o detentor atual do documento ou para o administrador.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.6# [.ob.ob-f]#F#{nbsp} A SIGAD may include mechanisms for printing and recognising barcodes to automate data entry and track the movement of non-digital documents or dossiers/case files.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.6# [.ob.ob-f]#F#{nbsp} Um SIGAD pode incluir mecanismos de impressão e reconhecimento de códigos de barras para automatizar a introdução de dados e acompanhar a movimentação de documentos ou dossiês/processos não digitais.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.7# [.ob.ob-o]#O#{nbsp} A SIGAD must ensure that retrieving a hybrid document or dossier/case file also retrieves the metadata of both the digital and the non-digital part.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.7# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que assegurar que a recuperação de um documento ou dossiê/processo híbrido permita, igualmente, a recuperação dos metadados da parte digital e da não digital.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.8# [.ob.ob-o]#O#{nbsp} Whenever hybrid documents or dossiers/case files are classified by secrecy classification level, a SIGAD must guarantee that the non-digital part and the corresponding digital part receive the same secrecy classification.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.8# [.ob.ob-o]#O#{nbsp} Sempre que os documentos ou dossiês/processos híbridos estiverem classificados quanto ao grau de sigilo, um SIGAD tem que garantir que a parte não digital e a parte digital correspondente recebam a mesma classificação de sigilo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#5.5.9# [.ob.ob-o]#O#{nbsp} A SIGAD must be able to record in the audit trail all the changes made to the metadata of non-digital and hybrid documents or dossiers/case files.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#5.5.9# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que poder registrar na trilha de auditoria todas as alterações efetuadas nos metadados dos documentos ou dossiês/processos não digitais e híbridos.
+--
+====
+
+[[p76]]
+== 6 Routing and workflow
+
+[.pt-h]
+[.pg]#p.{nbsp}76# 6 Tramitação e fluxo de trabalho
+
+[.pair]
+====
+[.en]
+--
+The requirements in this chapter deal only with cases in which the SIGAD includes workflow automation features (__workflow__). Accordingly, this set of requirements as a whole is optional, and the adoption and obligation set out in this chapter should be followed when, and only when, a SIGAD supports workflow automation.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos deste capítulo tratam apenas dos casos em que o SIGAD inclui recursos de automação de fluxo de trabalho (__workflow__). Assim, esse conjunto de requisitos como um todo é facultativo e a adoção e a obrigatoriedade apontadas neste capítulo devem ser seguidas quando, e somente quando, um SIGAD apoiar a automação de fluxo de trabalho.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The requirements cover functions for workflow control and for assigning metadata to record the routing of documents, including the __status__ of the document (draft, original or copy).
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos abrangem funções para controle do fluxo de trabalho e atribuição de metadados para registro da tramitação dos documentos, incluindo-se o __status__ do documento (minuta, original ou cópia).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A SIGAD’s workflow control features may comprise:
+
+* routing of the document before its registration/capture or
+* routing after its registration/capture.
+--
+
+[.pt]
+[lang=pt]
+--
+Os recursos de um SIGAD para controle do fluxo de trabalho podem compreender:
+
+* tramitação do documento antes do seu registro/captura ou
+* tramitação após seu registro/captura.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+It should be stressed that workflow is not the same as the routing of documents controlled by the registry system, which carries out registration and case-file formation to constitute case files. Workflow has a broader scope: it may include the creation and routing of documents, but not registry control procedures.
+--
+
+[.pt]
+[lang=pt]
+--
+Há que ressaltar que fluxo de trabalho não é a mesma coisa que tramitação de documentos controlada pelo sistema de protocolo, o qual realiza registro e autuação para formação de processos. O fluxo de trabalho tem uma amplitude maior, podendo incluir a produção e o trâmite de documentos, mas não os procedimentos de controle de protocolo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Workflow technologies move digital documents between participants under the automated control of a program. They are generally used for:
+
+* managing processes or tasks, such as the registration and disposition of documents and dossiers/case files;
+* checking and approving documents or dossiers/case files before registration;
+* forwarding documents or dossiers/case files, in a controlled way, from one user to another, identifying the actions to be carried out, such as “check document” and “approve new version”;
+* informing users that a record is available;
+* distributing documents or dossiers/case files;
+* publishing documents or dossiers/case files on the web.
+--
+
+[.pt]
+[lang=pt]
+--
+As tecnologias de fluxo de trabalho transferem documentos digitais entre participantes sob o controle automatizado de um programa. São geralmente usadas para:
+
+* gestão de processos ou tarefas, tais como registro e destinação de documentos e dossiês/processos;
+* verificação e aprovação de documentos ou dossiês/processos antes do registro;
+* encaminhamento de documentos ou dossiês/processos, de forma controlada, de um usuário para outro, com a identificação das ações a serem realizadas, como: “verificar documento” e “aprovar nova versão”;
+* comunicação aos usuários sobre a disponibilidade de um documento arquivístico;
+* distribuição de documentos ou dossiês/processos;
+* publicação de documentos ou dossiês/processos na web.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A workflow participant may be a specific individual, a work group or even a piece of __software__. A participant is responsible for carrying out a task established along a predefined workflow. If the participant is an individual, the task is directed to a user with a specific identification. If the participant is a work group, the task is directed to the group (made up of several users, each with their own identification in the SIGAD). The task must be distributed among the users of the group and, once it has been completed by a member of that group, the document follows the planned flow. When the participant is __software,__ the task is directed to a program function, which carries it out automatically and sends the document back into the planned flow.
+--
+
+[.pt]
+[lang=pt]
+--
+Um participante de um fluxo de trabalho pode ser um indivíduo específico, um grupo de trabalho ou mesmo um __software__. Um participante é o responsável pela realização de uma tarefa estabelecida ao longo de um fluxo de trabalho predefinido. Caso o participante seja um indivíduo, a tarefa é direcionada a um usuário com uma identificação específica. Se o participante for um grupo de trabalho, a tarefa é dirigida ao grupo (formado por vários usuários, cada um com sua identificação no SIGAD). A tarefa tem que ser distribuída entre os usuários do grupo, e, após ser cumprida por um membro desse grupo, o documento segue o fluxo previsto. Quando o participante é um __software,__ a tarefa é direcionada a uma função de programa, que a realiza automaticamente e reencaminha o documento ao fluxo previsto.
+--
+====
+
+[[p77]]
+=== 6.1 Workflow control
+
+[.pt-h]
+[.pg]#p.{nbsp}77# 6.1 Controle do fluxo de trabalho
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.1# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must provide the steps necessary to complete predetermined or ad hoc routings. In this case, each step means the movement of a document or dossier/case file from one participant to another, so that actions can be taken on it.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.1# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que fornecer os passos necessários para o cumprimento de trâmites preestabelecidos ou aleatórios. Nesse caso, cada passo significa o deslocamento de um documento ou dossiê/processo de um participante para outro, a fim de serem objeto de ações.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.2# [.ob.ob-o]#O#{nbsp} A SIGAD must be able, without limitation, to establish the necessary number of routings in workflows.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que ter capacidade, sem limitações, de estabelecer o número necessário de trâmites nos fluxos de trabalho.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.3# [.ob.ob-o]#O#{nbsp} The workflow of a SIGAD must make available a function to __notify__ a workflow participant that a document has been sent to them, specifying the action required.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.3# [.ob.ob-o]#O#{nbsp} O fluxo de trabalho de um SIGAD tem que disponibilizar uma função para __avisar__ um participante do fluxo de que um documento lhe foi enviado, especificando a ação necessária.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.4# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the workflow of a SIGAD allow the use of email, so that a user can inform other users about documents that require their attention. +
+__This requirement calls for integration with an existing email system.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.4# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que o fluxo de trabalho de um SIGAD permita o uso do correio eletrônico, para que um usuário possa informar a outros usuários sobre documentos que requeiram sua atenção. +
+__Esse requisito requer a integração com um sistema de correio eletrônico existente.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.5# [.ob.ob-o]#O#{nbsp} The workflow feature of a SIGAD must allow preprogrammed workflows to be defined, changed and maintained exclusively by an authorised user.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.5# [.ob.ob-o]#O#{nbsp} O recurso de fluxo de trabalho de um SIGAD tem que permitir que fluxos de trabalho pré-programados sejam definidos, alterados e mantidos exclusivamente por usuário autorizado.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.6# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that the administrator be able to authorise individual users to reassign tasks or actions in a workflow to a user or group other than the one planned. +
+__A user may need to send a document to another user because of its specific content or if the responsible user is on leave.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.6# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que o administrador possa autorizar usuários individuais a redistribuir tarefas ou ações de um fluxo de trabalho a um usuário ou grupo diferente do previsto. +
+__Um usuário pode precisar enviar um documento a outro usuário, devido ao seu conteúdo específico ou caso o usuário responsável se encontre em licença.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.7# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must record in the audit trail all the changes made to this workflow.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.7# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que registrar na trilha de auditoria todas as alterações ocorridas neste fluxo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.8# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must record the routing of a document so that users can know the situation of each document in the workflow.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.8# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que registrar a tramitação de um documento a fim de que os usuários possam conhecer a situação de cada documento no fluxo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.9# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD workflow feature manage documents in queues that can be examined and controlled by an authorised user.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.9# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um recurso de fluxo de trabalho de um SIGAD gerencie os documentos em filas de espera que possam ser examinadas e controladas por usuário autorizado.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.10# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD workflow feature be able to let users view the queue of work assigned to them and select the items to be worked on.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.10# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um recurso de fluxo de trabalho de um SIGAD tenha a capacidade de deixar que os usuários visualizem a fila de espera de trabalhos a eles destinados e selecionem os itens a serem trabalhados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.11# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD workflow feature provide conditional flows according to user input data or based on SIGAD data. +
+__Flows that send the document to one of the participants depend on a condition determined by one of them. For example, a flow may take a document to one participant or another depending on the input data of the previous participant; or the definition of the flow may depend on a value calculated by the system.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.11# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um recurso de fluxo de trabalho de um SIGAD forneça fluxos condicionais de acordo com os dados de entrada do usuário ou a partir dos dados do SIGAD. +
+__Os fluxos que remetem o documento a um dos participantes dependem de uma condição determinada por um deles. Por exemplo, um fluxo pode levar um documento a um participante ou a outro, conforme os dados de entrada do participante anterior; ou a definição do fluxo pode depender de um valor calculado pelo sistema.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.12# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must provide a movement history of the documents. +
+__The movement history corresponds to a set of metadata on dates of entry and exit, names of those responsible, document title, actions taken, etc.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.12# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que fornecer um histórico de movimentação dos documentos. +
+__O histórico de movimentação corresponde a um conjunto de metadados de datas de entrada e saída, nomes de responsáveis, título do documento, providências etc.__
+--
+====
+
+[[p78]]
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.pg]#p.{nbsp}78# [.req-id]#6.1.13# [.ob.ob-f]#F#{nbsp} A SIGAD workflow feature may allow authorised users to interrupt or temporarily suspend a flow in order to carry out other work. +
+__The flow will resume only with the user’s authorisation.__
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.pg]#p.{nbsp}78# [.req-id]#6.1.13# [.ob.ob-f]#F#{nbsp} Um recurso de fluxo de trabalho de um SIGAD pode permitir que usuários autorizados interrompam ou suspendam temporariamente um fluxo com o objetivo de executar outro trabalho. +
+__O fluxo só prosseguirá com a autorização do usuário.__
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.14# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must include conditional processing, that is, allow a workflow to be suspended to await the arrival of a document and to resume __automatically__ when it is received.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.14# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que incluir processamento condicional, isto é, permitir que um fluxo de trabalho seja suspenso para aguardar a chegada de um documento e prossiga __automaticamente__ quando este for recebido.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.15# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD workflow feature be able to associate time limits with individual routings and/or procedures in each flow and report the items that have expired according to those limits.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.15# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um recurso de fluxo de trabalho de um SIGAD possa associar limites de tempo a trâmites e/ou procedimentos individuais em cada fluxo e comunicar os itens que expiraram de acordo com esses limites.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.16# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must recognise individuals and work groups as participants.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.16# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que reconhecer indivíduos e grupos de trabalho como participantes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.17# [.ob.ob-ad]#AD#{nbsp} Whenever the participant is a work group, it is highly desirable that a SIGAD workflow feature provide for the way in which documents are distributed among the members of the group. This distribution may take two forms:
+
+* following a predefined circular sequence, the SIGAD sends the next document regardless of whether the previous task has been completed; or
+* as each member completes the task, the SIGAD sends them the next document in the group’s queue.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.17# [.ob.ob-ad]#AD#{nbsp} Sempre que o participante for um grupo de trabalho, é altamente desejável que um recurso de fluxo de trabalho de um SIGAD preveja a forma de distribuição dos documentos entre os membros do grupo. Essa distribuição pode ser de duas formas:
+
+* de acordo com uma sequência circular predefinida, o SIGAD envia o próximo documento independentemente da conclusão da tarefa anterior; ou
+* à medida que cada membro conclui a tarefa, o SIGAD lhe envia o próximo documento da fila do grupo.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.18# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD workflow feature allow the capture of documents to trigger workflows automatically.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.18# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um recurso de fluxo de trabalho de um SIGAD permita que a captura de documentos desencadeie, automaticamente, fluxos de trabalho.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.19# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must provide the means to produce comprehensive reports so that managers can monitor the routing of documents and the performance of participants.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.19# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que fornecer meios de elaboração de relatórios completos para permitir que gestores monitorem a tramitação dos documentos e o desempenho dos participantes.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.20# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must record the routing of a document in its metadata. The routing metadata should record the date and time of sending and receipt, and the identification of the user.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.20# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que registrar a tramitação de um documento em seus metadados. Os metadados referentes à tramitação devem registrar data e hora de envio e recebimento, e a identificação do usuário.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.21# [.ob.ob-ad]#AD#{nbsp} It is highly desirable that a SIGAD keep versions of changed workflows and establish links between the documents already processed, or being processed, in the changed workflows.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.21# [.ob.ob-ad]#AD#{nbsp} É altamente desejável que um SIGAD mantenha versões dos fluxos alterados e estabeleça vínculos entre os documentos já processados ou em processamento nos fluxos alterados.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.1.22# [.ob.ob-o]#O#{nbsp} The SIGAD must ensure that any modification to the attributes of the workflows takes into account the documents linked to them.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.1.22# [.ob.ob-o]#O#{nbsp} O SIGAD tem que assegurar que qualquer modificação nos atributos dos fluxos leve em conta os documentos a ele vinculados.
+--
+====
+
+[[p79]]
+=== 6.2 Control of versions and of document status
+
+[.pt-h]
+[.pg]#p.{nbsp}79# 6.2 Controle de versões e do status do documento
+
+[.pair]
+====
+[.en]
+--
+A SIGAD must be able, by means of its workflow feature, to establish the status of the document, that is, whether it is a draft, an original or a copy. In the case of digital documents, this status is established according to the document’s route in the SIGAD. Thus, for example:
+
+* a document created in the individual or group space, but not transmitted, is a draft;
+* a document transmitted from the individual or group space to the general space, where it can no longer be changed, and from there to outside the institution, will always be received as an original and stored in the space of origin (individual, group or management) as a final draft. This is because transmission adds metadata to the document (such as the date and time of transmission) that make it more complete;
+* a document sent from the individual space to the group space to receive comments is a draft, whose number of versions should be properly controlled;
+* when an authorised user retrieves a document from the general space and stores it in their own space, they create a copy. The same happens when the user forwards a document to another user.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD tem que ser capaz de, por meio de seu recurso de fluxo de trabalho, estabelecer o status do documento, isto é, se é uma minuta, original ou cópia. No caso dos documentos digitais, esse status é estabelecido de acordo com a rota do documento no SIGAD. Assim, por exemplo:
+
+* um documento criado no espaço individual ou do grupo, mas não transmitido, é uma minuta;
+* um documento transmitido do espaço individual ou do grupo para o espaço geral, onde não pode mais ser alterado, e deste para fora da instituição, será sempre recebido como um original e armazenado no espaço de origem (individual, do grupo ou gerencial) como uma última minuta. Isso porque a transmissão acrescenta metadados ao documento (como data e hora da transmissão) que o tornam mais completo;
+* um documento enviado do espaço individual para o do grupo, para receber comentários, é uma minuta, que deve ter seu número de versões devidamente controlado;
+* quando um usuário autorizado recupera um documento do espaço geral e o armazena em seu próprio espaço, ele cria uma cópia. O mesmo acontece nos casos em que o usuário reencaminha um documento para outro usuário.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.2.1# [.ob.ob-o]#O#{nbsp} A SIGAD workflow feature must be able to record the transmission status of the document, that is, whether it is a draft, an original or a copy.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.2.1# [.ob.ob-o]#O#{nbsp} Um recurso de fluxo de trabalho de um SIGAD tem que ser capaz de registrar o status de transmissão do documento, ou seja, se é minuta, original ou cópia.
+--
+====
+
+[.pair.reqp]
+====
+[.en]
+--
+[.req]
+[.req-id]#6.2.2# [.ob.ob-o]#O#{nbsp} A SIGAD must maintain the unique identifier of the document and control the various versions of this document.
+--
+
+[.pt]
+[lang=pt]
+--
+[.req]
+[.req-id]#6.2.2# [.ob.ob-o]#O#{nbsp} Um SIGAD tem que manter o identificador único do documento, e controlar as diversas versões deste documento.
+--
+====

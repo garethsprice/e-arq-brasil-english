@@ -1,0 +1,1620 @@
+= 5 Digital component
+:title-pt: 5 Componente digital
+:page-toclevels: 2
+
+[[p178]]
+[.pair]
+====
+[.en]
+--
+This information concerns the identity and characteristics of the digital component and allows these components to be identified in the records management system, as well as supporting the preservation actions for digital records.
+--
+
+[.pt]
+[lang=pt]
+--
+Estas informações referem-se à identidade e às características do componente digital e possibilitam a identificação destes componentes no sistema de gestão arquivística de documentos, além de apoiar as ações de preservação de documentos digitais.
+--
+====
+
+== 5.1 Digital component identifier
+
+[.pt-h]
+5.1 Identificador do componente digital
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Digital component identifier
+
+|Label
+|``+earq.componente.id+``
+
+|Definition
+|Designation used to identify in the SIGAD the digital components that make up the document.
+
+|Purpose
+|To identify uniquely and persistently the digital components of the documents stored by the SIGAD. Each digital component held in the repository must have a unique identifier to relate it to the descriptive and technical metadata so that the SIGAD can manage it.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|The digital component identifier must be unique within the SIGAD.
+
+|Examples
+|__IU24548__ +
+__10.1016/S1057-2317(03)00016-X__ +
+__http://purl.oclc.org /OCLC/PURL/FAQ__
+
+|Filling rule
+|A persistent identifier, such as DOI,footnote:[DOI – Digital Object Identifier. Available at: https://www.doi.org/. Accessed: 24 Jan. 2020.] Handle System, may be used, but this is not mandatory. This is an implementation decision, and the type of identifier and the rule for forming it should be clearly documented.
+
+|Requirement
+|2.1.20
+
+|Equivalence
+|Premis:ObjectIdentifierValue
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do componente digital
+
+|Rótulo
+|``+earq.componente.id+``
+
+|Definição
+|Designação usada para identificar no SIGAD os componentes digitais que integram o documento.
+
+|Objetivo
+|Identificar de forma unívoca e persistente os componentes digitais dos documentos armazenados pelo SIGAD. Cada componente digital mantido no repositório tem que possuir um identificador único para relacioná-lo aos metadados descritivos e técnicos de forma que o SIGAD possa gerenciá-lo.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|O identificador do componente digital tem que ser único no âmbito do SIGAD.
+
+|Exemplos
+|__IU24548__ +
+__10.1016/S1057-2317(03)00016-X__ +
+__http://purl.oclc.org /OCLC/PURL/FAQ__
+
+|Regra de preenchimento
+|Pode ser utilizado um identificador persistente, tal como DOI,^[63]^ Handle System, mas isso não é obrigatório. Esta é uma decisão de implementação, e o tipo de identificador e a regra de formação deste devem estar claramente documentados.
+
+|Requisito
+|2.1.20
+
+|Equivalência
+|Premis:ObjectIdentifierValue
+
+|===
+
+[.fn-pt]
+^[63]^ DOI – Digital Object Identifier. Disponível em: https://www.doi.org/. Acesso em: 24 jan. 2020.
+--
+====
+
+[[p179]]
+== 5.2 Original name
+
+[.pt-h]
+[.pg]#p.{nbsp}179# 5.2 Nome original
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Original name
+
+|Label
+|``+earq.componente.nomeOriginal+``
+
+|Definition
+|Original name of the file corresponding to the digital component at the moment it was captured into the SIGAD, before being renamed with the SIGAD identifier.
+
+|Purpose
+|To allow the digital component to be identified by its original name, for various reasons: the name used within the SIGAD may not be known externally; a creator of files may look for a document by the original file name; or the SIGAD may need to rebuild original links for access purposes.
+
+|Obligation
+|F
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|When a SIGAD is importing a document from another SIGAD, the original name of the component should be recorded for later verification.
+
+|Examples
+|__0078NR.TIF__
+
+|Filling rule
+|The content should be obtained automatically at the moment the document is captured into the SIGAD.
+
+|Requirement
+|See chapters 4 (Searching, retrieval and presentation of documents) and 8 (Preservation).
+
+|Equivalence
+|Premis:originalName
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Nome original
+
+|Rótulo
+|``+earq.componente.nomeOriginal+``
+
+|Definição
+|Nome original do arquivo referente ao componente digital no momento em que foi capturado no SIGAD, antes de ser renomeado com o identificador do SIGAD.
+
+|Objetivo
+|Possibilitar a identificação do componente digital por meio de seu nome original devido a razões diversas: o nome utilizado dentro do SIGAD pode não ser conhecido externamente; um produtor de arquivos pode procurar um documento pelo nome original do arquivo ou, ainda, o SIGAD pode necessitar reconstruir __links__ originais com objetivo de acesso.
+
+|Obrigatoriedade
+|F
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Quando um SIGAD está importando documento de outro SIGAD, deve-se registrar o nome original do componente para verificação posterior.
+
+|Exemplos
+|__0078NR.TIF__
+
+|Regra de preenchimento
+|O conteúdo deve ser obtido automaticamente no momento da captura do documento para o SIGAD.
+
+|Requisito
+|Ver capítulo 4 (Pesquisa, localização e apresentação dos documentos) e 8 (Preservação).
+
+|Equivalência
+|Premis:originalName
+
+|===
+--
+====
+
+[[p180]]
+== 5.3 Size
+
+[.pt-h]
+[.pg]#p.{nbsp}180# 5.3 Tamanho
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Size
+
+|Label
+|``+earq.componente.tamanho+``
+
+|Definition
+|States the size of the digital component in bytes.
+
+|Purpose
+|This information is useful to ensure that enough memory space is provided for moving or processing files, as well as for storage capacity planning.
+
+|Obligation
+|F
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|The size should always be given in the same unit (bytes), so that the unit of measurement does not need to be recorded. If this metadata element is transferred to another system, the other party needs to be aware of the unit of measurement.
+
+|Examples
+|__Size: 345687__
+
+|Filling rule
+|Should be obtained automatically by the SIGAD.
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:size
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Tamanho
+
+|Rótulo
+|``+earq.componente.tamanho+``
+
+|Definição
+|Informa o tamanho do componente digital em bytes.
+
+|Objetivo
+|Esta informação é útil para garantir a previsão de espaço de memória suficiente para mover ou processar arquivos, bem como para previsão de capacidade de armazenamento.
+
+|Obrigatoriedade
+|F
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|O tamanho deve ser sempre indicado na mesma unidade (bytes), pois dessa forma fica dispensado o registro da unidade de medida. No caso de transferência desse metadado para outro sistema, é necessário que a outra parte esteja ciente da unidade de medida.
+
+|Exemplos
+|__Tamanho: 345687__
+
+|Regra de preenchimento
+|Deve ser obtido automaticamente pelo SIGAD.
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:size
+
+|===
+--
+====
+
+[[p181]]
+== 5.4 Creating software
+
+[.pt-h]
+[.pg]#p.{nbsp}181# 5.4 __Software__ de criação
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Creating software
+
+|Label
+|``+earq.componente.softwareCriacao+``
+
+|Definition
+|Information about the software used to create the digital component.
+
+|Purpose
+|To provide information about the software that created the component, in order to identify compatible software for presenting the document or for conversion for preservation purposes.
+
+|Obligation
+|F
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|The name of the software, the version and the date of creation of the digital component should be given. +
+This metadata element should be recorded in a structured way, in three sub-elements, as follows: +
+earq.componente.SoftwareCriacao**Nome** +
+earq.componente.SoftwareCriacao**Versao** +
+earq.componente.SoftwareCriacao**Data**
+
+|Examples
+|__earq.componente.SoftwareCriacaoNome: MS Word__ +
+__earq.componente.SoftwareCriacaoVersao: 7__ +
+__earq.componente.SoftwareCriacaoVersao: 2009-10-06__
+
+|Filling rule
+|May be extracted automatically from the file at the moment of capture, since this metadata element is commonly recorded inside the file.
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:creatingApplicationName +
+Premis:creatingApplicationVersion +
+Premis:dateCreatedByApplication
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|__Software__ de criação
+
+|Rótulo
+|``+earq.componente.softwareCriacao+``
+
+|Definição
+|Informação a respeito do __software__ utilizado para criar o componente digital.
+
+|Objetivo
+|Fornecer informações a respeito do __software__ que criou o componente, para identificação de um __software__ compatível para apresentação do documento ou para fins de conversão visando à preservação.
+
+|Obrigatoriedade
+|F
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Devem ser informados o nome do __software__, a versão e a data da criação do componente digital. +
+Esse metadado deve ser registrado de forma estruturada, em três subelementos, conforme a seguir: +
+earq.componente.SoftwareCriacao**Nome** +
+earq.componente.SoftwareCriacao**Versao** +
+earq.componente.SoftwareCriacao**Data**
+
+|Exemplos
+|__earq.componente.SoftwareCriacaoNome: MS Word__ +
+__earq.componente.SoftwareCriacaoVersao: 7__ +
+__earq.componente.SoftwareCriacaoVersao: 2009-10-06__
+
+|Regra de preenchimento
+|Pode ser extraído automaticamente do arquivo no momento da captura, uma vez que esse metadado é comumente registrado internamente no arquivo.
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:creatingApplicationName +
+Premis:creatingApplicationVersion +
+Premis:dateCreatedByApplication
+
+|===
+--
+====
+
+[[p182]]
+== 5.5 Composition level
+
+[.pt-h]
+[.pg]#p.{nbsp}182# 5.5 Nível de composição
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Composition level
+
+|Label
+|``+earq.componente.nivelComposicao+``
+
+|Definition
+|Information on whether the digital component is subject to one or more processes of compression, encryption or packaging, and what that level is.
+
+|Purpose
+|To provide information to guide the interventions needed to access the document.
+
+|Obligation
+|OA
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|Composition level <**0**> (zero) indicates that the digital component is not subject to any of these processes. +
+Composition level <**1**> (one) or higher indicates that the digital component has undergone one or more processes of compression, encryption or packaging and that it must be processed before the document can be accessed. For example, a file **A** may be compressed to produce a file **B**, which in turn is encrypted to produce a file **C**. To access file **A**, file **C** must first be decrypted and then file **B** decompressed.
+
+|Examples
+|__0, 1, 2, ..., unknown__
+
+|Filling rule
+|Zero, positive whole numbers or “unknown”.
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:CompositionLevel
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Nível de composição
+
+|Rótulo
+|``+earq.componente.nivelComposicao+``
+
+|Definição
+|Informação sobre se o componente digital está sujeito a um ou mais processos de compressão, criptografia ou empacotamento, bem como qual é esse nível.
+
+|Objetivo
+|Fornecer informações para orientar as intervenções necessárias para o acesso ao documento.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Nível de composição <**0**> (zero) indica que o componente digital não está sujeito a nenhum desses processos. +
+Nível de composição <**1**> (um) ou maior indica que o componente digital foi submetido a um ou mais processos de compressão, criptografia ou empacotamento e que deve ser processado para que o documento possa ser acessado. Por exemplo, um arquivo **A** pode ser comprimido e gerar um arquivo **B**, que por sua vez é cifrado e gera um arquivo **C**. Para se ter acesso ao arquivo **A** é necessário decifrar o arquivo **C** e depois descomprimir o arquivo **B**.
+
+|Exemplos
+|__0, 1, 2, ..., desconhecido__
+
+|Regra de preenchimento
+|Zero, números inteiros positivos ou “desconhecido”.
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:CompositionLevel
+
+|===
+--
+====
+
+[[p183]]
+== 5.6 Inhibitor
+
+[.pt-h]
+[.pg]#p.{nbsp}183# 5.6 Inibidor
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Inhibitor
+
+|Label
+|``+earq.componente.inibidor+``
+
+|Definition
+|Features that inhibit access to, use of or migration of the digital component.
+
+|Purpose
+|To state whether a file is encrypted or password-protected, together with the information needed to decrypt and access it.
+
+|Obligation
+|F
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|The type of inhibitor, the target and the access key should be given. +
+This metadata element should be recorded in a structured way, in three sub-elements, as follows: +
+Componente.InibidorTipo – refers to the method used; +
+Componente.InibidorAlvo – refers to the content or function protected by the inhibitor; +
+Componente.InibidorChave – refers to the key or password for decryption. +
+The key should be given, when known. However, it is not advisable for it to be stored as text in an unsecured database.
+
+|Examples
+|__Componente.InibidorTipo: DES__ +
+__Componente.InibidorAlvo: All content__ +
+__Componente.Inibidorchave: 65kgedr5__
+
+|Filling rule
+|When a document created outside the SIGAD has an inhibitor, this information needs to be supplied as metadata and sent together with the captured document. +
+Controlled forms are recommended for the “InibidorTipo” sub-element, preferably the table suggested in the PREMIS Data dictionary:footnote:[List controlled by the Library of Congress, suggested in the PREMIS Data Dictionary. Available at: http://id.loc.gov/vocabulary/preservation/inhibitorType.html. Accessed: 24 Jan. 2020.] DES, PGP, Blowfish and Password Protection. +
+When the “InibidorAlvo” sub-element is not given, it is assumed to be the whole content of the digital component. +
+Controlled forms are recommended for the “InibidorAlvo” sub-element, preferably the table suggested in the PREMIS Data dictionary:footnote:[List controlled by the Library of Congress, suggested in the PREMIS Data Dictionary. Available at: http://id.loc.gov/vocabulary/preservation/inhibitorTarget.html. Accessed: 24 Jan. 2020.] All content, Function:play, Function:print.
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:inhibitorType +
+Premis:inhibitorTarget +
+Premis:inhibitorKey
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Inibidor
+
+|Rótulo
+|``+earq.componente.inibidor+``
+
+|Definição
+|Recursos que inibem o acesso, uso ou migração do componente digital.
+
+|Objetivo
+|Informar se um arquivo está criptografado, se tem proteção por senha, bem como as informações necessárias para sua decifração e acesso.
+
+|Obrigatoriedade
+|F
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Devem ser informados o tipo de inibidor, o alvo e a chave de acesso. +
+Esse metadado deve ser registrado de forma estruturada, em três subelementos, conforme a seguir: +
+Componente.InibidorTipo – refere-se ao método utilizado; +
+Componente.InibidorAlvo – refere-se ao conteúdo ou à função protegida pelo inibidor; +
+Componente.InibidorChave – refere-se à chave ou senha para decifração. +
+A chave deve ser indicada, quando conhecida. No entanto, não é recomendável ser armazenada na forma de texto em um banco de dados não seguro.
+
+|Exemplos
+|__Componente.InibidorTipo: DES__ +
+__Componente.InibidorAlvo: All content__ +
+__Componente.Inibidorchave: 65kgedr5__
+
+|Regra de preenchimento
+|Quando um documento produzido externamente ao SIGAD tem um inibidor, é preciso que estas informações sejam fornecidas como metadados e enviadas juntamente com o documento capturado. +
+Recomenda-se o uso de formas controladas para o subelemento “InibidorTipo”, preferencialmente a tabela sugerida no PREMIS Data dictionary:^[64]^ DES, PGP, Blowfish e Password Protection. +
+Quando o subelemento “InibidorAlvo” não é informado, assume-se que é todo o conteúdo do componente digital. +
+Recomenda-se o uso de formas controladas para o subelemento “InibidorAlvo”, preferencialmente a tabela sugerida no PREMIS Data dictionary:^[65]^ All content, Function:play, Function:print.
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:inhibitorType +
+Premis:inhibitorTarget +
+Premis:inhibitorKey
+
+|===
+
+[.fn-pt]
+^[64]^ Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://id.loc.gov/vocabulary/preservation/inhibitorType.html. Acesso em: 24 jan. 2020.
+[.fn-pt]
+^[65]^ Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://id.loc.gov/vocabulary/preservation/inhibitorTarget.html. Acesso em: 24 jan. 2020.
+--
+====
+
+[[p184]]
+== 5.7 File format
+
+[.pt-h]
+[.pg]#p.{nbsp}184# 5.7 Formato de arquivo
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Format
+
+|Label
+|``+earq.componente.formato+``
+
+|Definition
+|Identification of the file format of the digital component.
+
+|Purpose
+|Knowing the file format of the digital component is essential for planning and carrying out various preservation actions such as, for example, conversion because of format obsolescence.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|This metadata element should be recorded in a structured way, in two sub-elements, as follows: +
+earq.componente.formatoNome +
+earq.componente.formatoVersao +
+Additional information about the format may also be recorded. +
+Where the format cannot be identified, it should be recorded as “unknown” and identified later.
+
+|Examples
+|__earq.componente.formatoNome: Adobe PDF__ +
+__earq.componente.formatoVersao: 6.0__
+
+|Filling rule
+|Controlled forms are recommended for designating the format, such as format registry databases. E.g.: PRONOM,footnote:[File format database service managed by The National Archives (TNA) of the United Kingdom. Available at: https://www.nationalarchives.gov.uk/PRONOM/Default.aspx/. Accessed: 24 Jan. 2020.] MIME.footnote:[List of the most common digital formats on the internet. Available at: https://www.iana.org/assignments/media-types/media-types.xhtml. Accessed: 24 Jan. 2020.] +
+Should be identified automatically by the SIGAD at the moment of capture.
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|Premis:formatName +
+Premis:formatVersion
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Formato
+
+|Rótulo
+|``+earq.componente.formato+``
+
+|Definição
+|Identificação do formato de arquivo do componente digital.
+
+|Objetivo
+|O conhecimento do formato de arquivo do componente digital é essencial para o planejamento e a implementação de diversas ações de preservação como, por exemplo, a conversão devido à obsolescência do formato.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Esse metadado deve ser registrado de forma estruturada, em dois subelementos, conforme a seguir: +
+earq.componente.formatoNome +
+earq.componente.formatoVersao +
+Informações adicionais sobre o formato também podem ser registradas. +
+Nos casos em que não for possível identificar o formato, este deve ser registrado como “desconhecido”, e posteriormente identificado.
+
+|Exemplos
+|__earq.componente.formatoNome: Adobe PDF__ +
+__earq.componente.formatoVersao: 6.0__
+
+|Regra de preenchimento
+|Recomenda-se o uso de formas controladas para a designação do formato, como bases de dados de registro de formato. Ex.: PRONOM,^[66]^ MIME.^[67]^ +
+Deve ser identificado automaticamente pelo SIGAD no momento da captura.
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|Premis:formatName +
+Premis:formatVersion
+
+|===
+
+[.fn-pt]
+^[66]^ Serviço de base de dados de formatos de arquivo gerenciada pelo The National Archives (TNA), do Reino Unido. Disponível em: https://www.nationalarchives.gov.uk/PRONOM/Default.aspx/. Acesso em: 24 jan. 2020.
+[.fn-pt]
+^[67]^ Lista de formatos digitais mais comuns na internet. Disponível em: https://www.iana.org/assignments/media-types/media-types.xhtml. Acesso em: 24 jan. 2020.
+--
+====
+
+[[p185]]
+== 5.8 Location
+
+[.pt-h]
+[.pg]#p.{nbsp}185# 5.8 Localização
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Location
+
+|Label
+|``+earq.componente.localizacao+``
+
+|Definition
+|Information about the location of the digital component.
+
+|Purpose
+|Location information is needed to find the digital component in the storage system.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Application note
+|If the SIGAD uses an identifier such as a handle, the location will be implicit in the identifier and will not need to be recorded again. +
+This metadata element should be recorded in a structured way, in two sub-elements, as follows: +
+earq.componente.localizacaoTipo +
+earq.componente.localizacaoValor
+
+|Examples
+|__earq.componente.localizacaoTipo: URI__ +
+__earq.componente.localizacaoValor: https://www.gov.br/conarq/pt-br__ +
+__earq.componente.localizacaoTipo: NTFS__ +
+__earq.componente.localizacaoValor: C:\MyDocuments\Textos\Preservacao_digital__
+
+|Filling rule
+|In general, the location should be filled in automatically by the SIGAD.
+
+|Requirement
+|7.1.7
+
+|Equivalence
+|Premis:contentLocationType +
+Premis:contentLocationValue
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Localização
+
+|Rótulo
+|``+earq.componente.localizacao+``
+
+|Definição
+|Informações sobre a localização do componente digital.
+
+|Objetivo
+|As informações sobre localização são necessárias para encontrar o componente digital no sistema de armazenamento.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Nota de aplicação
+|Caso o SIGAD utilize um identificador como o __handle__, a localização estará implícita no identificador e não será necessário registrá-la novamente. +
+Esse metadado deve ser registrado de forma estruturada, em dois subelementos, conforme a seguir: +
+earq.componente.localizacaoTipo +
+earq.componente.localizacaoValor
+
+|Exemplos
+|__earq.componente.localizacaoTipo: URI__ +
+__earq.componente.localizacaoValor: https://www.gov.br/conarq/pt-br__ +
+__earq.componente.localizacaoTipo: NTFS__ +
+__earq.componente.localizacaoValor: C:\MyDocuments\Textos\Preservacao_digital__
+
+|Regra de preenchimento
+|De forma geral, a localização deve ser preenchida automaticamente pelo SIGAD.
+
+|Requisito
+|7.1.7
+
+|Equivalência
+|Premis:contentLocationType +
+Premis:contentLocationValue
+
+|===
+--
+====
+
+[[p186]]
+== 5.9 Medium
+
+[.pt-h]
+[.pg]#p.{nbsp}186# 5.9 Suporte
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Medium
+
+|Label
+|``+earq.componente.suporte+``
+
+|Definition
+|Physical medium on which the digital component is stored.
+
+|Purpose
+|Information about the medium on which the digital component is stored supports the monitoring of the preservation actions needed, such as, for example, media refreshing.
+
+|Obligation
+|F
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|As regards the medium, information should be recorded about the type of medium used and its useful life. +
+Those responsible for digital preservation should manage the obsolescence of storage media. In general, this monitoring is carried out at the level of the storage system, and not specifically for each documentary item or digital component.
+
+|Examples
+|__Magnetic tape, HD, CD-ROM, DVD.__
+
+|Filling rule
+|--
+
+|Requirement
+|7.1.7
+
+|Equivalence
+|Premis:storageMedium
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Suporte
+
+|Rótulo
+|``+earq.componente.suporte+``
+
+|Definição
+|Suporte físico no qual o componente digital está armazenado.
+
+|Objetivo
+|As informações sobre o suporte em que o componente digital está armazenado apoiam o monitoramento das ações de preservação necessárias, como, por exemplo, a atualização de suporte.
+
+|Obrigatoriedade
+|F
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Quanto ao suporte, devem ser registradas informações a respeito do tipo de suporte utilizado e sua vida útil. +
+Os responsáveis pela preservação digital devem gerenciar a obsolescência das mídias de armazenamento. Em geral, esse monitoramento é realizado no nível do sistema de armazenamento, e não especificamente para cada item documental ou componente digital.
+
+|Exemplos
+|__Fita magnética, HD, CD-ROM, DVD.__
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|7.1.7
+
+|Equivalência
+|Premis:storageMedium
+
+|===
+--
+====
+
+[[p187]]
+== 5.10 Software dependency
+
+[.pt-h]
+[.pg]#p.{nbsp}187# 5.10 Dependência de __software__
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Software dependency
+
+|Label
+|``+earq.componente.sw+``
+
+|Definition
+|Information about the software environment needed to present and/or use the digital components, including the application and the operating system.
+
+|Purpose
+|To make known the software environment needed to use the resource.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Application note
+|This metadata element should be recorded in a structured way, in four sub-elements, as follows: +
+earq.componente.swNome +
+earq.componente. swVersao +
+earq.componente.swTipo +
+earq.componente.swDocumentacao
+
+|Examples
+|__earq.componente.swNome: Windows__ +
+__earq.componente.swVersao: XP__ +
+__earq.componente.swTipo: operating system__ +
+__earq.componente.swDocumentacao: system manual__ +
+__earq.componente.swNome: Word__ +
+__earq.componente.swVersao: 7__ +
+__earq.componente.swTipo: application/viewer__
+
+|Filling rule
+|Where there is no formal version of the software, the year in which it was released may be given. +
+Suggested values for software type: operating system, application/viewer, driver, library. +
+As regards documentation, a persistent identifier may be given that points to documentation of the software, inside or outside the SIGAD.
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:swName +
+Premis:swVersion +
+Premis:swType +
+Premis:swOtherInformation
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Dependência de __software__
+
+|Rótulo
+|``+earq.componente.sw+``
+
+|Definição
+|Informações sobre o ambiente de __software__ necessário para apresentar e/ou usar os componentes digitais, incluindo a aplicação e o sistema operacional.
+
+|Objetivo
+|Dar conhecimento do ambiente de __software__ necessário para uso do recurso.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Nota de aplicação
+|Esse metadado deve ser registrado de forma estruturada, em quatro subelementos, conforme a seguir: +
+earq.componente.swNome +
+earq.componente. swVersao +
+earq.componente.swTipo +
+earq.componente.swDocumentacao
+
+|Exemplos
+|__earq.componente.swNome: Windows__ +
+__earq.componente.swVersao: XP__ +
+__earq.componente.swTipo: sistema operacional__ +
+__earq.componente.swDocumentacao: manual do sistema__ +
+__earq.componente.swNome: Word__ +
+__earq.componente.swVersao: 7__ +
+__earq.componente.swTipo: aplicativo/visualizador__
+
+|Regra de preenchimento
+|No caso de não haver uma versão formal do __software__, pode se indicar o ano em que foi lançado. +
+Valores sugeridos para tipo de __software__: sistema operacional, aplicativo/visualizador, __driver__, biblioteca. +
+Com relação à documentação, pode se indicar um identificador persistente que aponte para documentação do __software__, dentro ou fora do SIGAD.
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:swName +
+Premis:swVersion +
+Premis:swType +
+Premis:swOtherInformation
+
+|===
+--
+====
+
+[[p188]]
+== 5.11 Hardware dependency
+
+[.pt-h]
+[.pg]#p.{nbsp}188# 5.11 Dependência de __hardware__
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Hardware dependency
+
+|Label
+|``+earq.componente.hw+``
+
+|Definition
+|Information about the hardware components needed to run the software referred to in __earq.componente.sw__, including peripherals.
+
+|Purpose
+|To make known the hardware environment needed to use the resource.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Application note
+|This metadata element should be recorded in a structured way, in three sub-elements, as follows: +
+earq.componente.hwNome +
+earq.componente.hwTipo +
+earq.componente.hwOutrasInformacoes
+
+|Examples
+|__earq.componente.hwNome: Intel x86__ +
+__earq.componente.hwTipo: processor__ +
+__earq.componente.hwOutrasInformacoes: minimum configuration 60 Mhz__ +
+__earq.componente.hwNome: RAM__ +
+__earq.componente.hwTipo: memory__ +
+__earq.componente.hwOutrasInformacoes: minimum configuration 64 Mb__
+
+|Filling rule
+|The information on the hardware name should record the manufacturer, the model and the version, where relevant. +
+Suggested values for hardware type: processor, memory, input/output devices, storage device. +
+Other information may include the recommended minimum configuration or relevant documentation. As regards documentation, a persistent identifier may be given that points to documentation of the hardware, inside or outside the SIGAD.
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:hwName +
+Premis:hwType +
+Premis:hwOtherInformation
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Dependência de __hardware__
+
+|Rótulo
+|``+earq.componente.hw+``
+
+|Definição
+|Informações sobre os componentes de __hardware__ necessários para operar o __software__ referenciado em __earq.componente.sw__, incluindo periféricos.
+
+|Objetivo
+|Dar conhecimento do ambiente de __hardware__ necessário para uso do recurso.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Nota de aplicação
+|Esse metadado deve ser registrado de forma estruturada, em três subelementos, conforme a seguir: +
+earq.componente.hwNome +
+earq.componente.hwTipo +
+earq.componente.hwOutrasInformacoes
+
+|Exemplos
+|__earq.componente.hwNome: Intel x86__ +
+__earq.componente.hwTipo: processador__ +
+__earq.componente.hwOutrasInformacoes: configuração mínima 60 Mhz__ +
+__earq.componente.hwNome: RAM__ +
+__earq.componente.hwTipo: memória__ +
+__earq.componente.hwOutrasInformacoes: configuração mínima 64 Mb__
+
+|Regra de preenchimento
+|Na informação sobre o nome do __hardware__, deve se registrar o fabricante, o modelo e a versão, quando pertinente. +
+Valores sugeridos para tipo de __hardware__: processador, memória, dispositivos de entrada/saída, dispositivo de armazenamento. +
+Outras informações podem incluir a configuração mínima recomendada ou documentação pertinente. Com relação à documentação, pode se indicar um identificador persistente que aponte para documentação do __hardware__, dentro ou fora do SIGAD.
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:hwName +
+Premis:hwType +
+Premis:hwOtherInformation
+
+|===
+--
+====
+
+[[p189]]
+== 5.12 Other dependencies
+
+[.pt-h]
+[.pg]#p.{nbsp}189# 5.12 Outras dependências
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Other dependencies
+
+|Label
+|``+earq.componente.outrasDependencias+``
+
+|Definition
+|Information about dependencies other than software and hardware that are needed to present or use the documents (for example, DTD, XML Schema, fonts, style sheet).
+
+|Purpose
+|To give information about other types of dependency, besides software and hardware, needed to use the resource.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Application note
+|This metadata element should be recorded in a structured way, in two sub-elements, as follows: +
+earq.componente.outrasDependenciasTipo +
+earq.componente.outrasDependenciasId +
+In some cases the identifier of the resource already makes the type of component needed evident.
+
+|Examples
+|__earq.componente.outrasDependenciasTipo: URI__ +
+__earq.componente.outrasDependenciasId: http://www.arquivonacional.gov.br/XYZ/DTD/ojns.dtd__
+
+|Filling rule
+|--
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:dependencyName +
+Premis:dependencyIdentifierType +
+Premis:dependencyIdentifierValue
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Outras dependências
+
+|Rótulo
+|``+earq.componente.outrasDependencias+``
+
+|Definição
+|Informações sobre outras dependências, que não sejam as de __software__ e __hardware__, necessárias para apresentar ou usar os documentos (por exemplo, DTD, XML Schema, fontes, folha de estilo).
+
+|Objetivo
+|Dar informação sobre outros tipos de dependências, além de __software__ e __hardware__, necessárias para uso do recurso.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Nota de aplicação
+|Esse metadado deve ser registrado de forma estruturada, em dois subelementos, conforme a seguir: +
+earq.componente.outrasDependenciasTipo +
+earq.componente.outrasDependenciasId +
+Em alguns casos o identificador do recurso já torna evidente o tipo do componente necessário.
+
+|Exemplos
+|__earq.componente.outrasDependenciasTipo: URI__ +
+__earq.componente.outrasDependenciasId: http://www.arquivonacional.gov.br/XYZ/DTD/ojns.dtd__
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:dependencyName +
+Premis:dependencyIdentifierType +
+Premis:dependencyIdentifierValue
+
+|===
+--
+====
+
+[[p190]]
+== 5.13 Relationship with other digital components
+
+[.pt-h]
+[.pg]#p.{nbsp}190# 5.13 Relação com outros componentes digitais
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Relationship
+
+|Label
+|``+earq.componente.relacao+``
+
+|Definition
+|Record of the relationships of a digital component with other digital components.
+
+|Purpose
+|To make explicit the relationship between digital components so that the documents can be processed and accessed. +
+Some documents are made up of several related digital components. These relationships are structural.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Application note
+|Structural relationships are essential for presenting the document to the user. +
+The following information should be recorded for each relationship: identification of the related objects, type of relationship (for example, is part of). +
+Institutions should establish the most relevant types of relationship, which should be controlled in the metadata. These relationships may be expressed in the following ways: +
+• __has part, is part of__ (expresses structural relationships); +
+• __has source__ (a digital component is a version of another component, created by a transformation), __is source of__ (a component derived from another component by a transformation process).
+
+|Examples
+|__“relat_2009.pdf” is source of “relat_2009.zip”__
+
+|Filling rule
+|--
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis:relationshiptype +
+Premis:relationshipSubType +
+Premis:relatedObjectIdentifier
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Relação
+
+|Rótulo
+|``+earq.componente.relacao+``
+
+|Definição
+|Registro das relações de um componente digital com outros componentes digitais.
+
+|Objetivo
+|Tornar explícito o relacionamento entre componentes digitais para possibilitar o processamento e acesso aos documentos. +
+Alguns documentos são formados por diversos componentes digitais relacionados. Estas relações são estruturais.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Nota de aplicação
+|As relações estruturais são fundamentais para apresentar o documento ao usuário. +
+Devem ser registradas as seguintes informações para cada relacionamento: identificação dos objetos relacionados, tipo da relação (por exemplo, é parte de). +
+As instituições devem estabelecer os tipos de relacionamentos mais relevantes, que deverão ser controlados nos metadados. Estas relações podem ser expressas das seguintes formas: +
+• __tem parte de, é parte de__ (expressa as relações estruturais); +
+• __tem fonte de__ (um componente digital é uma versão de outro componente, criado por uma transformação), __é fonte de__ (um componente derivado de outro componente por um processo de transformação).
+
+|Exemplos
+|__“relat_2009.pdf” é fonte de “relat_2009.zip”__
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis:relationshiptype +
+Premis:relationshipSubType +
+Premis:relatedObjectIdentifier
+
+|===
+--
+====
+
+[[p191]]
+== 5.14 Fixity
+
+[.pt-h]
+[.pg]#p.{nbsp}191# 5.14 Fixidade
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Fixity
+
+|Label
+|``+earq.componente.fixidade+``
+
+|Definition
+|Information used to verify whether the digital component has undergone undocumented changes.
+
+|Purpose
+|To verify whether the digital component has been altered in an undocumented or unauthorised way, compromising its authenticity.
+
+|Obligation
+|O
+
+|Repeatability
+|Not repeatable
+
+|Application note
+|This element records information on the hash codefootnote:[Note that the terms “hash code” and “checksum” are commonly used interchangeably. However, the term “checksum” is more correctly used for the product of a cyclical redundancy check (CRC), whereas the term “hash code” refers to the result of a cryptographic hash function, which is what is meant here.] of the digital component, and on how it was generated, so as to allow fixity to be checked in the future. This element does not refer to the fixity check itself, which should be recorded in the corresponding event. +
+To carry out a fixity check, a hash code should have been generated and stored beforehand, to be compared with another one generated later. If the codes match, the object has not been altered in that interval of time. +
+This metadata element should be recorded in a structured way, in three sub-elements, as follows: +
+earq.componente.fixidadeAlgoritimo +
+earq.componente.fixidadeCodigoHash +
+earq.componente.fixidadeOriginador +
+Originator refers to the agent that calculated the stored hash code, which may have been calculated by the SIGAD itself or sent together with the document.
+
+|Examples
+|__earq.componente.fixidadeAlgoritimo: MD5__ +
+__earq.componente.fixidadeCodigoHash:__ +
+__da4f2ebd436f1cf88e5a39b3a257edf4a22be3c955ac49da2e2__ +
+__earq.componente.fixidadeOriginador: MDS__
+
+|Filling rule
+|Calculated and stored automatically by the SIGAD. +
+Controlled forms are recommended for designating the algorithm used to generate the hash code, preferably the table suggested in the PREMIS Data Dictionary.footnote:[List controlled by the Library of Congress, suggested in the PREMIS Data Dictionary. Available at: http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions.html. Accessed: 24 Jan. 2020.] +
+The originator should be represented by an identifier of the agent that carried out the hash calculation. If the originator is an agent known to the SIGAD, the agent’s Id may be used.
+
+|Requirement
+|See chapter 8 (Preservation)
+
+|Equivalence
+|Premis: messageDigestAlgorithm +
+Premis: messageDigest +
+Premis: messageDigestOriginator
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Fixidade
+
+|Rótulo
+|``+earq.componente.fixidade+``
+
+|Definição
+|Informações utilizadas para verificar se o componente digital sofreu mudanças não documentadas.
+
+|Objetivo
+|Verificar se o componente digital foi alterado de forma não documentada ou não autorizada, comprometendo sua autenticidade.
+
+|Obrigatoriedade
+|O
+
+|Repetibilidade
+|Não repetível
+
+|Nota de aplicação
+|Esse elemento registra informações do código __hash__^[68]^ do componente digital, e de como este foi gerado, de forma a permitir a verificação da fixidade no futuro. Esse elemento não se refere à verificação da fixidade, que deve ser registrada no evento correspondente. +
+Para se realizar a verificação da fixidade, um código __hash__ deve ser previamente gerado e armazenado, para ser comparado a outro gerado posteriormente. Se os códigos coincidirem, significa que o objeto não foi alterado nesse intervalo de tempo. +
+Esse metadado deve ser registrado de forma estruturada, em três subelementos, conforme a seguir: +
+earq.componente.fixidadeAlgoritimo +
+earq.componente.fixidadeCodigoHash +
+earq.componente.fixidadeOriginador +
+Originador refere-se ao agente que fez o cálculo do código __hash__ armazenado, que pode ser calculado pelo próprio SIGAD ou ter sido enviado junto com o documento.
+
+|Exemplos
+|__earq.componente.fixidadeAlgoritimo: MD5__ +
+__earq.componente.fixidadeCodigoHash:__ +
+__da4f2ebd436f1cf88e5a39b3a257edf4a22be3c955ac49da2e2__ +
+__earq.componente.fixidadeOriginador: MDS__
+
+|Regra de preenchimento
+|Calculado e armazenado automaticamente pelo SIGAD. +
+Recomenda-se o uso de formas controladas para a designação do algoritmo usado para gerar o código __hash__, preferencialmente a tabela sugerida no PREMIS Data Dictionary.^[69]^ +
+O originador deve ser representado por um identificador do agente que realizou o cálculo __hash__. Caso o originador seja um agente conhecido do SIGAD, pode se usar o Id do agente.
+
+|Requisito
+|Ver capítulo 8 (Preservação)
+
+|Equivalência
+|Premis: messageDigestAlgorithm +
+Premis: messageDigest +
+Premis: messageDigestOriginator
+
+|===
+
+[.fn-pt]
+^[68]^ Note que os termos “código hash” e “checksum” são comumente usados de forma intercambiável. No entanto, o termo “checksum” é mais corretamente utilizado para o produto de uma verificação de redundância cíclica (__cyclical redundancy check__ - CRC), enquanto o termo “código hash” se refere ao resultado de uma função de __hash__ criptográfica, que é ao que aqui se refere.
+[.fn-pt]
+^[69]^ Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions.html. Acesso em: 24 jan. 2020.
+--
+====
+
+[[p192]]
+== 5.15 Digital signature
+
+[.pt-h]
+[.pg]#p.{nbsp}192# 5.15 Assinatura digital
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Digital signature
+
+|Label
+|``+earq.componente.assinatura+``
+
+|Definition
+|Information about the digital signature applied to the digital components.
+
+|Purpose
+|Used to authenticate who signed the digital component and/or the information it contains. Also used to store the information related to that signature so as to support later validations.
+
+|Obligation
+|OA
+
+|Repeatability
+|Repeatable
+
+|Application note
+|This metadata element should be recorded in a structured way, in six sub-elements, as follows: +
+earq.componente.assinaturaCodificacao +
+earq.signatario +
+earq.componente.assinaturaMetodo +
+earq.componente.assinaturaValor +
+earq.componente.assinaturaRegrasValidacao +
+earq.componente.assinaturaChave +
+Information on the encoding used is essential for correctly interpreting the signature value and the key. +
+The signer is the individual, institution or authority responsible for generating the signature. +
+Method refers to the algorithms used to encrypt and to calculate the hash when generating the digital signature. +
+Validation rules are the operations that should be carried out to validate the digital signature. +
+Key refers to the signer’s public key needed to validate the signature.
+
+|Examples
+|__earq.componente.assinaturaCodificacao: Base64__ +
+__earq.signatario: Ministério da Saúde__ +
+__earq.componente.assinaturaMetodo: DSA-SHAI__ +
+__earq.componente.assinaturaValor:__ +
+__da4f2ebd436f1cf88e5a39b3a257edf4a22be3c955ac49__
+
+|Filling rule
+|Calculated and stored automatically by the SIGAD. +
+Controlled forms are recommended for designating the encoding, preferably the table suggested in the PREMIS Data Dictionary.footnote:[List controlled by the Library of Congress, suggested in the PREMIS Data Dictionary. Available at: http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions.html. Accessed: 24 Jan. 2020.] +
+If the signer is an agent known to the SIGAD, the agent’s Id may be used. +
+Controlled forms are recommended for designating the method, preferably the table suggested in the PREMIS Data Dictionary.footnote:[List controlled by the Library of Congress, suggested in the PREMIS Data Dictionary. Available at: http://id.loc.gov/vocabulary/preservation/signatureMethod.html. Accessed: 24 Jan. 2020.] +
+The validation rules may include information such as: the canonicalisation method used before calculating the message digest, or whether the object was normalised before signing. This metadata element may point to a file documenting these rules.
+
+|Requirement
+|7.5.4 / 7.5.5
+
+|Equivalence
+|Premis: signatureEncoding +
+Premis: signer +
+Premis: signatureMethod +
+Premis: signatureValue +
+Premis: signatureValidationRules +
+Premis: keyInformation
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Assinatura digital
+
+|Rótulo
+|``+earq.componente.assinatura+``
+
+|Definição
+|Informações sobre a assinatura digital aplicada aos componentes digitais.
+
+|Objetivo
+|Usada para autenticar quem assinou o componente digital e/ou a informação contida nele. Também é usado para armazenar as informações relacionadas a essa assinatura de forma a apoiar validações posteriores.
+
+|Obrigatoriedade
+|OA
+
+|Repetibilidade
+|Repetível
+
+|Nota de aplicação
+|Esse metadado deve ser registrado de forma estruturada, em seis subelementos, conforme a seguir: +
+earq.componente.assinaturaCodificacao +
+earq.signatario +
+earq.componente.assinaturaMetodo +
+earq.componente.assinaturaValor +
+earq.componente.assinaturaRegrasValidacao +
+earq.componente.assinaturaChave +
+A informação da codificação utilizada é essencial para se interpretar corretamente o valor da assinatura e a chave. +
+O signatário é o indivíduo, instituição ou autoridade responsável por gerar a assinatura. +
+Método refere-se aos algoritmos utilizados para criptografar e calcular o __hash__ na geração da assinatura digital. +
+Regras de validação são as operações que devem ser realizadas para validar a assinatura digital. +
+Chave refere-se à chave pública do signatário necessária para validar a assinatura.
+
+|Exemplos
+|__earq.componente.assinaturaCodificacao: Base64__ +
+__earq.signatario: Ministério da Saúde__ +
+__earq.componente.assinaturaMetodo: DSA-SHAI__ +
+__earq.componente.assinaturaValor:__ +
+__da4f2ebd436f1cf88e5a39b3a257edf4a22be3c955ac49__
+
+|Regra de preenchimento
+|Calculado e armazenado automaticamente pelo SIGAD. +
+Recomenda-se o uso de formas controladas para a designação da codificação, preferencialmente a tabela sugerida no PREMIS Data Dictionary.^[70]^ +
+Caso o signatário seja um agente conhecido do SIGAD, pode se usar o Id do agente. +
+Recomenda-se o uso de formas controladas para a designação do método, preferencialmente a tabela sugerida no PREMIS Data Dictionary.^[71]^ +
+As regras de validação podem incluir informações tais como: o método de canonização usado antes de calcular o resumo da mensagem ou se o objeto foi normalizado antes de assinar. Esse metadado pode apontar para um arquivo com a documentação dessas regras.
+
+|Requisito
+|7.5.4 / 7.5.5
+
+|Equivalência
+|Premis: signatureEncoding +
+Premis: signer +
+Premis: signatureMethod +
+Premis: signatureValue +
+Premis: signatureValidationRules +
+Premis: keyInformation
+
+|===
+
+[.fn-pt]
+^[70]^ Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions.html. Acesso em: 24 jan. 2020.
+[.fn-pt]
+^[71]^ Lista controlada pela Library of Congress, sugerida no PREMIS Data Dictionary. Disponível em: http://id.loc.gov/vocabulary/preservation/signatureMethod.html. Acesso em: 24 jan. 2020.
+--
+====

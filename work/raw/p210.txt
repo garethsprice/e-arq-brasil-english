@@ -1,0 +1,55 @@
+                                                                       e-Arq Brasil     210
+
+
+
+
+Esquema de metadados
+     Plano lógico que mostra as relações entre os elementos de metadados, através do estabe-
+     lecimento de regras para a utilização e gestão de metadados, especificamente no que diz
+     respeito à semântica, à sintaxe e à obrigatoriedade do uso. (I) Metadata Schema.
+     Ver também: Esquema de codificação de metadados, Metadados.
+
+Exportação
+     Processo de transferência de dados de um sistema informatizado para outro, podendo ha-
+     ver uma conversão.
+     Ver também: Conversão de formato.
+
+Fidedignidade
+     Ver Confiabilidade.
+
+Fixidade
+     Integridade da cadeia de bits que constituem um componente digital. (I) Fixity.
+     Ver também: Fixidez, Forma fixa.
+
+Fixidez
+     Qualidade de um documento que assegura a forma fixa e o conteúdo estável. (I) Fixity.
+     Ver também: Conteúdo estável, Documento arquivístico, Documento arquivístico digital,
+     Fixidade, Forma fixa, Forma documental.
+
+Forma documental
+     Regras de representação de acordo com as quais o conteúdo de um documento arquivísti-
+     co, seu contexto administrativo e documental, e sua autoridade são comunicados. A forma
+     documental possui elementos intrínsecos e extrínsecos. (INTERPARES 3 PROJECT, 2011),
+     (I) Documentary Form.
+     Ver também: Documento arquivístico, Elemento extrínseco, Elemento intrínseco, Fixidez.
+
+Forma fixa
+     Característica de um documento arquivístico que assegura que sua aparência ou apresen-
+     tação documental permanece a mesma cada vez que o documento é manifestado (UNIVER-
+     SIDADE FEDERAL DA FRONTEIRA DO SUL, 2020).
+     Ver também: Conteúdo estável, Fixidade, Fixidez.
+
+Formato aberto de arquivo
+     Quando as especificações do formato de arquivo são públicas. Exemplo: XML, HTML, ODF,
+     RTF, TXT e PNG.
+     Ver também: Formato fechado de arquivo, Formato de arquivo, Formato não proprietário
+     de arquivo, Formato padronizado de arquivo, Formato proprietário de arquivo.
+
+Formato de arquivo
+     Especificação de regras e padrões descritos formalmente para a interpretação dos bits
+     constituintes de um arquivo digital. Pode ser: aberto, fechado, proprietário, não proprietá-
+     rio e/ou padronizado. (I) Format, (F) Format, (E) Formato.
+     Ver também: Conversão de formato, Formato aberto de arquivo, Formato fechado de ar-
+     quivo, Formato não proprietário de arquivo, Formato padronizado de arquivo, Formato
+     proprietário de arquivo, Normalização de formato.
+

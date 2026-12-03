@@ -1,0 +1,64 @@
+                                                                                e-Arq Brasil     95
+
+
+
+
+7.12. 	
+      Alterar, apagar e truncar documentos arquivísticos digitais
+
+Os documentos arquivísticos completos não podem, em regra, ser alterados e eliminados, exce-
+to no término do seu ciclo de vida num SIGAD. No entanto, os administradores podem precisar
+apagar documentos arquivísticos para corrigir erros de usuário (p. ex., declarar documentos de
+arquivo no dossiê/processo errado) ou para cumprir requisitos jurídicos no âmbito da legislação
+sobre proteção de dados. A ação de eliminar pode ter um dos significados a seguir:
+
+• eliminação definitiva;
+
+• retenção, acompanhada de anotação nos metadados do documento arquivístico, informando
+  que ele não está mais sob o controle da gestão de documentos arquivísticos.
+
+A capacidade de apagar documentos tem que ser, rigorosamente, controlada para proteger a
+integridade dos documentos arquivísticos. Todas as informações referentes a essa ação têm que
+ser registradas na trilha de auditoria, e elementos indicativos da existência dos documentos ar-
+quivísticos apagados têm que permanecer nos dossiês afetados.
+
+Às vezes, os administradores têm necessidade de publicar ou disponibilizar documentos arqui-
+vísticos que contêm informações sigilosas (seja em consequência de legislação sobre proteção
+de dados, seja por questões de segurança ou segredo comercial etc.). Por esse motivo, aos ad-
+ministradores têm que ser dada a possibilidade de retirar a informação sensível, sem afetar o
+documento arquivístico correspondente. Esse processo é chamado de corte, e o SIGAD armazena
+o documento original e a cópia truncada (produto do corte).
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 7.12.1        Um SIGAD tem que permitir, a um administrador autorizado, anular a operação           O
+               em caso de erro do usuário ou do sistema.
+               Anular uma operação não significa apagar um documento arquivístico captu-
+               rado pelo SIGAD.
+               A anulação da eliminação definitiva de documentos, por ser irreversível, não
+               é possível.
+
+ 7.12.2        É altamente desejável que um SIGAD, para evitar erros irrecuperáveis, iniba          AD
+               a eliminação (permanente ou lógica) de grupos ou lotes de documentos fora do
+               processo regular de eliminação previsto na tabela de temporalidade e destinação
+               de documentos.
+
+ 7.12.3        Em situações excepcionais, o administrador tem que ser autorizado a apagar ou         O
+               corrigir dossiês/processos, volumes e documentos. Nesse caso, um SIGAD tem que:
+               • registrar integralmente a ação de apagar ou corrigir na trilha de auditoria;
+               • produzir um relatório de anomalias para o administrador;
+               • eliminar todo o conteúdo de um dossiê/processo ou volume, quando forem
+                 eliminados;
+               • garantir que nenhum documento seja eliminado se tal ação resultar na alte-
+                 ração de outro documento arquivístico;
+               • informar o administrador sobre a existência de ligação entre um dossiê/pro-
+                 cesso ou documento prestes a ser apagado e qualquer outro dossiê/processo
+                 ou documento, solicitando confirmação antes de concluir a operação;
+               • manter a integridade total do metadado, a qualquer momento.
+
+ 7.12.4        Em caso de erro na inserção de metadados, o administrador terá que corrigi-           O
+               -lo, e o SIGAD tem que registrar essa ação na trilha de auditoria.
+

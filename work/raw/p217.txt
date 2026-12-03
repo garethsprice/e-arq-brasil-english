@@ -1,0 +1,56 @@
+                                                                         e-Arq Brasil     217
+
+
+
+
+Restrição de acesso
+     Denominação genérica para as diversas possibilidades de categorização de restrição de
+     acesso às quais pode estar vinculado um documento.
+     Nota: podem ser graus (reservado, secreto e ultrassecreto) e em fase preparatória, cujo
+     uso é restrito aos órgãos públicos, mas podem ser ainda, dentre outras previstas em legis-
+     lação, sigilo quanto a informações pessoais, sigilo bancário, sigilo fiscal, segredo de justiça,
+     sigilo telefônico, sigilo industrial etc.
+     Ver também: Acesso, Classificação de segurança.
+
+SIGAD
+     Ver Sistema Informatizado de Gestão Arquivística de Documentos.
+
+Sistema de armazenamento
+     Solução tecnológica de hardware e software utilizada para armazenar dados.
+     Ver também: Armazenamento (Documento digital).
+
+Sistema de gestão arquivística de documentos
+     Conjunto de procedimentos e operações técnicas cuja interação permite a eficiência e a
+     eficácia da gestão arquivística de documentos.
+     Ver também: Gestão arquivística de documentos, Sistema de informação, Sistema Infor-
+     matizado de Gestão Arquivística de Documentos.
+
+Sistema de informação
+     Conjunto organizado, não necessariamente informatizado, de políticas, procedimentos,
+     pessoas, equipamentos e programas computacionais que produzem, processam, armaze-
+     nam e provêm acesso à informação. (I) Information System.
+     Ver também: Recuperação da informação, Sistema de negócio, Sistema de gestão arqui-
+     vística de documentos.
+
+Sistema de negócio
+     É um sistema informatizado projetado e construído para atender a processo específico da
+     organização. Exemplo: sistemas de recursos humanos, atividades financeiras, acadêmicos,
+     prontuários e informação geográfica.
+     Ver também: Sistema de informação, Sistema informatizado.
+
+Sistema de storage
+     Ver: Sistema de armazenamento.
+
+Sistema Gerenciador de Banco de Dados (SGBD)
+     Software que implementa o banco de dados e permite a realização de operações de ma-
+     nipulação de dados (inclusão, alteração, exclusão, consulta) e administrativas (gestão de
+     usuários, cópia e restauração de dados, alterações no modelo de dados).
+     Ver também: Banco de dados (ambiente computacional), Base de dados, Programa de
+     computador.
+
+Sistema informatizado
+     Sistema que apoia o acesso e a gestão de dados, informação e/ou documentos em um
+     sistema computacional.
+     Ver também: Sistema de negócio, Sistema Informatizado de Gestão Arquivística de Docu-
+     mentos.
+

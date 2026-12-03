@@ -1,0 +1,67 @@
+                                                                        e-Arq Brasil     112
+
+
+
+
+Metodologia
+
+A especificação deste esquema de metadados envolveu quatro etapas:
+
+• identificação dos metadados referidos no e-ARQ Brasil;
+
+• complementação dos metadados a partir de normas e referências bibliográficas das áreas de
+  arquivologia e diplomática;
+
+• confronto do levantamento inicial com esquemas, normas e padrões de metadados semelhan-
+  tes, nacionais e internacionais;
+
+• análise, definição e aprovação do esquema.
+
+O levantamento inicial teve como ponto de partida a identificação dos metadados referidos no
+próprio e-ARQ Brasil, em especial na descrição das etapas da gestão arquivística, constante da
+Parte I, e nos requisitos funcionais e não funcionais do SIGAD, da Parte II. Esse levantamento
+limitou-se aos aspectos funcionais de organização de documentos arquivísticos (plano de clas-
+sificação e manutenção dos documentos); tramitação e fluxo de trabalho; captura; avaliação e
+destinação de documentos; pesquisa, localização e apresentação de documentos; segurança;
+armazenamento; preservação; e funções administrativas.
+
+Pesquisas feitas em normas brasileiras que regulamentam serviços de protocolo permitiram com-
+plementar a definição de elementos relacionados à identificação e ao gerenciamento de processos
+e dossiês. Referências bibliográficas das áreas de arquivologia e diplomática forneceram subsídios
+para a identificação e descrição de elementos de metadados, tais como redator, originador, interes-
+sado, juntada etc. Na revisão desta segunda versão, foram consultadas as seguintes referências:
+
+• Dicionário brasileiro de terminologia arquivística, Arquivo Nacional, 2005;
+
+• Dicionário de terminologia arquivística, Associação dos Arquivistas Brasileiros – Núcleo Regio-
+  nal de São Paulo, 1996;
+
+• Manual de gestão de processos e de expedientes no âmbito da Universidade Estadual de Cam-
+  pinas, Universidade Estadual de Campinas;
+
+• Portaria interministerial MJ/MP n. 1.677, de 7 de outubro de 2015, que define os procedimen-
+  tos gerais para o desenvolvimento das atividades de protocolo no âmbito dos órgãos e entida-
+  des da administração pública federal;
+
+• Requisitos para apoiar a presunção de autenticidade de documentos arquivísticos eletrônicos,
+  InterPARES, 2006;
+
+• Norma geral internacional de descrição arquivística – ISAD(G), Conselho Internacional de Ar-
+  quivos, 1999.
+
+Esquemas, normas e padrões nacionais e internacionais foram usados como referência, e aqueles
+voltados para a gestão arquivística de documentos, confrontados, diretamente, com o levanta-
+mento inicial de metadados, a fim de identificar as semelhanças e o oportuno aproveitamento de
+definições. Foram utilizados, principalmente:
+
+• ABNT NBR ISO 23081-1:2019 – Informação e documentação – Processos de gestão de docu-
+  mentos de arquivo – Metadados para documentos de arquivo;
+
+• ISO 15836:2017 – Dublin Core metadata element, set. 2017;
+
+• e-Government metadata standard – e-GMS, United Kingdom, v. 3.0, 2004;
+
+• Metainformação para interoperabilidade de Portugal – MIP, 2006;
+
+• Model requirements for the management of electronic records – MoReq 2, 2007;
+

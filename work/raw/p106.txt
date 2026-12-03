@@ -1,0 +1,57 @@
+                                                                                e-Arq Brasil     106
+
+
+
+
+Referência   Requisito                                                                          Obrig.
+
+
+12.1.7       É altamente desejável que um SIGAD empregue um conjunto simples e con-                AD
+             sistente de regras de interface, privilegiando a facilidade de aprendizado das
+             operações pelos seus usuários.
+             O uso de um conjunto de regras em conformidade com o ambiente operacional
+             em que o SIGAD será executado permite que ele apresente menus, comandos
+             e outras facilidades consistentes em toda a aplicação.
+             Essas regras de interface, quando compatíveis com outras aplicações principais
+             já instaladas, levam à padronização da terminologia utilizada para funções, ró-
+             tulos e ações no sistema.
+
+12.1.8       É altamente desejável que a interface de visualização dos documentos arqui-           AD
+             vísticos forneça o recurso de arrastar e soltar, se for apropriado no ambiente
+             operacional do SIGAD.
+
+12.1.9       É altamente desejável que o SIGAD permita que sua estrutura de classes e              AD
+             dossiês/processos possa ser visualizada em diferentes formas de apresentação.
+
+12.1.10      É altamente desejável que o usuário possa personalizar a interface gráfica de um      AD
+             SIGAD. A personalização deve incluir, pelo menos, as seguintes possibilidades:
+             • conteúdo de menus;
+             • formatos de tela;
+             • utilização de teclas de função;
+             • alteração de cor, fonte e tamanho de letra em telas e janelas;
+             • avisos sonoros.
+
+12.1.11      É altamente desejável que um SIGAD, sempre que utilizar janelas pop-up e              AD
+             barras de ferramentas, ofereça ao usuário a possibilidade de configurar e ha-
+             bilitar/desabilitar esse tipo de recurso.
+             Porém, é preciso não infringir a recomendação de uso de um conjunto simples
+             e consistente de regras de interface.
+
+12.1.12      É altamente desejável que, sempre que um SIGAD permitir o uso de janelas,             AD
+             admita sua movimentação, redimensionamento a gravação das modificações
+             da aparência, possibilitando a personalização por perfil de usuário.
+
+12.1.13      É altamente desejável que um SIGAD permita a seleção de avisos sonoros e              AD
+             a personalização de tom e volume, bem como a gravação dessas escolhas no
+             perfil do usuário.
+
+12.1.14      É altamente desejável que um SIGAD permita a gravação de opções default               AD
+             para entrada de dados de configuração, como:
+             • valores de variáveis definidas pelo usuário;
+             • valores iguais aos de um item anterior;
+             • valores que possam ser selecionados em uma lista configurável;
+             • valores derivados do contexto, como data, referência do dossiê/processo,
+               identificador do usuário;
+             • valores predefinidos por um administrador (para campos de metadados
+               como, por exemplo, o nome da organização que está utilizando o sistema).
+

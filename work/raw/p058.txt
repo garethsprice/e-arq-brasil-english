@@ -1,0 +1,56 @@
+                                                                              e-Arq Brasil     58
+
+
+
+
+Referência   Requisito                                                                         Obrig.
+
+
+2.1.14       Um SIGAD tem que garantir a visualização do registro de entrada do documen-           O
+             to no sistema com todos os metadados inseridos automaticamente e os demais
+             a serem atribuídos pelo usuário.
+             Por exemplo, o SIGAD pode atribuir, automaticamente, o número identifica-
+             dor, a data de captura, o título, o originador, e requerer que o usuário preen-
+             cha os demais metadados.
+
+
+2.1.15       Um SIGAD tem que garantir a inserção de outros metadados após a captura.              O
+             Por exemplo, data e hora de alteração e mudança de suporte.
+
+
+2.1.16       Sempre que um documento tiver mais de uma versão, o SIGAD tem que per-                O
+             mitir que os usuários selecionem pelo menos uma das seguintes ações:
+             • registrar todas as versões do documento como um só documento arquivístico;
+             • registrar uma única versão do documento como um documento arquivístico;
+             • registrar cada uma das versões do documento, separadamente, como um
+               documento arquivístico.
+             Um SIGAD não deve considerar minutas como versão. Cada versão deve ser
+             dotada de completeza.
+
+2.1.17       É altamente desejável que um SIGAD preste assistência aos usuários no que            AD
+             diz respeito à classificação dos documentos, por meio de algumas ou de todas
+             as ações a seguir:
+             • tornar acessível ao usuário somente o subconjunto do plano de classificação
+               que diz respeito à sua atividade;
+             • indicar as últimas classificações feitas pelo usuário;
+             • indicar dossiês que contenham documentos de arquivo relacionados;
+             • indicar classificações possíveis a partir dos metadados já inseridos, como,
+               por exemplo, o título;
+             • indicar classificações possíveis a partir do conteúdo do documento.
+
+2.1.18       É altamente desejável que um SIGAD permita que um usuário transmita docu-            AD
+             mentos a outro usuário para completar o processo de captura, caso os proce-
+             dimentos dessa captura sejam distribuídos entre vários usuários.
+
+
+2.1.19       No caso de documentos constituídos por mais de um componente digital, o               O
+             SIGAD tem que:
+             • tratar o documento como uma unidade indivisível, assegurando a relação
+               entre os componentes digitais;
+             • preservar a integridade do documento, mantendo a relação entre os com-
+               ponentes digitais;
+             • garantir a integridade do documento quando de sua recuperação, visualização
+               e gestão posteriores;
+             • gerenciar a destinação de todos os componentes digitais que compõem o
+               documento como uma unidade indivisível.
+

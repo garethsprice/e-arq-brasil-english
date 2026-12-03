@@ -1,0 +1,66 @@
+                                                                             e-Arq Brasil     55
+
+
+
+
+1.3. 	
+     Classificação e metadados das unidades de arquivamento
+
+Os requisitos desta seção referem-se à formação, classificação e reclassificação das unidades de
+arquivamento (dossiês/processos) e à associação de metadados.
+
+
+
+ Referência   Requisito                                                                       Obrig.
+
+
+ 1.3.1        Um SIGAD tem que permitir a classificação das unidades de arquivamento              O
+              somente nas classes autorizadas.
+              Ver requisito 1.1.12
+
+ 1.3.2        Um SIGAD tem que permitir a classificação de um número ilimitado de unida-          O
+              des de arquivamento dentro de uma classe.
+
+ 1.3.3        Um SIGAD tem que utilizar o termo completo da classe para identificar uma           O
+              unidade de arquivamento, tal como especificado no requisito 1.1.13.
+
+ 1.3.4        Um SIGAD tem que permitir a associação de metadados às unidades de arqui-           O
+              vamento e deve restringir a inclusão e alteração desses metadados a usuários
+              autorizados.
+              A alteração de metadado só deve ser realizada para correção de erro.
+
+ 1.3.5        Um SIGAD tem que associar os metadados das unidades de arquivamento                 O
+              conforme estabelecido no padrão de metadados.
+
+ 1.3.6        Um SIGAD tem que permitir que uma nova unidade de arquivamento herde, da            O
+              classe em que foi classificada, alguns metadados predefinidos.
+              Exemplos desta herança são prazos de guarda previstos na tabela de tempo-
+              ralidade e destinação e restrição de acesso.
+
+ 1.3.7        Um SIGAD tem que relacionar os metadados herdados de forma que uma                  O
+              alteração no metadado de uma classe seja automaticamente incorporada à
+              unidade de arquivamento que herdou esse metadado.
+
+ 1.3.8        Um SIGAD pode permitir a alteração conjunta de um determinado metadado               F
+              em um grupo de unidades de arquivamento previamente selecionado.
+
+ 1.3.9        Um SIGAD tem que permitir que uma unidade de arquivamento e seus res-               O
+              pectivos volumes e/ou documentos sejam reclassificados por um usuário au-
+              torizado e que todos os documentos já inseridos permaneçam nas unidades
+              de arquivamento e nos volumes que estão sendo transferidos, mantendo a
+              relação entre documentos, volumes e unidades de arquivamento.
+
+ 1.3.10       Quando uma unidade de arquivamento ou documento é reclassificado, é alta-          AD
+              mente desejável que um SIGAD mantenha o registro de suas posições anterio-
+              res à reclassificação, de forma a manter um histórico.
+
+ 1.3.11       Quando uma unidade de arquivamento ou documento é reclassificado, é al-            AD
+              tamente desejável que um SIGAD permita que o administrador introduza as
+              razões para a reclassificação.
+
+ 1.3.12       Um SIGAD pode permitir que os usuários criem referências cruzadas para unida-        F
+              des de arquivamento afins.
+
+ 1.3.13       Um SIGAD tem que associar, automaticamente, ao dossiê/processo o prazo e a          O
+              destinação previstos na classe em que o documento foi inserido.
+

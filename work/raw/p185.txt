@@ -1,0 +1,56 @@
+                                                                           e-Arq Brasil     185
+
+
+
+
+5.8. 	
+     Localização
+
+
+
+ Designação        Localização
+
+
+ Rótulo            earq.componente.localizacao
+
+
+ Definição         Informações sobre a localização do componente digital.
+
+
+                   As informações sobre localização são necessárias para encontrar o componente
+ Objetivo
+                   digital no sistema de armazenamento.
+
+
+ Obrigatoriedade                                          OA
+
+
+ Repetibilidade                                        Repetível
+
+
+                   Caso o SIGAD utilize um identificador como o handle, a localização estará implícita
+                   no identificador e não será necessário registrá-la novamente.
+
+ Nota de           Esse metadado deve ser registrado de forma estruturada, em dois subelementos,
+ aplicação         conforme a seguir:
+                   earq.componente.localizacaoTipo
+                   earq.componente.localizacaoValor
+
+                   earq.componente.localizacaoTipo: URI
+                   earq.componente.localizacaoValor: https://www.gov.br/conarq/pt-br
+ Exemplos
+                   earq.componente.localizacaoTipo: NTFS
+                   earq.componente.localizacaoValor: C:\MyDocuments\Textos\Preservacao_digital
+
+ Regra de
+                   De forma geral, a localização deve ser preenchida automaticamente pelo SIGAD.
+ preenchimento
+
+
+ Requisito         7.1.7
+
+
+                   Premis:contentLocationType
+ Equivalência
+                   Premis:contentLocationValue
+

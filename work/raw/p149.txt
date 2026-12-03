@@ -1,0 +1,56 @@
+                                                                           e-Arq Brasil     149
+
+
+
+
+1.30. 	
+      Níveis de acesso
+
+
+
+ Designação       Níveis de acesso
+
+
+ Rótulo           earq.nivelDeAcesso
+
+
+                  Indicação dos níveis de acesso ao documento a partir da classificação de sigilo e da
+ Definição
+                  proteção de dados pessoais.
+
+
+ Objetivo         Garantir o acesso somente a pessoas autorizadas.
+
+
+                       Processo/dossiê                  Volume                     Documento
+ Aplica-se a
+                              O                           NA                           O
+
+
+ Repetibilidade             Repetível                      -                        Repetível
+
+
+                  As instituições devem estabelecer as normas para as condições de acesso e indica-
+ Nota de          ção de sigilo, de acordo com seu contexto e com base na legislação.
+ aplicação
+                  Relaciona-se com tabela de classificação de segurança.
+
+                  Ostensivo
+                  Reservado
+                  Secreto
+ Exemplos         Ultrassecreto
+                  Sigilo fiscal
+                  Informação pessoal
+                  Patente
+
+ Regra de         Deve ser informado se o documento é ostensivo ou se possui algum grau de sigilo,
+ preenchimento    indicando o nível de sigilo e demais hipóteses de sigilo.
+
+
+ Requisito        2.1.4 / 7.3.1 / 7.3.2
+
+
+                  Nobrade: 4.1 condições de acesso
+ Equivalência     e-PMG:Direitos.classificacaodoGrauDesigilo (rights.descriptor)
+                  Dublin Core: Direitos (dc.rights)
+

@@ -1,0 +1,69 @@
+                                                                            e-Arq Brasil     32
+
+
+
+
+f.    Projeto do sistema de gestão arquivística de documentos
+
+Consiste em projetar um sistema de gestão arquivística de documentos que incorpore as estraté-
+gias selecionadas no passo anterior, atenda às exigências identificadas e documentadas no passo
+C e corrija quaisquer deficiências identificadas no passo D, redesenhando os procedimentos e os
+sistemas de informação e comunicação existentes e integrando-os ao sistema de gestão arqui-
+vística de documentos.
+
+O projeto de um sistema de gestão arquivística de documentos objetiva:
+
+• planejar mudanças ou adaptações para sistemas informatizados, processos e práticas correntes;
+
+• determinar como incorporar essas mudanças ou adaptações para melhorar a gestão dos docu-
+     mentos arquivísticos no órgão ou entidade;
+
+• adaptar ou adotar soluções tecnológicas, considerando, na medida do possível/o máximo possível,
+     um plano estratégico de evolução que vise minimizar os efeitos da obsolescência tecnológica.
+
+Para alcançar esses objetivos, o projeto de um sistema informatizado de gestão arquivística de
+documentos deve incluir:
+
+• definição de tarefas, responsabilidades e cronograma;
+
+• diagramas representando a arquitetura e os componentes do sistema;
+
+• modelos representando visões diferentes do sistema, tais como processos, fluxos de dados e
+     entidades de dados;
+
+• especificações detalhadas para construir ou adquirir componentes tecnológicos como software
+     e hardware, levando em conta a maturidade de tecnologia e a disponibilidade de suporte téc-
+     nico, considerando que o sistema deve ser modular, evolutivo e expansível;
+
+• plano de segurança da informação (física e lógica) e de contingência, incluindo sistema de ba-
+     ckup, controle de acesso e infraestrutura adequada e segura;
+
+• metodologia e procedimentos de auditoria;
+
+• planos mostrando como o projeto integrará os sistemas e os processos existentes;
+
+• previsão de treinamento de pessoal;
+
+• planos de teste;
+
+• plano de implementação do SIGAD;
+
+• detalhamento das revisões periódicas do projeto, em conformidade com o plano estratégico de
+     evolução e com as mudanças na tecnologia e no mercado.
+
+g. Implementação do sistema de gestão arquivística de documentos
+
+Consiste na execução do projeto por meio de:
+
+• treinamento de pessoal;
+
+• introdução do sistema de gestão arquivística de documentos ou adaptação do já existente;
+
+• integração do sistema de gestão arquivística de documentos com os procedimentos e os siste-
+     mas de informação e comunicação existentes.
+
+A implementação de um sistema de gestão arquivística de documentos é um empreendimento
+complexo, que deve ser realizado com o mínimo de interrupção das atividades do órgão ou enti-
+dade e envolve riscos e a necessidade de prestação de contas. Esses riscos podem ser minimiza-
+dos com o planejamento cuidadoso e a documentação dos processos de implementação.
+

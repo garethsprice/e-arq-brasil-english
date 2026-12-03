@@ -1,0 +1,50 @@
+                                                                         e-Arq Brasil     179
+
+
+
+
+5.2. 	
+     Nome original
+
+
+
+ Designação        Nome original
+
+
+ Rótulo            earq.componente.nomeOriginal
+
+
+                   Nome original do arquivo referente ao componente digital no momento em que foi
+ Definição
+                   capturado no SIGAD, antes de ser renomeado com o identificador do SIGAD.
+
+                   Possibilitar a identificação do componente digital por meio de seu nome original
+                   devido a razões diversas: o nome utilizado dentro do SIGAD pode não ser conhe-
+ Objetivo          cido externamente; um produtor de arquivos pode procurar um documento pelo
+                   nome original do arquivo ou, ainda, o SIGAD pode necessitar reconstruir links
+                   originais com objetivo de acesso.
+
+
+ Obrigatoriedade                                          F
+
+
+ Repetibilidade                                     Não repetível
+
+
+ Nota de           Quando um SIGAD está importando documento de outro SIGAD, deve-se registrar
+ aplicação         o nome original do componente para verificação posterior.
+
+
+ Exemplos          0078NR.TIF
+
+
+ Regra de          O conteúdo deve ser obtido automaticamente no momento da captura do docu-
+ preenchimento     mento para o SIGAD.
+
+                   Ver capítulo 4 (Pesquisa, localização e apresentação dos documentos) e 8 (Pre-
+ Requisito
+                   servação).
+
+
+ Equivalência      Premis:originalName
+

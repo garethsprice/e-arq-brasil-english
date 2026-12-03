@@ -1,0 +1,70 @@
+                                                                          e-Arq Brasil     159
+
+
+
+
+2.1.4. 	
+       Identificador do documento
+
+
+
+ Designação        Identificador do documento
+
+
+ Rótulo            earq.eventoCv.documentoId
+
+
+ Definição         Identificador do documento.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                        Repetível
+
+
+                   O código deve ser obtido no metadado 1.1 identificador do documento.
+ Regra de
+ preenchimento     Obrigatório para eventos de transferência (ECV4 e ECV5), para identificar os do-
+                   cumentos transferidos.
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+
+
+
+
+2.1.5. 	
+       Identificador do lote
+
+
+
+ Designação        Identificador do lote
+
+
+ Rótulo            earq.eventoCv.loteId
+
+
+ Definição         Identificador do lote que está sendo afetado pelo evento.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                      Não repetível
+
+
+ Regra de          O código pode ser gerado automaticamente no evento Transferência-envio, Trans-
+ preenchimento     ferência-recebimento, Recolhimento e Eliminação.
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+

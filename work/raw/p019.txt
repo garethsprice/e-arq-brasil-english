@@ -1,0 +1,68 @@
+                                                                          e-Arq Brasil     19
+
+
+
+
+2 	 Base conceitual
+
+Inicialmente, é importante explicitar as definições de documento arquivístico e documento ar-
+quivístico digital estabelecidas pela CTDE. Essas definições, assim como outros conceitos aqui
+utilizados, encontram-se no glossário anexo.
+
+            O que é documento?
+
+
+            É uma unidade de registro de informações, qualquer que seja o formato ou o suporte.
+            (ARQUIVO NACIONAL, 2005)
+
+
+            O que é documento arquivístico?
+
+
+            É um documento produzido (elaborado ou recebido), no curso de uma atividade prá-
+            tica, como instrumento ou resultado de tal atividade, e retido para ação ou referên-
+            cia. (CONARQ/CTDE, 2020, p. 24)
+
+
+            O que é documento digital?
+
+
+            É a informação registrada, codificada em dígitos binários, acessível e interpretável por
+            meio de sistema computacional. (CONARQ/CTDE, 2020, p. 25)
+
+
+            O que é documento arquivístico digital?
+
+
+            É um documento digital reconhecido e tratado como um documento arquivístico.
+            (CONARQ/CTDE, 2020, p. 25)
+
+            Em outras palavras: é um documento codificado em dígitos binários, acessível e inter-
+            pretável por meio de sistema computacional, que foi produzido (elaborado ou recebi-
+            do), no curso de uma atividade prática, como instrumento ou resultado de tal ativida-
+            de, e retido para ação ou referência.
+
+
+            E os documentos não digitais?
+
+
+            São todos os documentos que se apresentam em suporte, formato e codificação di-
+            ferentes dos digitais, tais como: documentos em papel, documentos em películas e
+            documentos eletrônicos analógicos.
+
+Em seguida, é preciso esclarecer o conceito de SIGAD e diferenciá-lo de outros sistemas infor-
+matizados, que tratam de informações e de documentos, porém com foco diferente da gestão
+arquivística.
+
+            O que é SIGAD?
+
+
+            É um sistema informatizado que apoia a gestão arquivística de documentos.
+
+            O sucesso do SIGAD dependerá, fundamentalmente, da implementação prévia de um
+            programa de gestão arquivística de documentos.
+
+O SIGAD deve ser capaz de gerenciar, simultaneamente, os documentos digitais e os não digi-
+tais. No caso dos documentos não digitais, o sistema registra apenas as referências sobre os
+documentos. Já para os documentos digitais o armazenamento e o acesso são feitos por meio do
+

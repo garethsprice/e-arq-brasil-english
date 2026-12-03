@@ -1,0 +1,56 @@
+                                                                              e-Arq Brasil     54
+
+
+
+
+Referência   Requisito                                                                         Obrig.
+
+
+1.2.4        Um SIGAD tem que prever a iniciação automática da contagem dos prazos de              O
+             guarda referenciados na tabela de temporalidade e destinação de documentos,
+             pelo menos, a partir dos seguintes eventos:
+             • abertura de dossiê/processo;
+             • arquivamento de dossiê/processo;
+             • desarquivamento de dossiê/processo;
+             • inclusão de documento sigiloso em um dossiê/processo, se aplicável.
+             Acontecimentos específicos, descritos na tabela de temporalidade e destinação
+             como, por exemplo, “cinco anos a contar da data de aprovação das contas”,
+             quando não puderem ser detectados automaticamente pelo sistema, deverão
+             ser informados ao SIGAD por usuário autorizado.
+
+1.2.5        Um SIGAD tem que prever que a definição dos prazos de guarda seja expressa por:       O
+             • um número inteiro de meses ou
+             • um número inteiro de anos.
+
+1.2.6        Um SIGAD tem que limitar a definição e a manutenção (alteração, inclusão e            O
+             exclusão) da tabela de temporalidade e destinação de documentos a usuários
+             autorizados.
+
+1.2.7        Um SIGAD tem que permitir que um usuário autorizado altere o prazo ou                 O
+             destinação prevista em um item da tabela de temporalidade e destinação de
+             documentos e garantir que a alteração tenha efeito em todos os documentos
+             ou dossiês/processos associados àquele item.
+             As alterações na tabela de temporalidade e destinação só poderão ser feitas
+             como resultado de um processo de reavaliação realizado pela comissão de ava-
+             liação do órgão ou entidade em virtude de mudança do contexto administrativo,
+             jurídico ou cultural.
+             Os integrantes do SINAR deverão ainda ter suas tabelas aprovadas pela insti-
+             tuição arquivística na específica esfera de competência.
+
+1.2.8        É altamente desejável que um SIGAD seja capaz de manter o histórico das alte-        AD
+             rações realizadas na tabela de temporalidade e destinação de documentos.
+
+1.2.9        É altamente desejável que um SIGAD seja capaz de importar e exportar total           AD
+             ou parcialmente uma tabela de temporalidade e destinação de documento.
+             Ver capítulo 13 – Interoperabilidade
+
+1.2.10       Um SIGAD tem que prover funcionalidades para elaboração de relatórios que             O
+             apoiem a gestão da tabela de temporalidade e destinação, incluindo a capa-
+             cidade de:
+             • gerar relatório completo da tabela de temporalidade e destinação de docu-
+               mentos;
+             • gerar relatório parcial da tabela de temporalidade e destinação de documen-
+               tos a partir de um ponto determinado na hierarquia do plano de classificação;
+             • gerar relatório dos documentos ou dossiês/processos aos quais foi atribuído
+               um determinado prazo de guarda.
+

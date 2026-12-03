@@ -1,0 +1,53 @@
+                                                                                        e-Arq Brasil     109
+
+
+
+
+13 	Interoperabilidade
+
+A adoção de regras e padrões de comunicação já consolidados permite a consulta entre sistemas
+heterogêneos sem que o usuário perceba as operações envolvidas, convergindo para uma relação
+sinérgica entre as partes.
+
+Este capítulo estabelece requisitos mínimos para que um SIGAD possa interoperar com outros
+sistemas de informação, inclusive sistemas legados, respeitando normas de segurança de acordo
+com padrões abertos de interoperabilidade.
+
+Por interoperabilidade, entende-se o intercâmbio coerente de informações e serviços entre sis-
+temas. A interoperabilidade deve possibilitar a substituição de qualquer componente ou produto
+usado nos pontos de interligação por outro de especificação similar, sem comprometimento das
+funcionalidades do SIGAD. Isto se faz por meio do uso de regras e padrões de comunicação.
+
+O governo brasileiro definiu a arquitetura ePING – Padrões de Interoperabilidade de Governo Ele-
+trônico, visando à interoperabilidade nas diversas esferas do poder público.51 Nos órgãos e en-
+tidades da administração pública federal, o SIGAD tem que adotar a arquitetura ePING a fim de
+aumentar a viabilidade técnica no intercâmbio de informações entre sistemas.
+
+
+
+ Referência       Requisito                                                                                     Obrig.
+
+
+ 13.1.1           É altamente desejável que um SIGAD seja capaz de interoperar com outros                           AD
+                  sistemas informatizados, permitindo, pelo menos, consulta, recuperação, im-
+                  portação e exportação de documentos e seus metadados.
+                  As operações de interoperabilidade devem respeitar a legislação vigente e a
+                  política de segurança.
+
+ 13.1.2           É altamente desejável que um SIGAD seja capaz de interoperar com outros                           AD
+                  sistemas por meio de padrões abertos de interoperabilidade.
+                  Por exemplo, padrões abertos como os estabelecidos pela e-PING, XML e Du-
+                  blin Core.
+
+ 13.1.3           Um SIGAD tem que aplicar os requisitos de segurança descritos neste docu-                          O
+                  mento para executar operações de interoperabilidade.
+                  Isso é fundamental para que as operações, feitas em ambiente com interope-
+                  rabilidade, não afetem a integridade dos documentos e impossibilitem acessos
+                  não autorizados.
+
+
+
+
+51   A arquitetura e-PING do governo brasileiro está disponível em: http://eping.governoeletronico.gov.br/. Acesso em: 24
+     jan. 2020.
+

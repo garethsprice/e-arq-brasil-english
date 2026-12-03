@@ -1,0 +1,68 @@
+                                                                         e-Arq Brasil     222
+
+
+
+
+REFERÊNCIAS
+
+
+ARQUIVO NACIONAL (Brasil). Gestão de documentos: conceitos e procedimentos básicos. Rio de
+Janeiro, 1993. (Publicações Técnicas, n. 47).
+
+       . Curso de gestão de documentos. Rio de Janeiro, 2004.
+
+        . Dicionário brasileiro de terminologia arquivística. Rio de Janeiro, 2005. (Publicações
+Técnicas, n. 51). Disponível em: https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publica-
+coes/dicionrio_de_terminologia_arquivistica.pdf. Acesso em: 31 dez. 2021.
+
+BRASIL. Padrão de metadados do governo eletrônico – e-PMG, v. 1.1, jul. 2014. Disponível em:
+https://www.gov.br/governodigital/pt-br/governanca-de-dados/PMGVersao1_1.pdf. Acesso em:
+10 mai. 2021.
+
+      . Ministério da Defesa. Marinha. Normas sobre documentação administrativa e arquiva-
+mento na Marinha (NODAM). Brasília, 2000.
+
+CONSELHO NACIONAL DE ARQUIVOS (Brasil). Resolução n. 39, de 29 de abril de 2014. Esta-
+belece diretrizes para a implementação de repositórios arquivísticos digitais confiáveis para o
+arquivamento e manutenção de documentos arquivísticos digitais em suas fases corrente, in-
+termediária e permanente, dos órgãos e entidades integrantes do Sistema Nacional de Arquivos
+– SINAR. Disponível em: https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/
+conarq_diretrizes_rdc_arq_resolucao_43.pdf. Acesso em: 31 dez. 2021.
+
+        . Câmara Técnica de Documentos Eletrônicos. Glossário: documentos arquivísticos digi-
+tais. v. 8, 2020. Disponível em: https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-
+-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/glosctde_2020_08_07.pd.
+Acesso em: 31 dez. 2021.
+
+CONSELHO INTERNACIONAL DE ARQUIVOS (CIA). Committee on electronic records. Guide for
+managing electronic records from an archival perspective. Paris, 1997. (ICA Studies, n. 8). Dis-
+ponível em: https://www.ica.org/en/ica-study-n%C2%B08-guide-managing-electronic-records-
+-archival-perspective. Acesso em: 14 maio 2010.
+
+       . ISAD(G): Norma geral internacional de descrição arquivística. 2. ed., adotada pelo
+Comitê de Normas de Descrição, Estocolmo, Suécia, 19-22 de setembro de 1999, versão final
+aprovada pelo CIA. Rio de Janeiro: Arquivo Nacional, 2001. (Publicações Técnicas, n. 49).
+
+         . ISAAR(CPF): Norma internacional de registro de autoridade arquivística para entidades co-
+letivas, pessoas e famílias, adotada pelo Comitê de Normas e Descrição, Canberra, Austrália, 27-30
+de outubro de 2003. 2. ed. Rio de Janeiro: Arquivo Nacional, 2004. (Publicações Técnicas, n. 50).
+
+        . Comité de arquivos correntes em ambiente electrónico. Documentos de arquivo elec-
+trónicos: manual para arquivistas. Paris, 2005. (Estudo n. 16 do ICA). Disponível em: https://
+www.ica.org/en/ica-study-n%C2%B016-electronic-records-workbook-archivists. Acesso em: 14
+maio 2010.
+
+COSTA, Eliezer Arantes. Gestão estratégica. São Paulo: Saraiva, 2003.
+
+DLM Forum Foundation. MoReq: Model requirements for the management of electronic records.
+Luxembourg: European Communities, 2002. Disponível em: https://moreq.info/. Acesso em: 24
+jan. 2020.
+
+       . MoReq 2: Model requirements for the management of electronic records update and
+extension. 2007. Disponível em: https://moreq.info/. Acesso em: 24 jan. 2020.
+
+     . MoReq 2010: Modular requirements for records systems. 2011. Disponível em: https://
+www.moreq.info/. Acesso em: 24 jan. 2020.
+
+DURANTI, Luciana. The InterPARES Project. In: Authentic records in the electronic age. Vancou-
+

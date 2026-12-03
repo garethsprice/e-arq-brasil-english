@@ -1,0 +1,66 @@
+                                                                            e-Arq Brasil     148
+
+
+
+
+1.29. 	
+      Relação com outros documentos
+
+
+
+ Designação       Relação com outros documentos
+
+
+ Rótulo           dc.Relation
+
+
+                  dc.Relation.isReferencedBy
+ Qualificadores                                               Referências a outros documentos.
+                  dc.Relation.References
+
+                  dc.Relation.isPartOf                        Relaciona extrato de documento com o
+                  dc.Relation.hasPart                         documento original.
+
+
+ Definição        Registro das relações significantes de um documento com outros documentos.
+
+
+                  Tornar explícito o relacionamento e facilitar o processamento automático e o ge-
+                  renciamento arquivístico.
+ Objetivo
+                  Demonstrar a relação orgânica dos documentos.
+                  Facilitar a pesquisa de informações de documentos relacionados.
+
+                                Processo/dossiê                    Volume               Documento
+ Aplica-se a
+                                      OA                             NA                    OA
+
+
+ Repetibilidade                    Repetível                           -                 Repetível
+
+
+                  As instituições devem estabelecer os tipos de relacionamentos que deverão ser
+                  controlados e suas restrições ou condições. Estas relações podem ser expressas
+                  das seguintes formas:
+ Nota de          • referenciado ou ver também;
+ aplicação
+                  • tem extrato, é extrato de.
+                  Os relacionamentos entre documento, volume e processo/dossiê são registrados em
+                  metadados específicos, tais como identificador do processo e identificador do dossiê.
+
+
+ Exemplos         --
+
+
+ Regra de
+                  --
+ preenchimento
+
+
+ Requisito        2.1.4 / 2.1.9 / 2.4 / 12.1.21
+
+
+                  e-PMG: Relação (Relation)
+ Equivalência
+                  Dublin Core: Relação (dc.Relation)
+

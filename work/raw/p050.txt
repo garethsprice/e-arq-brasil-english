@@ -1,0 +1,62 @@
+                                                                                        e-Arq Brasil     50
+
+
+
+
+PARTE II
+
+Especificação de requisitos para sistemas informatizados de gestão
+arquivística de documentos (SIGAD)
+
+
+Dentre os requisitos apresentados a seguir, são considerados imprescindíveis para um SIGAD os
+que constam dos seguintes capítulos:
+
+1. Organização dos documentos arquivísticos
+2. Captura
+3. Avaliação: temporalidade e destinação
+7. Segurança
+8. Preservação
+
+No caso do SIGAD apoiar a produção de documentos dentro do sistema, também são considera-
+dos imprescindíveis os que constam dos seguintes capítulos:
+
+5. Elaboração de documentos
+6. Tramitação e fluxo de trabalho
+
+
+
+Requisitos funcionais
+
+
+
+1 	 Organização dos documentos arquivísticos
+
+A organização dos documentos arquivísticos é feita com base num plano ou código de classi-
+ficação. Tal instrumento constitui-se no núcleo central de qualquer SIGAD. Por meio dele, são
+estabelecidas a hierarquia e a relação orgânica dos documentos, devidamente demonstradas na
+forma como eles são organizados em unidades de arquivamento.35
+
+Os documentos produzidos ou recebidos no decorrer das atividades do órgão ou entidade são acu-
+mulados em unidades de arquivamento e organizados, de forma hierárquica, em classes, de acordo
+com um plano de classificação. Daqui em diante deve-se entender classe como um termo genérico
+que inclui os demais níveis do plano de classificação, isto é, subclasse, grupo e subgrupo.
+
+Como não há, necessariamente, o agrupamento físico dos documentos digitais, eles são reuni-
+dos em unidades lógicas de arquivamento por meio de metadados, como, por exemplo, número
+identificador, título e código.
+
+As atividades de gestão de documentos, como controle de temporalidade e destinação, são feitas
+com base nas unidades de arquivamento. Dessa forma, no momento do arquivamento, os docu-
+mentos devem ser inseridos em uma unidade de arquivamento, que está subordinada, hierarqui-
+camente, ao plano de classificação. O diagrama a seguir exemplifica esta organização hierárquica
+dos documentos.
+
+
+
+
+35   Unidade de arquivamento é o documento considerado para fins de classificação, arranjo, armazenamento e notação.
+     Uma unidade de arquivamento pode ser um dossiê ou processo em que estejam reunidos documentos sob o mesmo
+     código de classificação, como, por exemplo, as folhas de ponto de determinado ano, relatórios de atividades de um
+     período específico ou atas de reunião.
+

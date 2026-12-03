@@ -1,0 +1,54 @@
+                                                                       e-Arq Brasil     211
+
+
+
+
+Formato fechado de arquivo
+      Quando as especificações não são divulgadas pelo proprietário. Exemplo: DOC.
+      Ver também: Formato aberto de arquivo, Formato de arquivo, Formato não proprietário de
+      arquivo, Formato padronizado de arquivo, Formato proprietário de arquivo.
+
+Formato não proprietário de arquivo
+      Quando o uso das especificações não tem restrição de licença.
+      Ver também: Formato aberto de arquivo, Formato de arquivo, Formato fechado de arquivo,
+      Formato padronizado de arquivo, Formato proprietário de arquivo.
+
+Formato padronizado de arquivo
+      Quando as especificações são produzidas por um organismo de normalização, sendo os
+      formatos abertos. Exemplo: XML, PDF/A.
+      Ver também: Formato aberto de arquivo, Formato de arquivo, Formato fechado de arquivo,
+      Formato não proprietário de arquivo, Formato proprietário de arquivo.
+
+Formato proprietário de arquivo
+      Quando as especificações são definidas por uma empresa que mantém seus direitos, sendo
+      seu uso vinculado a uma licença. Exemplo: PDF, JPEG, DOC e GIF.
+      Ver também: Formato aberto de arquivo, Formato de arquivo, Formato fechado de arquivo,
+      Formato não proprietário de arquivo, Formato padronizado de arquivo.
+
+GED
+      Ver Gerenciamento eletrônico de documentos.
+
+Gerenciamento Eletrônico de Documentos
+      Conjunto de tecnologias utilizadas para organização da informação não estruturada de um
+      órgão ou entidade, que pode ser dividido nas seguintes funcionalidades: captura, gerencia-
+      mento, armazenamento e distribuição. Entende-se por informação não estruturada aquela
+      que não está armazenada em banco de dados, como mensagem de correio eletrônico, ar-
+      quivo de texto, imagem ou som, planilhas etc.
+      Ver também: Entreprise Content Management, Gestão arquivística de documentos.
+
+Gestão arquivística de documentos
+      Conjunto de procedimentos e operações técnicas referentes a produção, tramitação, uso, ava-
+      liação e arquivamento de documentos arquivísticos em idades corrente e intermediária, vi-
+      sando a sua eliminação ou recolhimento para guarda permanente. (I) Records Management.
+      Nota: neste documento, a expressão “gestão arquivística de documentos” é usada como
+      sinônimo de “gestão de documentos”, ressaltando a característica arquivística dessa gestão
+      para diferenciá-la de outros tipos de gerenciamento de documentos.
+      Ver também: Ciclo vital dos documentos, Gerenciamento eletrônico de documentos, Sis-
+      tema de gestão arquivística de documentos, Sistema Informatizado de Gestão Arquivística
+      de Documentos.
+
+Grau de sigilo
+      Gradação de sigilo atribuída a um documento ou parte dele, em razão da natureza de seu
+      conteúdo e com o objetivo de limitar sua divulgação a quem tem necessidade de conhecê-lo.
+      Ver também: Classificação de segurança.
+

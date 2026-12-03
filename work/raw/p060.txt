@@ -1,0 +1,70 @@
+                                                                                     e-Arq Brasil     60
+
+
+
+
+2.4. 	
+     Captura de documentos não digitais ou híbridos
+
+O programa de gestão arquivística de documentos de um órgão ou entidade é único para documentos
+não digitais, digitais e híbridos. Assim, o SIGAD tem que capturar todos esses tipos de documentos.
+
+A captura do documento não digital será realizada pelo SIGAD por meio das atividades de regis-
+tro, classificação e indexação. O arquivamento será feito da forma apropriada ao suporte, forma-
+to e tipo de documento.
+
+
+
+ Referência      Requisito                                                                               Obrig.
+
+
+ 2.4.1           O SIGAD tem que ser capaz de capturar também os documentos não digitais                      O
+                 e/ou híbridos.
+
+ 2.4.2           O SIGAD tem que acrescentar aos metadados dos documentos não digitais                        O
+                 informações sobre sua localização.
+                 Essa informação só será acessada por usuários autorizados.
+
+ 2.4.3           O SIGAD tem que garantir que a parte digital de um documento ou processo/                    O
+                 dossiê híbrido seja tratada de forma análoga aos documentos ou processos/
+                 dossiês inteiramente digitais.
+
+ 2.4.4           O SIGAD tem que tratar um documento ou processo/dossiê híbrido como uma                      O
+                 unidade indivisível, assegurando a relação entre a parte digital e a não digital.
+
+
+
+
+2.5. 	
+     Formato de arquivo e estrutura38 dos documentos a serem capturados
+
+Órgãos e entidades precisam capturar uma gama diversificada de documentos com formatos de arqui-
+vo e estruturas diferentes. Os requisitos técnicos para a captura variam de acordo com a complexidade
+dos documentos. Em alguns ambientes não é possível identificar, antecipadamente, todos os formatos
+de arquivo e estruturas possíveis dos documentos, já que alguns são recebidos de fontes externas.
+
+
+Documentos automodificáveis
+
+Alguns documentos parecem ter seu conteúdo alterado sem intervenção do usuário. Por exemplo,
+um modelo para elaboração de correspondência cuja data é colocada, automaticamente, pelo
+SIGAD e armazenada como um “campo” ou “código”. Nesse caso, cada vez que o documento
+é exibido, a data apresentada é atualizada. Entretanto, o documento lógico não se modifica, é
+apenas sua exibição (documento conceitual) que sofre alterações conforme o software utilizado
+para visualizá-lo.
+
+Outros documentos podem conter um código que os modifica realmente. É o caso de uma folha de
+cálculo com uma macro sofisticada que a altera (por meio de software de aplicações utilizado para
+visualização) e, em seguida, guarda a folha automaticamente.
+
+Os documentos automodificáveis devem ser evitados. Caso isso não seja possível, devem ser arma-
+zenados em formatos que desativem o código automodificador ou visualizados por meio de software
+que não desencadeie a alteração. Por exemplo: uma planilha de cálculo que contenha “macros” deve
+ser convertida para um formato estável, como o .pdf, antes de ser capturada para o SIGAD.
+
+
+
+
+38   A estrutura dos documentos refere-se a um ou mais arquivos que compõem o documento, conforme exemplificado no
+     requisito 2.5.2.
+

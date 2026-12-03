@@ -1,0 +1,55 @@
+                                                                        e-Arq Brasil     212
+
+
+
+
+Handle System
+      Sistema distribuído de computadores concebido para assinalar, armazenar, administrar e
+      resolver identificadores ou nomes persistentes de objetos digitais conhecidos como handles.
+      Ver também: Identificador persistente.
+
+Hardware
+      Conjunto dos componentes físicos necessários à operação de um sistema computacional.
+      (I) Hardware, (E) Hardware, (F) Matériel.
+      Ver também: Contexto tecnológico.
+
+Hipermídia
+      Ampliação do conceito de hipertexto segundo a qual vários meios e armazenamento e trans-
+      missão de informação são integrados através de enlaces (hyperlinks), permitindo a utilização
+      simultânea de sons, imagens estáticas e em movimento, e textos. (I) Hypermedia.
+      Ver também: Hipertexto.
+
+Hipertexto
+      Forma de estruturação de documentos que permite a leitura por meio de enlaces (hyper-
+      links) que possibilitam a conexão direta entre os diversos itens de um documento e/ou
+      deste para outros. (I) Hypertext.
+      Ver também: Hipermídia.
+
+ICP
+      Ver Infraestrutura de Chaves Públicas.
+
+Identidade
+      Conjunto dos atributos de um documento arquivístico que o caracterizam como único e o
+      diferenciam de outros documentos arquivísticos. Exemplo: data, autor, destinatário, assun-
+      to, número identificador e número de protocolo.
+      Ver também: Autenticidade, Documento arquivístico autêntico, Integridade.
+
+Identificador persistente
+      Identificador de longa duração de um recurso na internet que se mantém válido mesmo
+      que a tecnologia de acesso ou a localização física do recurso identificado se modifique no
+      tempo. (I) Persistent Identifier.
+      Ver também: Handle System, URN.
+
+Identificador único
+      Código gerado automaticamente que identifica o dossiê, o processo ou o item documental
+      de maneira a distingui-los dos demais. (I) Unique Identifier.
+      Ver também: Controle de versão, Registro.
+
+Indexação
+      Processo pelo qual documentos ou informações são representados por termos, palavras-chave
+      ou descritores, propiciando a recuperação da informação. (ARQUIVO NACIONAL, 2005, p. 107)
+
+Informação
+      Elemento referencial, noção, ideia ou mensagem contidos num documento. (ARQUIVO NA-
+      CIONAL, 2005, p. 107)
+

@@ -1,0 +1,59 @@
+                                                                      e-Arq Brasil     206
+
+
+
+
+Contexto tecnológico
+     Ambiente tecnológico (hardware, software e padrões) que envolve o documento.
+     Ver também: Contexto, Contexto de procedimentos, Contexto de proveniência, Contexto
+     documental, Contexto jurídico-administrativo, Hardware, Programa de computador.
+
+Controle de versão
+     Conjunto de operações que permite gerenciar as versões de um documento arquivístico
+     digital.
+     Ver também: Documento, Identificador único, Versão.
+
+Conversão (dados)
+     Ver Conversão de formato.
+
+Conversão de formato
+     Modificação de um formato para outro motivada, principalmente, pela normalização de for-
+     matos e para contornar a obsolescência tecnológica. (I) Data conversion.
+     Ver também: Migração, Atualização de suporte, Exportação, Formato de arquivo, Normali-
+     zação de formato, Reformatação (migração).
+
+Cópia
+     Resultado da reprodução de um documento, geralmente qualificada por sua função ou pro-
+     cesso de duplicação. (ARQUIVO NACIONAL, 2005, p. 56)
+     Ver também: Cópia de segurança.
+
+Cópia de segurança
+     Cópia feita com vistas a restaurar as informações no caso de perda ou destruição do ori-
+     ginal.
+     Ver também: Cópia.
+
+Correio eletrônico
+     Sistema usado para criar, transmitir e receber mensagem eletrônica e outros documentos
+     digitais por meio de rede de computadores. (I) Email System.
+     Ver também: Anexo, Endereço de correio eletrônico, Mensagem de correio eletrônico.
+
+Credencial de segurança
+     Um ou vários atributos associados a um usuário que definem as categorias de segurança
+     segundo as quais o acesso é concedido.
+     Ver também: Acesso.
+
+Criptografia
+     Método de codificação de dados segundo algoritmo específico e chave secreta, de forma
+     que somente os usuários autorizados possam restabelecer sua forma original.
+     Ver também: Assinatura digital, Certificação digital, Chave privada, Chave pública, Cripto-
+     grafia assimétrica, Criptografia simétrica.
+
+Criptografia assimétrica
+     Tipo de criptografia que usa um par de chaves criptográficas distintas (privada e pública)
+     e matematicamente relacionadas. A chave pública está disponível para todos que queiram
+     cifrar informações para o dono da chave privada ou para verificação de uma assinatura
+     digital criada com a chave privada correspondente; a chave privada é mantida em segredo
+     pelo seu dono e pode decifrar informações ou gerar assinaturas digitais.
+     Ver também: Certificado digital, Chave privada, Chave pública, Criptografia, Criptografia
+     simétrica, Infraestrutura de Chaves Públicas.
+

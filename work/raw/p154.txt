@@ -1,0 +1,59 @@
+                                                                                 e-Arq Brasil     154
+
+
+
+
+1.36. 	
+      Prazo de guarda
+
+
+
+ Designação              Prazo de guarda
+
+
+                         earq.documento.prazoGuarda
+ Rótulo
+                         earq.processo.prazoGuarda
+
+                         Indicação do prazo estabelecido em tabela de temporalidade e destinação de docu-
+ Definição
+                         mentos para o cumprimento da destinação.
+
+
+ Objetivo                Apoiar o controle do ciclo de vida do documento.
+
+
+                              Processo/dossiê                 Volume                     Documento
+ Aplica-se a
+                                     O                          NA                           O
+
+
+ Repetibilidade                Não repetível                       -                    Não repetível
+
+
+                         As instituições devem estabelecer uma tabela de temporalidade e destinação de docu-
+ Nota de                 mentos associada ao plano de classificação para aplicar esse elemento.
+ aplicação
+                         Este elemento está relacionado ao 1.32.
+
+
+ Exemplos                --
+
+
+ Regra de
+                         Deve ser preenchido de forma automática pelo SIGAD.
+ preenchimento
+
+
+ Requisito               1.3.13/ 2.1.4 / 3.1.4 / 5.4.3
+
+
+                         Nobrade: 3.2 Avaliação, eliminação e temporalidade61
+ Equivalência
+                         e-PMG: Destinação.prazoDeGuarda (disposal.timePeriod)
+
+
+
+
+61   Idem ao anterior.
+

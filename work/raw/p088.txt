@@ -1,0 +1,59 @@
+                                                                               e-Arq Brasil     88
+
+
+
+
+Referência   Requisito                                                                          Obrig.
+
+
+7.4.7        Somente administradores autorizados têm que ser capazes de exportar as tri-            O
+             lhas de auditoria sem afetar a trilha armazenada, ou transferir as trilhas de
+             auditoria de um suporte de armazenamento para outro.
+             A trilha de auditoria não pode ser excluída antes da data indicada na tabela
+             de temporalidade. Porém, a transferência implica a cópia da trilha para outro
+             espaço de armazenamento, com a subsequente liberação do espaço original. A
+             exportação é a cópia sem liberação do espaço.
+
+7.4.8        É altamente desejável que um SIGAD seja capaz de gerar um alarme para os              AD
+             administradores apropriados se o tamanho da trilha de auditoria exceder um
+             limite preestabelecido.
+             Esse alarme deve ser usado para indicar a proximidade do esgotamento do
+             espaço reservado à trilha de auditoria.
+
+7.4.9        Quando o espaço de armazenamento da trilha de auditoria atingir o limite              AD
+             preestabelecido, é altamente desejável que um SIGAD permita somente ope-
+             rações auditáveis originadas por administradores.
+             Todas as outras operações estarão bloqueadas até a liberação pelo administrador.
+
+7.4.10       É altamente desejável que um SIGAD seja capaz de aplicar um conjunto de               AD
+             regras na monitoração de eventos auditados e, com base nelas, indicar a pos-
+             sível violação da segurança.
+
+7.4.11       É altamente desejável que um SIGAD garanta pelo menos as seguintes regras             AD
+             para monitoração dos eventos auditados:
+             • acumulação de um número predeterminado de tentativas consecutivas de
+               login com erro (autenticação malsucedida), conforme especificado pela po-
+               lítica de segurança;
+             • ocorrência de vários login simultâneos do mesmo usuário em locais (compu-
+               tadores) diferentes;
+             • login do usuário fora do horário autorizado, após logoff no período normal.
+
+7.4.12       Um SIGAD tem que fornecer relatórios sobre as ações que afetam classes, uni-           O
+             dades de arquivamento e documentos, em ordem cronológica e organizados por:
+             • documento arquivístico, unidade de arquivamento ou classe;
+             • usuário;
+             • tipo de ação ou operação.
+
+7.4.13       Um SIGAD pode fornecer relatórios referentes a ações que afetem documentos              F
+             e dossiês/processos organizados por posto de trabalho (nos casos em que for
+             tecnicamente adequado), endereço de rede ou outra interface de acesso.
+             Alguns sistemas podem oferecer diversas interfaces de acesso aos documen-
+             tos. Por exemplo, interface web externa, interface da intranet e interface
+             desktop. Pode ser interessante o registro da interface de acesso usada.
+
+7.4.14       Somente administradores autorizados têm que ser capazes de configurar o                O
+             conjunto de eventos auditáveis e seus atributos.
+
+7.4.15       Um SIGAD tem que ser capaz de arquivar periodicamente a trilha de auditoria como       O
+             documento arquivístico.
+

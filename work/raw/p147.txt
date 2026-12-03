@@ -1,0 +1,89 @@
+                                                                          e-Arq Brasil     147
+
+
+
+
+1.27. 	
+      Indicação de anotação
+
+
+
+ Designação       Indicação de anotação
+
+
+ Rótulo           earq.documento.anotacao
+
+
+ Definição        Indica se o documento tem anotações.
+
+
+                  Registrar a existência de anotações feitas em um documento após sua emissão,
+ Objetivo
+                  para apoiar sua autenticidade.
+
+                       Processo/dossiê                 Volume                     Documento
+ Aplica-se a
+                             NA                          NA                           O
+
+
+ Repetibilidade               -                            -                     Não repetível
+
+
+                  Algumas anotações comuns são: ciente, circular para ciência, grifos, atribuição de
+ Exemplos
+                  tarefas.
+
+                  O sistema indica apenas se existe anotação. Os valores possíveis são: sim / não.
+ Regra de
+ preenchimento    A anotação em si é registrada em outro metadado ou em campo específico e deve
+                  ser exibida junto com o documento.
+
+
+ Requisito        2.1.4
+
+
+ Equivalência     --
+
+
+
+
+1.28. 	
+      Unidade responsável pela execução da ação
+
+
+
+ Designação       Unidade responsável pela execução da ação
+
+
+ Rótulo           earq.documento.unidadeExecucao
+
+
+ Definição        Registra a unidade responsável pela execução da ação registrada no documento.
+
+
+                  Indicar a principal unidade responsável pela ação e que fica responsável pela guar-
+ Objetivo
+                  da do documento antes da sua transferência, recolhimento ou eliminação.
+
+                       Processo/dossiê                 Volume                     Documento
+ Aplica-se a
+                             NA                          NA                           O
+
+
+ Repetibilidade               -                            -                     Não repetível
+
+
+                  Setor de compras e licitação (no caso de processos de aquisição), unidade de re-
+ Exemplos         cursos humanos (no caso de dossiê funcional), unidade de administração escolar
+                  (dossiês dos alunos).
+
+ Regra de
+                  Preencher com o nome da unidade.
+ preenchimento
+
+
+ Requisito        2.1.4
+
+
+ Equivalência     --
+

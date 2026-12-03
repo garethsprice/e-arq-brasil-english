@@ -1,0 +1,83 @@
+                                                                           e-Arq Brasil     173
+
+
+
+
+3.13. 	
+      Observação
+
+
+
+    Designação         Observação
+
+
+    Rótulo             earq.classe.observacao
+
+
+    Definição          Registra informações adicionais sobre a classe.
+
+
+                       Registrar informações não previstas que podem ser relevantes para a gestão de
+    Objetivo
+                       documentos.
+
+
+    Obrigatoriedade                                            F
+
+
+    Repetibilidade                                       Não repetível
+
+
+    Nota de
+                       --
+    aplicação
+
+                       Informações complementares tais como: previsão de conversão de suporte, legis-
+    Exemplos
+                       lação sobre os prazos de guarda.
+
+    Regra de
+                       --
+    preenchimento
+
+
+    Requisito          1.2.2
+
+
+    Equivalência       --
+
+
+
+
+4 	 Eventos de gerenciamento da classe
+
+Registra os eventos de gerenciamento do plano ou do código de classificação.
+
+Cada evento deve ser registrado pelo seguinte conjunto de elementos de metadados:
+
+1    Identificador do evento
+
+2    Tipo de evento
+
+3    Identificador da classe afetada
+
+4    Data e hora do evento
+
+5    Agente responsável pelo evento
+
+6    Valor anterior do atributo
+
+Os eventos de gerenciamento da classe previstos são:
+
+EPROC1 	 Abertura de classe
+
+EPROC2 	 Desativação de classe
+
+EPROC3 	 Reativação de classe
+
+EPROC4 	 Mudança de nome de classe
+
+EPROC5 	 Deslocamento de classe
+
+EPROC6 	 Extinção de classe
+

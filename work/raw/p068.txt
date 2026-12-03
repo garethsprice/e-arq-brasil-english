@@ -1,0 +1,68 @@
+                                                                                       e-Arq Brasil     68
+
+
+
+
+4.2. 	
+     Pesquisa e localização
+
+A pesquisa é o processo de identificação de documentos arquivísticos por meio de parâmetros
+definidos pelo usuário com o objetivo de confirmar, localizar e recuperar esses documentos, bem
+como seus respectivos metadados.
+
+
+ Referência       Requisito                                                                                 Obrig.
+
+ 4.2.1            Um SIGAD tem que fornecer uma série flexível de funções que atuem sobre                        O
+                  os metadados relacionados com os diversos níveis de agregação (documento,
+                  unidade de arquivamento e classe) e sobre os conteúdos dos documentos ar-
+                  quivísticos por meio de parâmetros definidos pelo usuário, com o objetivo de
+                  localizar e acessar os documentos e/ou metadados, seja individualmente ou
+                  reunidos em grupo.
+
+ 4.2.2            Um SIGAD tem que executar pesquisa de forma integrada, isto é, apresentar                      O
+                  todos os documentos e dossiês/processos, sejam eles digitais, híbridos ou não
+                  digitais, que satisfaçam aos parâmetros da pesquisa.
+
+ 4.2.3            Um SIGAD tem que permitir que todos os metadados de gestão40 de um docu-                       O
+                  mento ou dossiê/processo possam ser pesquisados.
+
+ 4.2.4            É altamente desejável que um SIGAD permita que o conteúdo dos documentos                      AD
+                  em forma de texto possa ser pesquisado.
+
+ 4.2.5            Um SIGAD tem que permitir que um documento ou dossiê/processo possa ser                        O
+                  recuperado por meio de um número identificador.
+
+ 4.2.6            Um SIGAD tem que permitir que um documento ou dossiê/processo possa                            O
+                  ser recuperado por meio de todas as formas de identificação implementadas,
+                  incluindo, no mínimo:
+                  • identificador;
+                  • título;
+                  • assunto;
+                  • datas;
+                  • interessado;
+                  • autor/redator /originador;
+                  • classificação de acordo com plano ou código de classificação.
+
+ 4.2.7            É altamente desejável que um SIGAD forneça uma interface que possibilite a                    AD
+                  pesquisa combinada de metadados e de conteúdo do documento por meio dos
+                  operadores booleanos “e”, “ou” e “não”.
+
+ 4.2.8            É altamente desejável que um SIGAD permita que os termos utilizados na pes-                   AD
+                  quisa possam ser qualificados, especificando-se um metadado ou o conteúdo
+                  do documento como fonte de busca.
+
+ 4.2.9            Um SIGAD pode permitir o uso de períodos típicos de pedidos de pesquisa nos                     F
+                  campos de data, como, por exemplo, “semana anterior”, “mês corrente”.
+
+ 4.2.10           É altamente desejável que um SIGAD permita a utilização de caracteres curin-                  AD
+                  ga e de truncamento à direita para pesquisa de metadados.
+                  Por exemplo, o argumento de pesquisa “Bra*il“ pode recuperar “Brasil“ e “Bra-
+                  zil“, e o argumento de pesquisa “Arq*” pode recuperar “Arquivo”, “Arquivística”.
+
+
+
+
+40   Os metadados de gestão são aqueles que apoiam a gestão arquivística do documento, tais como temporalidade e des-
+     tinação prevista, código de classificação, entre outros.
+

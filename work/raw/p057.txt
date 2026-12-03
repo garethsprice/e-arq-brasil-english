@@ -1,0 +1,70 @@
+                                                                               e-Arq Brasil     57
+
+
+
+
+Referência   Requisito                                                                           Obrig.
+
+
+2.1.4        Um SIGAD tem que permitir o registro dos metadados em conformidade com                  O
+             o indicado na seção a eles dedicada nesse modelo de requisitos e garantir que
+             se mantenham associados ao documento, componente digital ou classe.
+
+
+2.1.5        Um SIGAD tem que prever a inserção dos metadados obrigatórios, previstos                O
+             em legislação específica na devida esfera e âmbito de competência, no mo-
+             mento da captura de processos.
+
+2.1.6        Um SIGAD tem que ser capaz de atribuir um número identificador a cada                   O
+             dossiê/processo e documento capturado, que serve para identificá-lo desde o
+             momento da captura até sua destinação final no SIGAD.
+
+
+2.1.7        O formato do número identificador atribuído pelo SIGAD deve ser definido no             O
+             momento da configuração do SIGAD.
+             O identificador pode ser numérico ou alfanumérico, ou pode incluir os identifica-
+             dores encadeados das entidades superiores no ramo apropriado da hierarquia.
+
+
+2.1.8        Num SIGAD, o número identificador atribuído pelo sistema tem que:                       O
+             • ser gerado automaticamente, sendo vedada sua introdução manual e alte-
+               ração posterior; ou
+             • ser atribuído pelo usuário e validado pelo SIGAD antes de ser aceito.
+             Uma opção seria gerar o número identificador automaticamente, mas, nesse
+             caso, ocultando-o do usuário e permitindo a este introduzir uma sequência não
+             necessariamente única como um “identificador”. O usuário empregaria essa
+             sequência como um identificador, mas o SIGAD a consideraria um metadado
+             pesquisável, definido pelo usuário.
+
+
+2.1.9        Um SIGAD tem que prever a adoção da numeração única de processos e/ou                   O
+             documentos oficiais de acordo com a legislação específica a fim de garantir
+             a integridade do número atribuído ao processo e/ou documento na unidade
+             protocolizadora de origem.
+
+
+2.1.10       É altamente desejável que um SIGAD utilize tesauro ou vocabulário controlado           AD
+             para apoiar a atribuição do metadado assunto/descritor.
+             No caso da administração pública federal, deve ser utilizada a Lista de Assun-
+             tos de Governo, conforme orientação dos Padrões de Interoperabilidade de
+             Governo Eletrônico (e-Ping).
+
+
+2.1.11       Um SIGAD tem que garantir que os metadados associados a um documento                    O
+             sejam inseridos somente por usuários autorizados.
+
+
+2.1.12       Um SIGAD tem que garantir que os metadados associados a um documento                    O
+             sejam alterados somente por usuários autorizados e devidamente registrados
+             em trilhas de auditoria.
+
+
+2.1.13       É altamente desejável que um SIGAD seja capaz de inserir, automaticamente,             AD
+             os metadados previstos no SIGAD para o maior número possível de documen-
+             tos, pois isso diminui as tarefas do usuário do SIGAD e garante maior rigor na
+             inserção dos metadados.
+             Por exemplo, no caso de documentos com forma padronizada (formulários,
+             modelos de requerimento, de memorando etc.), alguns metadados podem ser
+             inseridos automaticamente, tais como número identificador, título, classifica-
+             ção, prazo de guarda.
+

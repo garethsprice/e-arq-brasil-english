@@ -1,0 +1,2186 @@
+= Part I (continued)
+:title-pt: Parte I (continuação)
+:page-toclevels: 2
+
+[[p34]]
+== 8 Technical procedures and operations of the records management system for digital and non-digital documentsfootnote:[This chapter used as its base text the standard AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 13–20).]
+
+[.pt-h]
+8 Procedimentos e operações técnicas do sistema de gestão arquivística de documentos digitais e não digitais^[22]^
+
+[.fn-pt]
+^[22]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 13–20).
+
+=== 8.1 Capture
+
+[.pt-h]
+8.1 Captura
+
+[.pair]
+====
+[.en]
+--
+Capture consists of declaring a document to be a record, incorporating it into the records management system through, at a minimum, the following actions:
+
+* registration;
+* classification;
+* indexing;
+* assignment of access restrictions;
+* filing.
+--
+
+[.pt]
+[lang=pt]
+--
+A captura consiste em declarar um documento como um documento arquivístico, incorporando-o ao sistema de gestão arquivística por meio, no mínimo, das seguintes ações:
+
+* registro;
+* classificação;
+* indexação;
+* atribuição de restrição de acesso;
+* arquivamento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The main purpose of capture is to declare the document a record by demonstrating the organic relationship of the documents.
+--
+
+[.pt]
+[lang=pt]
+--
+O objetivo principal da captura é declarar o documento como arquivístico ao demonstrar a relação orgânica dos documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+When a document is incorporated into the records management system, it begins to follow the routing routines, where applicable, and the filing routines. Once captured, the document may be included in a workflow and filed later, or be filed immediately. In the case of paper documents, the document is filed in a folder; in the case of digital documents, the SIGAD carries out the filing by bringing the documents together logically, for example by recording in the metadata the identifier of the dossier/case file (__processo__) and the classification code.
+--
+
+[.pt]
+[lang=pt]
+--
+Quando da incorporação de um documento ao sistema de gestão arquivística, ele passa a seguir as rotinas de tramitação, quando for o caso, e arquivamento. Uma vez capturado, o documento pode ser incluído num fluxo de trabalho e, posteriormente, arquivado, ou ser imediatamente arquivado. No caso dos documentos em papel o documento é arquivado em uma pasta, no caso dos documentos digitais o SIGAD realiza o arquivamento reunindo os documentos logicamente, por exemplo, registrando em metadados o identificador do dossiê/processo e o código de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Traditionally, in records management systems for paper documents, capture takes place when the document is registered, classified and/or filed.
+--
+
+[.pt]
+[lang=pt]
+--
+Tradicionalmente, nos sistemas de gestão arquivística de documentos em papel, a captura é feita quando o documento é registrado, classificado e/ou arquivado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A SIGAD should capture and register all the records that were created in other computerised systems of the organisation. The SIGAD may also eventually include document creation functionality, with the documents being captured automatically at the moment of registration, as well as workflow.
+--
+
+[.pt]
+[lang=pt]
+--
+Um SIGAD deve capturar e registrar todos os documentos arquivísticos que foram produzidos em outros sistemas informatizados da organização. Eventualmente, o SIGAD poderá também incluir funcionalidades de produção de documentos, que serão capturados automaticamente no momento do registro, bem como fluxo de trabalho.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In addition to the classification code, descriptors, registry number and registration number, capture may provide for the entry of other metadata, such as the date and time of the creation, transmission and receipt of the document; the name of the author, originator, writer and addressee, among others. These metadata may be recorded at various levels of detail, depending on the needs arising from the procedures of the body or entity and from its legal and administrative context.
+--
+
+[.pt]
+[lang=pt]
+--
+Além do código de classificação, descritores, número de protocolo e número de registro, a captura pode prever a introdução de outros metadados, tais como data e hora de produção, da transmissão e do recebimento do documento; nome do autor, do originador, do redator e do destinatário, entre outros. Esses metadados podem ser registrados em vários níveis de detalhamento, dependendo das necessidades geradas pelos procedimentos do órgão ou entidade e do seu contexto jurídico-administrativo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Metadata are essential to identify the record unequivocally and to show its relationship with the other documents.
+--
+
+[.pt]
+[lang=pt]
+--
+Os metadados são essenciais para identificar o documento arquivístico de maneira inequívoca e mostrar sua relação com os outros documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Capture has as a prerequisite the definition of:
+
+* which documents (created and received) will be captured by the records management system;
+* the criteria for access to these documents;
+* how long they will be retained.
+--
+
+[.pt]
+[lang=pt]
+--
+A captura tem como pré-requisito a definição de:
+
+* quais documentos (produzidos e recebidos) serão capturados pelo sistema de gestão arquivística de documentos;
+* os critérios de acesso a esses documentos;
+* por quanto tempo serão retidos.
+--
+====
+
+[[p35]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}35# Decisions on capture and retention should be considered when the records management system is being designed. The decision as to which documents should be captured and how long they should be kept requires the following factors to be taken into account: the legislation in force, the requirements for transparency and for the conduct of the activities of the body or entity, and the degree of risk the body or entity runs if it does not capture records.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}35# As decisões sobre captura e retenção devem ser consideradas no momento da concepção do sistema de gestão arquivística de documentos. A decisão referente a quais documentos devem ser capturados e por quanto tempo devem ser mantidos requer que se levem em conta os seguintes fatores: legislação vigente, exigências quanto à transparência e ao exercício das atividades do órgão ou entidade, e o grau de risco que correm caso não capturem documentos arquivísticos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The documents that require capture include those that:
+
+* make an organisation or individual accountable for an action;
+* document an obligation or responsibility;
+* relate to the accountability of the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+Entre os documentos que exigem captura estão aqueles que:
+
+* responsabilizam uma organização ou indivíduo por uma ação;
+* documentam uma obrigação ou responsabilidade;
+* estão relacionados à prestação de contas do órgão ou entidade.
+--
+====
+
+==== 8.1.1 Registration
+
+[.pt-h]
+8.1.1 Registro
+
+[.pair]
+====
+[.en]
+--
+Registration consists of formalising the capture of the document within the records management system by assigning it an identifying number and an informative description. In a SIGAD, this informative description corresponds to the assignment of metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+O registro consiste em formalizar a captura do documento dentro do sistema de gestão arquivística por meio da atribuição de um número identificador e de uma descrição informativa. Em um SIGAD, essa descrição informativa corresponde à atribuição de metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The purpose of registration is to demonstrate that the document was created or received by the body or entity and captured by the records management system, as well as to facilitate its retrieval.
+--
+
+[.pt]
+[lang=pt]
+--
+O registro tem por objetivo demonstrar que o documento foi produzido ou recebido pelo órgão ou entidade e capturado pelo sistema de gestão arquivística de documentos, assim como facilitar sua recuperação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Documents may be registered at different levels within a records management system; that is, in addition to the identifying number assigned by the system, the document may also receive a unique number of the case file/dossier to which it belongs.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos podem ser registrados em níveis diferentes dentro de um sistema de gestão arquivística de documentos, ou seja, além do número identificador atribuído pelo sistema, o documento pode receber também um número único do processo/dossiê a que pertence.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Where the SIGAD supports the creation of documents internally, it may control the identification/numbering of documents such as official letters, memoranda, opinions, reports, decrees, normative instructions and others.
+--
+
+[.pt]
+[lang=pt]
+--
+No caso do SIGAD apoiar a produção de documentos internamente, poderá controlar a identificação/numeração de documentos, tais como, ofícios, memorandos, pareceres, relatórios, decretos, instruções normativas e outros.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The registration of documents in the SIGAD, at the moment of capture, may be equivalent to registry registration. Registry activities consist of the set of operations aimed at controlling the documents created and received that are routed within the body or entity, ensuring their location, retrieval and access. After the documents are received, the registry service registers them, assigning them a number and date of entry, noting the classification code and the subject, and distributing the documents to the addressee units.
+--
+
+[.pt]
+[lang=pt]
+--
+O registro dos documentos no SIGAD, no momento da captura, pode equivaler ao registro de protocolo. As atividades de protocolo são constituídas pelo conjunto de operações que visam ao controle dos documentos produzidos e recebidos que tramitam no órgão ou entidade, assegurando sua localização, recuperação e acesso. Após o recebimento dos documentos, o serviço de protocolo faz o registro, atribuindo-lhes número e data de entrada, anotando o código de classificação e o assunto, e procedendo à distribuição dos documentos nas unidades destinatárias.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In the public administration, in certain cases, documents form case files, which should be formed (__autuação__) by a registry unit. A case file is the document or set of documents that requires more detailed study or procedures such as dispatches, technical opinions, enclosures or, further, instructions for the payment of expenses. In the case-file formation procedure, the registry unit registers the case file, assigning it a unique number. This number is formed from parameters established by rules that guarantee its uniqueness and integrity.
+--
+
+[.pt]
+[lang=pt]
+--
+Na administração pública, em determinados casos, documentos formam processos, os quais devem ser autuados por uma unidade protocolizadora. Um processo é o documento ou conjunto de documentos que exige um estudo mais detalhado ou procedimentos como despachos, pareceres técnicos, anexos ou, ainda, instruções para pagamento de despesas. No procedimento de autuação, a unidade protocolizadora faz o registro do processo, atribuindo-lhe um número único. Esse número é formado a partir de parâmetros estabelecidos por normas que garantam sua unicidade e integridade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In this respect, the specific existing recommendations and rules for the use of registry services in the various spheres and areas of the public administration, which regulate the registration, case-file formation and other procedures relating to case files and other official documents, should be followed.
+--
+
+[.pt]
+[lang=pt]
+--
+Nesse sentido, devem ser seguidas as recomendações e normas específicas existentes para a utilização dos serviços de protocolo nas diversas esferas e âmbitos da administração pública, que regulamentam o registro, autuação e outros procedimentos relativos aos processos e demais documentos oficiais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Registration includes the following mandatory metadata:
+
+* identifying number assigned by the SIGAD;
+* date and time of registration;
+* title or abbreviated description: word, phrase or group of characters that names a record;
+* {empty}[.pg]##p.{nbsp}36##author: name of the natural person with the authority and capacity to issue the document, or in whose name or under whose command the document is issued;
+* writer: name of the natural person responsible for drafting the document;
+* originator: identification of the natural or legal person designated in the email address or __login__ from which the document is generated or sent.
+--
+
+[.pt]
+[lang=pt]
+--
+O registro inclui os seguintes metadados obrigatórios:
+
+* número identificador atribuído pelo SIGAD;
+* data e hora do registro;
+* título ou descrição abreviada: palavra, frase ou grupo de caracteres que nomeiam um documento arquivístico;
+* {empty}[.pg]##p.{nbsp}36##autor: nome da pessoa física com autoridade e capacidade para emitir o documento ou em nome da qual ou sob cujo comando o documento é emitido;
+* redator: nome da pessoa física responsável pela redação do documento;
+* originador: identificação da pessoa física ou jurídica designada no endereço eletrônico ou __login__ em que o documento é gerado ou enviado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Registration may include more detailed descriptive information about the document in question and about others related to it, such as:
+
+* date of creation;
+* date and time of transmission and receipt;
+* addressee (with identification of the post): organisation or person to whom the document was addressed;
+* documentary species: division of a documentary genre that groups types of documents by their format. Examples of documentary species are minutes, letter, decree, memorandum, official letter, plan, report;
+* classification according to the classification code;footnote:[See 6.1.2 – Classification in the standard AS ISO 15.489.2:2002.]
+* associations with different documents that may be related because they record the same activity or refer to the same person or situation;
+* format, __software__ and version in which the document was created or captured;
+* formatting masks (__template__) needed to present the document;
+* access restriction;footnote:[See 6.1.4 – Assignment of access restrictions in the standard AS ISO 15.489.2:2002.]
+* descriptor: word or group of words that, in indexing and in a thesaurus, designate a precise concept or subject, excluding other senses and meanings;
+* retention periods;footnote:[See 6.2 – Appraisal, retention and disposition in the standard AS ISO 15.489.2:2002.]
+* final disposition;
+* enclosures.
+--
+
+[.pt]
+[lang=pt]
+--
+O registro pode incluir informações descritivas mais detalhadas a respeito do documento em questão e de outros a ele relacionados, tais como:
+
+* data de produção;
+* data e hora de transmissão e recebimento;
+* destinatário (com identificação do cargo): organização ou pessoa para quem o documento foi dirigido;
+* espécie documental: divisão de gênero documental que reúne tipos de documentos por seu formato. São exemplos de espécies documentais ata, carta, decreto, memorando, ofício, planta, relatório;
+* classificação de acordo com o código de classificação;^[23]^
+* associações a documentos diferentes que podem estar relacionados pelo fato de registrarem a mesma atividade ou se referirem à mesma pessoa ou situação;
+* formato, __software__ e versão em que o documento foi produzido ou capturado;
+* máscaras de formatação (__template__) necessárias para apresentar o documento;
+* restrição de acesso;^[24]^
+* descritor: palavra ou grupo de palavras que, em indexação e tesauro, designam um conceito ou assunto preciso, excluindo outros sentidos e significados;
+* prazos de guarda;^[25]^
+* destinação final;
+* documentos anexos.
+
+[.fn-pt]
+^[23]^ Ver 6.1.2 – Classificação na norma AS ISO 15.489.2:2002.
+[.fn-pt]
+^[24]^ Ver 6.1.4 – Atribuição de restrição de acesso na norma AS ISO 15.489.2:2002.
+[.fn-pt]
+^[25]^ Ver 6.2 – Avaliação, temporalidade e destinação na norma AS ISO 15.489.2:2002.
+--
+====
+
+==== 8.1.2 Classification
+
+[.pt-h]
+8.1.2 Classificação
+
+[.pair]
+====
+[.en]
+--
+Classification is the act or effect of analysing and identifying the content of records and of selecting the class under which they will be retrieved. This classification is done on the basis of a classification scheme drawn up by the body or entity, which may or may not include assigning a code to the documents.
+--
+
+[.pt]
+[lang=pt]
+--
+Classificação é o ato ou efeito de analisar e identificar o conteúdo dos documentos arquivísticos e de selecionar a classe sob a qual serão recuperados. Essa classificação é feita a partir de um plano de classificação elaborado pelo órgão ou entidade e que pode incluir ou não a atribuição de código aos documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Classification determines the grouping of documents into smaller units (case files and dossiers) and the grouping of these into larger units, forming the archive of the body or entity. To do so, it should be based on the content of the document, which reflects the activity that generated it and determines the use of the information it contains. Classification also defines the physical organisation of the documents, providing the basic reference for their retrieval.
+--
+
+[.pt]
+[lang=pt]
+--
+A classificação determina o agrupamento de documentos em unidades menores (processos e dossiês) e o agrupamento destas em unidades maiores, formando o arquivo do órgão ou entidade. Para isso, deve tomar por base o conteúdo do documento, que reflete a atividade que o gerou e determina o uso da informação nele contida. A classificação também define a organização física dos documentos, constituindo-se em referencial básico para sua recuperação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The objectives of classification are:
+
+* to establish the organic relationship of the records;
+* {empty}[.pg]##p.{nbsp}37##to ensure that the documents are identified consistently over time;
+* to assist the retrieval of all the records related to a given function or activity;
+* to enable the appraisal of a group of documents so that the associated documents are transferred, transferred to permanent custody or destroyed together.
+* classification should be based on the classification scheme and involves the following steps:
+* identify the action or activity recorded in/by the document;
+* locate the action or activity in the classification scheme;
+* compare the activity with the organisational structure to check whether it is appropriate to the unit that generated the document;
+* apply the classification rules to the document.
+--
+
+[.pt]
+[lang=pt]
+--
+Os objetivos da classificação são:
+
+* estabelecer a relação orgânica dos documentos arquivísticos;
+* {empty}[.pg]##p.{nbsp}37##assegurar que os documentos sejam identificados de forma consistente ao longo do tempo;
+* auxiliar a recuperação de todos os documentos arquivísticos relacionados a determinada função ou atividade;
+* possibilitar a avaliação de um grupo de documentos de forma que os documentos associados sejam transferidos, recolhidos ou eliminados em conjunto.
+* a classificação deve se basear no plano de classificação e envolve os seguintes passos:
+* identificar a ação ou atividade registrada no/pelo documento;
+* localizar a ação ou atividade no plano de classificação;
+* comparar a atividade com a estrutura organizacional para verificar se é apropriada à unidade que gerou o documento;
+* aplicar as normas/regras de classificação ao documento.
+--
+====
+
+==== 8.1.3 Indexing
+
+[.pt-h]
+8.1.3 Indexação
+
+[.pair]
+====
+[.en]
+--
+Indexing is the assignment of terms to the description of the document, using a controlled vocabulary and/or a list of descriptors, a thesaurus and the classification scheme itself.
+--
+
+[.pt]
+[lang=pt]
+--
+Indexação é a atribuição de termos à descrição do documento, utilizando vocabulário controlado e/ou lista de descritores, tesauro e o próprio plano de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The terms for indexing are normally selected on the basis of:
+
+* documentary type: the configuration that a documentary species takes on, according to the activity that generated it. Examples of documentary types are: staff attendance certificate, occupational health certificate, invoice, building permit, certificate of occupancy;
+* title or heading of the document;
+* subject of the document: keywords or compound terms that correctly represent the content of the document;
+* dates associated with the transactions recorded in the document;
+* enclosed documentation.
+--
+
+[.pt]
+[lang=pt]
+--
+A seleção dos termos para indexação é feita, normalmente, com base em:
+
+* tipo documental: configuração que assume uma espécie documental, de acordo com a atividade que a gerou. São exemplos de tipos documentais: atestado de frequência de pessoal, atestado de saúde ocupacional, nota fiscal, alvará de licença para construção, alvará de habite-se;
+* título ou cabeçalho do documento;
+* assunto do documento: palavras-chave ou termos compostos que representem corretamente o conteúdo do documento;
+* datas associadas com as transações registradas no documento;
+* documentação anexada.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The purpose of indexing is to widen the search possibilities and facilitate the retrieval of documents, and it may be done manually or automatically.
+--
+
+[.pt]
+[lang=pt]
+--
+A indexação tem como objetivo ampliar as possibilidades de busca e facilitar a recuperação dos documentos, e pode ser feita de forma manual ou automática.
+--
+====
+
+==== 8.1.4 Assignment of access restrictions
+
+[.pt-h]
+8.1.4 Atribuição de restrição de acesso
+
+[.pair]
+====
+[.en]
+--
+Documents should also be analysed with regard to security precautions, that is, whether they are considered unclassified or classified. For classified documents, the legislation in force establishes specific procedures for their handling, including the definition of secrecy classification levels and other access restrictions to be assigned to each document.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos também devem ser analisados com relação às precauções de segurança, ou seja, se são considerados ostensivos ou sigilosos. No caso dos sigilosos, a legislação vigente estabelece procedimentos específicos para seu tratamento, incluindo a definição de graus de sigilo e demais restrições de acesso a serem atribuídas a cada documento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Documents that concern the security of society and the State, commercial, banking, industrial or telephone secrecy, judicial secrecy, among others, as well as those needed to safeguard the inviolability of the intimacy, private life, honour and image of persons, will be subject to access restrictions, in accordance with the legislation in force.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos que dizem respeito à segurança da sociedade e do Estado, a sigilo comercial, bancário, industrial, telefônico, segredo de justiça, dentre outros, bem como aqueles necessários ao resguardo da inviolabilidade da intimidade, da vida privada, da honra e da imagem das pessoas estarão sujeitos a restrições de acesso, conforme legislação em vigor.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Access restrictions should be assigned at the moment of capture in the SIGAD, on the basis of the security and secrecy classification scheme drawn up by the body or entity, and this involves the following steps:
+
+* identify the action or activity that the document records;
+* identify the administrative unit to which the document belongs;
+* {empty}[.pg]##p.{nbsp}38##check the security precautions, the secrecy classification level or other legal access restrictions;
+* assign the secrecy classification level, in the case of documents created by the institution;
+* identify the stated secrecy classification level, in the case of documents received by the institution, and other legal restrictions on access to the document;
+* record the secrecy classification level and the access restrictions in the records management system.
+--
+
+[.pt]
+[lang=pt]
+--
+A atribuição de restrições de acesso deve ser feita no momento da captura no SIGAD, com base no esquema de classificação de segurança e sigilo elaborado pelo órgão ou entidade, e envolve os seguintes passos:
+
+* identificar a ação ou atividade que o documento registra;
+* identificar a unidade administrativa à qual o documento pertence;
+* {empty}[.pg]##p.{nbsp}38##verificar as precauções de segurança, o grau de sigilo ou outras restrições legais de acesso;
+* atribuir o grau de sigilo, quando se tratar daqueles documentos produzidos pela instituição;
+* identificar o grau de sigilo informado, quando se tratar daqueles recebidos pela instituição, e outras restrições legais de acesso ao documento;
+* registrar o grau de sigilo e as restrições de acesso no sistema de gestão arquivística de documentos.
+--
+====
+
+==== 8.1.5 Filing
+
+[.pt-h]
+8.1.5 Arquivamento
+
+[.pair]
+====
+[.en]
+--
+Filing is the technique of placing and keeping in the same order, duly classified according to the classification scheme, all the documents of a body or entity, using appropriate methods, so that they are protected and easily located and handled.
+--
+
+[.pt]
+[lang=pt]
+--
+Arquivar é a técnica de colocar e conservar numa mesma ordem, devidamente classificados de acordo com o plano de classificação, todos os documentos de um órgão ou entidade, utilizando métodos adequados, de forma que fiquem protegidos e sejam facilmente localizados e manuseados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In a records management system for paper documents, the document is filed when it is placed in a folder or file that has a title, together with others related to it and arranged according to previously stipulated criteria. This grouping connects the document to others on the same subject, function or activity.
+--
+
+[.pt]
+[lang=pt]
+--
+No sistema de gestão arquivística de documentos em papel, o documento é arquivado quando colocado em uma pasta ou arquivo que contém um título, juntamente com outros a ele relacionados e ordenados conforme critérios previamente estipulados. Esse agrupamento conecta o documento a outros sobre o mesmo assunto, função ou atividade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A records management system for paper documents should control the titles of the folders. Placing a document in a folder is a conscious process of determining its classification and filing it in a predefined sequence. The documents filed in the folder may be dated and numbered sequentially as a security measure. Access conditions and disposition may be controlled by predefined mechanisms.
+--
+
+[.pt]
+[lang=pt]
+--
+Um sistema de gestão arquivística de documentos em papel deve controlar os títulos das pastas. Colocar um documento em uma pasta é um processo consciente de determinar sua classificação e arquivá-lo em uma sequência predefinida. Os documentos arquivados na pasta podem ser datados e numerados sequencialmente como medida de segurança. As condições de acesso e a destinação podem ser controladas por mecanismos predefinidos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The filing operation for digital documents differs from the filing of non-digital documents because, for the latter, filing is at once a logical and a physical operation, as, for example, filing a report in the Reports folder. For a digital document, the filing operation means that the SIGAD will automatically store the file(s) on a storage device (physical operation) and record, in metadata, elements that establish the organic relationship between the documents (logical operation), for example the document identifier, the case file/dossier number and the classification code.
+--
+
+[.pt]
+[lang=pt]
+--
+A operação de arquivamento dos documentos digitais se diferencia do arquivamento dos documentos não digitais porque nestes o arquivamento é ao mesmo tempo uma operação lógica e física, como, por exemplo, arquivar um relatório na pasta Relatórios. No documento digital, a operação de arquivar significa que o SIGAD irá automaticamente armazenar o(s) arquivo(s) em um dispositivo de armazenamento (operação física) e registrar, em metadados, elementos que estabeleçam a relação orgânica entre os documentos (operação lógica), como, por exemplo, identificador do documento, número do processo/dossiê e código de classificação.
+--
+====
+
+=== 8.2 Appraisal, retention and disposition
+
+[.pt-h]
+8.2 Avaliação, temporalidade e destinação
+
+[.pair]
+====
+[.en]
+--
+Appraisal is a vital activity in a records management programme, because it makes it possible to rationalise the accumulation of documents in the current and intermediate phases, facilitating the formation of the permanent archives.
+--
+
+[.pt]
+[lang=pt]
+--
+A avaliação é uma atividade vital em um programa de gestão arquivística de documentos, pois permite racionalizar o acúmulo de documentos nas fases corrente e intermediária, facilitando a constituição dos arquivos permanentes.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Appraisal is the process of analysing records with a view to establishing the retention periods and the disposition, according to the primary and secondary valuesfootnote:[See chapter 2 of Part I, “What is records management?”.] attributed to them. The retention periods and the disposition actions should be formalised in the retention and disposition schedule of the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+A avaliação é o processo de análise dos documentos arquivísticos, visando estabelecer os prazos de guarda e a destinação, de acordo com os valores primário e secundário^[26]^ que lhes são atribuídos. Os prazos de guarda e as ações de destinação deverão estar formalizados na tabela de temporalidade e destinação do órgão ou entidade.
+
+[.fn-pt]
+^[26]^ Ver capítulo 2 da Parte I, “O que é gestão arquivística de documentos?”.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Retention periods refer to the time needed to keep the documents filed in the current and intermediate phases, with a view exclusively to meeting the needs of the administration that generated them, based on estimates of use. In this sense, no document should be kept for longer than necessary.
+--
+
+[.pt]
+[lang=pt]
+--
+Os prazos de guarda referem-se ao tempo necessário para o arquivamento dos documentos nas fases corrente e intermediária, visando atender, exclusivamente, às necessidades da administração que os gerou, baseado em estimativas de uso. Nesse sentido, nenhum documento deve ser conservado por tempo maior que o necessário.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The appraisal criteria are applied on the basis of the three-ages theory and take effect first in the current archives, in order to distinguish documents of ephemeral value (for summary destruction) from those of evidential and/or informational value.
+--
+
+[.pt]
+[lang=pt]
+--
+A aplicação dos critérios de avaliação é feita com base na teoria das três idades e efetiva-se, primeiramente, nos arquivos correntes, a fim de se distinguirem os documentos de valor eventual (de eliminação sumária) daqueles de valor probatório e/ou informativo.
+--
+====
+
+[[p39]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}39# The transfer to the intermediate archives of documents that have not previously been appraised should be avoided, because appraisal and selection activities in those archives are extremely costly from a technical and managerial point of view.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}39# Deve-se evitar a transferência para os arquivos intermediários de documentos que não tenham sido anteriormente avaliados, pois as atividades de avaliação e seleção nesses arquivos são extremamente onerosas do ponto de vista técnico e gerencial.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The disposition of the documents is carried out after the selection activity, which consists of separating the documents of permanent value from those eligible for destruction, by means of criteria and techniques established in the retention and disposition schedule.
+--
+
+[.pt]
+[lang=pt]
+--
+A destinação dos documentos é efetivada após a atividade de seleção, que consiste na separação dos documentos de valor permanente daqueles passíveis de eliminação, mediante critérios e técnicas estabelecidos na tabela de temporalidade e destinação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The complexity and breadth of the knowledge required by the appraisal process, which involves establishing criteria of value, require the participation of people from the various professional areas of the body or entity, in accordance with the legislation in force.
+--
+
+[.pt]
+[lang=pt]
+--
+A complexidade e a abrangência dos conhecimentos exigidos pelo processo de avaliação, que implica o estabelecimento de critérios de valor, requerem a participação de pessoas das diversas áreas profissionais do órgão ou entidade, conforme legislação vigente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The records management system, particularly in the case of a SIGAD, should identify the retention and disposition laid down for the document at the moment of capture and registration, according to the periods and actions established in the retention and disposition schedule of the body or entity. This information should be recorded in a metadata element associated with the document.
+--
+
+[.pt]
+[lang=pt]
+--
+O sistema de gestão arquivística de documentos, particularmente no caso de um SIGAD, deve identificar a temporalidade e a destinação previstas para o documento no momento da captura e do registro, de acordo com os prazos e ações estabelecidos na tabela de temporalidade e destinação do órgão ou entidade. Essa informação deve ser registrada em um metadado associado ao documento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The records management system should also be able to identify the documents that have completed their retention period, in order to carry out the disposition laid down. If it is a SIGAD, this system should be able to list the documents that have completed the period laid down in the retention and disposition schedule.
+--
+
+[.pt]
+[lang=pt]
+--
+O sistema de gestão arquivística de documentos também deve poder identificar os documentos que já cumpriram sua temporalidade, para implementar a destinação prevista. Se for um SIGAD, esse sistema deve ser capaz de listar os documentos que tenham cumprido o prazo previsto na tabela de temporalidade e destinação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Disposition decisions should be applied to documents systematically, in the course of the routine activities of the body or entity. These decisions must not be applied to documents that have pending matters or are under litigation or investigation.
+--
+
+[.pt]
+[lang=pt]
+--
+As determinações sobre a destinação devem ser aplicadas aos documentos, de forma sistemática, no curso das atividades rotineiras do órgão ou entidade. Essas determinações não podem ser implementadas em documentos que estejam com pendências, sob litígio ou investigação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The records management system should provide for the following actions:
+
+* retention of the documents, for a given period, in the current archive of the body or entity that generated them;
+* physical destruction;
+* transfer;
+* transfer to permanent custody at an archival institution.
+--
+
+[.pt]
+[lang=pt]
+--
+O sistema de gestão arquivística de documentos deve prever as seguintes ações:
+
+* retenção dos documentos, por um determinado período, no arquivo corrente do órgão ou entidade que os gerou;
+* eliminação física;
+* transferência;
+* recolhimento para instituição arquivística.
+--
+====
+
+==== Destruction
+
+[.pt-h]
+Eliminação
+
+[.pair]
+====
+[.en]
+--
+Destruction means destroying the documents that, in appraisal, were considered to have no value for permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+Eliminar significa destruir os documentos que, na avaliação, foram considerados sem valor para guarda permanente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Destruction should be preceded by the preparation of the destruction list, the public notice of destruction and the destruction certificate, in accordance with the legislation in force, and should observe the following principles:
+
+* destruction should always be authorised by the archival authority in its sphere of competence;
+* records that have pending matters, are under litigation or investigation or are classified at any secrecy classification level must not be destroyed;
+* destruction should be carried out in such a way as to make it impossible to retrieve later any confidential information contained in the destroyed documents, for example personal identification data or signatures;
+* all copies of the destroyed documents, including backups and preservation copies, regardless of the medium, should be destroyed.
+--
+
+[.pt]
+[lang=pt]
+--
+A eliminação deve ser precedida da elaboração da listagem, do edital de ciência de eliminação e do termo de eliminação, de acordo com a legislação vigente, e deve obedecer aos seguintes princípios:
+
+* a eliminação deve sempre ser autorizada pela autoridade arquivística na sua esfera de competência;
+* os documentos arquivísticos que estiverem pendentes, sob litígio ou investigação ou classificados em quaisquer graus de sigilo não podem ser destruídos;
+* a eliminação deve ser realizada de forma a impossibilitar a recuperação posterior de qualquer informação confidencial contida nos documentos eliminados, como, por exemplo, dados de identificação pessoal ou assinatura;
+* todas as cópias dos documentos eliminados, inclusive cópias de segurança e cópias de preservação, independentemente do suporte, devem ser destruídas.
+--
+====
+
+[[p40]]
+==== Transfer
+
+[.pt-h]
+[.pg]#p.{nbsp}40# Transferência
+
+[.pair]
+====
+[.en]
+--
+Transfer is the movement of documents from the current archive to the intermediate archive, where they will await the completion of the retention periods and their final disposition. When they are transferred, the documents should be accompanied by a transfer list.
+--
+
+[.pt]
+[lang=pt]
+--
+Transferência é a passagem de documentos do arquivo corrente para o arquivo intermediário, onde aguardarão o cumprimento dos prazos de guarda e a destinação final. Ao serem transferidos, os documentos devem ser acompanhados de listagem de transferência.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Transfer may be carried out in two ways:
+
+* transfer to an appropriate storage area under the control of the body or entity that created the document;
+* transfer to an archival institution, which will be responsible for the custody of the document.
+--
+
+[.pt]
+[lang=pt]
+--
+A transferência pode ser realizada de duas formas:
+
+* transferência para uma área de armazenamento apropriada sob controle do órgão ou entidade que produziu o documento;
+* transferência para uma instituição arquivística, que ficará responsável pela custódia do documento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+When the transferred documents are in the custody of a body or entity other than the one that created them, the organisation responsible for custody is obliged to maintain and manage them appropriately, guaranteeing their final disposition, preservation and access. All these obligations should be formalised in a contract signed between the body or entity that created the documents and the party responsible for their custody.
+--
+
+[.pt]
+[lang=pt]
+--
+Quando os documentos transferidos ficam sob custódia de um órgão ou entidade diferente daquele que os produziu, a organização responsável pela custódia tem a obrigação de mantê-los e gerenciá-los de forma adequada, garantindo sua destinação final, preservação e acesso. Todas essas obrigações devem estar formalizadas em um contrato firmado entre o órgão ou entidade que produziu os documentos e o responsável por sua custódia.
+--
+====
+
+==== Transfer to permanent custody
+
+[.pt-h]
+Recolhimento
+
+[.pair]
+====
+[.en]
+--
+Transfer to permanent custody is the entry of documents into permanent archives according to the archival jurisdiction to which they belong. The documents to be transferred to permanent custody should be accompanied by instruments that allow their identification and control, according to the legislation in force.footnote:[Legislation regulating transfer to permanent custody within the federal Executive branch: Law n. 8.159, of 8 January 1991, and CONARQ resolution n. 2, of 1995. Available at: www.gov.br/conarq/pt-br. Accessed: 24 jan. 2020.]
+--
+
+[.pt]
+[lang=pt]
+--
+Recolhimento é a entrada de documentos em arquivos permanentes de acordo com a jurisdição arquivística a que pertencem. Os documentos a serem recolhidos devem ser acompanhados de instrumentos que permitam sua identificação e controle, segundo a legislação vigente.^[27]^
+
+[.fn-pt]
+^[27]^ Legislação que regula o recolhimento no âmbito do poder Executivo federal: lei n. 8.159, de 8 de janeiro de 1991, e resolução do CONARQ n. 2, de 1995. Disponível em: www.gov.br/conarq/pt-br. Acesso em: 24 jan. 2020.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Documents with a secrecy classification level and/or subject to encryption should not be sent for transfer to permanent custody before their declassification and/or the removal of the encryption.
+--
+
+[.pt]
+[lang=pt]
+--
+Não deverão ser encaminhados ao recolhimento documentos com classificação em grau de sigilo e/ou submetidos à criptografia, antes de sua desclassificação e/ou remoção da criptografia.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Procedures for the transfer, and the transfer to permanent custody, of digital documents to an archival institution that involve moving these documents from a SIGAD to another computerised system should take measures with regard to:
+
+* compatibility of medium and format, according to the rules laid down by the receiving archival institution;
+* the technical documentation needed to interpret the digital document (processing and data structure);
+* a descriptive instrument that includes the metadata assigned to the digital documents and information that allows the presumption of authenticity of the documents transferred to permanent custody at the archival institution;
+* information on the migrations carried out in the creating body.
+--
+
+[.pt]
+[lang=pt]
+--
+Os procedimentos de transferência e recolhimento de documentos digitais para instituição arquivística que impliquem a transposição desses documentos de um SIGAD para outro sistema informatizado devem adotar providências no que diz respeito a:
+
+* compatibilidade de suporte e formato, de acordo com as normas previstas pela instituição arquivística recebedora;
+* documentação técnica necessária para interpretar o documento digital (processamento e estrutura dos dados);
+* instrumento descritivo que inclua os metadados atribuídos aos documentos digitais e informações que possibilitem a presunção de autenticidade dos documentos recolhidos à instituição arquivística;
+* informações sobre as migrações realizadas no órgão produtor.
+--
+====
+
+=== 8.3 Searching, retrieval and presentation of documents
+
+[.pt-h]
+8.3 Pesquisa, localização e apresentação dos documentos
+
+[.pair]
+====
+[.en]
+--
+The records management system should provide functions for retrieval of and access to the documents and the information they contain, so as to facilitate the conduct of activities and meet the transparency requirements of the body or entity. Retrieval includes searching, retrieval and presentation of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+O sistema de gestão arquivística deve prever funções de recuperação e acesso aos documentos e às informações neles contidas, de forma a facilitar a condução das atividades e satisfazer os requisitos relativos à transparência do órgão ou entidade. A recuperação inclui pesquisa, localização e apresentação dos documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In a SIGAD, the presentation of documents consists of displaying them on one or more presentation devices, such as a video monitor, printer, loudspeaker etc. In [.pg]##p.{nbsp}41##the records management system, searching is done using finding aids such as guides, inventories, catalogues, repertories and indexes. In a SIGAD, on the other hand, searching is done by means of predefined parameters, selected from the information collected when the document was registered and from the metadata associated with it.
+--
+
+[.pt]
+[lang=pt]
+--
+Em um SIGAD, a apresentação dos documentos consiste em exibi-los por meio de um ou mais dispositivos de apresentação, como monitor de vídeo, impressora, caixa de som etc. No âmbito [.pg]##p.{nbsp}41##do sistema de gestão arquivística de documentos, a pesquisa é feita utilizando-se instrumentos de busca, como guias, inventários, catálogos, repertórios e índices. Já em um SIGAD, a pesquisa se faz por meio de parâmetros predefinidos, selecionados entre as informações coletadas no momento do registro do documento e entre os metadados a ele associados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+All the facilities for searching, retrieval and presentation of documents must be subject to access and security controls, which are specified below.
+--
+
+[.pt]
+[lang=pt]
+--
+Todos os recursos de pesquisa, localização e apresentação de documentos têm que ser submetidos a controles de acesso e segurança, que serão especificados a seguir.
+--
+====
+
+=== 8.4 Security: access control, audit trails and backups
+
+[.pt-h]
+8.4 Segurança: controle de acesso, trilhas de auditoria e cópias de segurança
+
+[.pair]
+====
+[.en]
+--
+The records management system should provide for access controls and security procedures that guarantee the integrity of the documents. Among these procedures, the following may be highlighted: the use of technical and programmatic controls, distinguishing types of documents, user profiles and characteristics of access to the data, and the maintenance of audit trails and backup routines.
+--
+
+[.pt]
+[lang=pt]
+--
+O sistema de gestão arquivística deve prever controles de acesso e procedimentos de segurança que garantam a integridade dos documentos. Entre esses procedimentos, podem-se destacar o uso de controles técnicos e programáticos, diferenciando tipos de documentos, perfis de usuários e características de acesso aos dados, e a manutenção de trilhas de auditoria e de rotinas de cópias de segurança.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In addition, the security requirements and procedures for the infrastructure of the facilities should also be taken into account.
+--
+
+[.pt]
+[lang=pt]
+--
+Além disso, também devem ser levados em conta exigências e procedimentos de segurança da infraestrutura das instalações.
+--
+====
+
+==== Access control
+
+[.pt-h]
+Controle de acesso
+
+[.pair]
+====
+[.en]
+--
+The records management system needs to limit or authorise access to documents by user and/or groups of users.
+--
+
+[.pt]
+[lang=pt]
+--
+O sistema de gestão arquivística precisa limitar ou autorizar o acesso a documentos por usuário e/ou grupos de usuários.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Access control should guarantee, at a minimum, the following functions:
+
+* restriction of access to documents;
+* display of the documents, encrypted or not, and of the metadata only to authorised users;
+* use of and intervention in the documents only by authorised users;
+* recording of access in an audit trail.
+--
+
+[.pt]
+[lang=pt]
+--
+O controle de acesso deve garantir, no mínimo, as seguintes funções:
+
+* restrição de acesso aos documentos;
+* exibição dos documentos, criptografados ou não, e dos metadados somente aos usuários autorizados;
+* uso e intervenção nos documentos somente pelos usuários autorizados;
+* registro de acesso em trilha de auditoria.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Documents should also be analysed with regard to security precautions, that is, whether they are considered unclassified or classified. For classified documents,footnote:[On secrecy, see Law n. 12.527, of 18 November 2011, and its regulations. Available at: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm. Accessed: 24 jan. 2020.] there are rules, standards and legislationfootnote:[Decree n. 7.845, of 14 November 2012. Available at: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/Decreto/D7845.htm. Accessed: 24 jan. 2020. Decree n. 7.724, of 16 May 2012. Available at: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/Decreto/D7724.htm. Accessed: 24 jan. 2020.] that establish different reasons, secrecy classification levels and types of access restriction to be assigned to each document, as well as defining the competent authorities to do so (see section 8.1.4 – Assignment of access restrictions).
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos também devem ser analisados com relação às precauções de segurança, ou seja, se são considerados ostensivos ou sigilosos. No caso dos documentos sigilosos,^[28]^ existem regras, normas e legislação^[29]^ que estabelecem diferentes razões, graus de sigilo e tipos de restrição de acesso a serem atribuídos a cada documento, além de definirem as autoridades competentes para fazê-lo (ver seção 8.1.4 – Atribuição de restrição de acesso).
+
+[.fn-pt]
+^[28]^ Sobre o sigilo ver lei n. 12.527, de 18 de novembro de 2011, e sua regulamentação. Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm. Acesso em: 24 jan. 2020.
+[.fn-pt]
+^[29]^ Decreto n. 7.845, de 14 de novembro de 2012. Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/Decreto/D7845.htm. Acesso em: 24 jan. 2020. Decreto n. 7.724, de 16 de maio de 2012. Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/Decreto/D7724.htm. Acesso em: 24 jan. 2020.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Documents relating to safeguarding the inviolability of the intimacy, private life, honour and image of persons, for example personnel files and medical records, are subject to access restrictions, in accordance with specific legislation. The same applies to documents relating to commercial, banking, industrial or telephone secrecy, judicial secrecy etc., which have specific legislation.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos relativos ao resguardo da inviolabilidade da intimidade, da vida privada, da honra e da imagem das pessoas, como, por exemplo, dossiês funcionais e prontuários médicos, estão sujeitos a restrições de acesso, conforme legislação específica. O mesmo se dá em relação aos documentos referentes a sigilo comercial, bancário, industrial, telefônico, segredo de justiça etc., que possuem legislações específicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In addition, an access restriction should be placed on preparatory documents or the information they contain whenever their availability could compromise the progress of the transaction.footnote:[Under item XII of art. 3º, and art. 20 of Decree n. 7.724, of 16 May 2012.]
+--
+
+[.pt]
+[lang=pt]
+--
+Adicionalmente, deverá ser aposta restrição de acesso a documentos preparatórios ou informação neles contidas, sempre que sua disponibilidade possa comprometer o andamento da transação.^[30]^
+
+[.fn-pt]
+^[30]^ Conforme inciso XII do art. 3º, e art. 20 do decreto n. 7.724, de 16 de maio de 2012.
+--
+====
+
+[[p42]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}42# A records management system should prevent unauthorised users from having access to documents, whether by secrecy classification or by other legal restrictions. Access to the metadata of classified documents depends on the internal regulations of the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}42# Um sistema de gestão arquivística deve impedir que usuários não autorizados tenham acesso aos documentos seja por classificação de sigilo, seja por outras restrições legais. O acesso aos metadados dos documentos sigilosos depende de regulamentação interna do órgão ou entidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The monitoring and mapping of access permissions should be a continuous process in all records management systems.
+--
+
+[.pt]
+[lang=pt]
+--
+O monitoramento e mapeamento das permissões de acesso devem ser um processo contínuo em todos os sistemas de gestão arquivística de documentos.
+--
+====
+
+==== Use and tracking
+
+[.pt-h]
+Uso e rastreamento
+
+[.pair]
+====
+[.en]
+--
+The use of documents by users should be recorded by the SIGAD in their corresponding metadata. The management of this use includes:
+
+* identification of the users’ access permissions, that is, of what each one may access;
+* identification of the security precaution and the secrecy category of the documents;
+* assurance that only authorised individuals have access to classified documents and to those originally confidential;
+* recording of all access, access attempts and use of the documents (viewing, printing, transmission and copying to the clipboard), with identification of the user, date, time and, if possible, workstation;
+* periodic review of the access classifications in order to keep them up to date.
+--
+
+[.pt]
+[lang=pt]
+--
+O uso dos documentos pelos usuários deve ser registrado pelo SIGAD nos seus respectivos metadados. A gestão desse uso inclui:
+
+* identificação da permissão de acesso dos usuários, isto é, do que cada um pode acessar;
+* identificação da precaução de segurança e da categoria de sigilo dos documentos;
+* garantia de que somente os indivíduos autorizados tenham acesso aos documentos classificados e aos originalmente sigilosos;
+* registro de todos os acessos, tentativas de acesso e uso dos documentos (visualização, impressão, transmissão e cópia para a área de transferência), com identificação de usuário, data, hora e, se possível, estação de trabalho;
+* revisão periódica das classificações de acesso a fim de garantir sua atualização.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Tracking documents in audit trails is a security measure whose purpose is to verify the occurrence of improper access to and use of the documents. The degree of access control and the level of detail recorded in the audit trail depend on the nature of the body or entity and of the documents created.
+--
+
+[.pt]
+[lang=pt]
+--
+O rastreamento dos documentos em trilhas de auditoria é uma medida de segurança que tem por objetivo verificar a ocorrência de acesso e uso indevidos aos documentos. O grau de controle de acesso e o detalhamento do registro na trilha de auditoria dependem da natureza do órgão ou entidade e dos documentos produzidos.
+--
+====
+
+==== Audit trail
+
+[.pt-h]
+Trilha de auditoria
+
+[.pair]
+====
+[.en]
+--
+The audit trail is the set of recorded information that allows the tracking of interventions or attempted interventions on the digital record or in the SIGAD.
+--
+
+[.pt]
+[lang=pt]
+--
+A trilha de auditoria é o conjunto de informações registradas que permite o rastreamento de intervenções ou tentativas de intervenção no documento arquivístico digital ou no SIGAD.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The audit trail records the movement and use of records within a SIGAD (capture, registration, classification, indexing, filing, storage, information retrieval, access and use, preservation and disposition), stating who operated, the date and time, and the actions carried out. The purpose of the audit trail is to provide information on compliance with the records management policies and rules of the body or entity, and it serves to:
+
+* identify who carried out each action on the documents;
+* prevent the loss of documents;
+* monitor all operations carried out in the SIGAD;
+* guarantee the security and integrity of the SIGAD.
+--
+
+[.pt]
+[lang=pt]
+--
+A trilha de auditoria registra o movimento e o uso dos documentos arquivísticos dentro de um SIGAD (captura, registro, classificação, indexação, arquivamento, armazenamento, recuperação da informação, acesso e uso, preservação e destinação), informando quem operou, a data e a hora, e as ações realizadas. A trilha de auditoria tem o objetivo de fornecer informações sobre o cumprimento das políticas e regras da gestão arquivística de documentos do órgão ou entidade, e serve para:
+
+* identificar quem executou cada ação realizada nos documentos;
+* prevenir a perda de documentos;
+* monitorar todas as operações realizadas no SIGAD;
+* garantir a segurança e a integridade do SIGAD.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In the case of procedures that require a deadline to be met by the body or entity, tracking actions should be implemented so as to:
+
+* determine the steps to be taken in response to the activities or actions recorded in the document;
+* assign to a person the responsibility for each action;
+* record the date on which an action should be carried out and the date on which it took place.
+--
+
+[.pt]
+[lang=pt]
+--
+No caso de procedimentos que exijam prazo a ser cumprido pelo órgão ou entidade, devem ser implementadas ações de rastreamento, de forma a:
+
+* determinar os passos a serem dados em resposta às atividades ou ações registradas no documento;
+* atribuir a uma pessoa a responsabilidade por cada ação;
+* registrar a data em que uma ação deve ser executada e a data em que ocorreu.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The audit trail is also a record, which serves to support the authenticity of the documents managed by the SIGAD. As such, it must be appraised and have a retention period and disposition laid down.
+--
+
+[.pt]
+[lang=pt]
+--
+A trilha de auditoria é também um documento arquivístico, que serve para apoiar a autenticidade dos documentos gerenciados pelo SIGAD. Como tal, tem que ser avaliada e ter um tempo de guarda e destinação previstos.
+--
+====
+
+[[p43]]
+==== Backups
+
+[.pt-h]
+[.pg]#p.{nbsp}43# Cópias de segurança
+
+[.pair]
+====
+[.en]
+--
+The SIGAD should provide controls for the regular safeguarding of records and their metadata. It should also be able to recover them quickly in the event of loss due to disaster, system failures, contingency, security breach or media degradation. These mechanisms should follow the information security policy of the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+O SIGAD deve prever controles para proporcionar a salvaguarda regular dos documentos arquivísticos e dos seus metadados. Deve também poder recuperá-los rapidamente em caso de perda devido a sinistro, falhas no sistema, contingência, quebra de segurança ou degradação do suporte. Esses mecanismos devem seguir a política de segurança da informação do órgão ou entidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In non-digital records management systems, the reproduction of documents on other media may be provided for as a security measure, for example by microfilming and digitisation.
+--
+
+[.pt]
+[lang=pt]
+--
+Em sistemas de gestão arquivística de documentos não digitais, pode-se prever a reprodução de documentos em outros suportes como medida de segurança, como, por exemplo, pelos processos de microfilmagem e digitalização.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In digital records management systems, the SIGAD should provide the means to make backup copies (__backup__). This process consists of making periodic copies of the information for the purpose of later restoration in the event of loss due to __software__ or __hardware__ failures or even accidents. The reverse process to __backup__ is restoration (__restore__), which consists of recovering the information into the SIGAD production environment in a consistent state.
+--
+
+[.pt]
+[lang=pt]
+--
+Nos sistemas de gestão arquivística de documentos digitais, o SIGAD deve prover meios de realização de cópias de segurança (__backup__). Esse processo consiste na realização de cópias periódicas das informações com o propósito de restauração posterior, em caso de perda devido a falhas de __software__, __hardware__ ou mesmo de acidentes. O processo reverso ao __backup__ é a restauração (__restore__), que consiste em recuperar as informações para o ambiente de produção do SIGAD em um estado consistente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Since the purpose is to restore the system in the event of failures, the information is not stored for very long periods (normally up to one year). Backup procedures must therefore not be confused with a long-term preservation strategy.
+--
+
+[.pt]
+[lang=pt]
+--
+Como o objetivo é restaurar o sistema em caso de falhas, as informações não são armazenadas por períodos muito longos (normalmente, até um ano). Dessa forma, o procedimento de cópias de segurança não pode ser confundido com uma estratégia de preservação de longo prazo.
+--
+====
+
+==== Infrastructure security
+
+[.pt-h]
+Segurança da infraestrutura
+
+[.pair]
+====
+[.en]
+--
+The nature of the infrastructure security measures for the facilities housing digital holdings concerns operational requirements and is not very different from that for non-digital holdings. These measures should consider the following aspects:
+
+* the rooms set aside for servers, network equipment and the storage of digital documents should have controlled ambient temperature and relative humidity, and a stable electricity supply. There should be continuous monitoring to check that these conditions are being met;
+* fire-fighting equipment should be present throughout the installation area and in accordance with established safety standards;
+* fire-fighting equipment should be checked periodically and replaced before the end of its expected service life;
+* the body or entity must provide adequate lightning protection installations, with periodic maintenance procedures, following the legislation and the established technical standards;
+* the area set aside for the installation of the SIGAD should be compartmentalised, in order to control access to the information;
+* server rooms are for the exclusive use of authorised personnel and should have electronic access control;
+* for access to security areas, identification and security credentials must be in accordance with individual duties and the security rules of the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+A natureza das medidas de segurança da infraestrutura de instalações do acervo digital diz respeito a requisitos operacionais e não é muito diferente daquela do acervo não digital. Essas medidas devem considerar os seguintes aspectos:
+
+* as salas reservadas a computadores servidores, equipamentos de rede e ao armazenamento dos documentos digitais devem ter temperatura ambiente e umidade relativa do ar controladas, e fornecimento estável de energia elétrica. Deve haver controle contínuo para verificar se essas condições estão sendo atendidas;
+* equipamentos contra incêndio devem estar presentes em toda a área de instalação e de acordo com as normas de segurança estabelecidas;
+* os equipamentos contra incêndio devem ser verificados periodicamente e substituídos antes do término da vida útil prevista;
+* o órgão ou entidade tem que prever instalações adequadas de para-raios, com procedimentos de manutenção periódica, seguindo a legislação e as normas técnicas estabelecidas;
+* a área reservada à instalação do SIGAD deve ser compartimentada, com o objetivo de controlar o acesso às informações;
+* as salas de computadores servidores são de uso exclusivo de pessoal autorizado e devem ter controle eletrônico de acesso;
+* para acesso a áreas de segurança, identificações e credenciais de segurança têm de estar de acordo com as atribuições individuais e as regras de segurança do órgão ou entidade.
+--
+====
+
+[[p44]]
+=== 8.5 Storage
+
+[.pt-h]
+[.pg]#p.{nbsp}44# 8.5 Armazenamento
+
+[.pair]
+====
+[.en]
+--
+To store is to keep records in an appropriate place. In the case of digital documents, this storage takes place on non-volatile memory devices.
+--
+
+[.pt]
+[lang=pt]
+--
+Armazenar é guardar os documentos arquivísticos em local apropriado. No caso dos documentos digitais, esse armazenamento se dá em dispositivos de memória não voláteis.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Considerations and actions relating to the storage of non-digital and digital records run through their entire life cycle. This storage should guarantee the authenticity of, and access to, the documents for the time stipulated in the retention and disposition schedule.
+--
+
+[.pt]
+[lang=pt]
+--
+As considerações e ações relativas ao armazenamento dos documentos arquivísticos não digitais e digitais permeiam todo o seu ciclo de vida. Esse armazenamento deve garantir a autenticidade e o acesso aos documentos pelo tempo estipulado na tabela de temporalidade e destinação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Documents of permanent value, regardless of format, require careful storage from the moment of their creation, to guarantee their long-term preservation.
+--
+
+[.pt]
+[lang=pt]
+--
+Documentos de valor permanente, independentemente do formato, requerem um armazenamento criterioso desde o momento da sua produção, para garantir sua preservação no longo prazo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In a hybrid scenario, that is, one involving both non-digital and digital records at the same time, storage requirements that equally meet the needs of these two kinds of documents should be considered.
+--
+
+[.pt]
+[lang=pt]
+--
+Num cenário híbrido, isto é, que envolve ao mesmo tempo documentos arquivísticos não digitais e digitais, devem-se considerar requisitos de armazenamento que atendam igualmente às necessidades desses dois tipos de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Storage conditions must take into account the volume and physical properties of the documents. They should also be designed with protection against unauthorised access and against loss through destruction, theft and disaster in mind.
+--
+
+[.pt]
+[lang=pt]
+--
+As condições de armazenamento têm de levar em conta o volume e as propriedades físicas dos documentos. Devem ser projetadas considerando também a proteção contra acesso não autorizado e perdas por destruição, furto e sinistro.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In the case of digital records, bodies and entities should have policies and guidelines for the conversion or migration of these documents so as to guarantee their authenticity, access and use. Conversion and migration procedures should detail the changes made to the systems and to the formats of the documents (see section 8.6 – Preservation).
+--
+
+[.pt]
+[lang=pt]
+--
+No caso dos documentos arquivísticos digitais, os órgãos e entidades devem dispor de políticas e diretrizes para conversão ou migração desses documentos de maneira a garantir sua autenticidade, acesso e utilização. Os procedimentos de conversão e migração devem detalhar as mudanças ocorridas nos sistemas e nos formatos dos documentos (ver seção 8.6 – Preservação).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The most important factors in selecting storage options are:
+
+* volume and estimated growth of the documents: this factor should be taken into account in assessing storage capacity, that is, the repository areas, the types and quantity of shelving and, for digital documents, the capacity of the storage devices;
+* security of the documents: storage facilities (repositories, archives, computers) should provide for limiting access to the documents, for example control of the storage areas and systems for detecting unauthorised entry. The repository should be located in an area that is not at risk. In the case of digital documents, procedures should be provided to prevent the loss of documents through failure of the SIGAD (see section 8.4 – Security: access control, audit trails and backups);
+* physical characteristics of the medium and the environment: factors such as type of medium, weight, degree of contamination of the document and the environment, temperature and humidity affect the suitability of storage conditions. Procedures should therefore be adopted – such as control and checking of the service life and stability of the media – to prevent damage to the documents. It is important that housing materials be robust and suited to the format and quantity of documents. Repository areas should have adequate space, stable temperature and humidity levels, and protection against disaster, contamination (radioactive isotopes, toxins, mould) and infestation by insects or micro-organisms. Digital documents should periodically undergo a change of medium, that is, the information contained on one medium should be transferred to another. This technique is called refreshing (__refreshing__).
+* frequency of use: the more or less frequent use of the documents should be taken into account in selecting storage options. For non-digital documents, the options involve housing (suspension files, boxes) and the location of the repositories (near to or far from the work area). For digital documents, on the other hand, the options may involve on-line storage (immediate access) or off-line storage, on so-called “removable storage media” (optical disc, magnetic tape), with different degrees of availability and speed.
+* {empty}[.pg]##p.{nbsp}45##relative cost of the document storage options: in addition to the cost of the storage devices, the cost of the equipment and of the control __software__ for handling them should be considered. Given the foreseeably high cost, the possibility of outsourcing storage may be considered. In that case, however, other problems arise, such as legal guarantees regarding custody, access restrictions and technological capacity. Facilities such as the use of encryption can prevent unauthorised access, just as the use of a __checksum__footnote:[Value calculated from the data that makes it possible to check whether there has been any alteration.] makes it possible to detect any compromise of content.
+--
+
+[.pt]
+[lang=pt]
+--
+Os fatores mais importantes para a seleção das opções de armazenamento são:
+
+* volume e estimativa de crescimento dos documentos: este fator deve ser levado em conta para se avaliar a capacidade de armazenamento, isto é, as áreas de depósito, os tipos e a quantidade de estantes e, para os documentos digitais, a capacidade dos dispositivos de armazenamento;
+* segurança dos documentos: as instalações de armazenamento (depósitos, arquivos, computadores) deverão prever a limitação de acesso aos documentos, como, por exemplo, o controle das áreas de armazenamento e sistemas de detecção de entrada não autorizada. O depósito deve estar localizado em área que não seja de risco. No caso de documentos digitais, devem ser previstos procedimentos que previnam a perda de documentos por falha do SIGAD (ver seção 8.4 – Segurança: controle de acesso, trilhas de auditoria e cópias de segurança);
+* características físicas do suporte e do ambiente: fatores como tipo de suporte, peso, grau de contaminação do documento e do ambiente, temperatura e umidade influenciam a adequação das condições de armazenamento. Nesse sentido, devem ser adotados procedimentos – como controle e verificação do tempo de vida útil e da estabilidade dos suportes – para prevenir danos aos documentos. É importante que os meios de acondicionamento sejam robustos e adequados ao formato e à quantidade de documentos. As áreas de depósito devem ter amplitude adequada, estabilidade de temperatura e de níveis de umidade, proteção contra sinistro, contaminação (isótopos radioativos, toxinas, mofo) e infestação de insetos ou micro-organismos. Os documentos digitais devem passar, periodicamente, pela troca de suporte, isto é, as informações contidas num suporte devem ser transferidas para outro. Essa técnica é denominada atualização (__refreshing__).
+* frequência de uso: o uso mais ou menos frequente dos documentos deve ser levado em conta na seleção das opções de armazenamento. No caso dos documentos não digitais, as opções envolvem acondicionamento (pastas suspensas, caixas) e localização dos depósitos (próximos ou distantes da área de trabalho). Já em relação aos documentos digitais, as opções podem envolver armazenamento on-line (acesso imediato) ou off-line, nas chamadas “mídias removíveis” de armazenamento (disco óptico, fita magnética), em diferentes graus de disponibilidade e velocidade.
+* {empty}[.pg]##p.{nbsp}45##custo relativo das opções de armazenamento dos documentos: além do custo dos dispositivos de armazenamento, devem ser considerados, para sua manipulação, os valores dos equipamentos e do __software__ de controle. Pelo previsível alto custo, pode-se considerar a possibilidade de terceirização do armazenamento. Nesse caso, porém, surgem outros problemas, como garantias legais sobre a custódia, restrições de acesso e capacidade tecnológica. Recursos como o uso de criptografia podem impedir o acesso não autorizado, assim como a utilização de __checksum__^[31]^ permite rastrear eventuais comprometimentos de conteúdo.
+
+[.fn-pt]
+^[31]^ Valor calculado a partir dos dados que permite verificar se houve alteração.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Digital documents are stored on electronic, magnetic and optical devices. It is worth noting that, from a technological point of view, three types of memory are distinguished, in decreasing order of price and access speed:
+
+* primary memory;
+* secondary memory;
+* tertiary memory.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos digitais são armazenados em dispositivos eletrônicos, magnéticos e ópticos. É interessante notar que, do ponto de vista tecnológico, distinguem-se três tipos de memória, em ordem decrescente de preço e velocidade de acesso:
+
+* memória primária;
+* memória secundária;
+* memória terciária.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Primary memory is essential to any computer system. It is where __software__ and data are stored during execution. Typical representatives of this class are RAM memories (__random access memory__), extremely fast memories. Their content is dynamic and volatile in nature, and remains recorded only while the __software__ is running.
+--
+
+[.pt]
+[lang=pt]
+--
+A memória primária é essencial a qualquer sistema computacional. É nela que __software__ e dados são armazenados durante a execução. Representantes típicas dessa classe são as memórias RAM (__random access memory__), memórias extremamente rápidas. Seu conteúdo é de natureza dinâmica, volátil, e permanece registrado apenas durante a execução do __software__.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Secondary memory offers a larger storage volume than primary memory but is, on the other hand, slower. It is not volatile. Examples are magnetic hard disks (__hard disk__, HD), which may be used on their own or combined in __disk arrays.__ Various technologies make it possible, using __disk arrays,__ to obtain higher performance and reliability than would be possible with individual disks.
+--
+
+[.pt]
+[lang=pt]
+--
+A memória secundária apresenta volume maior de armazenamento que a primária, sendo, por outro lado, mais lenta. Não é volátil. São exemplos os discos rígidos magnéticos (__hard disk__, HD), que podem ser usados isoladamente ou combinados em __disk arrays.__ Diversas tecnologias permitem, com o uso de __disk arrays,__ obter maior desempenho e confiabilidade do que seria possível com discos isolados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Tertiary memory comprises magnetic tapes, optical discs and others. Typical uses include storage of the digital holdings and backups. Another current name for this class of memory is “storage media”. Tertiary memory is non-volatile in its preservation of data. Its unit price is so low that reliability requirements should prevail. In the event of a disaster, the damage caused by the loss of data is greater than the price of the media that physically contain it.
+--
+
+[.pt]
+[lang=pt]
+--
+A memória terciária compreende fitas magnéticas, discos ópticos e outros. Usos típicos incluem armazenamento do acervo digital e cópias de segurança. Outra nomenclatura corrente para essa classe de memória é ”mídias de armazenamento”. A memória terciária tem característica não volátil na preservação de dados. Seu preço unitário é tão pequeno, que requisitos de confiabilidade devem prevalecer. Em caso de desastre, o prejuízo com a perda de dados é superior ao preço das mídias que fisicamente os contêm.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Secondary and tertiary memory are suitable for storage.
+--
+
+[.pt]
+[lang=pt]
+--
+As memórias secundária e terciária são adequadas ao armazenamento.
+--
+====
+
+=== 8.6 Preservation
+
+[.pt-h]
+8.6 Preservação
+
+[.pair]
+====
+[.en]
+--
+Records must remain accessible and usable for as long as necessary, ensuring their longevity, functionality and continuous access. The characteristics of the documents, such as authenticity and access, should be secured by adopting institutional strategies and proactive creation and preservation techniques that guarantee their permanence. These strategies are established by a preservation policy.
+--
+
+[.pt]
+[lang=pt]
+--
+Os documentos arquivísticos têm de se manter acessíveis e utilizáveis pelo tempo que for necessário, garantindo-se sua longevidade, funcionalidade e acesso contínuo. Devem ser asseguradas as características dos documentos, tais como autenticidade e acesso, pela adoção de estratégias institucionais e técnicas proativas de produção e preservação que garantam sua perenidade. Essas estratégias são estabelecidas por uma política de preservação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Traditionally, the preservation of records has concentrated on achieving the stability of the information medium. In non-digital documents, content and medium are intrinsically linked, so that maintaining the medium guarantees the preservation of the document. In digital documents, on the other hand, the focus of preservation is maintaining access, which may involve a change of medium and format, as well as updating the technological environment. The fragility of the digital medium and the technological obsolescence of __hardware__, __software__ and formats require periodic interventions.
+--
+
+[.pt]
+[lang=pt]
+--
+Tradicionalmente, a preservação de documentos arquivísticos concentra-se na obtenção da estabilidade do suporte da informação. Nos documentos não digitais, conteúdo e suporte estão intrinsecamente ligados, de modo que a manutenção do suporte garante a preservação do documento. Por outro lado, nos documentos digitais, o foco da preservação é a manutenção do acesso, que pode implicar mudança de suporte e formato, bem como atualização do ambiente tecnológico. A fragilidade do suporte digital e a obsolescência tecnológica de __hardware__, __software__ e formato exigem intervenções periódicas.
+--
+====
+
+[[p46]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}46# Preservation strategies for records should be selected on the basis of their capacity to maintain the characteristics of these documents and of a cost-benefit assessment. They may include environmental monitoring and control, access restrictions, care in direct handling and the procurement of more durable media and materials (paper, ink, optical disc, magnetic tape).
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}46# As estratégias de preservação de documentos arquivísticos devem ser selecionadas com base em sua capacidade de manter as características desses documentos e na avaliação custo-benefício. Podem incluir monitoramento e controle ambiental, restrições de acesso, cuidados no manuseio direto e obtenção de suportes e materiais mais duráveis (papel, tinta, disco óptico, fita magnética).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In the specific case of digital documents, these strategies include the prevention of technological obsolescence and of physical damage to the medium, by means of migration procedures such as media refreshing (__refreshing__) and conversion.footnote:[See Glossary.]
+--
+
+[.pt]
+[lang=pt]
+--
+No caso específico dos documentos digitais, essas estratégias incluem a prevenção da obsolescência tecnológica e de danos físicos ao suporte, por meio de procedimentos de migração, como atualização de suporte (__refreshing__) e conversão.^[32]^
+
+[.fn-pt]
+^[32]^ Ver Glossário.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Other techniques used in the preservation of digital documents are emulation, encapsulation and technology preservation. The adoption of open digital formats is, in addition, a recommended and necessary preservation measure.
+--
+
+[.pt]
+[lang=pt]
+--
+Outras técnicas utilizadas na preservação de documentos digitais são emulação, encapsulamento e preservação da tecnologia. A adoção de formatos digitais abertos configura-se, adicionalmente, como medida de preservação recomendável e necessária.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Whatever preservation strategy is adopted, it is necessary to document the procedures and the metadata structures.
+--
+
+[.pt]
+[lang=pt]
+--
+Qualquer que seja a estratégia de preservação adotada, é preciso documentar os procedimentos e as estruturas de metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The development of new technologies may make other procedures available for preserving digital documents over long periods.
+--
+
+[.pt]
+[lang=pt]
+--
+O desenvolvimento de novas tecnologias pode tornar disponíveis outros procedimentos para preservar documentos digitais por longos períodos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The SIGAD may interoperate with a Trustworthy Digital Archival Repository (RDC-Arq) to store documents with long retention periods and those intended for permanent retention.
+--
+
+[.pt]
+[lang=pt]
+--
+O SIGAD pode interoperar com um Repositório Arquivístico Digital Confiável (RDC-Arq) para armazenar documentos de guarda longa e os destinados à guarda permanente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Preservation strategies for digital documents and their metadata should be formulated and integrated into the SIGAD from the system design stage. Only in this way will it be possible to guarantee the use of and access to the digital documents throughout the entire period laid down for their retention.
+--
+
+[.pt]
+[lang=pt]
+--
+As estratégias de preservação de documentos digitais e dos respectivos metadados devem ser formuladas e integradas ao SIGAD desde a fase de elaboração do projeto do sistema. Só assim será possível garantir o uso e o acesso aos documentos digitais durante todo o período previsto para sua guarda.
+--
+====
+
+== 9 Instruments used in records managementfootnote:[This chapter used as its base text the standard AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 8–12).]
+
+[.pt-h]
+9 Instrumentos utilizados na gestão arquivística de documentos^[33]^
+
+[.fn-pt]
+^[33]^ Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002, p. 8–12).
+
+[.pair]
+====
+[.en]
+--
+A series of instruments needs to be developed to support the technical procedures and operations of records management.
+--
+
+[.pt]
+[lang=pt]
+--
+É necessário o desenvolvimento de uma série de instrumentos para apoiar os procedimentos e operações técnicas de gestão arquivística de documentos.
+--
+====
+
+=== Main instruments
+
+[.pt-h]
+Instrumentos principais
+
+[.pair]
+====
+[.en]
+--
+* classification scheme, coded or not, based on the functions and activities of the body or entity;
+* retention and disposition schedule;
+* records management manual;
+* classification scheme relating to the security of and access to the documents.
+--
+
+[.pt]
+[lang=pt]
+--
+* plano de classificação, codificado ou não, baseado nas funções e atividades do órgão ou entidade;
+* tabela de temporalidade e destinação;
+* manual de gestão arquivística de documentos;
+* esquema de classificação referente à segurança e ao acesso aos documentos.
+--
+====
+
+=== Additional instruments
+
+[.pt-h]
+Instrumentos adicionais
+
+[.pair]
+====
+[.en]
+--
+* glossary;
+* controlled vocabulary;
+* thesaurus.
+--
+
+[.pt]
+[lang=pt]
+--
+* glossário;
+* vocabulário controlado;
+* tesauro.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Other instruments that are not specific to records management but may support management operations:
+
+* {empty}[.pg]##p.{nbsp}47##report analysing the legal and administrative context of the body or entity;
+* report on the risks involved in the activities carried out by the body or entity;
+* contingency plan and disaster prevention plan;
+* organisational structure and delegation of powers of the body or entity;
+* register of staff and of their access permissions to the systems of the body or entity.
+--
+
+[.pt]
+[lang=pt]
+--
+Outros instrumentos que não são específicos da gestão arquivística de documentos, mas podem apoiar as operações de gestão:
+
+* {empty}[.pg]##p.{nbsp}47##relatório de análise do contexto jurídico-administrativo do órgão ou entidade;
+* relatório dos riscos que envolvem as atividades desenvolvidas pelo órgão ou entidade;
+* plano de contingência e plano de prevenção contra desastres;
+* estrutura organizacional e delegação de competências do órgão ou entidade;
+* registro dos funcionários e das permissões de acesso aos sistemas do órgão ou entidade.
+--
+====
+
+=== 9.1 Classification scheme or code
+
+[.pt-h]
+9.1 Plano ou código de classificação
+
+[.pair]
+====
+[.en]
+--
+A classification scheme is a scheme for distributing documents into classes, according to specific filing methods, drawn up on the basis of a study of the structures and functions of an institution and an analysis of the archive it creates.footnote:[Cf. __Dicionário brasileiro de terminologia arquivística__ [Brazilian Dictionary of Archival Terminology\] (ARQUIVO NACIONAL, 2005, p. 132).]
+--
+
+[.pt]
+[lang=pt]
+--
+Um plano de classificação é um esquema de distribuição de documentos em classes, de acordo com métodos de arquivamento específicos, elaborado a partir do estudo das estruturas e funções de uma instituição e da análise do arquivo por ela produzido.^[34]^
+
+[.fn-pt]
+^[34]^ Cf. __Dicionário brasileiro de terminologia arquivística__ (ARQUIVO NACIONAL, 2005, p. 132).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Structuring a classification scheme may be made easier by using codes (numeric or alphanumeric) to designate the classes, constituting a classification code.
+--
+
+[.pt]
+[lang=pt]
+--
+A estruturação de um plano de classificação pode ser facilitada pela utilização de códigos (numéricos ou alfanuméricos) para designar as classes, constituindo um código de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The document classification scheme or code is a working instrument used to classify each and every document created or received by a body or entity in the exercise of its functions and activities.
+--
+
+[.pt]
+[lang=pt]
+--
+O plano ou código de classificação de documentos é um instrumento de trabalho utilizado para classificar todo e qualquer documento produzido ou recebido por um órgão ou entidade no exercício de suas funções e atividades.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Classification is used to group documents in order to contextualise them, speed up their retrieval and facilitate both disposition tasks (destruction or transfer to permanent custody of the documents) and access tasks.
+--
+
+[.pt]
+[lang=pt]
+--
+A classificação é utilizada para agrupar os documentos a fim de contextualizá-los, agilizar sua recuperação e facilitar tanto as tarefas de destinação (eliminação ou recolhimento dos documentos) como as de acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The number of classification levels varies according to the body or entity and involves the following factors:
+
+* nature of the activities carried out;
+* size of the body or entity;
+* complexity of the organisational structure;
+* technology used.
+--
+
+[.pt]
+[lang=pt]
+--
+O número de níveis de classificação varia de acordo com o órgão ou entidade e envolve os seguintes fatores:
+
+* natureza das atividades desenvolvidas;
+* tamanho do órgão ou entidade;
+* complexidade da estrutura organizacional;
+* tecnologia utilizada.
+--
+====
+
+=== 9.2 Retention and disposition schedule
+
+[.pt-h]
+9.2 Tabela de temporalidade e destinação
+
+[.pair]
+====
+[.en]
+--
+The retention and disposition schedule is an archival instrument that determines retention periods with a view to the transfer, transfer to permanent custody and destruction of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+A tabela de temporalidade e destinação é um instrumento arquivístico que determina prazos de guarda tendo em vista a transferência, recolhimento e eliminação de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Drawing up the retention and disposition schedule should involve the administrative authority, the archivist or the person responsible for keeping the documents, professionals from the legal and financial areas, as well as professionals linked to the field of knowledge dealt with by the documents being appraised, and others as necessary.
+--
+
+[.pt]
+[lang=pt]
+--
+A elaboração da tabela de temporalidade e destinação deve envolver a autoridade administrativa, o arquivista ou o responsável pela guarda de documentos, os profissionais das áreas jurídicas e financeiras, além de profissionais ligados ao campo de conhecimento de que tratam os documentos objeto da avaliação e outros que se façam necessários.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In the public sector, the application of the retention and disposition schedule should be conditional on its approval by the public archival institution in its specific sphere of competence.
+--
+
+[.pt]
+[lang=pt]
+--
+No setor público, a aplicação da tabela de temporalidade e destinação deve estar condicionada à sua aprovação pela instituição arquivística pública em sua específica esfera de competência.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The retention and disposition schedule should cover both support activities and core activities. Its basic structure should present the following items:
+
+* class identifier;
+* retention periods in the current and intermediate phases;
+* {empty}[.pg]##p.{nbsp}48##final disposition (destruction or permanent retention);
+* notes needed for its application.
+--
+
+[.pt]
+[lang=pt]
+--
+A tabela de temporalidade e destinação deve contemplar as atividades-meio e as atividades-fim. Sua estrutura básica deve apresentar os seguintes itens:
+
+* identificador de classe;
+* prazos de guarda nas fases corrente e intermediária;
+* {empty}[.pg]##p.{nbsp}48##destinação final (eliminação ou guarda permanente);
+* observações necessárias a sua aplicação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+An alphabetical index should be prepared to speed up locating subjects in the scheme or code and in the schedule.
+--
+
+[.pt]
+[lang=pt]
+--
+Deve-se elaborar um índice alfabético para agilizar a localização dos assuntos no plano ou código e na tabela.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The purpose of defining retention periods in the records management system of a body or entity is to:
+
+* keep the documents needed to fulfil legal obligations and accountability;
+* keep the documents that are important for corporate memory;
+* destroy the documents that are no longer needed;
+* meet the needs and interests of persons or institutions external to the body or entity through the following actions:
+** identification of the legitimate interests of third parties in the preservation of the records. Interested parties may be persons and organisations affected by the actions or decisions of the body or entity or who need its records to carry out their functions, such as auditors, investigative bodies, archival authorities or researchers;
+** identification and assessment of the legal, financial, political, social and other gains that the body or entity may obtain from the preservation of the records, to serve the interests of research and of society as a whole;
+** compliance with the regulations of the archival authority, in its sphere of competence.
+--
+
+[.pt]
+[lang=pt]
+--
+A definição dos prazos de guarda no sistema de gestão arquivística de documentos de um órgão ou entidade tem por finalidade:
+
+* conservar os documentos necessários ao cumprimento de obrigações legais e de prestação de contas;
+* conservar os documentos importantes para a memória corporativa;
+* eliminar os documentos que não são mais necessários;
+* atender às necessidades e interesses de pessoas ou instituições externas ao órgão ou entidade por meio das seguintes ações:
+** identificação dos interesses legítimos de terceiros na preservação dos documentos arquivísticos. Os interessados podem ser pessoas e organizações afetadas pelas ações ou decisões do órgão ou entidade ou que precisam dos seus documentos arquivísticos para cumprir suas funções como auditores, entidades investigativas, autoridades arquivísticas ou pesquisadores;
+** identificação e avaliação dos ganhos legais, financeiros, políticos, sociais e outros que o órgão ou entidade possa ter na preservação dos documentos arquivísticos, para servir aos interesses da pesquisa e da sociedade como um todo;
+** cumprimento dos regulamentos da autoridade arquivística, na sua esfera de competência.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The retention period established for the current phase corresponds to the period during which the document is frequently consulted, requiring it to remain with the organisational units.
+--
+
+[.pt]
+[lang=pt]
+--
+O prazo de guarda estabelecido para a idade corrente corresponde ao período em que o documento é frequentemente consultado, exigindo sua permanência junto às unidades organizacionais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The retention period established for the intermediate phase corresponds to the period during which the document is still needed by the administration, but is used infrequently, and may therefore be transferred to repositories in another location, although it remains at the disposal of the creating body.
+--
+
+[.pt]
+[lang=pt]
+--
+O prazo de guarda estabelecido para a idade intermediária corresponde ao período em que o documento ainda é necessário à administração, porém com uso pouco frequente, podendo, então, ser transferido para depósitos em outro local, embora permaneça à disposição do órgão produtor.
+--
+====
+
+=== 9.3 Records management manual
+
+[.pt-h]
+9.3 Manual de gestão arquivística de documentos
+
+[.pair]
+====
+[.en]
+--
+The body or entity should draw up a manual with the aim of establishing regular procedures for the creation, routing, filing and disposition of records, in accordance with the rules and the legislation in force. This manual should cover all the types of documents needed to conduct the activities of the body or entity, regardless of medium, including support activities and core activities.
+--
+
+[.pt]
+[lang=pt]
+--
+O órgão ou entidade deve elaborar um manual com o objetivo de estabelecer procedimentos regulares no tocante a produção, tramitação, arquivamento e destinação dos documentos arquivísticos, de acordo com as normas e a legislação vigente. Esse manual deve contemplar todos os tipos de documentos necessários à condução das atividades do órgão ou entidade, independentemente do suporte, incluindo atividades-meio e atividades-fim.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The manual may cover the following points:
+
+* definition and identification of all the records created, and identification and separation of non-records, such as personal documents, extra copies, publications, among others;
+* classification of the documents according to the activity carried out;
+* classification of the documents as to security and secrecy, and their declassification;
+* establishment of the documentary form with regard to logo, title, numbering, place, date, origin, addressee, subject, enclosures, drafting rules, forms of address, signature, typing rules, initials, authentication (seal, stamp, digital timestamp, digital signature) etc.;
+* {empty}[.pg]##p.{nbsp}49##procedures for the capture, registration, case-file formation, receipt, routing, distribution, dispatch and reproduction of documents;
+* procedures for implementing the classification scheme, the retention and disposition schedule and the disposition of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+O manual pode compreender os seguintes pontos:
+
+* definição e identificação de todos os documentos arquivísticos produzidos e identificação e separação dos documentos não arquivísticos, como documentos pessoais, cópias extras, publicações, entre outros;
+* classificação dos documentos de acordo com a atividade desenvolvida;
+* classificação dos documentos quanto a segurança e sigilo, e sua desclassificação;
+* estabelecimento da forma documental no que diz respeito a logomarca, título, numeração, local, data, origem, destinatário, assunto, anexos, normas de redação, formas de tratamento, assinatura, regras de digitação, rubrica, autenticação (selo, carimbo, carimbo digital do tempo, assinatura digital) etc.;
+* {empty}[.pg]##p.{nbsp}49##procedimentos para captura, registro, autuação, recebimento, tramitação, distribuição, expedição e reprodução dos documentos;
+* procedimentos para implementação do plano de classificação, da tabela de temporalidade e destinação e da destinação dos documentos.
+--
+====
+
+=== 9.4 Access and security classification scheme
+
+[.pt-h]
+9.4 Esquema de classificação de acesso e segurança
+
+[.pair]
+====
+[.en]
+--
+The access and security classification scheme is the definition of the categories of users and of the permissions to access and use the records management system for the creation, reading, updating and destruction of documents.
+--
+
+[.pt]
+[lang=pt]
+--
+O esquema de classificação de acesso e segurança é a definição das categorias de usuários e das permissões de acesso e uso do sistema de gestão arquivística para produção, leitura, atualização e eliminação dos documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The body or entity should control who is authorised to access the records and in what circumstances that access is permitted, given that the documents may contain personal, commercially or operationally sensitive information. It is equally necessary to apply access restrictions to external users, in accordance with the legislation in force.
+--
+
+[.pt]
+[lang=pt]
+--
+O órgão ou entidade deve controlar quem está autorizado a acessar os documentos arquivísticos e em que circunstâncias esse acesso é permitido, dado que os documentos podem conter informação pessoal, comercial ou operacionalmente sensível. É igualmente necessário aplicar as restrições de acesso a usuários externos, de acordo com a legislação vigente.
+--
+====
+
+=== 9.5 Glossary
+
+[.pt-h]
+9.5 Glossário
+
+[.pair]
+====
+[.en]
+--
+A glossary is a vocabulary relating to a specific area of knowledge, comprising conceptual definitions arranged in alphabetical order. In a glossary, the terms have no relationships with one another.
+--
+
+[.pt]
+[lang=pt]
+--
+Glossário é um vocabulário afeito a uma área específica do conhecimento, que envolve definições conceituais, dispostas em ordem alfabética. Num glossário, os termos não guardam relações entre si.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A glossary may be annexed to the classification scheme and to the retention and disposition schedule, as well as to the management manual.
+--
+
+[.pt]
+[lang=pt]
+--
+Um glossário pode estar anexo ao plano de classificação e à tabela de temporalidade e destinação, bem como ao manual de gestão.
+--
+====
+
+=== 9.6 Controlled vocabulary and thesaurus
+
+[.pt-h]
+9.6 Vocabulário controlado e tesauro
+
+[.pair]
+====
+[.en]
+--
+The indexing of documents may be limited to the terminology established in the classification scheme or to other controls suited to the complexity of the documents of the body or entity, such as a thesaurus or controlled vocabulary.
+--
+
+[.pt]
+[lang=pt]
+--
+A indexação dos documentos pode ser limitada à terminologia estabelecida no plano de classificação ou a outros controles adequados à complexidade dos documentos do órgão ou entidade, como tesauro ou vocabulário controlado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A controlled vocabulary is a standardised set of terms used for indexing and information retrieval. It makes it possible to control the terminology used in indexing, establishing the terms accepted by the body or entity and controlling the use of synonyms, homonyms, abbreviations and acronyms. The meaning of the terms is not defined, only certain associations between them, for example the relationship between synonyms.
+--
+
+[.pt]
+[lang=pt]
+--
+Vocabulário controlado é um conjunto normalizado de termos que serve para indexação e recuperação da informação. Permite controlar a terminologia utilizada na indexação, estabelecendo os termos aceitos pelo órgão ou entidade e controlando o uso de sinônimos, homônimos, abreviaturas e acrônimos. O significado dos termos não é definido, mas apenas algumas associações entre eles, como, por exemplo, a relação entre sinônimos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A thesaurus is a controlled list of terms linked by semantic, hierarchical, associative or equivalence relationships that covers a specific area of knowledge. In a thesaurus, the meaning of the term and its hierarchical relationships with other terms are made explicit.
+--
+
+[.pt]
+[lang=pt]
+--
+Tesauro é uma lista controlada de termos ligados por meio de relações semânticas, hierárquicas, associativas ou de equivalência que cobre uma área específica do conhecimento. Em um tesauro, o significado do termo e as relações hierárquicas com outros termos são explicitados.
+--
+====

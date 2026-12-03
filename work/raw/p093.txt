@@ -1,0 +1,54 @@
+                                                                                 e-Arq Brasil     93
+
+
+
+
+ Referência    Requisito                                                                      Obrig.
+
+
+ 7.9.6         Em caso de remoção da cifração do documento, os seguintes metadados adi-           O
+               cionais têm que ser registrados na trilha de auditoria:
+               • data e hora da remoção da cifração;
+               • identificação do executor da operação;
+               • motivo da remoção da cifração.
+
+ 7.9.7         É altamente desejável que um SIGAD possua arquitetura capaz de receber            AD
+               atualizações tecnológicas no que se refere à plataforma criptográfica.
+
+
+
+
+7.10. 	
+      Acompanhamento de mudança de suporte ou de local
+
+Durante seu ciclo de vida, os documentos arquivísticos digitais e seus respectivos metadados po-
+dem ser deslocados de um suporte (ou de um local) para outro, à medida que seu uso decresce e/
+ou se modifica. Essa mudança tanto pode ser interna, implicando, por exemplo, o deslocamento
+de armazenamento on-line para armazenamento off-line, como externa, envolvendo o desloca-
+mento para outra instituição. É necessário um recurso de acompanhamento a fim de se registrar
+a mudança de local, para facilitar o acesso e cumprir requisitos regulamentares.
+
+
+
+ Referência    Requisito                                                                      Obrig.
+
+
+ 7.10.1        É altamente desejável que um SIGAD seja capaz de manter, para cada do-            AD
+               cumento ou dossiê/processo, o histórico das mudanças de mídia sofridas por
+               esse documento ou dossiê/processo.
+
+ 7.10.2        Um SIGAD tem que fornecer um recurso de acompanhamento para monitorar              O
+               e registrar informações acerca do local atual e do deslocamento de dossiês/
+               processos digitais e não digitais.
+
+ 7.10.3        A função de acompanhamento de mudança de suporte ou de local tem que               O
+               registrar metadados que incluam:
+               • identificador do documento atribuído pelo SIGAD;
+               • localização atual e localizações anteriores (definidas pelo usuário);
+               • data e hora do envio/deslocamento;
+               • data e hora da recepção no novo local;
+               • destinatário;
+               • usuário responsável pela mudança de suporte ou de local (sempre que for
+                 adequado);
+               • método da mudança de suporte ou de local.
+

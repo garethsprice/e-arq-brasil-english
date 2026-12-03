@@ -1,0 +1,49 @@
+                                                                                    e-Arq Brasil     141
+
+
+
+
+1.20. 	
+      Gênero
+
+
+ Designação             Gênero
+
+ Rótulo                 earq.documento.genero
+
+                        Indica o gênero documental, ou seja, a configuração da informação no documento
+ Definição
+                        de acordo com o sistema de signos utilizado na comunicação do documento.
+
+                        Monitorar os diversos gêneros documentais de um acervo para fins de gestão ar-
+ Objetivo               quivística.
+                        Facilitar a pesquisa.
+
+                              Processo/dossiê                     Volume                      Documento
+ Aplica-se a
+                                    NA                              NA                            F
+
+ Repetibilidade                      --                              --                      Não repetível
+
+ Nota de
+                         --
+ aplicação
+
+ Exemplos               Audiovisual; textual; cartográfico; iconográfico; multimídia.
+
+ Regra de               É necessário que a instituição elabore uma tabela com os gêneros e suas designa-
+ preenchimento          ções, para facilitar sua indicação no registro.
+
+ Requisito              2.1.4
+
+                        Nobrade: 1.5 Dimensão e suporte55
+ Equivalência
+                        e-PMG: Tipo56 (type)
+
+
+
+
+55   A informação de dimensão deve ser registrada associada ao gênero.
+
+56   No caso de documentos arquivísticos, deve-se informar o gênero do documento nesse elemento.
+

@@ -1,0 +1,51 @@
+                                                       e-Arq Brasil     118
+
+
+
+
+4 	 Eventos de gerenciamento de classe
+
+     4.1. 	 Identificador do evento
+     4.2. 	 Tipo do evento
+     4.3. 	 Identificador da classe afetada
+     4.4. 	 Data e hora do evento
+     4.5. 	 Agente responsável pelo evento
+     4.6. 	 Valor anterior do atributo
+
+
+5 	 Componente digital
+
+     5.1. 	 Identificador do componente digital
+     5.2. 	 Nome original
+     5.3. 	 Tamanho
+     5.4. 	 Software de criação
+     5.5. 	 Nível de composição
+     5.6. 	 Inibidor
+     5.7. 	 Formato de arquivo
+     5.8. 	 Localização
+     5.9. 	 Suporte
+     5.10. 	 Dependência de software
+     5.11. 	 Dependência de hardware
+     5.12. 	 Outras dependências
+     5.13. 	 Relação com outros componentes digitais
+     5.14. 	 Fixidade
+     5.15. 	 Assinatura digital
+
+
+6 	 Evento de preservação
+
+     6.1. 	 Identificador do evento
+     6.2. 	 Tipo de evento
+     6.3. 	 Identificação de componente digital
+     6.4. 	 Data e hora do evento
+     6.5. 	 Agente responsável pelo evento
+     6.6. 	 Resultado do evento
+     6.7. 	 Detalhes do evento
+
+
+7 	 Agente
+
+     7.1. 	 Identificador do agente
+     7.2. 	 Nome do agente
+     7.3. 	 Status do agente
+

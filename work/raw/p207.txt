@@ -1,0 +1,59 @@
+                                                                        e-Arq Brasil     207
+
+
+
+
+Criptografia de chave pública
+       Ver Criptografia assimétrica.
+
+Criptografia simétrica
+       Método de criptografia que utiliza uma chave simétrica, de forma que o texto seja cifrado
+       e decifrado com esta mesma chave.
+       Ver também: Criptografia, Criptografia assimétrica.
+
+Custódia
+       Responsabilidade jurídica de guarda e proteção de arquivos, independentemente de vínculo
+       de propriedade. (ARQUIVO NACIONAL, 2005, p. 62)
+       Ver também: Recolhimento.
+
+Dado
+       Representação de todo e qualquer elemento de conteúdo cognitivo, passível de ser comu-
+       nicada, processada e interpretada de forma manual ou automática. (ARQUIVO NACIONAL,
+       2005, p. 62)
+       Ver também: Metadados.
+
+Descrição
+       Conjunto de procedimentos que leva em conta os elementos formais e de conteúdo dos
+       documentos arquivísticos para elaboração de instrumentos de pesquisa.
+
+Destinação
+       Decisão, com base na avaliação, quanto ao encaminhamento dos documentos para a guar-
+       da permanente ou eliminação.
+       Ver também: Avaliação, Eliminação, Recolhimento.
+
+Digital Object Identifier
+       Ver DOI.
+
+Digitalização
+       Processo de conversão de um documento para o formato digital, por meio de dispositivo
+       apropriado. (ARQUIVO NACIONAL, 2005, p. 69)
+       Ver também: OCR, Reformatação (migração), Representante digital.
+
+Documento
+       Unidade de registro de informações, qualquer que seja o formato ou o suporte. (ARQUIVO
+       NACIONAL, 2005, p. 73)
+       Ver também: Controle de versão, Documento arquivístico, Documento eletrônico, Dossiê,
+       Original, Suporte.
+
+Documento arquivístico
+       Documento produzido (elaborado ou recebido), no curso de uma atividade prática, como
+       instrumento ou resultado de tal atividade, e retido para ação ou referência. (I) Record.
+       Ver também: Anotação, Documento, Documento arquivístico armazenado, Documento ar-
+       quivístico autêntico, Documento arquivístico eletrônico, Elemento extrínseco, Elemento in-
+       trínseco, Fixidez, Forma documental, Relação orgânica.
+
+Documento arquivístico autêntico
+       Documento que é o que diz ser e está livre de alteração ou corrupção, ou seja, que teve
+       sua identidade e integridade mantidas ao longo do tempo.
+       Ver também: Autenticidade, Documento arquivístico, Identidade, Integridade.
+

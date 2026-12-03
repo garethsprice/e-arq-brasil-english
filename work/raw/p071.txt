@@ -1,0 +1,55 @@
+                                                                              e-Arq Brasil     71
+
+
+
+
+Referência   Requisito                                                                         Obrig.
+
+4.3.8        Em caso do SIGAD imprimir os documentos, tem que manter a forma docu-                 O
+             mental apresentada pelas aplicações geradoras.
+             No caso de necessidade de captura de documentos em formatos de arqui-
+             vo não previstos no programa de gestão de documentos, o SIGAD tem que
+             permitir o download do documento para que possa ser visualizado em outro
+             ambiente.
+
+4.3.9        É altamente desejável que o SIGAD seja capaz de exibir/reproduzir o conteúdo         AD
+             de documentos que incluam imagem fixa, imagem em movimento e som.
+
+4.3.10       Um SIGAD pode possibilitar a definição dos metadados a serem impressos.                F
+
+4.3.11       Um SIGAD tem que ser capaz de exibir em tela todos os metadados associados            O
+             aos documentos e dossiês/processos resultantes de uma pesquisa.
+
+4.3.12       Um SIGAD tem que permitir a impressão de uma lista dos documentos e dos-              O
+             siês/processos resultantes de uma pesquisa.
+
+4.3.13       Um SIGAD tem que permitir a impressão de uma lista dos documentos que                 O
+             compõem um dossiê/processo.
+
+4.3.14       É altamente desejável que um SIGAD permita que os metadados exibidos nas             AD
+             listas a que se referem os requisitos 4.3.12 e 4.3.13 possam ser definidos pelo
+             usuário.
+
+4.3.15       Um SIGAD tem que permitir que todos os documentos de um dossiê/processo               O
+             sejam impressos em uma ou mais operações.
+
+4.3.16       Um SIGAD tem que ter mecanismos destinados a exportar, para fins de re-               O
+             produção, documentos que não possam ser impressos, tais como documentos
+             sonoros, vídeos e multimídia.
+
+4.3.17       É altamente desejável que um SIGAD seja capaz de apresentar os documentos            AD
+             arquivísticos em outros formatos além do nativo, tais como:
+             • formato .xml adequado para publicação;
+             • formato .html adequado para publicação;
+             • formato aprovado por organismos padronizadores na sua esfera de compe-
+               tência.
+             No que se refere à interoperabilidade com outros sistemas, ver capítulo 13 –
+             Interoperabilidade.
+
+4.3.18       Um SIGAD tem que ser capaz de realizar pesquisa e exibição de documentos e            O
+             dossiês/processos, simultaneamente, para diversos usuários.
+
+4.3.19       É altamente desejável que um SIGAD permita ao administrador determinar               AD
+             que todas as cópias em papel de documentos e dossiês/processos sejam im-
+             pressas junto com metadados pré-selecionados.
+

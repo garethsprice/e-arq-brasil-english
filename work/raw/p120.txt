@@ -1,0 +1,73 @@
+                                                                        e-Arq Brasil     120
+
+
+
+
+Para os elementos de metadados referentes a identificação de classe, agente e componente digital
+foi elaborada uma ficha individual que detalha cada elemento e apresenta as seguintes informações:
+
+
+ Designação
+
+
+ Rótulo
+
+
+ Definição
+
+
+ Objetivo
+
+
+ Obrigatoriedade
+
+
+ Repetibilidade
+
+
+ Nota de aplicação
+
+
+ Exemplos
+
+
+ Regra de preenchimento
+
+
+ Requisito
+
+
+ Equivalência
+
+
+
+Designação: indicação do nome atribuído ao elemento.
+
+Rótulo: nome padrão que tem que ser utilizado para identificar o elemento a fim de facilitar a
+interoperabilidade de sistemas.
+
+Definição: indica qual informação deve ser registrada no elemento de metadado.
+
+Objetivo: a referência do que se pretende alcançar com a aplicação do elemento.
+
+Obrigatoriedade: indica a obrigatoriedade da aplicação do elemento. Os valores possíveis são:
+obrigatório (O); obrigatório se aplicável (OA); facultativo (F); ou não se aplica (NA).
+
+Repetibilidade: indica se a informação pode ser registrada mais de uma vez para um mesmo
+documento, volume ou processo/dossiê.
+
+Nota de aplicação: sugere formas de aplicação do elemento.
+
+Exemplos: apresenta alguns exemplos de aplicação que explicam o elemento.
+
+Regra de preenchimento: regra que especifica os valores, a codificação ou a lista de autorida-
+des (lista de valores autorizados) convencionados para o preenchimento do elemento.
+
+Requisito: os requisitos funcionais relacionados com o elemento de metadado.
+
+Equivalência: referências para elementos equivalentes de outros esquemas de metadados.
+
+Para os elementos de metadados relativos ao registro de eventos (gestão do ciclo de vida, ges-
+tão do processo/dossiê, gerenciamento de classe e de preservação) foi elaborada uma ficha que
+especifica as informações a serem registradas sobre cada evento.
+

@@ -1,0 +1,37 @@
+                                                                           e-Arq Brasil     108
+
+
+
+
+Referência   Requisito                                                                        Obrig.
+
+
+12.1.23      É altamente desejável que um SIGAD forneça a usuários finais e administra-          AD
+             dores funções intuitivas e fáceis de usar, que requeiram poucas ações para
+             completar uma tarefa padrão.
+             Sobretudo durante sua operação normal, um SIGAD deve ser capaz de:
+             • capturar e declarar um documento arquivístico com no máximo três cliques
+               de mouse ou acionamentos de tecla;
+             • apresentar todos os elementos de metadados obrigatórios para a captura do
+               documento com mínima demanda para o usuário;
+             • apresentar o conteúdo de um documento arquivístico, a partir de uma lista de
+               pesquisa, com no máximo três cliques de mouse ou acionamentos de tecla;
+             • apresentar os metadados de um documento arquivístico com no máximo
+               três cliques de mouse ou acionamentos de tecla.
+
+12.1.24      Um SIGAD tem que restringir o acesso às funcionalidades administrativas e im-        O
+             possibilitar sua visualização pelo usuário final.
+             Exemplos: as operações não disponíveis aparecem com fonte atenuada nos
+             menus e possuem efeito nulo quando acionadas.
+             O acesso às operações indisponíveis é restringido pela configuração dos
+             menus, que não apresentam essas operações ao usuário sem permissão para
+             executá-las.
+
+12.1.25      É altamente desejável que um SIGAD leve em consideração as condições de             AD
+             operação, como ruído, luminosidade, necessidade de rapidez na conclusão da
+             tarefa, demandas específicas para dispositivos móveis, ambiente desktop/web
+             e necessidade de instalação automática, para configurar as formas de intera-
+             ção com o usuário.
+             Exemplo: não devem ser utilizados menus audíveis em ambientes que apre-
+             sentam alto volume de ruído próximo aos terminais de usuários.
+

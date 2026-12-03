@@ -1,0 +1,65 @@
+                                                                                 e-Arq Brasil     184
+
+
+
+
+5.7. 	
+     Formato de arquivo
+
+
+
+ Designação              Formato
+
+
+ Rótulo                  earq.componente.formato
+
+
+ Definição               Identificação do formato de arquivo do componente digital.
+
+
+                         O conhecimento do formato de arquivo do componente digital é essencial para
+ Objetivo                o planejamento e a implementação de diversas ações de preservação como, por
+                         exemplo, a conversão devido à obsolescência do formato.
+
+
+ Obrigatoriedade                                                  O
+
+
+ Repetibilidade                                             Não repetível
+
+
+                         Esse metadado deve ser registrado de forma estruturada, em dois subelementos,
+                         conforme a seguir:
+                         earq.componente.formatoNome
+ Nota de
+                         earq.componente.formatoVersao
+ aplicação
+                         Informações adicionais sobre o formato também podem ser registradas.
+                         Nos casos em que não for possível identificar o formato, este deve ser registrado
+                         como “desconhecido”, e posteriormente identificado.
+
+                         earq.componente.formatoNome: Adobe PDF
+ Exemplos
+                         earq.componente.formatoVersao: 6.0
+
+                         Recomenda-se o uso de formas controladas para a designação do formato, como
+ Regra de                bases de dados de registro de formato. Ex.: PRONOM,66 MIME.67
+ preenchimento
+                         Deve ser identificado automaticamente pelo SIGAD no momento da captura.
+
+
+ Requisito               2.1.4
+
+
+                         Premis:formatName
+ Equivalência
+                         Premis:formatVersion
+
+
+
+
+66   Serviço de base de dados de formatos de arquivo gerenciada pelo The National Archives (TNA), do Reino Uni-
+     do. Disponível em: https://www.nationalarchives.gov.uk/PRONOM/Default.aspx/. Acesso em: 24 jan. 2020.
+67   Lista de formatos digitais mais comuns na internet. Disponível em: https://www.iana.org/assignments/
+     media-types/media-types.xhtml. Acesso em: 24 jan. 2020.
+

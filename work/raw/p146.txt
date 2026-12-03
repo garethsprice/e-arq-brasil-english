@@ -1,0 +1,94 @@
+                                                                        e-Arq Brasil     146
+
+
+
+
+1.25. 	
+      Numeração sequencial dos documentos
+
+
+
+ Designação       Numeração sequencial dos documentos
+
+
+ Rótulo           earq.documento.sequencia
+
+
+ Definição        Numeração sequencial dos documentos inseridos em um processo.
+
+
+                  Ordenar os documentos em um processo.
+ Objetivo         Controlar a integridade do processo.
+                  Facilitar a referência a um documento específico.
+
+                                                                                Documento
+                                                                                    OA
+                       Processo/dossiê                   Volume
+ Aplica-se a                                                              *aplica-se somente aos
+                             NA                            NA
+                                                                           documentos que inte-
+                                                                            gram um processo.
+
+
+ Repetibilidade               -                            -                   Não repetível
+
+
+ Nota de
+                  Usado para ordenar os documentos (e não as folhas) nos processos digitais.
+ aplicação
+
+
+ Exemplos         --
+
+
+ Regra de         Devem-se numerar os documentos na ordem em que são inseridos no processo a
+ preenchimento    fim de garantir sua integridade.
+
+
+ Requisito        5.3.3
+
+
+ Equivalência     --
+
+
+
+
+1.26. 	
+      Indicação de anexos
+
+
+
+ Designação       Indicação de anexos
+
+
+ Rótulo           earq.documento.anexo
+
+
+ Definição        Indica se o documento tem anexos.
+
+
+                  Registrar a existência de anexos de um determinado documento para apoiar o con-
+ Objetivo
+                  trole de sua integridade e facilitar o acesso.
+
+                       Processo/dossiê                   Volume                 Documento
+ Aplica-se a
+                             NA                            NA                       O
+
+
+ Repetibilidade               -                            -                   Não repetível
+
+
+ Exemplos         --
+
+
+ Regra de
+                  --
+ preenchimento
+
+
+ Requisito        2.1.4
+
+
+ Equivalência     --
+

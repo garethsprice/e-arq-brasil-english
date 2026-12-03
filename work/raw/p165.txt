@@ -1,0 +1,88 @@
+                                                                             e-Arq Brasil     165
+
+
+
+
+2.2.7. 	
+       Identificador do documento
+
+
+
+ Designação          Identificador do documento
+
+
+ Rótulo              earq.eventoProc.DocId
+
+
+ Definição           Identificador do documento.
+
+
+ Obrigatoriedade                                            OA
+
+
+ Repetibilidade                                          Repetível
+
+
+ Regra de            Obrigatório para o evento EPROC7 para registrar os documentos que foram desen-
+ preenchimento       tranhados.
+
+                     2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                     8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência        --
+
+
+
+
+3 	 Classe
+
+Estas informações referem-se à configuração e à administração do plano ou código de classifica-
+ção e da tabela de temporalidade e destinação de documentos.
+
+Esses metadados registram as informações descritivas relativas a cada uma das classes do plano
+ou código de classificação, incluindo a temporalidade e a destinação previstas.
+
+
+3.1. 	
+     Identificador da classe
+
+
+
+ Designação          Identificador da classe
+
+
+ Rótulo              earq.classe.id
+
+
+ Definição           Identificador único atribuído pelo SIGAD à classe no ato de sua criação no sistema.
+
+
+ Objetivo            Identificar de forma unívoca a classe para que o SIGAD possa gerenciá-la.
+
+
+ Obrigatoriedade                                             O
+
+
+ Repetibilidade                                        Não repetível
+
+
+ Nota de
+                     Refere-se às classes, subclasses, grupos e subgrupos.
+ aplicação
+
+
+ Exemplos            --
+
+
+ Regra de
+                     Deve, preferencialmente, ser gerado de forma automática pelo SIGAD.
+ preenchimento
+
+
+ Requisito           --
+
+
+ Equivalência        --
+

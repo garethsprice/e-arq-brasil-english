@@ -1,0 +1,63 @@
+                                                                          e-Arq Brasil     44
+
+
+
+
+8.5. 	
+     Armazenamento
+
+Armazenar é guardar os documentos arquivísticos em local apropriado. No caso dos documentos
+digitais, esse armazenamento se dá em dispositivos de memória não voláteis.
+
+As considerações e ações relativas ao armazenamento dos documentos arquivísticos não digitais
+e digitais permeiam todo o seu ciclo de vida. Esse armazenamento deve garantir a autenticidade
+e o acesso aos documentos pelo tempo estipulado na tabela de temporalidade e destinação.
+
+Documentos de valor permanente, independentemente do formato, requerem um armazenamen-
+to criterioso desde o momento da sua produção, para garantir sua preservação no longo prazo.
+
+Num cenário híbrido, isto é, que envolve ao mesmo tempo documentos arquivísticos não digitais
+e digitais, devem-se considerar requisitos de armazenamento que atendam igualmente às neces-
+sidades desses dois tipos de documentos.
+
+As condições de armazenamento têm de levar em conta o volume e as propriedades físicas dos
+documentos. Devem ser projetadas considerando também a proteção contra acesso não autori-
+zado e perdas por destruição, furto e sinistro.
+
+No caso dos documentos arquivísticos digitais, os órgãos e entidades devem dispor de políticas e
+diretrizes para conversão ou migração desses documentos de maneira a garantir sua autenticida-
+de, acesso e utilização. Os procedimentos de conversão e migração devem detalhar as mudanças
+ocorridas nos sistemas e nos formatos dos documentos (ver seção 8.6 – Preservação).
+
+Os fatores mais importantes para a seleção das opções de armazenamento são:
+
+• volume e estimativa de crescimento dos documentos: este fator deve ser levado em conta
+  para se avaliar a capacidade de armazenamento, isto é, as áreas de depósito, os tipos e a
+  quantidade de estantes e, para os documentos digitais, a capacidade dos dispositivos de ar-
+  mazenamento;
+
+• segurança dos documentos: as instalações de armazenamento (depósitos, arquivos, computa-
+  dores) deverão prever a limitação de acesso aos documentos, como, por exemplo, o controle
+  das áreas de armazenamento e sistemas de detecção de entrada não autorizada. O depósito
+  deve estar localizado em área que não seja de risco. No caso de documentos digitais, devem
+  ser previstos procedimentos que previnam a perda de documentos por falha do SIGAD (ver
+  seção 8.4 – Segurança: controle de acesso, trilhas de auditoria e cópias de segurança);
+
+• características físicas do suporte e do ambiente: fatores como tipo de suporte, peso, grau de
+  contaminação do documento e do ambiente, temperatura e umidade influenciam a adequação
+  das condições de armazenamento. Nesse sentido, devem ser adotados procedimentos – como
+  controle e verificação do tempo de vida útil e da estabilidade dos suportes – para prevenir danos
+  aos documentos. É importante que os meios de acondicionamento sejam robustos e adequados
+  ao formato e à quantidade de documentos. As áreas de depósito devem ter amplitude adequada,
+  estabilidade de temperatura e de níveis de umidade, proteção contra sinistro, contaminação (isó-
+  topos radioativos, toxinas, mofo) e infestação de insetos ou micro-organismos. Os documentos
+  digitais devem passar, periodicamente, pela troca de suporte, isto é, as informações contidas num
+  suporte devem ser transferidas para outro. Essa técnica é denominada atualização (refreshing).
+
+• frequência de uso: o uso mais ou menos frequente dos documentos deve ser levado em conta na
+  seleção das opções de armazenamento. No caso dos documentos não digitais, as opções envolvem
+  acondicionamento (pastas suspensas, caixas) e localização dos depósitos (próximos ou distantes
+  da área de trabalho). Já em relação aos documentos digitais, as opções podem envolver armaze-
+  namento on-line (acesso imediato) ou off-line, nas chamadas “mídias removíveis” de armazena-
+  mento (disco óptico, fita magnética), em diferentes graus de disponibilidade e velocidade.
+

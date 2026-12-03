@@ -1,0 +1,53 @@
+                                                                            e-Arq Brasil     155
+
+
+
+
+1.37. 	
+      Localização
+
+
+
+ Designação       Localização
+
+
+                  earq.documento.localização
+ Rótulo           earq.volume.localização
+                  earq.processo.localização
+
+                  Local de armazenamento atual do documento.
+ Definição
+                  Pode ser um lugar (depósito, estante, repositório digital), uma notação física.
+
+                  Permitir a localização dos documentos em qualquer mídia.
+ Objetivo
+                  Monitorar o armazenamento de documentos.
+
+                      Processo/dossiê                    Volume                    Documento
+ Aplica-se a
+                            OA                              F                         OA
+
+
+ Repetibilidade         Não repetível                 Não repetível                Não repetível
+
+
+                  Deve ser utilizado, obrigatoriamente, quando o documento é mantido em outra
+ Nota de          área de armazenamento, seja virtual ou física.
+ aplicação        Utilizado principalmente para os documentos não digitais, para a parte não digital
+                  dos documentos híbridos.
+
+                  Depósito 201, estante 8, prateleira 2;
+                  Caixa 3.456;
+ Exemplos
+                  Centro de documentação do IFP, repositório alfa;
+                  Notação XY.2540.
+
+ Regra de         As instituições devem estabelecer normas para o registro da localização dos do-
+ preenchimento    cumentos não digitais, de acordo com seu ambiente de guarda e armazenamento.
+
+
+ Requisito        2.1.4 / 2.4.1 / 2.4.2 / 5.5.1 / 5.5.3 / 5.5.4 / 5.5.7 / 7.10.3
+
+
+ Equivalência     e-PMG: Locao (location)
+

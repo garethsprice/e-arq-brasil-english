@@ -1,0 +1,29 @@
+site:
+  title: e-ARQ Brasil (English)
+  url: http://localhost:8420
+  start_page: ROOT::index.adoc
+  robots: |
+    User-agent: *
+    Disallow: /
+
+content:
+  sources:
+    - url: .
+      branches: HEAD
+      start_path: docs
+
+ui:
+  bundle:
+    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
+    snapshot: true
+  supplemental_files: supplemental-ui
+
+asciidoc:
+  attributes:
+    page-toclevels: 2
+    hide-uri-scheme: ''
+  extensions:
+    - ./lib/footnotes-heading
+
+output:
+  dir: build/site

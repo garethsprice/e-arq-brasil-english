@@ -1,0 +1,3946 @@
+= 1 Document
+:title-pt: 1 Documento
+:page-toclevels: 2
+
+[[p122]]
+[.pair]
+====
+[.en]
+--
+This information concerns the identity and the integrity (components of authenticity) of the document and supports its identification in the records management system.
+--
+
+[.pt]
+[lang=pt]
+--
+Estas informações referem-se à identidade e à integridade (componentes da autenticidade) do documento e apoiam sua identificação no sistema de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Some identification metadata elements should be applied at all three, at two or at only one of the levels of aggregation (case file (__processo__)/dossier, volume and document). The descriptive table below indicates the level of aggregation at which each is to be applied.
+--
+
+[.pt]
+[lang=pt]
+--
+Alguns elementos de metadados de identificação devem ser aplicados nos três, em dois ou em apenas um dos níveis de agregação (processo/dossiê, volume e documento). A tabela descritiva a seguir indica o nível de agregação a ser aplicado.
+--
+====
+
+== 1.1 Document identifier
+
+[.pt-h]
+1.1 Identificador do documento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Document identifier
+
+|Label
+|``+earq.documento.id+``
+
+|Definition
+|Unique identifier assigned by the SIGAD to the document when it is capturedfootnote:[See the definition of capture in Part I, section 8.1 of e-ARQ Brasil.] into the system.
+
+|Purpose
+|To identify the document unambiguously so that the SIGAD can manage it.
+
+|Applies to
+|Case file/dossier: NA – see element 1.4 (Case file/dossier identifier) +
+Volume: NA – see element 1.6 (Volume identifier) +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Applicable within the scope of the SIGAD. +
+This identifier must be unambiguous and persistent. +
+This metadata element should be recorded in a structured way, in two sub-elements, as follows: +
+documento.idTipo +
+documento.idValor +
+If only one type of identifier is used in the SIGAD, it need not be stated; recording the value of the identifier is enough. +
+It may be a simple identifier element and contain a component for location in an electronic environment.
+
+|Examples
+|documento.idTipo: __handle__footnote:[The __Handle System__ is an information service that provides a persistent identifier on networks such as the internet. Available at: www.handle.net.] +
+documento.idValor: __loc.music/gottlieb.09601__ +
+documento.idTipo: __institutional identifier__ +
+documento.idValor: __CD269/CD269/70/10596.PCD__
+
+|Filling rule
+|Should preferably be generated automatically by the SIGAD. +
+Institutions should follow the specific rules within their field of action or sphere of competence for generating this identifier.
+
+|Requirement
+|2.1.4 / 2.1.6 / 2.1.8 / 4.2.6 / 5.5.2 / 7.10.3
+
+|Equivalence
+|e-PMG: identificador.idDoSistema (__identifier.systemID__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do documento
+
+|Rótulo
+|``+earq.documento.id+``
+
+|Definição
+|Identificador único atribuído pelo SIGAD ao documento no ato de sua captura^[52]^ para o sistema.
+
+|Objetivo
+|Identificar de forma unívoca o documento para que o SIGAD possa gerenciá-lo.
+
+|Aplica-se a
+|Processo/dossiê: NA – ver elemento 1.4 (Identificador do processo/dossiê) +
+Volume: NA – ver elemento 1.6 (Identificador do volume) +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Aplicável no âmbito do SIGAD. +
+Esse identificador tem de ser unívoco e persistente. +
+Esse metadado deve ser registrado de forma estruturada, em dois subelementos, conforme a seguir: +
+documento.idTipo +
+documento.idValor +
+Caso seja utilizado somente um tipo de identificador no SIGAD, não é necessário explicitá-lo, bastando registrar o valor do identificador. +
+Pode ser um elemento identificador simples e conter um componente para localização em ambiente eletrônico.
+
+|Exemplos
+|documento.idTipo: __handle__^[53]^ +
+documento.idValor: __loc.music/gottlieb.09601__ +
+documento.idTipo: __identificador institucional__ +
+documento.idValor: __CD269/CD269/70/10596.PCD__
+
+|Regra de preenchimento
+|Deve, preferencialmente, ser gerado de forma automática pelo SIGAD. +
+As instituições devem seguir normas específicas em seu âmbito de atuação ou esfera de competência para geração desse identificador.
+
+|Requisito
+|2.1.4 / 2.1.6 / 2.1.8 / 4.2.6 / 5.5.2 / 7.10.3
+
+|Equivalência
+|e-PMG: identificador.idDoSistema (__identifier.systemID__)
+
+|===
+
+[.fn-pt]
+^[52]^ Observar a definição de captura na Parte I, seção 8.1 do e-ARQ Brasil.
+[.fn-pt]
+^[53]^ O __Handle System__ é um serviço de informação que provê um identificador persistente em redes como a internet. Disponível em: www.handle.net.
+--
+====
+
+[[p123]]
+== 1.2 Document number
+
+[.pt-h]
+[.pg]#p.{nbsp}123# 1.2 Número do documento
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Document number
+
+|Label
+|``+earq.documento.numero+``
+
+|Definition
+|Number or alphanumeric code assigned to the document when it is created.
+
+|Purpose
+|To allow a document to be identified precisely.
+
+|Applies to
+|Case file/dossier: NA – see element 1.5 (Case file registry number) +
+Volume: NA – see element 1.7 (Volume number) +
+Document: OA
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|It is generally a serial number corresponding to a documentary species, such as memoranda, official letters, notices, ordinances, service orders and others. +
+It may be supplemented with the date of creation and the acronym of the creating body.
+
+|Examples
+|__Mem.119/COAD/DIRHU;__ +
+__Ofício n. 78/2008/GABIN-AN;__ +
+__Aviso 123/2008-SCT-PR.__
+
+|Filling rule
+|Should preferably be generated automatically by the SIGAD. +
+Institutions should follow the specific rules within their field of action or sphere of competence for generating this number.
+
+|Requirement
+|2.1.9
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Número do documento
+
+|Rótulo
+|``+earq.documento.numero+``
+
+|Definição
+|Número ou código alfanumérico atribuído ao documento no ato da sua produção.
+
+|Objetivo
+|Permitir a identificação precisa de um documento.
+
+|Aplica-se a
+|Processo/dossiê: NA – ver elemento 1.5 (Número de protocolo do processo) +
+Volume: NA – ver elemento 1.7 (Número do volume) +
+Documento: OA
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Em geral é uma numeração seriada correspondente a uma espécie documental, tal como memorandos, ofícios, avisos, portarias, ordens de serviço e outros. +
+Pode ser acrescido da data de produção e da sigla do órgão produtor.
+
+|Exemplos
+|__Mem.119/COAD/DIRHU;__ +
+__Ofício n. 78/2008/GABIN-AN;__ +
+__Aviso 123/2008-SCT-PR.__
+
+|Regra de preenchimento
+|Deve, preferencialmente, ser gerado de forma automática pelo SIGAD. +
+As instituições devem seguir normas específicas em seu âmbito de atuação ou esfera de competência para geração desse número.
+
+|Requisito
+|2.1.9
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p124]]
+== 1.3 Registry number
+
+[.pt-h]
+[.pg]#p.{nbsp}124# 1.3 Número do protocolo
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Registry number
+
+|Label
+|``+earq.documento.protocolo+``
+
+|Definition
+|Number or alphanumeric code assigned to the document when it is registered in the registry.
+
+|Purpose
+|To allow the document to be identified and its routing controlled.
+
+|Applies to
+|Case file/dossier: NA – see element 1.5 (Case file registry number) +
+Volume: NA – see element 1.7 (Volume number) +
+Document: OA
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|It may be supplemented with the date of registration. +
+This number should be visible to the user.
+
+|Examples
+|__Carta: AB/11.000/2008;__ +
+__Número de protocolo: 00400.001412/2000-26.__
+
+|Filling rule
+|Bodies and entities should follow the specific rules within their field of action or sphere of competence. +
+Should preferably be generated automatically by the SIGAD.
+
+|Requirement
+|2.1.9
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Número do protocolo
+
+|Rótulo
+|``+earq.documento.protocolo+``
+
+|Definição
+|Número ou código alfanumérico atribuído ao documento no ato do seu registro no protocolo.
+
+|Objetivo
+|Permitir a identificação e o controle da tramitação do documento.
+
+|Aplica-se a
+|Processo/dossiê: NA – ver elemento 1.5 (Número de protocolo do processo) +
+Volume: NA – ver elemento 1.7 (Número do volume) +
+Documento: OA
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Pode ser acrescido da data de registro. +
+Esse número deve estar visível para o usuário.
+
+|Exemplos
+|__Carta: AB/11.000/2008;__ +
+__Número de protocolo: 00400.001412/2000-26.__
+
+|Regra de preenchimento
+|Os órgãos e entidades devem seguir normas específicas em seu âmbito de atuação ou esfera de competência. +
+Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+
+|Requisito
+|2.1.9
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p125]]
+== 1.4 Case file/dossier identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}125# 1.4 Identificador do processo/dossiê
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Case file/dossier identifier
+
+|Label
+|``+earq.processoDossie.id+``
+
+|Definition
+|Unique identifier assigned by the SIGAD to the case file or dossier when it is captured into the system.
+
+|Purpose
+|To identify the case file or dossier unambiguously and persistently so that the SIGAD can manage it. +
+To establish the relationship between the case file or dossier and the volumes and documents that make it up.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: NA
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: -
+
+|Application note
+|Applicable within the scope of the SIGAD. +
+It may be a simple identifier element and contain a component for location in an electronic environment. +
+This identifier is not available to the user. It is an internal control of the system. +
+This identifier must be unambiguous and persistent.
+
+|Examples
+|--
+
+|Filling rule
+|Should preferably be generated automatically by the SIGAD. +
+Institutions should follow the specific rules within their field of action or sphere of competence.
+
+|Requirement
+|2.1.6 / 2.1.8 / 4.2.6 / 5.5.2
+
+|Equivalence
+|e-PMG: identificador.idDoSistema (__identifier.systemID__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do processo/dossiê
+
+|Rótulo
+|``+earq.processoDossie.id+``
+
+|Definição
+|Identificador único atribuído pelo SIGAD ao processo ou dossiê no ato de sua captura para o sistema.
+
+|Objetivo
+|Identificar de forma unívoca e persistente o processo ou dossiê para que o SIGAD possa gerenciá-lo. +
+Estabelecer a relação entre o processo ou dossiê e os volumes e documentos que os integram.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: NA
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: -
+
+|Nota de aplicação
+|Aplicável no âmbito do SIGAD. +
+Pode ser um elemento identificador simples e conter um componente para localização em ambiente eletrônico. +
+Esse identificador não está disponível para o usuário. É um controle interno do sistema. +
+Esse identificador tem de ser unívoco e persistente.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Deve, preferencialmente, ser gerado automaticamente pelo SIGAD. +
+As instituições devem seguir normas específicas em seu âmbito de atuação ou esfera de competência.
+
+|Requisito
+|2.1.6 / 2.1.8 / 4.2.6 / 5.5.2
+
+|Equivalência
+|e-PMG: identificador.idDoSistema (__identifier.systemID__)
+
+|===
+--
+====
+
+[[p126]]
+== 1.5 Case file registry number
+
+[.pt-h]
+[.pg]#p.{nbsp}126# 1.5 Número de protocolo do processo
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Case file registry number
+
+|Label
+|``+earq.processo.protocolo+``
+
+|Definition
+|Number or alphanumeric code of the case file's registration in the registry.
+
+|Purpose
+|To identify the case file's registration number in the registry. +
+To allow control of the records of case-file formation (__autuação__). +
+To allow searching for case files.
+
+|Applies to
+|Case file: O – see element 1.3 (Registry number) +
+Volume: NA +
+Document: NA – see element 1.2 (Document number)
+
+|Repeatability
+|Case file: Not repeatable +
+Volume: - +
+Document: -
+
+|Application note
+|In some cases the registry number of a stand-alone document is assigned following the same system as that of the case file. The metadata elements 1.5 and 1.3 may therefore be treated as the same metadata element and recorded in the same field. +
+A dossier does not receive a registry number.
+
+|Examples
+|__Processo n. 00302.000125/2008;__ +
+__Processo n. 04060.001412/2000-26.__
+
+|Filling rule
+|Institutions should follow the specific rules within their field of action or sphere of competence. +
+Should preferably be generated automatically by the SIGAD.
+
+|Requirement
+|2.1.9
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Número de protocolo do processo
+
+|Rótulo
+|``+earq.processo.protocolo+``
+
+|Definição
+|Número ou código alfanumérico de registro no protocolo do processo.
+
+|Objetivo
+|Identificar o número de registro no protocolo do processo. +
+Permitir o controle dos registros de autuações de processos. +
+Permitir a pesquisa sobre processos.
+
+|Aplica-se a
+|Processo: O – ver elemento 1.3 (Número do protocolo) +
+Volume: NA +
+Documento: NA – ver elemento 1.2 (Número do documento)
+
+|Repetibilidade
+|Processo: Não repetível +
+Volume: - +
+Documento: -
+
+|Nota de aplicação
+|Em alguns casos o número de registro no protocolo do documento avulso é atribuído seguindo a mesma sistemática do processo. Assim, os metadados 1.5 e 1.3 podem ser tratados como o mesmo elemento de metadados e registrados no mesmo campo. +
+Dossiê não recebe número de protocolo.
+
+|Exemplos
+|__Processo n. 00302.000125/2008;__ +
+__Processo n. 04060.001412/2000-26.__
+
+|Regra de preenchimento
+|As instituições devem seguir normas específicas em seu âmbito de atuação ou esfera de competência. +
+Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+
+|Requisito
+|2.1.9
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p127]]
+== 1.6 Volume identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}127# 1.6 Identificador do volume
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Volume identifier
+
+|Label
+|``+earq.volume.id+``
+
+|Definition
+|Unique identifier assigned to the volume of the case file or dossier when it is captured into the SIGAD.
+
+|Purpose
+|To identify the volume of the case file or dossier unambiguously so that the SIGAD can manage it. +
+To establish the relationship between the case file or dossier and the volumes and documents that make it up.
+
+|Applies to
+|Case file/dossier: NA – see element 1.4 (Case file/dossier identifier) +
+Volume: O +
+Document: NA – see element 1.1 (Document identifier)
+
+|Repeatability
+|Case file/dossier: - +
+Volume: Not repeatable +
+Document: -
+
+|Application note
+|Applicable within the scope of the SIGAD. Should preferably be generated automatically by the SIGAD. +
+It may be a simple identifier element and contain a component for location in an electronic environment. +
+It is recommended that it be able to integrate with persistent identifier systems. +
+The volume identifier does not apply to stand-alone documents, that is, those that have not been placed in case files or dossiers.
+
+|Examples
+|--
+
+|Filling rule
+|Should preferably be generated automatically by the SIGAD. +
+Institutions should follow the specific rules within their field of action or sphere of competence.
+
+|Requirement
+|2.1.6 / 2.1.8 / 4.2.6 / 5.4 / 5.5.2
+
+|Equivalence
+|e-PMG: identificador.idDoSistema (__identifier.systemID__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do volume
+
+|Rótulo
+|``+earq.volume.id+``
+
+|Definição
+|Identificador único atribuído ao volume do processo ou dossiê no ato de sua captura para o SIGAD.
+
+|Objetivo
+|Identificar de forma unívoca o volume do processo ou dossiê para que o SIGAD possa gerenciá-lo. +
+Estabelecer a relação entre o processo ou dossiê e os volumes e documentos que os integram.
+
+|Aplica-se a
+|Processo/dossiê: NA – ver elemento 1.4 (Identificador do processo/dossiê) +
+Volume: O +
+Documento: NA – ver elemento 1.1 (Identificador do documento)
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: Não repetível +
+Documento: -
+
+|Nota de aplicação
+|Aplicável no âmbito do SIGAD. Deve, preferencialmente, ser gerado automaticamente pelo SIGAD. +
+Pode ser um elemento identificador simples e conter um componente para localização em ambiente eletrônico. +
+É recomendável que possa se integrar a sistemas de identificadores persistentes. +
+O identificador de volume não se aplica aos documentos avulsos, ou seja, os que não foram inseridos em processos ou dossiês.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Deve, preferencialmente, ser gerado automaticamente pelo SIGAD. +
+As instituições devem seguir normas específicas em seu âmbito de atuação ou esfera de competência.
+
+|Requisito
+|2.1.6 / 2.1.8 / 4.2.6 / 5.4 / 5.5.2
+
+|Equivalência
+|e-PMG: identificador.idDoSistema (__identifier.systemID__)
+
+|===
+--
+====
+
+[[p128]]
+== 1.7 Volume number
+
+[.pt-h]
+[.pg]#p.{nbsp}128# 1.7 Número do volume
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Volume number
+
+|Label
+|``+earq.volume.numero+``
+
+|Definition
+|Registration number of the volume of the case file or dossier.
+
+|Purpose
+|To identify the volume of the case file or dossier.
+
+|Applies to
+|Case file/dossier: NA – see element 1.5 (Case file registry number) +
+Volume: O +
+Document: NA – see element 1.2 (Document number)
+
+|Repeatability
+|Case file/dossier: - +
+Volume: Not repeatable +
+Document: -
+
+|Application note
+|The control of volumes should comply with the institutions' rules.
+
+|Examples
+|--
+
+|Filling rule
+|Should preferably be generated automatically by the SIGAD.
+
+|Requirement
+|See section 5.4 (Volumes: opening, closure and metadata)
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Número do volume
+
+|Rótulo
+|``+earq.volume.numero+``
+
+|Definição
+|Número de registro do volume do processo ou dossiê.
+
+|Objetivo
+|Identificar o volume do processo ou dossiê.
+
+|Aplica-se a
+|Processo/dossiê: NA – ver elemento 1.5 (Número de protocolo do processo) +
+Volume: O +
+Documento: NA – ver elemento 1.2 (Número do documento)
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: Não repetível +
+Documento: -
+
+|Nota de aplicação
+|O controle de volumes deve obedecer às normas das instituições.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+
+|Requisito
+|Ver seção 5.4 (Volumes: abertura, encerramento e metadados)
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p129]]
+== 1.8 Medium type
+
+[.pt-h]
+[.pg]#p.{nbsp}129# 1.8 Tipo de meio
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Medium type
+
+|Label
+|``+earq.documento.meio+`` +
+``+earq.processo.meio+``
+
+|Definition
+|Identification of the medium of the document/volume/case file/dossier: __digital, non-digital__ or __hybrid__.
+
+|Purpose
+|To identify whether the document/volume/case file/dossier is digital, non-digital or hybrid, in order to control the relationships between the media and the preservation monitoring.
+
+|Applies to
+|Case file/dossier: F +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|In a hybrid document/volume/case file/dossier, the relationships should be recorded so as to identify the non-digital part and the digital part. +
+See element __1.29__ (Relationship with other documents).
+
+|Examples
+|--
+
+|Filling rule
+|--
+
+|Requirement
+|2.4 / 3.2.13 / 5.5.1 / 5.5.2
+
+|Equivalence
+|Nobrade: 1.5 Dimensão e suporte / 4.4 Características físicas e requisitos técnicos
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Tipo de meio
+
+|Rótulo
+|``+earq.documento.meio+`` +
+``+earq.processo.meio+``
+
+|Definição
+|Identificação do meio do documento/volume/processo/dossiê: __digital, não digital__ ou __híbrido__.
+
+|Objetivo
+|Identificar se o documento/volume/processo/dossiê é digital, não digital ou híbrido para controlar as relações entre os meios e o monitoramento de preservação.
+
+|Aplica-se a
+|Processo/dossiê: F +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|No documento/volume/processo/dossiê híbrido, os relacionamentos deverão ser registrados para identificar a parte não digital e a parte digital. +
+Ver elemento __1.29__ (Relação com outros documentos).
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|2.4 / 3.2.13 / 5.5.1 / 5.5.2
+
+|Equivalência
+|Nobrade: 1.5 Dimensão e suporte / 4.4 Características físicas e requisitos técnicos
+
+|===
+--
+====
+
+[[p130]]
+== 1.9 Status
+
+[.pt-h]
+[.pg]#p.{nbsp}130# 1.9 Status
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Status
+
+|Label
+|``+earq.documento.status+``
+
+|Definition
+|Indication of the degree of formalisation of the document: +
+__draft__ - preliminary version of the document; +
+__original__ – first complete and effective document; +
+__copy__ – result of the reproduction of the document.
+
+|Purpose
+|To identify the degree of formalisation of the document and the relationships between the originals, the drafts and the copies. +
+To keep control over the disposition of copies.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|There should be relationships between the various degrees of formalisation of the documents. +
+The organisation should have a plan for organising and recording the status of documents and the way of relating them. +
+Where the SIGAD supports the creation of documents, the status metadata element records the degree of formalisation of the document: draft, while it is still being created; original, when it becomes complete and effective; copy, when a reproduction is made from the original. In general, drafts are not captured, that is, they are not registered and filed in the general space. However, in some cases, drafts of stand-alone documents are placed in a case file/dossier, for analysis and to take the action forward.
+
+|Examples
+|--
+
+|Filling rule
+|Should preferably be generated automatically by the SIGAD. +
+Suggested values: draft, original, copy.
+
+|Requirement
+|6.2.1
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Status
+
+|Rótulo
+|``+earq.documento.status+``
+
+|Definição
+|Indicação do grau de formalização do documento: +
+__minuta__ - versão preliminar do documento; +
+__original__ – primeiro documento completo e efetivo; +
+__cópia__ – resultado da reprodução do documento.
+
+|Objetivo
+|Identificar o grau de formalização do documento e as relações existentes entre os originais, as minutas e as cópias. +
+Manter um controle sobre a disposição de cópias.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Deverá haver relacionamento entre os vários graus de formalização dos documentos. +
+A organização deverá ter um plano de organização e registro do status dos documentos e da forma de relacioná-los. +
+No caso do SIGAD apoiar a elaboração de documentos, o metadado status registra o grau de formalização do documento: minuta, quando ainda está sendo elaborado; original, quando se torna completo e efetivo; cópia, quando é feita uma reprodução a partir do original. Em geral, as minutas não são capturadas, ou seja, não são registradas e arquivadas no espaço geral. No entanto, em alguns casos, minutas de documentos avulsos são inseridas em um processo/dossiê, para fins de análise e prosseguimento da ação.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Deve, preferencialmente, ser gerado automaticamente pelo SIGAD. +
+Valores sugeridos: minuta, original, cópia.
+
+|Requisito
+|6.2.1
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p131]]
+== 1.10 Version identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}131# 1.10 Identificador de versão
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Version identifier
+
+|Label
+|``+earq.documento.versao+``
+
+|Definition
+|Identification of the version of the document.
+
+|Purpose
+|To identify the version of the document and establish the relationship between earlier and later versions.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: OA
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Record information on: the version identifier, a description of changes, the date/time of creation of the version and of its transmission, and the relationship between the versions. +
+Versions of documents may form part of case files and/or dossiers.
+
+|Examples
+|--
+
+|Filling rule
+|It is recommended that it be generated automatically by the SIGAD.
+
+|Requirement
+|2.1.4 / 2.1.17 / 6.2.2
+
+|Equivalence
+|e-PMG: identificador.versao
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador de versão
+
+|Rótulo
+|``+earq.documento.versao+``
+
+|Definição
+|Identificação da versão do documento.
+
+|Objetivo
+|Identificar a versão do documento e estabelecer a relação entre as versões anteriores e posteriores.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: OA
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Registrar informações relativas a: identificador da versão, descrição de alterações, data/hora da produção da versão e da transmissão, e o relacionamento entre as versões. +
+Versões de documentos podem integrar processos e/ou dossiês.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|É recomendável que seja gerado automaticamente pelo SIGAD.
+
+|Requisito
+|2.1.4 / 2.1.17 / 6.2.2
+
+|Equivalência
+|e-PMG: identificador.versao
+
+|===
+--
+====
+
+[[p132]]
+== 1.11 Title
+
+[.pt-h]
+[.pg]#p.{nbsp}132# 1.11 Título
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Title
+
+|Label
+|``+dc.title+``
+
+|Definition
+|Element of description that names the document or case file/dossier. It may be formal or assigned: +
+__formal__ - designation recorded in the document; +
+__assigned__ - designation provided to identify a document that formally has no title.
+
+|Purpose
+|To identify the document. +
+To serve as an access point to the document.
+
+|Applies to
+|Case file/dossier: F +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|--
+
+|Examples
+|__Case file for the acquisition of IT equipment;__ +
+__Trial balance of University ACD 2007.__
+
+|Filling rule
+|Each institution should set criteria for assigned titles.
+
+|Requirement
+|2.1.4 / 4.2.6 / 5.5.2
+
+|Equivalence
+|Nobrade: 1.2 Título +
+e-PMG: Título (__Title__) +
+Dublin Core: Título (__dc.title__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Título
+
+|Rótulo
+|``+dc.title+``
+
+|Definição
+|Elemento de descrição que nomeia o documento ou processo/dossiê. Pode ser formal ou atribuído: +
+__formal__ - designação registrada no documento; +
+__atribuído__ - designação providenciada para identificação de um documento formalmente desprovido de título.
+
+|Objetivo
+|Identificar o documento. +
+Servir como elemento de acesso ao documento.
+
+|Aplica-se a
+|Processo/dossiê: F +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|__Processo de aquisição de equipamentos de informática;__ +
+__Balancete da Universidade ACD 2007.__
+
+|Regra de preenchimento
+|Cada instituição deverá fixar critérios para títulos atribuídos.
+
+|Requisito
+|2.1.4 / 4.2.6 / 5.5.2
+
+|Equivalência
+|Nobrade: 1.2 Título +
+e-PMG: Título (__Title__) +
+Dublin Core: Título (__dc.title__)
+
+|===
+--
+====
+
+[[p133]]
+== 1.12 Description
+
+[.pt-h]
+[.pg]#p.{nbsp}133# 1.12 Descrição
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Description
+
+|Label
+|``+dc.description+``
+
+|Definition
+|Concise account of the content of the document, case file or dossier.
+
+|Purpose
+|To identify the content of the document. +
+To make searching easier.
+
+|Applies to
+|Case file/dossier: F +
+Volume: NA +
+Document: F
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|
+
+|Examples
+|__Cooperation agreement for the development of laser applications between institution A and institution B, with funds from the ABC National Programme.__
+
+|Filling rule
+|Each institution should set criteria and models with basic elements for writing the description.
+
+|Requirement
+|2.1.4 / 2.1.10
+
+|Equivalence
+|e-PMG: Descrição (__description.abstract__) +
+Dublin Core: Descrição (__dc.description__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Descrição
+
+|Rótulo
+|``+dc.description+``
+
+|Definição
+|Exposição concisa do conteúdo do documento, processo ou dossiê.
+
+|Objetivo
+|Identificar o conteúdo do documento. +
+Facilitar a pesquisa.
+
+|Aplica-se a
+|Processo/dossiê: F +
+Volume: NA +
+Documento: F
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|
+
+|Exemplos
+|__Convênio de cooperação para desenvolvimento de aplicações do laser entre a instituição A e a instituição B, com recursos do Programa Nacional ABC.__
+
+|Regra de preenchimento
+|Cada instituição deverá fixar critérios e modelos com elementos básicos para a elaboração da descrição.
+
+|Requisito
+|2.1.4 / 2.1.10
+
+|Equivalência
+|e-PMG: Descrição (__description.abstract__) +
+Dublin Core: Descrição (__dc.description__)
+
+|===
+--
+====
+
+[[p134]]
+== 1.13 Subject
+
+[.pt-h]
+[.pg]#p.{nbsp}134# 1.13 Assunto
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Subject
+
+|Label
+|``+dc.subject+``
+
+|Definition
+|Keywords that represent the content of the document. +
+Different from what is already established in the classification code.
+
+|Purpose
+|To state briefly the general tenor of the document.
+
+|Applies to
+|Case file/dossier: F +
+Volume: NA +
+Document: F
+
+|Repeatability
+|Case file/dossier: Repeatable +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|Institutions should define their indexing policy.
+
+|Examples
+|--
+
+|Filling rule
+|May be filled in freely or with the use of a controlled vocabulary or thesaurus.
+
+|Requirement
+|2.1.4 / 2.1.10 / 4.2.6
+
+|Equivalence
+|e-PMG: Assunto.palavra-chave (__subject.keyword__) +
+Dublin Core: Assunto (__dc.subject__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Assunto
+
+|Rótulo
+|``+dc.subject+``
+
+|Definição
+|Palavras-chave que representam o conteúdo do documento. +
+Diferente do já estabelecido no código de classificação.
+
+|Objetivo
+|Referir de forma sucinta o teor geral do documento.
+
+|Aplica-se a
+|Processo/dossiê: F +
+Volume: NA +
+Documento: F
+
+|Repetibilidade
+|Processo/dossiê: Repetível +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|As instituições devem definir sua política de indexação.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Pode ser de preenchimento livre ou com o uso de vocabulário controlado ou tesauro.
+
+|Requisito
+|2.1.4 / 2.1.10 / 4.2.6
+
+|Equivalência
+|e-PMG: Assunto.palavra-chave (__subject.keyword__) +
+Dublin Core: Assunto (__dc.subject__)
+
+|===
+--
+====
+
+[[p135]]
+== 1.14 Author
+
+[.pt-h]
+[.pg]#p.{nbsp}135# 1.14 Autor
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Author
+
+|Label
+|``+earq.documento.autor+`` +
+``+earq.processo.autor+``
+
+|Definition
+|Natural or legal person with the authority to issue the document and in whose name, or by whose order or under whose responsibility, the document is issued.
+
+|Purpose
+|To identify the author of the document. +
+To provide information on the context of creation of the document. +
+To demonstrate the authenticity of a document, by indicating who is directly responsible for its creation.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Repeatable +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|Not to be confused with the __autor__ (plaintiff) of a lawsuit (plaintiff v. defendant).
+
+|Examples
+|__Santos, José or José Santos__ +
+__Ministério da Justiça__
+
+|Filling rule
+|Institutions should establish rules to control name entries.
+
+|Requirement
+|2.1.4 / 4.2.6
+
+|Equivalence
+|Nobrade: 1.2 Títulofootnote:[According to the __Norma brasileira de descrição arquivística__ [Brazilian Standard for Archival Description\] – Nobrade (2006), the author should be recorded as a sub-element of the title. Available at: https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/nobrade.pdf. Accessed on: 4 fev. 2022.] +
+e-PMG: criador.autor (__creator.autor__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Autor
+
+|Rótulo
+|``+earq.documento.autor+`` +
+``+earq.processo.autor+``
+
+|Definição
+|Pessoa física ou jurídica com autoridade para emitir o documento e em cujo nome ou sob cuja ordem ou responsabilidade o documento é emitido.
+
+|Objetivo
+|Identificar o autor do documento. +
+Fornecer informação sobre o contexto de produção do documento. +
+Demonstrar a autenticidade de um documento, indicando o responsável direto pela sua produção.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Repetível +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|Não confundir com autor de processo judicial (autor x réu).
+
+|Exemplos
+|__Santos, José ou José Santos__ +
+__Ministério da Justiça__
+
+|Regra de preenchimento
+|As instituições devem estabelecer normas para controlar as entradas de nomes.
+
+|Requisito
+|2.1.4 / 4.2.6
+
+|Equivalência
+|Nobrade: 1.2 Título^[54]^ +
+e-PMG: criador.autor (__creator.autor__)
+
+|===
+
+[.fn-pt]
+^[54]^ De acordo com a __Norma brasileira de descrição arquivística__ – Nobrade (2006), o autor deve ser registrado como um subelemento do título. Disponível em: https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/nobrade.pdf. Acesso em: 4 fev. 2022.
+--
+====
+
+[[p136]]
+== 1.15 Addressee
+
+[.pt-h]
+[.pg]#p.{nbsp}136# 1.15 Destinatário
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Addressee
+
+|Label
+|``+earq.documento.destinatario+`` +
+``+earq.processo.destinatario+``
+
+|Definition
+|Natural and/or legal person to whom the information contained in the document was addressed. +
+It may be named or general: +
+__named__ – specific persons; +
+__general__ – refers to a larger, indeterminate entity. E.g.: citizens, the people, students, to whom it may concern, to all those involved.
+
+|Purpose
+|To identify the addressee of the document. +
+To provide information on the context of creation of the document. +
+To demonstrate the authenticity of a document, by indicating to whom it is addressed.
+
+|Applies to
+|Case file/dossier: F +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Repeatable +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|--
+
+|Examples
+|__Santos, José or José Santos__ +
+__Ministério da Economia__ +
+__Brazilian citizens__
+
+|Filling rule
+|Institutions should establish rules to control name entries.
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|e-PMG: Destinatário (__addressee__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Destinatário
+
+|Rótulo
+|``+earq.documento.destinatario+`` +
+``+earq.processo.destinatario+``
+
+|Definição
+|Pessoa física e/ou jurídica a quem foi dirigida a informação contida no documento. +
+Pode ser nominal ou geral: +
+__nominal__ – pessoas específicas; +
+__geral__ – refere-se a uma entidade maior, indeterminada. Ex.: cidadãos, povo, estudantes, a quem possa interessar, a todos os envolvidos.
+
+|Objetivo
+|Identificar o destinatário do documento. +
+Fornecer informação sobre o contexto de produção do documento. +
+Demonstrar a autenticidade de um documento, indicando a quem ele é dirigido.
+
+|Aplica-se a
+|Processo/dossiê: F +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Repetível +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|__Santos, José ou José Santos__ +
+__Ministério da Economia__ +
+__Cidadãos brasileiros__
+
+|Regra de preenchimento
+|As instituições devem estabelecer normas para controlar as entradas de nomes.
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|e-PMG: Destinatário (__addressee__)
+
+|===
+--
+====
+
+[[p137]]
+== 1.16 Originator
+
+[.pt-h]
+[.pg]#p.{nbsp}137# 1.16 Originador
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Originator
+
+|Label
+|``+earq.documento.originador+``
+
+|Definition
+|Natural or legal person designated in the email address or login from which the document is generated and/or sent.
+
+|Purpose
+|To identify the originator of the document. +
+To provide information on the context of creation of the document. +
+To demonstrate the authenticity of a document, by indicating who is legally responsible for issuing it.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: OA
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Applies when the name of the originator is different from the name of the author or of the writer.
+
+|Examples
+|__Santos, José or José Santos__
+
+|Filling rule
+|Institutions should establish rules to control name entries.
+
+|Requirement
+|2.1.4 / 4.2.6
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Originador
+
+|Rótulo
+|``+earq.documento.originador+``
+
+|Definição
+|Pessoa física ou jurídica designada no endereço eletrônico ou login em que o documento é gerado e/ou enviado.
+
+|Objetivo
+|Identificar o originador do documento. +
+Fornecer informação sobre o contexto de produção do documento. +
+Demonstrar a autenticidade de um documento, indicando o responsável legal pela sua emissão.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: OA
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Aplica-se quando o nome do originador for diferente do nome do autor ou do redator.
+
+|Exemplos
+|__Santos, José ou José Santos__
+
+|Regra de preenchimento
+|As instituições devem estabelecer normas para controlar as entradas de nomes.
+
+|Requisito
+|2.1.4 / 4.2.6
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p138]]
+== 1.17 Writer
+
+[.pt-h]
+[.pg]#p.{nbsp}138# 1.17 Redator
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Writer
+
+|Label
+|``+earq.documento.redator+``
+
+|Definition
+|Person responsible for drawing up the content of the document.
+
+|Purpose
+|To identify the writer of the document. +
+To provide information on the context of creation of the document. +
+To demonstrate the authenticity of a document, by indicating who is responsible for articulating its content.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|Record even when the name of the writer is the same as the name of the author.
+
+|Examples
+|__Santos, José or José Santos__
+
+|Filling rule
+|Institutions should establish rules to control name entries.
+
+|Requirement
+|2.1.4 / 4.2.6
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Redator
+
+|Rótulo
+|``+earq.documento.redator+``
+
+|Definição
+|Responsável pela elaboração do conteúdo do documento.
+
+|Objetivo
+|Identificar o redator do documento. +
+Fornecer informação sobre o contexto de produção do documento. +
+Demonstrar a autenticidade de um documento, indicando o responsável pela articulação de seu conteúdo.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|Registrar mesmo quando o nome do redator for igual ao nome do autor.
+
+|Exemplos
+|__Santos, José ou José Santos__
+
+|Regra de preenchimento
+|As instituições devem estabelecer normas para controlar as entradas de nomes.
+
+|Requisito
+|2.1.4 / 4.2.6
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p139]]
+== 1.18 Interested party
+
+[.pt-h]
+[.pg]#p.{nbsp}139# 1.18 Interessado
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Interested party
+
+|Label
+|``+earq.documento.interessado+``
+
+|Definition
+|Name and/or identification of the natural or legal person who is involved in, or has an interest in, the subject of the document.
+
+|Purpose
+|To make searching easier.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: NA
+
+|Repeatability
+|Case file/dossier: Repeatable +
+Volume: - +
+Document: -
+
+|Application note
+|The interested party may be qualified as, for example: defendant, victim, estate administrator, deceased whose estate is being administered, appellant, appellee, petitioner, applicant. +
+This metadata element should be recorded in a structured way, in two sub-elements, as follows: +
+interessadoNome +
+interessadoTipo
+
+|Examples
+|interessadoId: __José da Silva__ +
+interessadoTipo: applicant +
+interessadoId: __987.745.465-73 (CPF)__footnote:[__Translator’s note:__ CPF and CNPJ are the Brazilian taxpayer registration numbers of natural persons and of legal entities respectively.] +
+interessadoTipo: petitioner +
+interessadoId: __59873/0001-38 (CNPJ)__ +
+interessadoTipo: appellee +
+interessadoId: __8783000238 (staff registration number)__ +
+interessadoTipo: victim
+
+|Filling rule
+|Institutions should establish rules to control name entries. +
+The organisation's internal interested parties may be registered by category, with identification data, to make automatic recording easier. E.g.: staff registration number, name, identity document.
+
+|Requirement
+|2.1.5 / 4.2.6
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Interessado
+
+|Rótulo
+|``+earq.documento.interessado+``
+
+|Definição
+|Nome e/ou identificação da pessoa física ou jurídica que tem envolvimento ou a quem interessa o assunto do documento.
+
+|Objetivo
+|Facilitar a pesquisa.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: NA
+
+|Repetibilidade
+|Processo/dossiê: Repetível +
+Volume: - +
+Documento: -
+
+|Nota de aplicação
+|O interessado pode ser qualificado como, por exemplo: réu, vítima, inventariante, inventariado, apelante, apelado, requerente, solicitante. +
+Esse metadado deve ser registrado de forma estruturada, em dois subelementos, conforme a seguir: +
+interessadoNome +
+interessadoTipo
+
+|Exemplos
+|interessadoId: __José da Silva__ +
+interessadoTipo: solicitante +
+interessadoId: __987.745.465-73 (CPF)__ +
+interessadoTipo: requerente +
+interessadoId: __59873/0001-38 (CNPJ)__ +
+interessadoTipo: apelado +
+interessadoId: __8783000238 (número de matrícula)__ +
+interessadoTipo: vítima
+
+|Regra de preenchimento
+|As instituições devem estabelecer normas para controlar as entradas de nomes. +
+Pode-se fazer o cadastro de interessados internos da organização por categorias para facilitar o registro automático, com dados de identificação. Ex.: número de matrícula, nome, documento de identificação.
+
+|Requisito
+|2.1.5 / 4.2.6
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p140]]
+== 1.19 Digital component identifier
+
+[.pt-h]
+[.pg]#p.{nbsp}140# 1.19 Identificador do componente digital
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Digital component identifier
+
+|Label
+|``+earq.componente.id+``
+
+|Definition
+|Identifier of the digital components that make up the document.
+
+|Purpose
+|To establish the relationship between the document and the digital components needed to present it.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|A document may be made up of one or more digital components, which are the physical components of the document. In general, it can be said that the digital components are the computer files that make up a document. +
+Each component should be identified individually so that the document can be retrieved in full.
+
+|Examples
+|__A multimedia document may be stored in several files containing the text, images and sound and the relationships between them. The computer system needs to read each of them in order to present it to the user.__ +
+__A document in .pdf format with a digital signature external to it, stored in two digital components.__ +
+__The same situation applies to documents structured in databases.__
+
+|Filling rule
+|Should be filled in from the metadata element Digital component identifier: componente.Id.
+
+|Requirement
+|2.1.6 / 2.1.8 / 2.1.20
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Identificador do componente digital
+
+|Rótulo
+|``+earq.componente.id+``
+
+|Definição
+|Identificador dos componentes digitais que integram o documento.
+
+|Objetivo
+|Estabelecer a relação entre o documento e os componentes digitais necessários para apresentá-lo.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|Um documento pode ser formado por um ou mais componentes digitais, que são os componentes físicos do documento. De forma geral, pode se dizer que os componentes digitais são os arquivos de computador que formam um documento. +
+Cada componente deve ser identificado individualmente a fim de que o documento possa ser recuperado de maneira completa.
+
+|Exemplos
+|__Um documento multimídia pode estar armazenado em diversos arquivos com as informações de texto, imagens, som e relação entre eles. É necessário que o sistema computacional leia cada um deles para apresentá-lo ao usuário.__ +
+__Um documento em formato .pdf com assinatura digital externa a ele, armazenado em dois componentes digitais.__ +
+__A mesma situação aplica-se a documentos estruturados em bases de dados.__
+
+|Regra de preenchimento
+|Deve ser preenchido a partir do metadado Identificador do componente digital: componente.Id.
+
+|Requisito
+|2.1.6 / 2.1.8 / 2.1.20
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p141]]
+== 1.20 Genre
+
+[.pt-h]
+[.pg]#p.{nbsp}141# 1.20 Gênero
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Genre
+
+|Label
+|``+earq.documento.genero+``
+
+|Definition
+|Indicates the documentary genre, that is, the configuration of the information in the document according to the system of signs used in communicating the document.
+
+|Purpose
+|To monitor the various documentary genres in a body of holdings for records management purposes. +
+To make searching easier.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: F
+
+|Repeatability
+|Case file/dossier: -- +
+Volume: -- +
+Document: Not repeatable
+
+|Application note
+|--
+
+|Examples
+|__Audiovisual; textual; cartographic; iconographic; multimedia.__
+
+|Filling rule
+|The institution needs to draw up a table of the genres and their designations, to make it easier to indicate them when recording.
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|Nobrade: 1.5 Dimensão e suportefootnote:[The dimension information should be recorded in association with the genre.] +
+e-PMG: Tipofootnote:[In the case of records, the genre of the document should be given in this element.] (__type__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Gênero
+
+|Rótulo
+|``+earq.documento.genero+``
+
+|Definição
+|Indica o gênero documental, ou seja, a configuração da informação no documento de acordo com o sistema de signos utilizado na comunicação do documento.
+
+|Objetivo
+|Monitorar os diversos gêneros documentais de um acervo para fins de gestão arquivística. +
+Facilitar a pesquisa.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: F
+
+|Repetibilidade
+|Processo/dossiê: -- +
+Volume: -- +
+Documento: Não repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|__Audiovisual; textual; cartográfico; iconográfico; multimídia.__
+
+|Regra de preenchimento
+|É necessário que a instituição elabore uma tabela com os gêneros e suas designações, para facilitar sua indicação no registro.
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|Nobrade: 1.5 Dimensão e suporte^[55]^ +
+e-PMG: Tipo^[56]^ (__type__)
+
+|===
+
+[.fn-pt]
+^[55]^ A informação de dimensão deve ser registrada associada ao gênero.
+[.fn-pt]
+^[56]^ No caso de documentos arquivísticos, deve-se informar o gênero do documento nesse elemento.
+--
+====
+
+[[p142]]
+== 1.21 Species
+
+[.pt-h]
+[.pg]#p.{nbsp}142# 1.21 Espécie
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Species
+
+|Label
+|``+earq.documento.especie+``
+
+|Definition
+|Indicates the documentary species, that is, the configuration of the information in the document according to the arrangement and nature of the information it contains.
+
+|Purpose
+|To complement the description of the document or the identification of the title. +
+To make searching easier.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: F
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Institutions may prepare, as a complementary management instrument, glossaries of the species of documents that are created in carrying out their functions and activities. The existence of tables may make it easier to record this element. +
+It relates to documentary type; description and title.
+
+|Examples
+|__Case file; official letter; minutes; report; project; record file.__
+
+|Filling rule
+|--
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|Nobrade: 1.5 Dimensão e suportefootnote:[The dimension information should be recorded in association with the genre, species or type. According to Nobrade, with the exception of textual documents, all other genres should preferably be quantified by species or type.]
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Espécie
+
+|Rótulo
+|``+earq.documento.especie+``
+
+|Definição
+|Indica a espécie documental, ou seja, a configuração da informação no documento de acordo com a disposição e a natureza das informações nele contidas.
+
+|Objetivo
+|Complementar a descrição do documento ou a identificação de título. +
+Facilitar a pesquisa.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: F
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|As instituições podem preparar, como instrumento complementar de gestão, glossários de espécies de documentos que são produzidos no cumprimento de suas funções e atividades. A existência de tabelas pode facilitar o registro desse elemento. +
+Relaciona-se com tipo documental; descrição e título.
+
+|Exemplos
+|__Processo; ofício; ata; relatório; projeto; prontuário.__
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|Nobrade: 1.5 Dimensão e suporte^[57]^
+
+|===
+
+[.fn-pt]
+^[57]^ A informação de dimensão deve ser registrada associada ao gênero, espécie ou tipo. Conforme a Nobrade, à exceção dos documentos textuais, todos os demais gêneros devem ser, preferencialmente, quantificados por espécie ou tipo.
+--
+====
+
+[[p143]]
+== 1.22 Type
+
+[.pt-h]
+[.pg]#p.{nbsp}143# 1.22 Tipo
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Type
+
+|Definition
+|Indicates the documentary type, that is, the configuration of the documentary species according to the activity that generated it.
+
+|Purpose
+|To complement the description of the document or the identification of the title. +
+Allows searching limited to a given type.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: F
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Some institutions prepare, as a complementary instrument for managing their documents, glossaries of the documentary types that are created in carrying out their functions and activities. The existence of these tables may make it easier to record this element. +
+It relates to documentary species.
+
+|Examples
+|__Research report; letter rogatory; circular official letter; medical record; employee record.__
+
+|Filling rule
+|--
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|Nobrade: 1.5 Dimensão e suportefootnote:[The dimension information should be recorded in association with the genre, species or type. According to Nobrade, with the exception of textual documents, all other genres should preferably be quantified by species or type.]
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Tipo
+
+|Definição
+|Indica o tipo documental, ou seja, a configuração da espécie documental de acordo com a atividade que a gerou.
+
+|Objetivo
+|Complementar à descrição do documento ou à identificação do título. +
+Permite a pesquisa limitada a um determinado tipo.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: F
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Há instituições que preparam, como instrumento complementar de gestão de seus documentos, glossários de tipos documentais que são produzidos no cumprimento de suas funções e atividades. A existência dessas tabelas pode facilitar o registro desse elemento. +
+Relaciona-se com espécie documental.
+
+|Exemplos
+|__Relatório de pesquisa; carta precatória; ofício-circular; prontuário médico; prontuário de funcionário.__
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|Nobrade: 1.5 Dimensão e suporte^[58]^
+
+|===
+
+[.fn-pt]
+^[58]^ A informação de dimensão deve ser registrada associada ao gênero, espécie ou tipo. Conforme a Nobrade, à exceção dos documentos textuais, todos os demais gêneros devem ser, preferencialmente, quantificados por espécie ou tipo.
+--
+====
+
+[[p144]]
+== 1.23 Language
+
+[.pt-h]
+[.pg]#p.{nbsp}144# 1.23 Idioma
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Language
+
+|Label
+|``+dc.language+``
+
+|Definition
+|Language(s) in which the content of the document is expressed.
+
+|Purpose
+|To identify the language(s) of the content of the document. +
+To allow searching limited to a given language.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: F
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|More than one language may be recorded in the case of multilingual documents.
+
+|Examples
+|--
+
+|Filling rule
+|Institutions should preferably use standards to identify languages, such as, for example, the standard ISO 639-2: 1998 – __Part 2: alpha-3 code__ (__Codes for the representation of names of languages__).
+
+|Requirement
+|--
+
+|Equivalence
+|Nobrade: 4.3 Idioma +
+e-PMG: Idioma (__Language__) +
+Dublin Core: Linguagem (__dc.Language__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Idioma
+
+|Rótulo
+|``+dc.language+``
+
+|Definição
+|Idioma(s) em que é expresso o conteúdo do documento.
+
+|Objetivo
+|Identificar o(s) idioma(s) do conteúdo do documento. +
+Permitir a pesquisa limitada a um determinado idioma.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: F
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|Pode ser registrado mais de um idioma no caso de documentos multilíngues.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|As instituições devem, preferencialmente, utilizar padrões para identificar idiomas, como, por exemplo, a norma ISO 639-2: 1998 – __Part 2: alpha-3 code__ (__Codes for the representation of names of languages__).
+
+|Requisito
+|--
+
+|Equivalência
+|Nobrade: 4.3 Idioma +
+e-PMG: Idioma (__Language__) +
+Dublin Core: Linguagem (__dc.Language__)
+
+|===
+--
+====
+
+[[p145]]
+== 1.24 Number of sheets
+
+[.pt-h]
+[.pg]#p.{nbsp}145# 1.24 Quantidade de folhas
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Number of sheets
+
+|Label
+|``+earq.documento.folhaNum+`` +
+``+earq.volume.folhaNum+`` +
+``+earq.processo.folhaNum+``
+
+|Definition
+|Indication of the number of sheets of a document.
+
+|Purpose
+|To allow control of sheets per case file and per volume. +
+To make it easier to register and access a specific document within the case file or dossier.
+
+|Applies to
+|Case file/dossier: OA +
+Volume: OA +
+Document: F
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: Not repeatable +
+Document: Not repeatable
+
+|Application note
+|Used especially for managing non-digital case files, which limit the number of sheets, prompting the opening of volumes. +
+Institutions should set the rules for this type of action.
+
+|Examples
+|--
+
+|Filling rule
+|--
+
+|Requirement
+|5.3.3 / See section 5.4 (Volumes: opening, closure and metadata)
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Quantidade de folhas
+
+|Rótulo
+|``+earq.documento.folhaNum+`` +
+``+earq.volume.folhaNum+`` +
+``+earq.processo.folhaNum+``
+
+|Definição
+|Indicação da quantidade de folhas de um documento.
+
+|Objetivo
+|Permitir o controle de folhas por processo e por volume. +
+Facilitar o registro e o acesso a um documento específico dentro do processo ou dossiê.
+
+|Aplica-se a
+|Processo/dossiê: OA +
+Volume: OA +
+Documento: F
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: Não repetível +
+Documento: Não repetível
+
+|Nota de aplicação
+|Usado especialmente para gerenciamento de processos não digitais, que limitam a quantidade de folhas, sugerindo a abertura de volumes. +
+As instituições devem determinar as normas para esse tipo de ação.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|5.3.3 / Ver seção 5.4 (Volumes: abertura, encerramento e metadados)
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p146]]
+== 1.25 Sequential numbering of documents
+
+[.pt-h]
+[.pg]#p.{nbsp}146# 1.25 Numeração sequencial dos documentos
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Sequential numbering of documents
+
+|Label
+|``+earq.documento.sequencia+``
+
+|Definition
+|Sequential numbering of the documents placed in a case file.
+
+|Purpose
+|To put the documents in a case file in order. +
+To control the integrity of the case file. +
+To make it easier to refer to a specific document.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: OA +
+{asterisk}applies only to documents that form part of a case file.
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Used to put the documents (and not the sheets) in order in digital case files.
+
+|Examples
+|--
+
+|Filling rule
+|The documents should be numbered in the order in which they are placed in the case file, so as to guarantee its integrity.
+
+|Requirement
+|5.3.3
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Numeração sequencial dos documentos
+
+|Rótulo
+|``+earq.documento.sequencia+``
+
+|Definição
+|Numeração sequencial dos documentos inseridos em um processo.
+
+|Objetivo
+|Ordenar os documentos em um processo. +
+Controlar a integridade do processo. +
+Facilitar a referência a um documento específico.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: OA +
+{asterisk}aplica-se somente aos documentos que integram um processo.
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Usado para ordenar os documentos (e não as folhas) nos processos digitais.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Devem-se numerar os documentos na ordem em que são inseridos no processo a fim de garantir sua integridade.
+
+|Requisito
+|5.3.3
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 1.26 Indication of annexes
+
+[.pt-h]
+1.26 Indicação de anexos
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Indication of annexes
+
+|Label
+|``+earq.documento.anexo+``
+
+|Definition
+|Indicates whether the document has annexes.
+
+|Purpose
+|To record the existence of annexes to a given document, to support control of its integrity and make access easier.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Examples
+|--
+
+|Filling rule
+|--
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Indicação de anexos
+
+|Rótulo
+|``+earq.documento.anexo+``
+
+|Definição
+|Indica se o documento tem anexos.
+
+|Objetivo
+|Registrar a existência de anexos de um determinado documento para apoiar o controle de sua integridade e facilitar o acesso.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p147]]
+== 1.27 Indication of annotation
+
+[.pt-h]
+[.pg]#p.{nbsp}147# 1.27 Indicação de anotação
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Indication of annotation
+
+|Label
+|``+earq.documento.anotacao+``
+
+|Definition
+|Indicates whether the document has annotations.
+
+|Purpose
+|To record the existence of annotations made on a document after it was issued, to support its authenticity.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Examples
+|__Some common annotations are: noted, circulate for information, underlining, assignment of tasks.__
+
+|Filling rule
+|The system only indicates whether an annotation exists. The possible values are: yes / no. +
+The annotation itself __**is**__ recorded in another metadata element or in a specific field and should be displayed together with the document.
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Indicação de anotação
+
+|Rótulo
+|``+earq.documento.anotacao+``
+
+|Definição
+|Indica se o documento tem anotações.
+
+|Objetivo
+|Registrar a existência de anotações feitas em um documento após sua emissão, para apoiar sua autenticidade.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Exemplos
+|__Algumas anotações comuns são: ciente, circular para ciência, grifos, atribuição de tarefas.__
+
+|Regra de preenchimento
+|O sistema indica apenas se existe anotação. Os valores possíveis são: sim / não. +
+A anotação em si __**é**__ registrada em outro metadado ou em campo específico e deve ser exibida junto com o documento.
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+== 1.28 Unit responsible for carrying out the action
+
+[.pt-h]
+1.28 Unidade responsável pela execução da ação
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Unit responsible for carrying out the action
+
+|Label
+|``+earq.documento.unidadeExecucao+``
+
+|Definition
+|Records the unit responsible for carrying out the action recorded in the document.
+
+|Purpose
+|To indicate the main unit responsible for the action, which is responsible for keeping the document before its transfer, transfer to permanent custody or destruction.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Examples
+|__Purchasing and tendering section (in the case of acquisition case files), human resources unit (in the case of a personnel dossier), school administration unit (students' dossiers).__
+
+|Filling rule
+|Fill in with the name of the unit.
+
+|Requirement
+|2.1.4
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Unidade responsável pela execução da ação
+
+|Rótulo
+|``+earq.documento.unidadeExecucao+``
+
+|Definição
+|Registra a unidade responsável pela execução da ação registrada no documento.
+
+|Objetivo
+|Indicar a principal unidade responsável pela ação e que fica responsável pela guarda do documento antes da sua transferência, recolhimento ou eliminação.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Exemplos
+|__Setor de compras e licitação (no caso de processos de aquisição), unidade de recursos humanos (no caso de dossiê funcional), unidade de administração escolar (dossiês dos alunos).__
+
+|Regra de preenchimento
+|Preencher com o nome da unidade.
+
+|Requisito
+|2.1.4
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p148]]
+== 1.29 Relationship with other documents
+
+[.pt-h]
+[.pg]#p.{nbsp}148# 1.29 Relação com outros documentos
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Relationship with other documents
+
+|Label
+|``+dc.Relation+``
+
+|Qualifiers
+|``+dc.Relation.isReferencedBy+`` +
+``+dc.Relation.References+`` +
+References to other documents.
+
+|
+|``+dc.Relation.isPartOf+`` +
+``+dc.Relation.hasPart+`` +
+Relates an extract of a document to the original document.
+
+|Definition
+|Record of the significant relationships of a document with other documents.
+
+|Purpose
+|To make the relationship explicit and to facilitate automatic processing and archival management. +
+To demonstrate the organic relationship of the documents. +
+To make it easier to search for information in related documents.
+
+|Applies to
+|Case file/dossier: OA +
+Volume: NA +
+Document: OA
+
+|Repeatability
+|Case file/dossier: Repeatable +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|Institutions should establish the types of relationship that are to be controlled and their restrictions or conditions. These relationships may be expressed in the following ways: +
+• referenced or see also; +
+• has extract, is extract of. +
+The relationships between document, volume and case file/dossier are recorded in specific metadata elements, such as case file identifier and dossier identifier.
+
+|Examples
+|--
+
+|Filling rule
+|--
+
+|Requirement
+|2.1.4 / 2.1.9 / 2.4 / 12.1.21
+
+|Equivalence
+|e-PMG: Relação (__Relation__) +
+Dublin Core: Relação (__dc.Relation__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Relação com outros documentos
+
+|Rótulo
+|``+dc.Relation+``
+
+|Qualificadores
+|``+dc.Relation.isReferencedBy+`` +
+``+dc.Relation.References+`` +
+Referências a outros documentos.
+
+|
+|``+dc.Relation.isPartOf+`` +
+``+dc.Relation.hasPart+`` +
+Relaciona extrato de documento com o documento original.
+
+|Definição
+|Registro das relações significantes de um documento com outros documentos.
+
+|Objetivo
+|Tornar explícito o relacionamento e facilitar o processamento automático e o gerenciamento arquivístico. +
+Demonstrar a relação orgânica dos documentos. +
+Facilitar a pesquisa de informações de documentos relacionados.
+
+|Aplica-se a
+|Processo/dossiê: OA +
+Volume: NA +
+Documento: OA
+
+|Repetibilidade
+|Processo/dossiê: Repetível +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|As instituições devem estabelecer os tipos de relacionamentos que deverão ser controlados e suas restrições ou condições. Estas relações podem ser expressas das seguintes formas: +
+• referenciado ou ver também; +
+• tem extrato, é extrato de. +
+Os relacionamentos entre documento, volume e processo/dossiê são registrados em metadados específicos, tais como identificador do processo e identificador do dossiê.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|2.1.4 / 2.1.9 / 2.4 / 12.1.21
+
+|Equivalência
+|e-PMG: Relação (__Relation__) +
+Dublin Core: Relação (__dc.Relation__)
+
+|===
+--
+====
+
+[[p149]]
+== 1.30 Access levels
+
+[.pt-h]
+[.pg]#p.{nbsp}149# 1.30 Níveis de acesso
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Access levels
+
+|Label
+|``+earq.nivelDeAcesso+``
+
+|Definition
+|Indication of the levels of access to the document on the basis of secrecy classification and the protection of personal data.
+
+|Purpose
+|To ensure access only by authorised persons.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Repeatable +
+Volume: - +
+Document: Repeatable
+
+|Application note
+|Institutions should establish the rules for the conditions of access and the indication of secrecy, according to their context and on the basis of the legislation. +
+It relates to the security classification table.
+
+|Examples
+|__Unclassified__ +
+__Restricted__ +
+__Secret__ +
+__Top secret__ +
+__Tax secrecy__ +
+__Personal information__ +
+__Patent__
+
+|Filling rule
+|It should be stated whether the document is unclassified or has some secrecy classification level, indicating the level of secrecy and any other grounds for secrecy.
+
+|Requirement
+|2.1.4 / 7.3.1 / 7.3.2
+
+|Equivalence
+|Nobrade: 4.1 condições de acesso +
+e-PMG:Direitos.classificacaodoGrauDesigilo (__rights.descriptor__) +
+Dublin Core: Direitos (__dc.rights__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Níveis de acesso
+
+|Rótulo
+|``+earq.nivelDeAcesso+``
+
+|Definição
+|Indicação dos níveis de acesso ao documento a partir da classificação de sigilo e da proteção de dados pessoais.
+
+|Objetivo
+|Garantir o acesso somente a pessoas autorizadas.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Repetível +
+Volume: - +
+Documento: Repetível
+
+|Nota de aplicação
+|As instituições devem estabelecer as normas para as condições de acesso e indicação de sigilo, de acordo com seu contexto e com base na legislação. +
+Relaciona-se com tabela de classificação de segurança.
+
+|Exemplos
+|__Ostensivo__ +
+__Reservado__ +
+__Secreto__ +
+__Ultrassecreto__ +
+__Sigilo fiscal__ +
+__Informação pessoal__ +
+__Patente__
+
+|Regra de preenchimento
+|Deve ser informado se o documento é ostensivo ou se possui algum grau de sigilo, indicando o nível de sigilo e demais hipóteses de sigilo.
+
+|Requisito
+|2.1.4 / 7.3.1 / 7.3.2
+
+|Equivalência
+|Nobrade: 4.1 condições de acesso +
+e-PMG:Direitos.classificacaodoGrauDesigilo (__rights.descriptor__) +
+Dublin Core: Direitos (__dc.rights__)
+
+|===
+--
+====
+
+[[p150]]
+== 1.31 Expected declassification
+
+[.pt-h]
+[.pg]#p.{nbsp}150# 1.31 Previsão de desclassificação
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Expected declassification
+
+|Label
+|``+earq.documento.previsaoDesclassificacao+`` +
+``+earq.processo.nivelDeAcesso+``
+
+|Definition
+|Indication of the date on which the access restriction is expected to end.
+
+|Purpose
+|To allow the identification of documents that may become unclassified when the time limit expires.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|--
+
+|Examples
+|--
+
+|Filling rule
+|It is recommended to follow the ISO 8601 standard.
+
+|Requirement
+|--
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Previsão de desclassificação
+
+|Rótulo
+|``+earq.documento.previsaoDesclassificacao+`` +
+``+earq.processo.nivelDeAcesso+``
+
+|Definição
+|Indicação da data prevista para término da restrição de acesso.
+
+|Objetivo
+|Permitir a identificação dos documentos que podem se tornar ostensivos por decurso de prazo.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|É recomendável seguir o padrão da ISO 8601.
+
+|Requisito
+|--
+
+|Equivalência
+|--
+
+|===
+--
+====
+
+[[p151]]
+== 1.32 Date of creation
+
+[.pt-h]
+[.pg]#p.{nbsp}151# 1.32 Data de produção
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Date of creation
+
+|Label
+|``+dc.date.created+``
+
+|Definition
+|Chronological record (date and time) of the creation of the document.
+
+|Purpose
+|To indicate the place and date at which the document was created.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: -- +
+Document: Not repeatable
+
+|Application note
+|--
+
+|Examples
+|--
+
+|Filling rule
+|It is recommended to follow the ISO 8601 standard.
+
+|Requirement
+|2.1.4 / 2.3.1 / 4.2.6 / 5.2.1
+
+|Equivalence
+|Nobrade: 1.3 Data(s) +
+e-PMG: data.criação (__date.created__) +
+Dublin Core: Data (__dc.date.created__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Data de produção
+
+|Rótulo
+|``+dc.date.created+``
+
+|Definição
+|Registro cronológico (data e hora) da produção do documento.
+
+|Objetivo
+|Indicar local e data em que foi produzido o documento.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: -- +
+Documento: Não repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|É recomendável seguir o padrão da ISO 8601.
+
+|Requisito
+|2.1.4 / 2.3.1 / 4.2.6 / 5.2.1
+
+|Equivalência
+|Nobrade: 1.3 Data(s) +
+e-PMG: data.criação (__date.created__) +
+Dublin Core: Data (__dc.date.created__)
+
+|===
+--
+====
+
+== 1.33 Place of creation
+
+[.pt-h]
+1.33 Local de produção
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Place of creation
+
+|Label
+|``+earq.documento.local+``
+
+|Definition
+|Record of the place of creation of the document, also called the topical date.
+
+|Purpose
+|To indicate the place at which the document was created.
+
+|Applies to
+|Case file/dossier: NA +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: - +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|--
+
+|Examples
+|--
+
+|Filling rule
+|--
+
+|Requirement
+|2.1.4 / 2.3.1 / 4.2.6 / 5.2.1
+
+|Equivalence
+|Nobrade: 1.3 Data(s)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Local de produção
+
+|Rótulo
+|``+earq.documento.local+``
+
+|Definição
+|Registro do local da produção do documento, também denominado de data tópica.
+
+|Objetivo
+|Indicar local em que foi produzido o documento.
+
+|Aplica-se a
+|Processo/dossiê: NA +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: - +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|--
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|--
+
+|Requisito
+|2.1.4 / 2.3.1 / 4.2.6 / 5.2.1
+
+|Equivalência
+|Nobrade: 1.3 Data(s)
+
+|===
+--
+====
+
+[[p152]]
+== 1.34 Class
+
+[.pt-h]
+[.pg]#p.{nbsp}152# 1.34 Classe
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Class
+
+|Label
+|``+earq.classeId+``
+
+|Definition
+|Identification of the classfootnote:[The term __class__ should be understood as a generic designation that includes the other levels of the classification scheme, that is, subclass, group and subgroup.] of the document on the basis of a classification scheme.
+
+|Purpose
+|To identify the intellectual location of the document within the organisational or functional structure.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Institutions should establish a classification scheme in order to apply this element.
+
+|Examples
+|--
+
+|Filling rule
+|The code and/or the full name of the class in which the document is classified may be recorded.
+
+|Requirement
+|1.3.1 / 2.1.4 / 2.1.9 / 4.2.6 / 5.4.3
+
+|Equivalence
+|--
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Classe
+
+|Rótulo
+|``+earq.classeId+``
+
+|Definição
+|Identificação da classe^[59]^ do documento com base em um plano de classificação.
+
+|Objetivo
+|Identificar a localização intelectual do documento no âmbito da estrutura orgânica ou funcional.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|As instituições devem estabelecer um plano de classificação para aplicar esse elemento.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Pode se registrar o código e/ou o nome completo da classe em que o documento está classificado.
+
+|Requisito
+|1.3.1 / 2.1.4 / 2.1.9 / 4.2.6 / 5.4.3
+
+|Equivalência
+|--
+
+|===
+
+[.fn-pt]
+^[59]^ O termo __classe__ deverá ser entendido como designação genérica que inclui os demais níveis do plano de classificação, isto é, subclasse, grupo e subgrupo.
+--
+====
+
+[[p153]]
+== 1.35 Expected disposition
+
+[.pt-h]
+[.pg]#p.{nbsp}153# 1.35 Destinação prevista
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Expected disposition
+
+|Label
+|``+earq.documento.destinacao+`` +
+``+earq.processo.destinacao+``
+
+|Definition
+|Indication of the next disposition action (transfer, destruction or transfer to permanent custody) expected for the document, in compliance with the retention schedule.
+
+|Purpose
+|To support control of the life cycle of the document.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|For the purposes of this instrument, transfer is considered a disposition action. +
+Institutions should establish a retention schedule associated with the classification scheme in order to apply this element. +
+This element is related to __1.33__.
+
+|Examples
+|--
+
+|Filling rule
+|Should be filled in automatically by the SIGAD. +
+Permitted values: destruction, transfer and transfer to permanent custody.
+
+|Requirement
+|1.3.13 / 3.1.4 / 5.4.3
+
+|Equivalence
+|Nobrade: 3.2 Avaliação, eliminação e temporalidadefootnote:[Record of information on disposition, retention periods and dates for carrying out the planned actions relating to the unit of description. Recommended in Nobrade for documents in the intermediate stage.] +
+e-PMG: Destinação.ação (__disposal.action__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Destinação prevista
+
+|Rótulo
+|``+earq.documento.destinacao+`` +
+``+earq.processo.destinacao+``
+
+|Definição
+|Indicação da próxima ação de destinação (transferência, eliminação ou recolhimento) prevista para o documento, em cumprimento à tabela de temporalidade.
+
+|Objetivo
+|Apoiar o controle do ciclo de vida do documento.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|Para a finalidade deste instrumento, considera-se a transferência como uma ação de destinação. +
+As instituições devem estabelecer uma tabela de temporalidade associada ao plano de classificação para aplicar este elemento. +
+Este elemento está relacionado ao __1.33__.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Deve ser preenchido de forma automática pelo SIGAD. +
+Valores permitidos: eliminação, transferência e recolhimento.
+
+|Requisito
+|1.3.13 / 3.1.4 / 5.4.3
+
+|Equivalência
+|Nobrade: 3.2 Avaliação, eliminação e temporalidade^[60]^ +
+e-PMG: Destinação.ação (__disposal.action__)
+
+|===
+
+[.fn-pt]
+^[60]^ Registro de informações quanto a destinação, prazos de guarda e datas para cumprimento das ações previstas relativas à unidade de descrição. Recomendado na Nobrade para documentos em idade intermediária.
+--
+====
+
+[[p154]]
+== 1.36 Retention period
+
+[.pt-h]
+[.pg]#p.{nbsp}154# 1.36 Prazo de guarda
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Retention period
+
+|Label
+|``+earq.documento.prazoGuarda+`` +
+``+earq.processo.prazoGuarda+``
+
+|Definition
+|Indication of the period set in the retention and disposition schedule for carrying out the disposition.
+
+|Purpose
+|To support control of the life cycle of the document.
+
+|Applies to
+|Case file/dossier: O +
+Volume: NA +
+Document: O
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: - +
+Document: Not repeatable
+
+|Application note
+|Institutions should establish a retention and disposition schedule associated with the classification scheme in order to apply this element. +
+This element is related to __1.32__.
+
+|Examples
+|--
+
+|Filling rule
+|Should be filled in automatically by the SIGAD.
+
+|Requirement
+|1.3.13/ 2.1.4 / 3.1.4 / 5.4.3
+
+|Equivalence
+|Nobrade: 3.2 Avaliação, eliminação e temporalidadefootnote:[Same as the previous note.] +
+e-PMG: Destinação.prazoDeGuarda (__disposal.timePeriod__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Prazo de guarda
+
+|Rótulo
+|``+earq.documento.prazoGuarda+`` +
+``+earq.processo.prazoGuarda+``
+
+|Definição
+|Indicação do prazo estabelecido em tabela de temporalidade e destinação de documentos para o cumprimento da destinação.
+
+|Objetivo
+|Apoiar o controle do ciclo de vida do documento.
+
+|Aplica-se a
+|Processo/dossiê: O +
+Volume: NA +
+Documento: O
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: - +
+Documento: Não repetível
+
+|Nota de aplicação
+|As instituições devem estabelecer uma tabela de temporalidade e destinação de documentos associada ao plano de classificação para aplicar esse elemento. +
+Este elemento está relacionado ao __1.32__.
+
+|Exemplos
+|--
+
+|Regra de preenchimento
+|Deve ser preenchido de forma automática pelo SIGAD.
+
+|Requisito
+|1.3.13/ 2.1.4 / 3.1.4 / 5.4.3
+
+|Equivalência
+|Nobrade: 3.2 Avaliação, eliminação e temporalidade^[61]^ +
+e-PMG: Destinação.prazoDeGuarda (__disposal.timePeriod__)
+
+|===
+
+[.fn-pt]
+^[61]^ Idem ao anterior.
+--
+====
+
+[[p155]]
+== 1.37 Location
+
+[.pt-h]
+[.pg]#p.{nbsp}155# 1.37 Localização
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1h,3"]
+|===
+|Designation
+|Location
+
+|Label
+|``+earq.documento.localização+`` +
+``+earq.volume.localização+`` +
+``+earq.processo.localização+``
+
+|Definition
+|Current storage location of the document. +
+It may be a place (storeroom, shelving unit, digital repository), a physical notation.
+
+|Purpose
+|To allow documents to be located on any media. +
+To monitor the storage of documents.
+
+|Applies to
+|Case file/dossier: OA +
+Volume: F +
+Document: OA
+
+|Repeatability
+|Case file/dossier: Not repeatable +
+Volume: Not repeatable +
+Document: Not repeatable
+
+|Application note
+|Should be used, as mandatory, when the document is kept in another storage area, whether virtual or physical. +
+Used mainly for non-digital documents, for the non-digital part of hybrid documents.
+
+|Examples
+|__Storeroom 201, shelving unit 8, shelf 2;__ +
+__Box 3.456;__ +
+__IFP documentation centre, alpha repository;__ +
+__Notation XY.2540.__
+
+|Filling rule
+|Institutions should establish rules for recording the location of non-digital documents, according to their custody and storage environment.
+
+|Requirement
+|2.1.4 / 2.4.1 / 2.4.2 / 5.5.1 / 5.5.3 / 5.5.4 / 5.5.7 / 7.10.3
+
+|Equivalence
+|e-PMG: Locao (__location__)
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1h,3"]
+|===
+|Designação
+|Localização
+
+|Rótulo
+|``+earq.documento.localização+`` +
+``+earq.volume.localização+`` +
+``+earq.processo.localização+``
+
+|Definição
+|Local de armazenamento atual do documento. +
+Pode ser um lugar (depósito, estante, repositório digital), uma notação física.
+
+|Objetivo
+|Permitir a localização dos documentos em qualquer mídia. +
+Monitorar o armazenamento de documentos.
+
+|Aplica-se a
+|Processo/dossiê: OA +
+Volume: F +
+Documento: OA
+
+|Repetibilidade
+|Processo/dossiê: Não repetível +
+Volume: Não repetível +
+Documento: Não repetível
+
+|Nota de aplicação
+|Deve ser utilizado, obrigatoriamente, quando o documento é mantido em outra área de armazenamento, seja virtual ou física. +
+Utilizado principalmente para os documentos não digitais, para a parte não digital dos documentos híbridos.
+
+|Exemplos
+|__Depósito 201, estante 8, prateleira 2;__ +
+__Caixa 3.456;__ +
+__Centro de documentação do IFP, repositório alfa;__ +
+__Notação XY.2540.__
+
+|Regra de preenchimento
+|As instituições devem estabelecer normas para o registro da localização dos documentos não digitais, de acordo com seu ambiente de guarda e armazenamento.
+
+|Requisito
+|2.1.4 / 2.4.1 / 2.4.2 / 5.5.1 / 5.5.3 / 5.5.4 / 5.5.7 / 7.10.3
+
+|Equivalência
+|e-PMG: Locao (__location__)
+
+|===
+--
+====

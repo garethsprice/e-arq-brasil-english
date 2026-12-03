@@ -1,0 +1,63 @@
+                                                                               e-Arq Brasil     86
+
+
+
+
+Referência   Requisito                                                                          Obrig.
+
+
+7.3.5        Um SIGAD tem que recusar o acesso de usuários a documentos que possuam                 O
+             grau de sigilo superior à sua credencial de segurança.
+
+7.3.6        Um SIGAD tem que garantir que documentos sem atribuição de grau de sigilo              O
+             ou identificação de outras restrições de acesso, provenientes de fontes exter-
+             nas ao SIGAD, estejam sujeitos às políticas de controle de acesso e de sigilo.
+
+7.3.7        Um SIGAD tem que ser capaz de manter a marcação de restrição de acesso ori-            O
+             ginal durante a importação de documentos a partir de fontes externas ao SIGAD.
+
+7.3.8        É altamente desejável que um SIGAD garanta que não haja ambiguidade na                AD
+             associação entre as marcações de grau de sigilo e outros atributos de seguran-
+             ça (permissões) do documento importado.
+
+7.3.9        Um SIGAD tem que permitir que um dos itens abaixo seja selecionado durante             O
+             a configuração:
+             • graus de sigilo e restrições de acesso a serem atribuídos a classes e dossiês/
+               processos;
+             • classes e dossiês/processos sem grau de sigilo ou outras restrições de acesso.
+
+7.3.10       Em caso de erro ou reavaliação, o administrador autorizado tem que ser capaz           O
+             de alterar o grau de sigilo ou outra restrição de acesso de todos os documentos
+             arquivísticos de um dossiê/processo ou de uma classe, numa única operação.
+             A informação quanto à desclassificação, reclassificação, redução do prazo de
+             sigilo ou alteração de restrição de acesso deverá ser registrada conforme le-
+             gislação em vigor.
+
+7.3.11       Um SIGAD tem que garantir que o grau de sigilo ou outra restrição de acesso            O
+             de um documento importado esteja associado a um usuário autorizado com a
+             credencial de segurança pertinente para receber o documento.
+
+7.3.12       Um SIGAD tem que permitir que somente administradores autorizados sejam                O
+             capazes de realizar as seguintes ações:
+             • remover ou revogar os atributos de segurança dos documentos;
+             • criar, alterar, remover ou revogar as credenciais de segurança dos usuários.
+
+7.3.13       Um SIGAD tem que permitir somente ao usuário autorizado, mediante confir-              O
+             mação, a desclassificação, redução do grau de sigilo ou alteração de restrição
+             de acesso de um documento.
+             A informação quanto à desclassificação, reclassificação, redução do prazo de
+             sigilo ou alteração de restrição de acesso deverá ser registrada conforme le-
+             gislação em vigor.
+
+7.3.14       É altamente desejável que um SIGAD permita o armazenamento dos documentos             AD
+             sigilosos em meios físicos ou lógicos distintos dos documentos não sigilosos.
+
+7.3.15       Um SIGAD tem que impedir que um documento com classificação de sigilo seja             O
+             eliminado.
+             Os documentos com classificação de sigilo têm que se tornar ostensivos antes
+             de receberem a destinação prevista.
+
+7.3.16       Um SIGAD tem que implementar metadados nos níveis de dossiê, documento                 O
+             ou cópia truncada de documento para controlar o acesso à informação com
+             restrição de acesso.
+

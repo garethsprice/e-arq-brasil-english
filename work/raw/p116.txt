@@ -1,0 +1,45 @@
+                                                        e-Arq Brasil     116
+
+
+
+
+1 	 Documento
+
+    1.1. 	 Identificador do documento
+    1.2. 	 Número do documento
+    1.3. 	 Número do protocolo
+    1.4. 	 Identificador do processo/dossiê
+    1.5. 	 Número de protocolo do processo
+    1.6. 	 Identificador do volume
+    1.7. 	 Número do volume
+    1.8. 	 Tipo de meio
+    1.9. 	 Status
+    1.10. 	 Identificador de versão
+    1.11. 	 Título
+    1.12. 	 Descrição
+    1.13. 	 Assunto
+    1.14. 	 Autor
+    1.15. 	 Destinatário
+    1.16. 	 Originador
+    1.17. 	 Redator
+    1.18. 	 Interessado
+    1.19. 	 Identificador do componente digital
+    1.20. 	 Gênero
+    1.21. 	 Espécie
+    1.22. 	 Tipo
+    1.23. 	 Idioma
+    1.24. 	 Quantidade de folhas
+    1.25. 	 Numeração sequencial dos documentos
+    1.26. 	 Indicação de anexos
+    1.27. 	 Indicação de anotação
+    1.28. 	 Unidade responsável pela execução da ação
+    1.29. 	 Relação com outros documentos
+    1.30. 	 Níveis de acesso
+    1.31. 	 Previsão de desclassificação
+    1.32. 	 Data de produção
+    1.33. 	 Local de produção
+    1.34. 	 Classe
+    1.35. 	 Destinação prevista
+    1.36. 	 Prazo de guarda
+    1.37. 	 Localização
+

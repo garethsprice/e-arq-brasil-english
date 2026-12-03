@@ -1,0 +1,93 @@
+                                                                           e-Arq Brasil     168
+
+
+
+
+3.5. 	
+     Indicação de permissão de uso
+
+
+
+ Designação        Indicação de permissão de uso
+
+
+ Rótulo            earq.classe.indicadorUso
+
+
+                   Indicação se a classe pode ser utilizada para classificar documentos ou se é apenas
+ Definição
+                   parte da estrutura hierárquica do plano de classificação.
+
+                   Apoiar o SIGAD para restringir o uso apenas das classes autorizadas para classi-
+ Objetivo
+                   ficar documentos.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                       Não repetível
+
+
+ Nota de           Uma classe sem permissão de uso para classificar não pode ser subordinada a uma
+ aplicação         classe com permissão de uso.
+
+
+ Exemplos          --
+
+
+ Regra de
+                   Valores previstos: sim ou não.
+ preenchimento
+
+
+ Requisito         1.1.12
+
+
+ Equivalência      --
+
+
+
+
+3.6. 	
+     Indicação de classe ativa/inativa
+
+
+
+ Designação        Indicação de classe ativa/inativa
+
+
+ Rótulo            earq.classe.indicadorAtiva
+
+
+ Definição         Indicação se a classe está ativa ou inativa para uso.
+
+
+                   Apoiar o SIGAD para restringir o uso apenas das classes ativas na classificação de
+ Objetivo
+                   novos documentos.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                       Não repetível
+
+
+ Nota de           As classes inativas são aquelas que não são mais utilizadas, mas que não podem ser
+ aplicação         eliminadas devido ao fato de existirem documentos nela classificados anteriormente.
+
+
+ Exemplos          --
+
+
+ Regra de
+                   Valores previstos: ativa ou inativa.
+ preenchimento
+
+
+ Requisito         1.1.4 / 1.1.7 / 1.1.8
+
+
+ Equivalência      --
+

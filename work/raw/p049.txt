@@ -1,0 +1,52 @@
+                                                                          e-Arq Brasil     49
+
+
+
+
+• procedimentos para captura, registro, autuação, recebimento, tramitação, distribuição, expe-
+  dição e reprodução dos documentos;
+
+• procedimentos para implementação do plano de classificação, da tabela de temporalidade e
+  destinação e da destinação dos documentos.
+
+
+9.4. 	
+     Esquema de classificação de acesso e segurança
+
+O esquema de classificação de acesso e segurança é a definição das categorias de usuários e das
+permissões de acesso e uso do sistema de gestão arquivística para produção, leitura, atualização
+e eliminação dos documentos.
+
+O órgão ou entidade deve controlar quem está autorizado a acessar os documentos arquivísti-
+cos e em que circunstâncias esse acesso é permitido, dado que os documentos podem conter
+informação pessoal, comercial ou operacionalmente sensível. É igualmente necessário aplicar as
+restrições de acesso a usuários externos, de acordo com a legislação vigente.
+
+
+9.5. 	
+     Glossário
+
+Glossário é um vocabulário afeito a uma área específica do conhecimento, que envolve definições
+conceituais, dispostas em ordem alfabética. Num glossário, os termos não guardam relações entre si.
+
+Um glossário pode estar anexo ao plano de classificação e à tabela de temporalidade e destina-
+ção, bem como ao manual de gestão.
+
+
+9.6. 	
+     Vocabulário controlado e tesauro
+
+A indexação dos documentos pode ser limitada à terminologia estabelecida no plano de classifi-
+cação ou a outros controles adequados à complexidade dos documentos do órgão ou entidade,
+como tesauro ou vocabulário controlado.
+
+Vocabulário controlado é um conjunto normalizado de termos que serve para indexação e recu-
+peração da informação. Permite controlar a terminologia utilizada na indexação, estabelecendo
+os termos aceitos pelo órgão ou entidade e controlando o uso de sinônimos, homônimos, abre-
+viaturas e acrônimos. O significado dos termos não é definido, mas apenas algumas associações
+entre eles, como, por exemplo, a relação entre sinônimos.
+
+Tesauro é uma lista controlada de termos ligados por meio de relações semânticas, hierárquicas,
+associativas ou de equivalência que cobre uma área específica do conhecimento. Em um tesauro,
+o significado do termo e as relações hierárquicas com outros termos são explicitados.
+

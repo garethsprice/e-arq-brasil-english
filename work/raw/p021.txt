@@ -1,0 +1,69 @@
+                                                                                          e-Arq Brasil     21
+
+
+
+
+O SIGAD é aplicável em ambientes que gerenciam documentos digitais, não digitais e híbridos.
+
+Um SIGAD inclui operações como: captura de documentos, aplicação do plano de classificação, con-
+trole sobre os prazos de guarda e destinação, armazenamento seguro e procedimentos que garantam
+o acesso e a preservação em médio e longo prazos de documentos arquivísticos digitais e não digitais.
+
+No caso dos documentos digitais, um SIGAD deve abranger todos os documentos arquivísticos
+digitais do órgão ou entidade, ou seja, textos, filmes, fotografias, registros sonoros, mensagens
+de correio eletrônico, páginas web, bases de dados, dentre outros.
+
+              Requisitos arquivísticos que caracterizam um SIGAD
+
+
+              • captura, armazenamento, indexação e recuperação de todos os tipos de documen-
+                 tos arquivísticos;
+
+              • captura, armazenamento, indexação e recuperação de todos os componentes digi-
+                 tais do documento arquivístico como uma unidade complexa;7
+
+              • gestão dos documentos a partir do plano de classificação para manter a relação
+                 orgânica entre os documentos;
+
+              • registro de metadados associados aos documentos para descrever os contextos
+                 desses mesmos documentos (jurídico-administrativo, de proveniência, de procedi-
+                 mentos, documental e tecnológico);8
+
+              • estabelecimento de relacionamento entre documentos digitais, não digitais e hí-
+                 bridos;
+
+              • manutenção da autenticidade dos documentos;
+
+              • aplicação de tabela de temporalidade e destinação de documentos, permitindo a
+                 seleção dos documentos para eliminação ou para guarda permanente;
+
+              • exportação de documentos para apoiar a transferência e o recolhimento;
+
+              • apoio à preservação dos documentos.
+
+É preciso esclarecer que um SIGAD se diferencia de sistemas de Gerenciamento Eletrônico de
+Documentos (GED) e de Enterprise Content Management (ECM), que também realizam gerencia-
+mento de documentos, mas não necessariamente com abordagem arquivística. A seguir apresen-
+tam-se as características de GED e ECM.
+
+
+Gerenciamento Eletrônico de Documentos (GED)
+
+Conjunto de tecnologias utilizadas para organização da informação não estruturada de um ór-
+gão ou entidade, que pode ser dividido nas seguintes funcionalidades: captura, gerenciamento,
+armazenamento e distribuição. Entende-se por informação não estruturada aquela que não está
+armazenada em banco de dados, como mensagens de correio eletrônico, arquivo de texto, ima-
+gem ou som, planilhas etc.
+
+O GED pode englobar tecnologias de digitalização, automação de fluxos de trabalho (workflow),
+processamento de formulários, indexação, gestão de documentos, repositórios, entre outras.
+
+
+
+
+7   Um documento arquivístico digital pode ser constituído por vários componentes digitais, como, por exemplo, um rela-
+    tório acompanhado de planilhas, fotografias ou plantas, armazenados em diversos arquivos digitais. Além disso, há que
+    se considerar a relação orgânica dos documentos arquivísticos.
+
+8   Ver Glossário.
+

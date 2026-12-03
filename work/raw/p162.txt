@@ -1,0 +1,80 @@
+                                                                         e-Arq Brasil     162
+
+
+
+
+2.2.1. 	
+       Identificador do evento
+
+
+
+ Designação        Identificador do evento
+
+
+ Rótulo            earq.eventoCv.id
+
+
+ Definição         Identificador do evento de gestão de processo que está sendo registrado no SIGAD.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                     Não repetível
+
+
+ Regra de
+                   Deve ser registrado automaticamente pelo SIGAD.
+ preenchimento
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+
+
+
+
+2.2.2. 	
+       Tipo de evento
+
+
+
+ Designação        Tipo de evento
+
+
+ Rótulo            earq.eventoProc.tipo
+
+
+ Definição         Identificação do evento de gestão do processo.
+
+
+ Obrigatoriedade                                           O
+
+
+ Repetibilidade                                     Não repetível
+
+
+                   Este elemento poderá assumir os seguintes valores:
+                   EPROC1.    Abertura de volume/processo/dossiê
+                   EPROC2.    Encerramento de volume/processo/dossiê
+                   EPROC3.    Reabertura processo/dossiê
+                   EPROC4.    Juntada anexação
+ Regra de
+                   EPROC5.    Juntada apensação
+ preenchimento
+                   EPROC6.    Desapensação
+                   EPROC7.    Desentranhamento
+                   EPROC8.    Desmembramento
+                   EPROC9.    Tramitação – Envio
+                   EPROC10. Tramitação – Recebimento
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+

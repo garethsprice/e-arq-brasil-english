@@ -1,0 +1,72 @@
+                                                                           e-Arq Brasil     14
+
+
+
+
+4.3. 	
+     Normas e modelos de requisitos para sistemas informatizados de gestão
+     arquivística de documentos
+
+• Design criteria standard for electronic records management software applications: DOD
+  5015.2-STD, 2002.
+
+• MoReq – Modelo de requisitos para a gestão de arquivos eletrônicos, 2002.
+
+• MoReq 2010 – Modular Requirements for Records Systems, 2011.
+
+• Requirements for electronic records management systems: functional requirements, United
+  Kingdom, 2002.
+
+
+4.4. 	
+     Padrões, modelos e esquemas de metadados
+
+• e-Government Metadata Standard – e-GMS, United Kingdom, v. 3.0, 2004.
+
+• Metainformação para Interoperabilidade de Portugal – MIP, Lisboa, 2006.
+
+• MoReq 2 – Model requirements for the management of electronic records update and exten-
+  sion, 2007.
+
+• Padrão de Metadados do Governo Eletrônico – e-PMG, Brasil, versão 1.1, 2014.
+
+• PREMIS Data Dictionary for Preservation Metadata – version 3, 2015.
+
+
+4.5. 	
+     Orientações para gestão e preservação de documentos digitais
+
+• Directrices para la preservación del patrimonio digital, UNESCO, 2002.
+
+• Documentos de arquivo electrónico: manual para arquivistas, ICA, Estudo n. 16, 2005.
+
+• Electronic Records Management Initiative. Disponível em: http://www.archives.gov/ records-
+  -mgmt/initiatives/erm-overview.html.
+
+• InterPARES Project. Disponível em: http://www.interpares.org.
+
+• Management, appraisal and preservation of electronic records guidelines. The National Ar-
+  chives, UK.
+
+
+5 	 Organização da especificação
+
+O e-ARQ Brasil está dividido em duas partes. A Parte I, Gestão arquivística de documentos, pre-
+tende fornecer um arcabouço teórico e conceitual para que cada órgão ou entidade possa desen-
+volver um programa de gestão arquivística de documentos. A Parte II, Especificação de requisitos
+para sistemas informatizados de gestão arquivística de documentos, descreve os requisitos ne-
+cessários para desenvolver o SIGAD.
+
+A Parte I contém nove capítulos, alguns divididos em seções, e trata da política arquivística, do
+planejamento e da implantação do programa de gestão arquivística de documentos, dos procedi-
+mentos e controles do SIGAD e dos instrumentos utilizados na gestão de documentos.
+
+A Parte II está organizada em requisitos funcionais, requisitos não funcionais, metadados, glos-
+sário e referências.
+
+Requisitos funcionais são aqueles que especificam uma função que o sistema deve ser capaz de
+realizar sob o ponto de vista do usuário final. No e-ARQ Brasil, os requisitos funcionais compre-
+endem oito capítulos, divididos em seções, e tratam de organização de documentos (incluindo o
+plano de classificação), captura, avaliação (incluindo a destinação), recuperação da informação,
+elaboração de documentos, tramitação, segurança e preservação.
+

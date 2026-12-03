@@ -1,0 +1,52 @@
+                                                                                  e-Arq Brasil     66
+
+
+
+
+Referência   Requisito                                                                              Obrig.
+
+
+3.3.4        Um SIGAD tem que avisar ao usuário autorizado quando um documento ou                       O
+             dossiê/processo que estiver sendo eliminado se encontrar relacionado a outro;
+             os sistemas também têm de suspender o processo até que seja tomada uma
+             das medidas abaixo:
+             confirmação pelo usuário autorizado para prosseguir ou cancelar o processo;
+             produção de um relatório especificando os documentos ou dossiês/processos
+             envolvidos e todas as ligações com outros documentos ou dossiês/processos.
+
+3.3.5        É altamente desejável que um SIGAD permita a eliminação de documentos ou                  AD
+             dossiês/processos de forma irreversível a fim de que não possam ser restaura-
+             dos por meio da utilização normal do SIGAD, nem por meio de rotinas auxiliares
+             do sistema operacional, nem por aplicações especiais de recuperação de dados.
+
+3.3.6        Quando um documento tem várias referências armazenadas no sistema, um SI-                  O
+             GAD tem que garantir que todas essas referências sejam verificadas antes de
+             eliminar o arquivo digital.
+             Esse requisito deve ser considerado quando um SIGAD relacionar um documento
+             digital a mais de um dossiê ou processo, sem a duplicação física do arquivo digital.
+             Por exemplo, uma lista de alunos aprovados em um concurso de doutorado
+             de determinada universidade estará associada ao dossiê “Concurso doutorado
+             2005” e aos dossiês de cada aluno aprovado.
+             Quando um documento digital estiver associado a mais de um dossiê, o SIGAD
+             deve criar um registro para cada referência desse documento. Cada registro
+             estará vinculado ao mesmo arquivo digital.
+
+3.3.7        Um SIGAD tem que produzir um relatório detalhando qualquer falha que ocorra du-            O
+             rante uma eliminação. O relatório tem que identificar os documentos cuja eliminação
+             não tenha sido bem-sucedida.
+
+3.3.8        Quando eliminar documentos ou dossiês/processos híbridos, é altamente desejá-             AD
+             vel que um SIGAD exija do usuário autorizado a confirmação de que a parte
+             na forma não digital desses documentos ou dossiês/processos seja eliminada
+             também antes de confirmar a eliminação da parte digital.
+
+3.3.9        Um SIGAD tem que gerar relatório com os documentos e dossiês/processos                     O
+             que serão eliminados.
+             Essa listagem deve seguir o formato da Listagem de eliminação conforme o esta-
+             belecido na norma vigente.
+
+3.3.10       Um SIGAD tem que manter metadados relativos a documentos e dossiês/pro-                    O
+             cessos eliminados.
+             O administrador deve indicar o subconjunto de metadados que deverá ser
+             mantido.
+

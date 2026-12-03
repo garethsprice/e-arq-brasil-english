@@ -1,0 +1,149 @@
+= Preface
+:title-pt: Prefácio
+:page-toclevels: 2
+
+[[p8]]
+[.pair]
+====
+[.en]
+--
+The Technical Chamber on Electronic Documents (CTDE),footnote:[By virtue of Decree n. 9.759, of 11 April 2019, this technical chamber was abolished.] of the National Archives Council (CONARQ), presents the second version of the Model of requirements for computerised archival records management systems – e-ARQ Brasil.
+--
+
+[.pt]
+[lang=pt]
+--
+A Câmara Técnica de Documentos Eletrônicos (CTDE),^[1]^ do Conselho Nacional de Arquivos (CONARQ), apresenta a segunda versão do Modelo de requisitos para sistemas informatizados de gestão arquivística de documentos – e-ARQ Brasil.
+
+[.fn-pt]
+^[1]^ Por força do decreto n. 9.759, de 11 de abril de 2019, esta câmara técnica foi extinta.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The first version of this document was published in 2006, when Part I and the “Functionality aspects” were made available, and it was supplemented in 2009 with the metadata scheme. Over the years 2017 to 2020 it was updated, resulting in the version 2 that we now present.
+--
+
+[.pt]
+[lang=pt]
+--
+A primeira versão desse documento foi publicada em 2006, com a disponibilização da Parte I e dos “Aspectos de funcionalidades”, sendo complementada em 2009 com o esquema de metadados. Ao longo dos anos de 2017 a 2020, foi realizada uma atualização, que resultou na versão 2 que ora apresentamos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The update took a long time, because it involved theoretical studies, feedback from initiatives to adopt a Computerised Archival Records Management System (SIGAD)footnote:[__Translator’s note:__ __Sistema Informatizado de Gestão Arquivística de Documentos__. The acronym is kept throughout. A SIGAD corresponds broadly to an electronic records management system (ERMS) in MoReq terms, but it also manages non-digital and hybrid records.] and analysis of similar and related documents, new or updated. Among them we highlight new versions of __Model requirements for the management of electronic records – MoReq__ (MoReq 2 and MoReq 2010); the requirements model presented by the International Council on Archives in 2008 – __Principles and functional requirements for records in electronic office environments__; and the 2015 version of the data dictionary for preservation metadata – PREMIS.
+--
+
+[.pt]
+[lang=pt]
+--
+O decurso da atualização foi longo, pois envolveu estudos teóricos, retroalimentação de iniciativas de adoção de Sistema Informatizado de Gestão Arquivística de Documentos (SIGAD) e análise de documentos similares e afins, novos ou atualizados. Dentre eles destacamos novas versões do __Model requirements for the management of electronic records – MoReq__ (MoReq 2 e MoReq 2010); o modelo de requisitos apresentado pelo Conselho Internacional de Arquivos em 2008 – __Principles and functional requirements for records in electronic office environments__ e a versão de 2015 do dicionário de dados para metadados de preservação – PREMIS.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In addition, some members of the CTDE monitored or took part in the implementation of SIGADs at Unicamp, the Chamber of Deputies and DATAPREV, and this informed the work of updating e-ARQ Brasil. More recently, members of the CTDE took part in evaluating two solutions, developed within the Office of the Attorney General of the Union and the Federal Regional Court of the 2nd Region, against the e-ARQ Brasil requirements. These experiences prompted reflection and the revision of some functional requirements, and showed that the metadata needed to be specified in more detail.
+--
+
+[.pt]
+[lang=pt]
+--
+Além disso, o acompanhamento ou a participação na implementação de SIGADs na Unicamp, Câmara dos Deputados e DATAPREV, por parte de alguns integrantes da CTDE, municiou o trabalho de atualização do e-ARQ Brasil. Mais recentemente, integrantes da CTDE participaram da avaliação de duas soluções a partir dos requisitos do e-ARQ Brasil, que foram desenvolvidas no âmbito da Advocacia-Geral da União e do Tribunal Regional Federal da 2ª região. Essas experiências provocaram reflexões e a revisão de alguns requisitos funcionais, bem como evidenciaram a necessidade de maior detalhamento dos metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The national legislation relating to records passed since the publication of the first version of e-ARQ Brasil was also surveyed. In some cases the new legislative acts affected the procedures for managing records, which meant the requirements had to be adjusted.
+--
+
+[.pt]
+[lang=pt]
+--
+Também foi levantada a legislação correlata aos documentos arquivísticos, em âmbito nacional, posterior à publicação da primeira versão do e-ARQ Brasil. Em alguns casos, os novos atos legislativos trouxeram impactos nos procedimentos relativos à gestão dos documentos arquivísticos, o que levou à necessidade de adequações dos requisitos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+As for the “Functionality aspects” of version 1, the requirements were separated into functional and non-functional requirements. Some of the functional requirements were regrouped into a new section called “Creation of documents”, which brings together all the requirements related to the creation of documents, whether stand-alone documents or case files. A section called “Registered signature by means of user identification and password” was also created in the security part. In addition, many functional and non-functional requirements were changed to match the current regulatory and technological contexts, and adapted to address issues raised in the experience of developing and implementing SIGADs.
+--
+
+[.pt]
+[lang=pt]
+--
+No que diz respeito aos “Aspectos de funcionalidades” da versão 1, os requisitos foram separados em funcionais e não funcionais. Parte dos requisitos funcionais foi reagrupada em uma nova seção denominada “Elaboração de documentos”, que concentra todos os requisitos relacionados à elaboração de documentos, avulsos ou processos. Foi também criada uma seção na parte de segurança, denominada “Assinatura cadastrada mediante identificação do usuário e senha”. Além disso, diversos requisitos funcionais e não funcionais foram alterados, de maneira a corresponder aos contextos normativo e tecnológico atuais, bem como adequados para atender a questões apontadas nas experiências de desenvolvimento e implantação de SIGAD.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+A major change was made to the metadata scheme, mainly in the detail of the metadata that refer to events. A model was proposed for event metadata, similar to the one presented in the PREMIS data dictionary, which records a set of specific information for each event. In this version we present four groups of events (life-cycle management, case-file management, class management and preservation), and for each of them we give a list of the types of event that should be recorded. The “management events” listed [.pg]##p.{nbsp}9##in the first version of e-ARQ Brasil were divided into two groups: one concerning the management events that occur over the life cycle of the document, and another that gathers the registry procedures.footnote:[__Translator’s note:__ __Protocolo__: in Brazilian public administration, the registry service that receives, registers, numbers, distributes and tracks documents and case files.] The metadata relating to the management instruments (Classification code and Retention and disposition schedule) were reorganised into two groups: class identification and class management. The metadata in the first group record information from the classification scheme and the retention schedule relating to a given class/subclass/group/subgroup, and the second group refers to the management events of the management instruments.
+--
+
+[.pt]
+[lang=pt]
+--
+Uma grande mudança foi feita no esquema de metadados, principalmente no detalhamento daqueles que se referem aos eventos. Foi proposto um modelo para os metadados de eventos, similar ao apresentado no dicionário de dados do PREMIS, que registra um conjunto de informações específicas para cada evento. Nessa versão apresentamos quatro grupos de eventos (gestão do ciclo de vida, gestão do processo, gerenciamento de classe e preservação), e em cada um deles é apontada uma lista de tipos de eventos que devem ser registrados. Os “eventos de gestão” relacionados [.pg]##p.{nbsp}9##na primeira versão do e-ARQ Brasil foram divididos em dois grupos, um que diz respeito aos eventos de gestão ocorridos ao longo do ciclo de vida do documento e outro que concentra os procedimentos de protocolo. Os metadados relativos aos instrumentos de gestão (Código de classificação e Tabela de temporalidade e destinação de documentos) foram reorganizados em dois grupos: identificação da classe e gerenciamento da classe. Os metadados do primeiro grupo registram informações oriundas do plano de classificação e da tabela de temporalidade relativas a uma determinada classe/subclasse/grupo/subgrupo, e o segundo grupo refere-se aos eventos de gerenciamento dos instrumentos de gestão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Some concepts were revised, for greater rigour and precision. In this respect, the use of the terms “organic relationship” and “organicity” throughout the document should be stressed. The organic relationship concerns the relationship of one document with the others that record the same action; in this sense it is a characteristic of records. Organicity, on the other hand, relates to the body of documents as a whole, and is therefore a characteristic of the archive and not of the document. With this in mind, some adjustments were made to the use of these two terms throughout the document, and many other terms considered relevant were reworded or added.
+--
+
+[.pt]
+[lang=pt]
+--
+Alguns conceitos foram revistos, objetivando maior rigor e precisão. Nesse sentido, há que se ressaltar o uso dos termos “relação orgânica” e “organicidade” ao longo do documento. A relação orgânica diz respeito à relação de um documento com os demais que registram a mesma ação, nesse sentido é uma característica dos documentos arquivísticos. Já a organicidade está relacionada ao conjunto documental como um todo, sendo, portanto, uma característica do arquivo e não do documento. Nessa perspectiva, foram feitos alguns ajustes no uso desses dois termos ao longo do documento, bem como reformulados e inseridos outros tantos considerados relevantes.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Finally, in general terms, version 2 of e-ARQ Brasil brought terminological adjustment and alignment with more current standards, specifications and legislation, and improved the organisation of the requirements and the specification of the metadata. With this, the CTDE hopes to offer an up-to-date, rigorous and useful document for the Brazilian archival community.
+--
+
+[.pt]
+[lang=pt]
+--
+Por fim, de forma geral, a versão 2 do e-ARQ Brasil trouxe adequação terminológica, alinhamento com padrões, especificações e legislação mais atuais e aprimorou a organização dos requisitos e a especificação dos metadados. Com isso, a CTDE espera oferecer um documento atual, rigoroso e útil para a comunidade arquivística brasileira.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Claudia Lacombe Rocha +
+President of the Technical Chamber on Electronic Documents (2004–2019)
+--
+
+[.pt]
+[lang=pt]
+--
+Claudia Lacombe Rocha +
+Presidente da Câmara Técnica de Documentos Eletrônicos (2004-2019)
+--
+====

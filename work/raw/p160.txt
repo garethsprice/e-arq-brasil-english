@@ -1,0 +1,79 @@
+                                                                         e-Arq Brasil     160
+
+
+
+
+2.1.6. 	
+       Data e hora do evento
+
+
+
+ Designação        Data e hora do evento
+
+
+ Rótulo            earq.eventoCv.dataHora
+
+
+ Definição         Data e hora que o evento foi realizado.
+
+
+ Obrigatoriedade                                             O
+
+
+ Repetibilidade                                        Não repetível
+
+
+ Regra de          É recomendável seguir o padrão da ISO 8601:2019 – Data elements and inter-
+ preenchimento     change formats — Information interchange — Representation of dates and times.
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+
+
+
+
+2.1.7. 	
+       Agente responsável pelo evento
+
+
+
+ Designação        Agente responsável pelo evento
+
+
+ Rótulo            earq.eventoCv.agenteId
+
+
+                   Agente responsável pela realização do evento.
+                   Captura: responsável pela captura
+                   Transferência – envio: responsável pelo envio dos documentos para guarda inter-
+                   mediária
+                   Transferência – recebimento: responsável pelo recebimento dos documentos para
+ Definição         guarda intermediária
+                   Recolhimento – envio: responsável pelo envio dos documentos para guarda per-
+                   manente
+                   Eliminação: responsável pela eliminação dos documentos
+                   Restrição de acesso: responsável pela restrição de acesso
+                   Alteração da restrição de acesso: responsável pela restrição de acesso
+
+
+ Obrigatoriedade                                             O
+
+
+ Repetibilidade                                        Não repetível
+
+
+ Regra de
+                   O código deve ser obtido no metadado 4.2 identificador do agente.
+ preenchimento
+
+                   2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                   8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência      --
+

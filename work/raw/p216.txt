@@ -1,0 +1,51 @@
+                                                                      e-Arq Brasil     216
+
+
+
+
+Registro
+     Procedimento que formaliza a captura do documento arquivístico no sistema de gestão
+     arquivística por meio da atribuição de um identificador único e de outros metadados (data,
+     classificação, título etc.) que descrevem o documento.
+     Ver também: Captura, Identificador único.
+
+Relação orgânica
+     Conjunto dos vínculos que os documentos arquivísticos mantêm entre si, na medida em
+     que representam e refletem as atividades e funções da entidade produtora. Os documentos
+     arquivísticos não são coletados artificialmente, mas estão ligados uns aos outros por um
+     elo que se materializa por meio do registro ou do plano de classificação ou do arquiva-
+     mento, que os contextualiza no conjunto ao qual pertencem. Os documentos arquivísticos
+     apresentam um conjunto de relações que devem ser mantidas. (I) Archival Bond.
+     Ver também: Documento arquivístico, Organicidade.
+
+Repositório arquivístico digital
+     Repositório digital que armazena e gerencia documentos arquivísticos, seja nas fases cor-
+     rente e intermediária, seja na fase permanente. (CONARQ, 2014, p. 9)
+     Ver também: Repositório digital.
+
+Repositório digital
+     Plataforma tecnológica que apoia o gerenciamento dos materiais digitais, pelo tempo que for
+     necessário, e é formado por elementos de hardware, software e metadados, bem como por
+     uma infraestrutura organizacional e procedimentos normativos e técnicos. (CONARQ, 2014)
+     Ver também: Repositório arquivístico digital.
+
+Representante digital
+     Representação em formato digital de um documento originalmente não digital. É uma for-
+     ma de diferenciá-lo do documento de arquivo nato digital. (I) Digital Surrogate.
+     Ver também: Digitalização, Documento não digital.
+
+Requisito funcional
+     Requisito que especifica uma função que o sistema deve ser capaz de realizar sob o ponto
+     de vista do usuário final. Exemplo: no e-ARQ Brasil, os requisitos funcionais tratam de or-
+     ganização de documentos (incluindo o plano de classificação), captura, avaliação (incluindo
+     a destinação), recuperação da informação, elaboração de documentos, tramitação, segu-
+     rança e preservação.
+     Ver também: Requisito não funcional.
+
+Requisito não funcional
+     Requisito que não está diretamente relacionado à funcionalidade do sistema, mas que são
+     relevantes para a sua implementação. Exemplo: no e-ARQ Brasil, os requisitos não funcionais
+     tratam de armazenamento, funções administrativas, conformidade com a legislação e regu-
+     lamentações, usabilidade, interoperabilidade, disponibilidade, desempenho e escalabilidade.
+     Ver também: Requisito funcional.
+

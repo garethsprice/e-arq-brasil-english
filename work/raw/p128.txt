@@ -1,0 +1,54 @@
+                                                                        e-Arq Brasil     128
+
+
+
+
+1.7. 	
+     Número do volume
+
+
+
+ Designação       Número do volume
+
+
+ Rótulo           earq.volume.numero
+
+
+ Definição        Número de registro do volume do processo ou dossiê.
+
+
+ Objetivo         Identificar o volume do processo ou dossiê.
+
+
+                      Processo/dossiê
+                                                                               Documento
+                            NA
+                                                       Volume                      NA
+ Aplica-se a         Ver elemento 1.5
+                                                          O                 Ver elemento 1.2
+                   (Número de protocolo
+                                                                         (Número do documento)
+                       do processo)
+
+
+ Repetibilidade              -                      Não repetível                   -
+
+
+ Nota de
+                  O controle de volumes deve obedecer às normas das instituições.
+ aplicação
+
+
+ Exemplos         --
+
+
+ Regra de
+                  Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+ preenchimento
+
+
+ Requisito        Ver seção 5.4 (Volumes: abertura, encerramento e metadados)
+
+
+ Equivalência     --
+

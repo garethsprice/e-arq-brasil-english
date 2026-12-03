@@ -1,0 +1,3129 @@
+= Glossary
+:title-pt: Glossário
+:page-toclevels: 2
+
+[[p200]]
+[.pair]
+====
+[.en]
+--
+**AC** +
+See Certification Authority
+--
+
+[.pt]
+[lang=pt]
+--
+**AC** +
+Ver Autoridade Certificadora
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Accessibility** +
+Ease of access to the content and meaning of a digital document. (I) Acessibility.footnote:[__Translator’s note:__ (I), (E) and (F) give the equivalent term in English, Spanish and French respectively, as printed in the source.] +
+See also: Access.
+--
+
+[.pt]
+[lang=pt]
+--
+**Acessibilidade** +
+Facilidade no acesso ao conteúdo e ao significado de um documento digital. (I) Acessibility. +
+Ver também: Acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Access** +
+Right, opportunity or means of finding, retrieving and using information. +
+See also: Accessibility, Security classification, Security clearance, Access restriction.
+--
+
+[.pt]
+[lang=pt]
+--
+**Acesso** +
+Direito, oportunidade ou meios de encontrar, recuperar e usar a informação. +
+Ver também: Acessibilidade, Classificação de segurança, Credencial de segurança, Restrição de acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**ACT** +
+See Timestamp Authority.
+--
+
+[.pt]
+[lang=pt]
+--
+**ACT** +
+Ver Autoridade de Carimbo do Tempo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Attachment** +
+A digital document that accompanies an email message or a workflow. (I) Attachment. +
+See also: Electronic mail, Email message.
+--
+
+[.pt]
+[lang=pt]
+--
+**Anexo** +
+Um documento digital que segue junto com uma mensagem de correio eletrônico ou um fluxo de trabalho. (I) Attachment. +
+Ver também: Correio eletrônico, Mensagem de correio eletrônico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Annotation** +
+Information added to the record after its creation. Example: “urgent”, “to be filed”, registry number, classification code, retention, date, time and place of transmission, indication of attachments and others. +
+See also: Record.
+--
+
+[.pt]
+[lang=pt]
+--
+**Anotação** +
+Informação acrescentada ao documento arquivístico após sua produção. Exemplo: “urgente”, “arquive-se”, número do protocolo, código de classificação, temporalidade, data, hora e local da transmissão, indicação de anexos e outros. +
+Ver também: Documento arquivístico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**AR** +
+See Registration Authority.
+--
+
+[.pt]
+[lang=pt]
+--
+**AR** +
+Ver Autoridade de Registro.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Storage** +
+Keeping of records in an appropriate place. (I) Storage. +
+See also: Storage (digital document).
+--
+
+[.pt]
+[lang=pt]
+--
+**Armazenamento** +
+Guarda de documentos arquivísticos em local apropriado. (I) Storage. +
+Ver também: Armazenamento (documento digital).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Storage** (digital document) +
+Keeping of digital documents on non-volatile memory devices. (I) Storage. +
+See also: Storage, Sistema de storage.
+--
+
+[.pt]
+[lang=pt]
+--
+**Armazenamento** (documento digital) +
+Guarda de documentos digitais em dispositivos de memória não volátil. (I) Storage. +
+Ver também: Armazenamento, Sistema de storage.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Filing** (activity) +
+Sequence of intellectual and physical operations aimed at the orderly keeping of documents. (ARQUIVO NACIONAL, 2005, p. 26)
+--
+
+[.pt]
+[lang=pt]
+--
+**Arquivamento** (atividade) +
+Sequência de operações intelectuais e físicas que visam à guarda ordenada de documentos. (ARQUIVO NACIONAL, 2005, p. 26)
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Filing** (decision) +
+Action by which an authority orders a document to be kept once its routing has ended. (ARQUIVO NACIONAL, 2005, p. 26)
+--
+
+[.pt]
+[lang=pt]
+--
+**Arquivamento** (decisão) +
+Ação pela qual uma autoridade determina a guarda de um documento, cessada a sua tramitação. (ARQUIVO NACIONAL, 2005, p. 26)
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Archive** (fonds) +
+Body of documents created and accumulated by a collective entity, public or private, a person or a family, in the course of its activities, regardless of the nature of the medium. (E) Fondo, (F) Fonds, (I) Archive Group. +
+See also: Organicity, Creator.
+--
+
+[.pt]
+[lang=pt]
+--
+**Arquivo** (fundo) +
+Conjunto de documentos produzidos e acumulados por uma entidade coletiva, pública ou privada, pessoa ou família, no desempenho de suas atividades, independentemente da natureza do suporte. (E) Fondo, (F) Fonds, (I) Archive Group. +
+Ver também: Organicidade, Produtor.
+--
+====
+
+[[p201]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}201#
+
+**Archive** (institution or service) +
+Institution or service whose purpose is the custody, technical processing, conservation of and access to records.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}201#
+
+**Arquivo** (instituição ou serviço) +
+Instituição ou serviço que tem por finalidade a custódia, o processamento técnico, a conservação e o acesso a documento arquivístico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital file** +
+Ordered and named sequence of bytes that is recognised by an operating system. (I) File. +
+See also: Digital object.
+--
+
+[.pt]
+[lang=pt]
+--
+**Arquivo digital** +
+Sequência de bytes ordenada e nomeada que é reconhecida por um sistema operacional. (I) File. +
+Ver também: Objeto digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital signature** +
+Form of electronic signature, the result of a mathematical operation, that uses encryption algorithms and makes it possible to verify, securely, the origin and integrity of the document. The attributes of the digital signature are: a) to be unique for each document, even if the signatory is the same; b) to prove the authorship of the digital document; c) to make it possible to verify integrity; d) to assure the addressee of the “non-repudiation” of the digital document, since, in principle, the sender is the only person who has access to the private key that generated the signature. +
+See also: Electronic signature, Authentication, Digital timestamp, Digital certification, Digital certificate, Private key, Public key, Encryption.
+--
+
+[.pt]
+[lang=pt]
+--
+**Assinatura digital** +
+Modalidade de assinatura eletrônica, resultado de uma operação matemática, que utiliza algoritmos de criptografia e permite aferir, com segurança, a origem e a integridade do documento. Os atributos da assinatura digital são: a) ser única para cada documento, mesmo que o signatário seja o mesmo; b) comprovar a autoria do documento digital; c) possibilitar a verificação da integridade; d) assegurar ao destinatário o “não repúdio” do documento digital, uma vez que, a princípio, o emitente é a única pessoa que tem acesso à chave privada que gerou a assinatura. +
+Ver também: Assinatura eletrônica, Autenticação, Carimbo digital do tempo, Certificação digital, Certificado digital, Chave privada, Chave pública, Criptografia.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Electronic signature** +
+Computer generation of any symbol or series of symbols executed, adopted or authorised by an individual to be the legally equivalent bond to the individual’s handwritten signature. +
+See also: Digital signature, Digital certification.
+--
+
+[.pt]
+[lang=pt]
+--
+**Assinatura eletrônica** +
+Geração, por computador, de qualquer símbolo ou série de símbolos executados, adotados ou autorizados por um indivíduo para ser o laço legalmente equivalente à assinatura manual do indivíduo. +
+Ver também: Assinatura digital, Certificação digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Refreshing** +
+Migration technique that consists of copying data from one medium to another, without changing its encoding, to avoid data loss caused by deterioration of the medium. (I) Refreshing, (E) Refrescamiento, (F) Repiquage. +
+See also: Migration, Format conversion, Digital preservation, Reformatting (migration).
+--
+
+[.pt]
+[lang=pt]
+--
+**Atualização de suporte** +
+Técnica de migração que consiste em copiar os dados de um suporte para outro, sem mudar sua codificação, para evitar perdas de dados provocadas por deterioração do suporte. (I) Refreshing, (E) Refrescamiento, (F) Repiquage. +
+Ver também: Migração, Conversão de formato, Preservação digital, Reformatação (migração).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Authentication** +
+Declaration that an original document is authentic – or that a copy faithfully reproduces the original – made at a given moment by a legal person with the authority to do so (public servant, notary, certification authority), by adding elements or statements. +
+See also: Digital signature, Authenticity, Digital timestamp, Certificate of authenticity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Autenticação** +
+Declaração de que um documento original é autêntico – ou que uma cópia reproduz fielmente o original – feita por uma pessoa jurídica com autoridade para tal (servidor público, notário, autoridade certificadora) num determinado momento, por meio da adição de elementos ou afirmações. +
+Ver também: Assinatura digital, Autenticidade, Carimbo digital do tempo, Certificado de autenticidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Authenticity** +
+Trustworthiness of a document as a document, that is, the quality of a document being what it purports to be and being free from tampering or any other kind of corruption. Authenticity is made up of identity and integrity. +
+Note: identity and integrity are established in the light of the context (juridical-administrative, provenancial, procedural, documentary and technological) in which the record was created and used over time. +
+See also: Authentication, Digital timestamp, Certificate of authenticity, Authentic record, Identity, Integrity, Presumption of authenticity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Autenticidade** +
+Credibilidade de um documento enquanto documento, isto é, a qualidade de um documento ser o que diz ser e que está livre de adulteração ou qualquer outro tipo de corrupção. A autenticidade é composta de identidade e integridade. +
+Nota: identidade e integridade são constatadas à luz do contexto (jurídico-administrativo, de proveniência, de procedimentos, documental e tecnológico) no qual o documento arquivístico foi produzido e usado ao longo do tempo. +
+Ver também: Autenticação, Carimbo digital do tempo, Certificado de autenticidade, Documento arquivístico autêntico, Identidade, Integridade, Presunção de autenticidade.
+--
+====
+
+[[p202]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}202#
+
+**Certification Authority (AC)** +
+Organisation that issues, renews or revokes digital certificates of other certification authorities or of end holders. +
+See also: Digital certification, Private key, Public key, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}202#
+
+**Autoridade Certificadora (AC)** +
+Organização que emite, renova ou revoga certificados digitais de outras autoridades certificadoras ou de titulares finais. +
+Ver também: Certificação digital, Chave privada, Chave pública, Infraestrutura de Chaves Públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Timestamp Authority (ACT)** +
+Organisation responsible for issuing digital timestamps. +
+See also: Digital timestamp, Digital certification, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+**Autoridade de Carimbo do Tempo (ACT)** +
+Organização que tem a responsabilidade de emissão de carimbo digital do tempo. +
+Ver também: Carimbo digital do tempo, Certificação digital, Infraestrutura de Chaves Públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Time Certification Authority (ACT)** +
+See Timestamp Authority.
+--
+
+[.pt]
+[lang=pt]
+--
+**Autoridade Certificadora do Tempo (ACT)** +
+Ver Autoridade de Carimbo do Tempo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Registration Authority (AR)** +
+Organisation that distributes digital certificates to end users, through an identification process established in the practices defined in the Public Key Infrastructure – ICP. +
+See also: Digital certification, Private key, Public key, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+**Autoridade de Registro (AR)** +
+Organização que distribui certificados digitais aos usuários finais, mediante processo de identificação estabelecido nas práticas definidas na Infraestrutura de Chaves Públicas – ICP. +
+Ver também: Certificação digital, Chave privada, Chave pública, Infraestrutura de Chaves Públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Appraisal** +
+Process of analysing records that establishes their retention periods and their disposition, according to the values assigned to them. (E) Valoración, (I) Appraisal. +
+See also: Disposition, Primary value, Secondary value.
+--
+
+[.pt]
+[lang=pt]
+--
+**Avaliação** +
+Processo de análise de documentos arquivísticos que estabelece seus prazos de guarda e sua destinação, de acordo com os valores que lhes são atribuídos. (E) Valoración, (I) Appraisal. +
+Ver também: Destinação, Valor primário, Valor secundário.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Backup** +
+See Backup copy.
+--
+
+[.pt]
+[lang=pt]
+--
+**Backup** +
+Ver Cópia de segurança.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Database (computing environment)** +
+Computing environment made up of: a) data structured in interrelated data bases, according to a data model; b) rules that define the valid operations on the data and ensure their integrity. +
+See also: Data base, Database Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Banco de dados (ambiente computacional)** +
+Ambiente computacional composto por: a) dados estruturados em bases de dados relacionadas entre si, segundo um modelo de dados; b) regras que definem as operações válidas sobre os dados e garantem sua integridade. +
+Ver também: Base de dados, Sistema Gerenciador de Banco de Dados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Database (__software__)** +
+See Database Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Banco de dados (__software__)** +
+Ver Sistema Gerenciador de Banco de Dados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Data base** +
+Set of structured data, with the corresponding rules for access, formatting and validation, managed by a Database Management System - SGBD.footnote:[__Translator’s note:__ Portuguese has two words here: __banco de dados__, rendered “database” throughout, and __base de dados__, rendered “data base” in this glossary to keep the two entries apart.] +
+See also: Database (computing environment), Database Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Base de dados** +
+Conjunto de dados estruturados, com as respectivas regras de acesso, formatação e validação, e gerenciados por um Sistema Gerenciador de Banco de Dados - SGBD. +
+Ver também: Banco de dados (ambiente computacional), Sistema Gerenciador de Banco de Dados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Capture** +
+Declaration of a document as a record, incorporating it into the records management system, by means of at least the following actions: registration; classification; indexing; filing; and, where applicable, assignment of access restriction. +
+See also: Archival classification, Registration.
+--
+
+[.pt]
+[lang=pt]
+--
+**Captura** +
+Declaração de um documento como documento arquivístico, incorporando-o ao sistema de gestão arquivística, por meio de, no mínimo, as seguintes ações: registro; classificação; indexação; arquivamento; e, quando couber, atribuição de restrição de acesso. +
+Ver também: Classificação arquivística, Registro.
+--
+====
+
+[[p203]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}203#
+
+**Digital timestamp** +
+An electronic document issued by a Timestamp Authority (ACT) that serves as evidence that a piece of digital information existed at a given date and time. The __timestamp__, calculated from the __hash__ of the document, is the record of the date and time at which the timestamp request (__Time Stamp Request__) reached the Timestamp Authority, and does not refer to the date and time the document was created. It is a form of authentication of the document. (I) Digital Timestamp. +
+See also: Digital signature, Authentication, Timestamp Authority, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}203#
+
+**Carimbo digital do tempo** +
+É um documento eletrônico emitido por uma Autoridade de Carimbo do Tempo (ACT) que serve como evidência de que uma informação digital existia numa determinada data e hora. O __timestamp__, calculado a partir do __hash__ do documento, é o registro da data e hora em que a requisição do timestamp (__Time Stamp Request__) chegou à Autoridade de Carimbo do Tempo, e não se refere à data e hora de criação do documento. É uma forma de autenticação do documento. (I) Digital Timestamp. +
+Ver também: Assinatura digital, Autenticação, Autoridade de Carimbo do Tempo, Infraestrutura de Chaves Públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Secrecy category** +
+See Secrecy classification level.
+--
+
+[.pt]
+[lang=pt]
+--
+**Categoria de sigilo** +
+Ver Grau de sigilo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital certification** +
+Activity by which a unique, exclusive and non-transferable relationship is established between a cryptographic element and a natural or legal person. +
+See also: Digital signature, Electronic signature, Certification authority, Timestamp Authority, Registration authority, Encryption.
+--
+
+[.pt]
+[lang=pt]
+--
+**Certificação digital** +
+Atividade pela qual se estabelece uma relação única, exclusiva e intransferível entre um elemento criptográfico e uma pessoa física ou jurídica. +
+Ver também: Assinatura digital, Assinatura eletrônica, Autoridade certificadora, Autoridade de Carimbo do Tempo, Autoridade de registro, Criptografia.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Certificate of authenticity** +
+Declaration of the authenticity of reproductions of digital records issued by the institution responsible for their preservation. +
+See also: Authentication, Authenticity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Certificado de autenticidade** +
+Declaração de autenticidade das reproduções dos documentos arquivísticos digitais emitida pela instituição responsável por sua preservação. +
+Ver também: Autenticação, Autenticidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital certificate** +
+Signed electronic record, generated through a digital certification procedure, intended to prove the relationship between a cryptographic element and a natural or legal person. (INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO, 2017) +
+See also: Digital signature, Private key, Public key, Asymmetric encryption, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+**Certificado digital** +
+Registro eletrônico assinado, gerado por meio de um procedimento de certificação digital, que se destina a comprovar a relação existente entre um elemento criptográfico e uma pessoa física ou jurídica. (INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO, 2017) +
+Ver também: Assinatura digital, Chave privada, Chave pública, Criptografia assimétrica, Infraestrutura de Chaves Públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Private key** +
+Mathematical key formed by a sequence of digits, used for asymmetric encryption and created together with the corresponding public key, which should be kept secret by its holder. Used to sign documents digitally, as well as to decipher those encrypted with the corresponding public key. +
+See also: Digital signature, Certification authority, Registration authority, Digital certificate, Public key, Encryption, Asymmetric encryption, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+**Chave privada** +
+Chave matemática formada por uma sequência de dígitos, usada para criptografia assimétrica e criada em conjunto com a chave pública correspondente que deve ser mantida em segredo pelo portador. Usada para assinar digitalmente documentos, bem como para decifrar aqueles criptografados com a chave pública correspondente. +
+Ver também: Assinatura digital, Autoridade certificadora, Autoridade de registro, Certificado digital, Chave pública, Criptografia, Criptografia assimétrica, Infraestrutura de Chaves Públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Public key** +
+Mathematical key formed by a sequence of digits, used for asymmetric encryption, created together with the corresponding private key, made publicly available by digital certificate and used to verify digital signatures. It may also be used to encrypt messages or files to be deciphered with the corresponding private key. +
+See also: Digital signature, Certification authority, Registration authority, Digital certificate, Private key, Encryption, Asymmetric encryption, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+**Chave pública** +
+Chave matemática formada por uma sequência de dígitos, usada para criptografia assimétrica, criada em conjunto com a chave privada correspondente, disponibilizada publicamente por certificado digital e utilizada para verificar assinaturas digitais. Também pode ser usada para criptografar mensagens ou arquivos a serem decifrados com a chave privada correspondente. +
+Ver também: Assinatura digital, Autoridade certificadora, Autoridade de registro, Certificado digital, Chave privada, Criptografia, Criptografia assimétrica, Infraestrutura de Chaves Públicas.
+--
+====
+
+[[p204]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}204#
+
+**Life cycle of documents** +
+Successive phases through which records pass, from their creation to permanent retention or destruction. +
+See also: Records management.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}204#
+
+**Ciclo vital dos documentos** +
+Sucessivas fases por que passam os documentos arquivísticos, da sua produção à guarda permanente ou eliminação. +
+Ver também: Gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Class** +
+First hierarchical level of a classification scheme, normally followed by the subclass, group and subgroup levels. +
+See also: Classification scheme.
+--
+
+[.pt]
+[lang=pt]
+--
+**Classe** +
+Primeiro nível hierárquico de um plano de classificação, normalmente seguido dos níveis subclasse, grupo e subgrupo. +
+Ver também: Plano de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Archival classification** +
+Organisation of the documents of an archive or collection, according to the Classification scheme, Classification code or Arrangement scheme. (ARQUIVO NACIONAL, 2005, p. 49) +
+See also: Capture, Classification code, Classification scheme.
+--
+
+[.pt]
+[lang=pt]
+--
+**Classificação arquivística** +
+Organização dos documentos de um arquivo ou coleção, de acordo com o Plano de classificação, Código de classificação ou Quadro de arranjo. (ARQUIVO NACIONAL, 2005, p. 49) +
+Ver também: Captura, Código de classificação, Plano de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Security classification** +
+Assignment of secrecy classification levels to documents, or to the information they contain, in accordance with specific legislation. (ARQUIVO NACIONAL, 2005, p. 49) +
+See also: Access, Secrecy classification level, Access restriction.
+--
+
+[.pt]
+[lang=pt]
+--
+**Classificação de segurança** +
+Atribuição a documentos, ou às informações neles contidas, de graus de sigilo, conforme legislação específica. (ARQUIVO NACIONAL, 2005, p. 49) +
+Ver também: Acesso, Grau de sigilo, Restrição de acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Documentary classification** +
+See Archival classification.
+--
+
+[.pt]
+[lang=pt]
+--
+**Classificação documental** +
+Ver Classificação arquivística.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Classification by secrecy classification level** +
+See Security classification.
+--
+
+[.pt]
+[lang=pt]
+--
+**Classificação quanto ao grau de sigilo** +
+Ver Classificação de segurança.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Classification code** +
+Set of symbols, usually letters and/or numbers, derived from a classification scheme. +
+See also: Archival classification, Classification scheme.
+--
+
+[.pt]
+[lang=pt]
+--
+**Código de classificação** +
+Conjunto de símbolos, normalmente letras e/ou números, derivado de um plano de classificação. +
+Ver também: Classificação arquivística, Plano de classificação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Completeness** +
+Attribute of a record that refers to the presence of all the intrinsic and extrinsic elements required by the creating organisation and by the juridical-administrative system to which it belongs, so that it is capable of producing consequences. (I) Completeness. +
+See also: Reliability, Extrinsic element, Intrinsic element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Completeza** +
+Atributo de um documento arquivístico que se refere à presença de todos os elementos intrínsecos e extrínsecos exigidos pela organização produtora e pelo sistema jurídico-administrativo a que pertence, de maneira a ser capaz de gerar consequências. (I) Completeness. +
+Ver também: Confiabilidade, Elemento extrínseco, Elemento intrínseco.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital component** +
+Digital object that is part of one or more digital documents, including the metadata needed to order, structure or manifest its content and form, and that requires specific preservation actions. A digital record may be made up of one or more digital components. Example: a digital photograph has only one digital component, which is the file with the image, whereas a multimedia document has several digital components, which are the files with the executable code, the texts, the images and the sound recordings. (I) Digital Component. +
+See also: Logical object, Digital document, Digital preservation.
+--
+
+[.pt]
+[lang=pt]
+--
+**Componente digital** +
+Objeto digital que é parte de um ou mais documentos digitais, incluindo os metadados necessários para ordenar, estruturar ou manifestar seu conteúdo e forma, que requer determinadas ações de preservação. Um documento arquivístico digital pode ser composto por um ou mais componentes digitais. Exemplo: uma fotografia digital tem apenas um componente digital, que é o arquivo com a imagem, já um documento multimídia tem diversos componentes digitais, que são os arquivos com o código executável, os textos, as imagens e os registros sonoros. (I) Digital Component. +
+Ver também: Objeto lógico, Documento digital, Preservação digital.
+--
+====
+
+[[p205]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}205#
+
+**Reliability** +
+Trustworthiness of a record as a statement of fact. It exists when a record can stand for the fact it is about, and is established by examining the completeness, the form of the document and the degree of control exercised over the process of its creation. (I) Reliability. +
+See also: Completeness.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}205#
+
+**Confiabilidade** +
+Credibilidade de um documento arquivístico enquanto uma afirmação do fato. Existe quando um documento arquivístico pode sustentar o fato ao qual se refere, e é estabelecida pelo exame da completeza, da forma do documento e do grau de controle exercido no processo de sua produção. (I) Reliability. +
+Ver também: Completeza.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Confidentiality** +
+Property of certain data or information that cannot be made available or disclosed without authorisation.
+--
+
+[.pt]
+[lang=pt]
+--
+**Confidencialidade** +
+Propriedade de certos dados ou informações que não podem ser disponibilizadas ou divulgadas sem autorização.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Stable content** +
+Characteristic of a record whereby the data and the message it contains remain unchanged and unchangeable, that is, they cannot be overwritten, altered, deleted or added to (INTERPARES 3 PROJECT, Team Canada, 2008). (I) Stable content. +
+See also: Fixedness, Fixed form.
+--
+
+[.pt]
+[lang=pt]
+--
+**Conteúdo estável** +
+Característica de um documento arquivístico em que os dados e a mensagem nele contidos mantêm-se inalterados e inalteráveis, isto é, não podem ser sobrescritos, alterados, apagados ou acrescentados (INTERPARES 3 PROJECT, Team Canada, 2008). (I) Stable content. +
+Ver também: Fixidez, Forma fixa.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Context** +
+Environment in which the action recorded in the document takes place. In analysing the context of a record, the focus moves away from the document itself to cover the whole structure surrounding it, that is, its documentary, juridical-administrative, procedural, provenancial and technological context. +
+See also: Procedural context, Provenancial context, Documentary context, Juridical-administrative context, Technological context.
+--
+
+[.pt]
+[lang=pt]
+--
+**Contexto** +
+Ambiente em que ocorre a ação registrada no documento. Na análise do contexto de um documento arquivístico, o foco deixa de ser o documento em si e passa a abranger toda a estrutura que o envolve, ou seja, seu contexto documental, jurídico-administrativo, de procedimentos, de proveniência e tecnológico. +
+Ver também: Contexto de procedimentos, Contexto de proveniência, Contexto documental, Contexto jurídico-administrativo, Contexto tecnológico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Procedural context** +
+Set of internal rules that govern the creation, routing, use and filing of the institution’s documents. +
+See also: Context, Provenancial context, Documentary context, Juridical-administrative context, Technological context.
+--
+
+[.pt]
+[lang=pt]
+--
+**Contexto de procedimentos** +
+Conjunto de normas internas que regulam a produção, tramitação, uso e arquivamento dos documentos da instituição. +
+Ver também: Contexto, Contexto de proveniência, Contexto documental, Contexto jurídico-administrativo, Contexto tecnológico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Provenancial context** +
+Organisation charts, internal rules and regulations that identify the institution creating the documents. +
+See also: Context, Procedural context, Documentary context, Juridical-administrative context, Technological context.
+--
+
+[.pt]
+[lang=pt]
+--
+**Contexto de proveniência** +
+Organogramas, regimentos e regulamentos internos que identificam a instituição produtora de documentos. +
+Ver também: Contexto, Contexto de procedimentos, Contexto documental, Contexto jurídico-administrativo, Contexto tecnológico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Documentary context** +
+Classification code, guides, indexes and other instruments that place the document within the whole to which it belongs, that is, the fonds. +
+See also: Context, Procedural context, Provenancial context, Juridical-administrative context, Technological context.
+--
+
+[.pt]
+[lang=pt]
+--
+**Contexto documental** +
+Código de classificação, guias, índices e outros instrumentos que situam o documento dentro do conjunto a que pertence, ou seja, do fundo. +
+Ver também: Contexto, Contexto de procedimentos, Contexto de proveniência, Contexto jurídico-administrativo, Contexto tecnológico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Juridical-administrative context** +
+Set of laws and rules external to the institution creating the documents which control the conduct of that institution’s activities. +
+See also: Context, Procedural context, Provenancial context, Documentary context, Technological context.
+--
+
+[.pt]
+[lang=pt]
+--
+**Contexto jurídico-administrativo** +
+Conjunto de leis e normas externas à instituição produtora de documentos as quais controlam a condução das atividades dessa mesma instituição. +
+Ver também: Contexto, Contexto de procedimentos, Contexto de proveniência, Contexto documental, Contexto tecnológico.
+--
+====
+
+[[p206]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}206#
+
+**Technological context** +
+Technological environment (__hardware__, __software__ and standards) surrounding the document. +
+See also: Context, Procedural context, Provenancial context, Documentary context, Juridical-administrative context, Hardware, Computer program.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}206#
+
+**Contexto tecnológico** +
+Ambiente tecnológico (__hardware__, __software__ e padrões) que envolve o documento. +
+Ver também: Contexto, Contexto de procedimentos, Contexto de proveniência, Contexto documental, Contexto jurídico-administrativo, Hardware, Programa de computador.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Version control** +
+Set of operations that makes it possible to manage the versions of a digital record. +
+See also: Document, Unique identifier, Version.
+--
+
+[.pt]
+[lang=pt]
+--
+**Controle de versão** +
+Conjunto de operações que permite gerenciar as versões de um documento arquivístico digital. +
+Ver também: Documento, Identificador único, Versão.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Conversion (data)** +
+See Format conversion.
+--
+
+[.pt]
+[lang=pt]
+--
+**Conversão (dados)** +
+Ver Conversão de formato.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Format conversion** +
+Change from one format to another, mainly for the purpose of format normalisation and to get round technological obsolescence. (I) Data conversion. +
+See also: Migration, Refreshing, Export, File format, Format normalisation, Reformatting (migration).
+--
+
+[.pt]
+[lang=pt]
+--
+**Conversão de formato** +
+Modificação de um formato para outro motivada, principalmente, pela normalização de formatos e para contornar a obsolescência tecnológica. (I) Data conversion. +
+Ver também: Migração, Atualização de suporte, Exportação, Formato de arquivo, Normalização de formato, Reformatação (migração).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Copy** +
+Result of the reproduction of a document, generally qualified by its function or by the duplication process. (ARQUIVO NACIONAL, 2005, p. 56) +
+See also: Backup copy.
+--
+
+[.pt]
+[lang=pt]
+--
+**Cópia** +
+Resultado da reprodução de um documento, geralmente qualificada por sua função ou processo de duplicação. (ARQUIVO NACIONAL, 2005, p. 56) +
+Ver também: Cópia de segurança.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Backup copy** +
+Copy made in order to restore the information in the event of loss or destruction of the original. +
+See also: Copy.
+--
+
+[.pt]
+[lang=pt]
+--
+**Cópia de segurança** +
+Cópia feita com vistas a restaurar as informações no caso de perda ou destruição do original. +
+Ver também: Cópia.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Electronic mail** +
+System used to create, transmit and receive electronic messages and other digital documents over a computer network. (I) Email System. +
+See also: Attachment, Email address, Email message.
+--
+
+[.pt]
+[lang=pt]
+--
+**Correio eletrônico** +
+Sistema usado para criar, transmitir e receber mensagem eletrônica e outros documentos digitais por meio de rede de computadores. (I) Email System. +
+Ver também: Anexo, Endereço de correio eletrônico, Mensagem de correio eletrônico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Security clearance** +
+One or more attributes associated with a user that define the security categories under which access is granted. +
+See also: Access.
+--
+
+[.pt]
+[lang=pt]
+--
+**Credencial de segurança** +
+Um ou vários atributos associados a um usuário que definem as categorias de segurança segundo as quais o acesso é concedido. +
+Ver também: Acesso.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Encryption** +
+Method of encoding data according to a specific algorithm and secret key, so that only authorised users can restore its original form. +
+See also: Digital signature, Digital certification, Private key, Public key, Asymmetric encryption, Symmetric encryption.
+--
+
+[.pt]
+[lang=pt]
+--
+**Criptografia** +
+Método de codificação de dados segundo algoritmo específico e chave secreta, de forma que somente os usuários autorizados possam restabelecer sua forma original. +
+Ver também: Assinatura digital, Certificação digital, Chave privada, Chave pública, Criptografia assimétrica, Criptografia simétrica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Asymmetric encryption** +
+Type of encryption that uses a pair of distinct but mathematically related cryptographic keys (private and public). The public key is available to everyone who wishes to encipher information for the owner of the private key or to verify a digital signature created with the corresponding private key; the private key is kept secret by its owner and can decipher information or generate digital signatures. +
+See also: Digital certificate, Private key, Public key, Encryption, Symmetric encryption, Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+**Criptografia assimétrica** +
+Tipo de criptografia que usa um par de chaves criptográficas distintas (privada e pública) e matematicamente relacionadas. A chave pública está disponível para todos que queiram cifrar informações para o dono da chave privada ou para verificação de uma assinatura digital criada com a chave privada correspondente; a chave privada é mantida em segredo pelo seu dono e pode decifrar informações ou gerar assinaturas digitais. +
+Ver também: Certificado digital, Chave privada, Chave pública, Criptografia, Criptografia simétrica, Infraestrutura de Chaves Públicas.
+--
+====
+
+[[p207]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}207#
+
+**Public key encryption** +
+See Asymmetric encryption.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}207#
+
+**Criptografia de chave pública** +
+Ver Criptografia assimétrica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Symmetric encryption** +
+Encryption method that uses a symmetric key, so that the text is enciphered and deciphered with that same key. +
+See also: Encryption, Asymmetric encryption.
+--
+
+[.pt]
+[lang=pt]
+--
+**Criptografia simétrica** +
+Método de criptografia que utiliza uma chave simétrica, de forma que o texto seja cifrado e decifrado com esta mesma chave. +
+Ver também: Criptografia, Criptografia assimétrica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Custody** +
+Legal responsibility for keeping and protecting archives, regardless of any ownership tie. (ARQUIVO NACIONAL, 2005, p. 62) +
+See also: Transfer to permanent custody.
+--
+
+[.pt]
+[lang=pt]
+--
+**Custódia** +
+Responsabilidade jurídica de guarda e proteção de arquivos, independentemente de vínculo de propriedade. (ARQUIVO NACIONAL, 2005, p. 62) +
+Ver também: Recolhimento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Data** +
+Representation of any element of cognitive content that can be communicated, processed and interpreted manually or automatically. (ARQUIVO NACIONAL, 2005, p. 62) +
+See also: Metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+**Dado** +
+Representação de todo e qualquer elemento de conteúdo cognitivo, passível de ser comunicada, processada e interpretada de forma manual ou automática. (ARQUIVO NACIONAL, 2005, p. 62) +
+Ver também: Metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Description** +
+Set of procedures that takes into account the formal and content elements of records in order to produce finding aids.
+--
+
+[.pt]
+[lang=pt]
+--
+**Descrição** +
+Conjunto de procedimentos que leva em conta os elementos formais e de conteúdo dos documentos arquivísticos para elaboração de instrumentos de pesquisa.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Disposition** +
+Decision, based on appraisal, on whether documents are sent for permanent retention or destruction. +
+See also: Appraisal, Destruction, Transfer to permanent custody.
+--
+
+[.pt]
+[lang=pt]
+--
+**Destinação** +
+Decisão, com base na avaliação, quanto ao encaminhamento dos documentos para a guarda permanente ou eliminação. +
+Ver também: Avaliação, Eliminação, Recolhimento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital Object Identifier** +
+See DOI.
+--
+
+[.pt]
+[lang=pt]
+--
+**Digital Object Identifier** +
+Ver DOI.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digitisation** +
+Process of converting a document into digital format by means of an appropriate device. (ARQUIVO NACIONAL, 2005, p. 69) +
+See also: OCR, Reformatting (migration), Digital surrogate.
+--
+
+[.pt]
+[lang=pt]
+--
+**Digitalização** +
+Processo de conversão de um documento para o formato digital, por meio de dispositivo apropriado. (ARQUIVO NACIONAL, 2005, p. 69) +
+Ver também: OCR, Reformatação (migração), Representante digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Document** +
+Unit of recorded information, whatever its format or medium. (ARQUIVO NACIONAL, 2005, p. 73) +
+See also: Version control, Record, Electronic document, Dossier, Original, Medium.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento** +
+Unidade de registro de informações, qualquer que seja o formato ou o suporte. (ARQUIVO NACIONAL, 2005, p. 73) +
+Ver também: Controle de versão, Documento arquivístico, Documento eletrônico, Dossiê, Original, Suporte.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Record** +
+Document created (made or received) in the course of a practical activity, as an instrument or result of that activity, and retained for action or reference. (I) Record. +
+See also: Annotation, Document, Stored record, Authentic record, Electronic record, Extrinsic element, Intrinsic element, Fixedness, Documentary form, Organic relationship.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento arquivístico** +
+Documento produzido (elaborado ou recebido), no curso de uma atividade prática, como instrumento ou resultado de tal atividade, e retido para ação ou referência. (I) Record. +
+Ver também: Anotação, Documento, Documento arquivístico armazenado, Documento arquivístico autêntico, Documento arquivístico eletrônico, Elemento extrínseco, Elemento intrínseco, Fixidez, Forma documental, Relação orgânica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Authentic record** +
+Document that is what it purports to be and is free from alteration or corruption, that is, whose identity and integrity have been maintained over time. +
+See also: Authenticity, Record, Identity, Integrity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento arquivístico autêntico** +
+Documento que é o que diz ser e está livre de alteração ou corrupção, ou seja, que teve sua identidade e integridade mantidas ao longo do tempo. +
+Ver também: Autenticidade, Documento arquivístico, Identidade, Integridade.
+--
+====
+
+[[p208]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}208#
+
+**Digital record** +
+Digital document recognised and treated as a record. (I) Digital Record. +
+See also: Electronic record, Fixedness.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}208#
+
+**Documento arquivístico digital** +
+Documento digital reconhecido e tratado como um documento arquivístico. (I) Digital Record. +
+Ver também: Documento arquivístico eletrônico, Fixidez.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Electronic record** +
+Electronic document recognised and treated as a record. (I) Electronic Record. +
+See also: Record, Digital record.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento arquivístico eletrônico** +
+Documento eletrônico reconhecido e tratado como um documento arquivístico. (I) Electronic Record. +
+Ver também: Documento arquivístico, Documento arquivístico digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital document** +
+Recorded information, encoded in binary digits, accessible and interpretable by means of a computer system. (I) Digital Document. +
+See also: Digital component, Digital record, Electronic document, Non-digital document, Hybrid document, Hybrid dossier, Hybrid case file.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento digital** +
+Informação registrada, codificada em dígitos binários, acessível e interpretável por meio de sistema computacional. (I) Digital Document. +
+Ver também: Componente digital, Documento arquivístico digital, Documento eletrônico, Documento não digital, Documento híbrido, Dossiê híbrido, Processo híbrido.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Electronic document** +
+Recorded information, encoded in analogue form or in binary digits, accessible and interpretable by means of electronic equipment. (I) Electronic Document. +
+Note: in the international archival literature, the term “electronic document” is sometimes found as a synonym of “digital document”. +
+See also: Document, Electronic record, Digital document, Non-digital document.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento eletrônico** +
+Informação registrada, codificada em forma analógica ou em dígitos binários, acessível e interpretável por meio de um equipamento eletrônico. (I) Electronic Document. +
+Nota: na literatura arquivística internacional, algumas vezes encontra-se o termo “documento eletrônico” como sinônimo de “documento digital”. +
+Ver também: Documento, Documento arquivístico eletrônico, Documento digital, Documento não digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Hybrid document** +
+Document made up of digital and non-digital parts. +
+See also: Digital document, Electronic document, Non-digital document, Digital surrogate.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento híbrido** +
+Documento constituído de partes digitais e não digitais. +
+Ver também: Documento digital, Documento eletrônico, Documento não digital, Representante digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Non-digital document** +
+Document presented in a medium, format and encoding different from digital ones, such as: paper documents, film documents and analogue electronic documents. +
+See also: Digital document, Electronic document, Hybrid document, Digital surrogate.
+--
+
+[.pt]
+[lang=pt]
+--
+**Documento não digital** +
+Documento que se apresenta em suporte, formato e codificação diferente dos digitais, tais como: documentos em papel, documentos em películas e documentos eletrônicos analógicos. +
+Ver também: Documento digital, Documento eletrônico, Documento híbrido, Representante digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**DOI (Digital Object Identifier)** +
+System for the persistent identification of digital objects on networks, as well as for the exchange of information on the intellectual property of those objects. +
+Note: registered trademark of the DOI Foundation. Available at: http://www.doi.org. Accessed: 26 jun. 2020.
+--
+
+[.pt]
+[lang=pt]
+--
+**DOI (Digital Object Identifier)** +
+Sistema para identificação persistente de objetos digitais em redes, bem como para o intercâmbio de informações sobre propriedade intelectual desses objetos. +
+Nota: marca registrada da DOI Foundation. Disponível em: http://www.doi.org. Acesso em: 26 jun. 2020.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Dossier** +
+Set of documents, related to one another by action, event, person, place and/or project, that constitutes a unit. +
+See also: Document, Hybrid dossier, Documentary item, Case file.
+--
+
+[.pt]
+[lang=pt]
+--
+**Dossiê** +
+Conjunto de documentos, relacionados entre si por ação, evento, pessoa, lugar e/ou projeto, que constitui uma unidade. +
+Ver também: Documento, Dossiê híbrido, Item documental, Processo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Hybrid dossier** +
+Dossier made up of digital and non-digital documents. Example: architectural projects that have the description on paper and the plans on optical disc. +
+See also: Digital document, Dossier, Hybrid case file.
+--
+
+[.pt]
+[lang=pt]
+--
+**Dossiê híbrido** +
+Dossiê constituído por documentos digitais e não digitais. Exemplo: projetos arquitetônicos que apresentam a descrição em papel e as plantas, em disco óptico. +
+Ver também: Documento digital, Dossiê, Processo híbrido.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**E-mail** +
+See Electronic mail.
+--
+
+[.pt]
+[lang=pt]
+--
+**E-mail** +
+Ver Correio eletrônico.
+--
+====
+
+[[p209]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}209#
+
+**ECM** +
+See Entreprise Content Management.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}209#
+
+**ECM** +
+Ver Entreprise Content Management.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Extrinsic element** +
+Integral part of the record that constitutes its external form. Example: font type, colour and size; presentation (textual, graphic, sound or multimedia); seal, logo; digital signature; links; and others. +
+See also: Completeness, Record, Intrinsic element, Documentary form, Digital watermark.
+--
+
+[.pt]
+[lang=pt]
+--
+**Elemento extrínseco** +
+Parte integrante do documento arquivístico que constitui sua forma externa. Exemplo: tipo, cor e tamanho da letra; apresentação (textual, gráfica, sonora ou multimídia); selo, logomarca; assinatura digital; links; e outros. +
+Ver também: Completeza, Documento arquivístico, Elemento intrínseco, Forma documental, Marca d’água digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Intrinsic element** +
+Integral part of the record that constitutes its internal form and that conveys the action in which the document participates, as well as its immediate context. Example: author, addressee, date, place, handwritten signature, subject and others. +
+See also: Completeness, Record, Extrinsic element, Documentary form.
+--
+
+[.pt]
+[lang=pt]
+--
+**Elemento intrínseco** +
+Parte integrante do documento arquivístico que constitui sua forma interna e que transmite a ação da qual o documento participa, bem como seu contexto imediato. Exemplo: autor, destinatário, data, local, assinatura autógrafa, assunto e outros. +
+Ver também: Completeza, Documento arquivístico, Elemento extrínseco, Forma documental.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Destruction** +
+Destruction of documents that, in appraisal, were considered to have no value for permanent retention (ARQUIVO NACIONAL, 2005, p. 81), preventing any possibility of reconstruction. +
+See also: Disposition.
+--
+
+[.pt]
+[lang=pt]
+--
+**Eliminação** +
+Destruição de documentos que, na avaliação, foram considerados sem valor para a guarda permanente (ARQUIVO NACIONAL, 2005, p. 81), impedindo qualquer possiblidade de reconstrução. +
+Ver também: Destinação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Emulation** +
+Digital preservation strategy based on using computing resources to make a current technology work with the characteristics of an obsolete one, accepting the same inputs and producing the same outputs. +
+See also: Digital preservation.
+--
+
+[.pt]
+[lang=pt]
+--
+**Emulação** +
+Estratégia de preservação digital que se baseia na utilização de recursos computacionais para fazer uma tecnologia atual funcionar com as características de uma obsoleta, aceitando as mesmas entradas e produzindo as mesmas saídas. +
+Ver também: Preservação digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Email address** +
+Unique name of an electronic mailbox, of a person, group or organisation, associated with an email service. It is made up of an identifier (name, nickname, acronym or code), an “@” sign and the domain of the service provider. (I) E-mail Address. +
+See also: Electronic mail, Email message.
+--
+
+[.pt]
+[lang=pt]
+--
+**Endereço de correio eletrônico** +
+Nome único de uma caixa postal eletrônica, de uma pessoa, grupo ou organização, associado a um serviço de correio eletrônico. É formado por um identificador (nome, apelido, sigla ou código), um sinal “@” e o domínio do provedor do serviço. (I) E-mail Address. +
+Ver também: Correio eletrônico, Mensagem de correio eletrônico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Entreprise Content Management (ECM)** +
+Broad term for digital technology, strategies and methods used to capture, manage, access, integrate, measure and store information. It may include specific modules for documents that support the activities of organisations and help in the decision-making process. +
+See also: Electronic document management.
+--
+
+[.pt]
+[lang=pt]
+--
+**Entreprise Content Management (ECM)** +
+Termo amplo para tecnologia digital, estratégias e métodos utilizados para capturar, gerir, acessar, integrar, medir e armazenar informação. Pode incluir módulos específicos para documentos que apoiam as atividades das organizações e ajudam no processo de tomada de decisão. +
+Ver também: Gerenciamento eletrônico de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Metadata encoding scheme** +
+Definition of the values or syntax of a metadata element. Example: it may be a controlled list of the accepted values for a metadata element in natural language, a controlled vocabulary or a classification table. It may also be an encoding scheme that defines the structure or syntax of the values, for example the DDMMAAAA format for date and the hh:mm:ss±hh format for time. (I) Encoding Scheme. +
+See also: Metadata scheme, Metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+**Esquema de codificação de metadados** +
+Definição dos valores ou da sintaxe de um elemento de metadados. Exemplo: pode ser uma lista controlada dos valores aceitos para um elemento de metadados em linguagem natural, um vocabulário controlado ou uma tabela de classificação. Pode também ser um esquema de codificação que define a estrutura ou sintaxe dos valores, como por exemplo, o formato DDMMAAAA para data e o formato hh:mm:ss±hh para hora. (I) Encoding Scheme. +
+Ver também: Esquema de metadados, Metadados.
+--
+====
+
+[[p210]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}210#
+
+**Metadata scheme** +
+Logical plan that shows the relationships between metadata elements, by establishing rules for the use and management of metadata, specifically with regard to semantics, syntax and obligation of use. (I) Metadata Schema. +
+See also: Metadata encoding scheme, Metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}210#
+
+**Esquema de metadados** +
+Plano lógico que mostra as relações entre os elementos de metadados, através do estabelecimento de regras para a utilização e gestão de metadados, especificamente no que diz respeito à semântica, à sintaxe e à obrigatoriedade do uso. (I) Metadata Schema. +
+Ver também: Esquema de codificação de metadados, Metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Export** +
+Process of transferring data from one computerised system to another, which may involve a conversion. +
+See also: Format conversion.
+--
+
+[.pt]
+[lang=pt]
+--
+**Exportação** +
+Processo de transferência de dados de um sistema informatizado para outro, podendo haver uma conversão. +
+Ver também: Conversão de formato.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Trustworthiness** +
+See Reliability.
+--
+
+[.pt]
+[lang=pt]
+--
+**Fidedignidade** +
+Ver Confiabilidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Fixity** +
+Integrity of the bitstream that makes up a digital component. (I) Fixity. +
+See also: Fixedness, Fixed form.
+--
+
+[.pt]
+[lang=pt]
+--
+**Fixidade** +
+Integridade da cadeia de bits que constituem um componente digital. (I) Fixity. +
+Ver também: Fixidez, Forma fixa.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Fixedness** +
+Quality of a document that ensures fixed form and stable content. (I) Fixity. +
+See also: Stable content, Record, Digital record, Fixity, Fixed form, Documentary form.
+--
+
+[.pt]
+[lang=pt]
+--
+**Fixidez** +
+Qualidade de um documento que assegura a forma fixa e o conteúdo estável. (I) Fixity. +
+Ver também: Conteúdo estável, Documento arquivístico, Documento arquivístico digital, Fixidade, Forma fixa, Forma documental.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Documentary form** +
+Rules of representation according to which the content of a record, its administrative and documentary context, and its authority are communicated. Documentary form has intrinsic and extrinsic elements. (INTERPARES 3 PROJECT, 2011), (I) Documentary Form. +
+See also: Record, Extrinsic element, Intrinsic element, Fixedness.
+--
+
+[.pt]
+[lang=pt]
+--
+**Forma documental** +
+Regras de representação de acordo com as quais o conteúdo de um documento arquivístico, seu contexto administrativo e documental, e sua autoridade são comunicados. A forma documental possui elementos intrínsecos e extrínsecos. (INTERPARES 3 PROJECT, 2011), (I) Documentary Form. +
+Ver também: Documento arquivístico, Elemento extrínseco, Elemento intrínseco, Fixidez.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Fixed form** +
+Characteristic of a record that ensures that its documentary appearance or presentation stays the same every time the document is manifested (UNIVERSIDADE FEDERAL DA FRONTEIRA DO SUL, 2020). +
+See also: Stable content, Fixity, Fixedness.
+--
+
+[.pt]
+[lang=pt]
+--
+**Forma fixa** +
+Característica de um documento arquivístico que assegura que sua aparência ou apresentação documental permanece a mesma cada vez que o documento é manifestado (UNIVERSIDADE FEDERAL DA FRONTEIRA DO SUL, 2020). +
+Ver também: Conteúdo estável, Fixidade, Fixidez.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Open file format** +
+When the specifications of the file format are public. Example: XML, HTML, ODF, RTF, TXT and PNG. +
+See also: Closed file format, File format, Non-proprietary file format, Standardised file format, Proprietary file format.
+--
+
+[.pt]
+[lang=pt]
+--
+**Formato aberto de arquivo** +
+Quando as especificações do formato de arquivo são públicas. Exemplo: XML, HTML, ODF, RTF, TXT e PNG. +
+Ver também: Formato fechado de arquivo, Formato de arquivo, Formato não proprietário de arquivo, Formato padronizado de arquivo, Formato proprietário de arquivo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**File format** +
+Specification of formally described rules and standards for interpreting the bits that make up a digital file. It may be: open, closed, proprietary, non-proprietary and/or standardised. (I) Format, (F) Format, (E) Formato. +
+See also: Format conversion, Open file format, Closed file format, Non-proprietary file format, Standardised file format, Proprietary file format, Format normalisation.
+--
+
+[.pt]
+[lang=pt]
+--
+**Formato de arquivo** +
+Especificação de regras e padrões descritos formalmente para a interpretação dos bits constituintes de um arquivo digital. Pode ser: aberto, fechado, proprietário, não proprietário e/ou padronizado. (I) Format, (F) Format, (E) Formato. +
+Ver também: Conversão de formato, Formato aberto de arquivo, Formato fechado de arquivo, Formato não proprietário de arquivo, Formato padronizado de arquivo, Formato proprietário de arquivo, Normalização de formato.
+--
+====
+
+[[p211]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}211#
+
+**Closed file format** +
+When the specifications are not disclosed by the owner. Example: DOC. +
+See also: Open file format, File format, Non-proprietary file format, Standardised file format, Proprietary file format.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}211#
+
+**Formato fechado de arquivo** +
+Quando as especificações não são divulgadas pelo proprietário. Exemplo: DOC. +
+Ver também: Formato aberto de arquivo, Formato de arquivo, Formato não proprietário de arquivo, Formato padronizado de arquivo, Formato proprietário de arquivo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Non-proprietary file format** +
+When the use of the specifications is not restricted by a licence. +
+See also: Open file format, File format, Closed file format, Standardised file format, Proprietary file format.
+--
+
+[.pt]
+[lang=pt]
+--
+**Formato não proprietário de arquivo** +
+Quando o uso das especificações não tem restrição de licença. +
+Ver também: Formato aberto de arquivo, Formato de arquivo, Formato fechado de arquivo, Formato padronizado de arquivo, Formato proprietário de arquivo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Standardised file format** +
+When the specifications are produced by a standards body, the formats being open. Example: XML, PDF/A. +
+See also: Open file format, File format, Closed file format, Non-proprietary file format, Proprietary file format.
+--
+
+[.pt]
+[lang=pt]
+--
+**Formato padronizado de arquivo** +
+Quando as especificações são produzidas por um organismo de normalização, sendo os formatos abertos. Exemplo: XML, PDF/A. +
+Ver também: Formato aberto de arquivo, Formato de arquivo, Formato fechado de arquivo, Formato não proprietário de arquivo, Formato proprietário de arquivo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Proprietary file format** +
+When the specifications are defined by a company that retains its rights, their use being subject to a licence. Example: PDF, JPEG, DOC and GIF. +
+See also: Open file format, File format, Closed file format, Non-proprietary file format, Standardised file format.
+--
+
+[.pt]
+[lang=pt]
+--
+**Formato proprietário de arquivo** +
+Quando as especificações são definidas por uma empresa que mantém seus direitos, sendo seu uso vinculado a uma licença. Exemplo: PDF, JPEG, DOC e GIF. +
+Ver também: Formato aberto de arquivo, Formato de arquivo, Formato fechado de arquivo, Formato não proprietário de arquivo, Formato padronizado de arquivo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**GED** +
+See Electronic document management.
+--
+
+[.pt]
+[lang=pt]
+--
+**GED** +
+Ver Gerenciamento eletrônico de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Electronic Document Management** +
+Set of technologies used to organise the unstructured information of a body or entity, which can be divided into the following functions: capture, management, storage and distribution. Unstructured information means information that is not stored in a database, such as email messages, text files, image or sound files, spreadsheets etc. +
+See also: Entreprise Content Management, Records management.
+--
+
+[.pt]
+[lang=pt]
+--
+**Gerenciamento Eletrônico de Documentos** +
+Conjunto de tecnologias utilizadas para organização da informação não estruturada de um órgão ou entidade, que pode ser dividido nas seguintes funcionalidades: captura, gerenciamento, armazenamento e distribuição. Entende-se por informação não estruturada aquela que não está armazenada em banco de dados, como mensagem de correio eletrônico, arquivo de texto, imagem ou som, planilhas etc. +
+Ver também: Entreprise Content Management, Gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Records management** +
+Set of procedures and technical operations relating to the creation, routing, use, appraisal and filing of records in the current and intermediate phases, with a view to their destruction or transfer to permanent custody for permanent retention. (I) Records Management. +
+Note: in this document, the expression “archival management of documents” (__gestão arquivística de documentos__) is used as a synonym of “records management” (__gestão de documentos__), stressing the archival character of this management to distinguish it from other types of document management. +
+See also: Life cycle of documents, Electronic document management, Records management system, Computerised Archival Records Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Gestão arquivística de documentos** +
+Conjunto de procedimentos e operações técnicas referentes a produção, tramitação, uso, avaliação e arquivamento de documentos arquivísticos em idades corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente. (I) Records Management. +
+Nota: neste documento, a expressão “gestão arquivística de documentos” é usada como sinônimo de “gestão de documentos”, ressaltando a característica arquivística dessa gestão para diferenciá-la de outros tipos de gerenciamento de documentos. +
+Ver também: Ciclo vital dos documentos, Gerenciamento eletrônico de documentos, Sistema de gestão arquivística de documentos, Sistema Informatizado de Gestão Arquivística de Documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Secrecy classification level** +
+Degree of secrecy assigned to a document or part of it, by reason of the nature of its content and with the aim of limiting its disclosure to those who need to know it. +
+See also: Security classification.
+--
+
+[.pt]
+[lang=pt]
+--
+**Grau de sigilo** +
+Gradação de sigilo atribuída a um documento ou parte dele, em razão da natureza de seu conteúdo e com o objetivo de limitar sua divulgação a quem tem necessidade de conhecê-lo. +
+Ver também: Classificação de segurança.
+--
+====
+
+[[p212]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}212#
+
+**Handle System** +
+Distributed computer system designed to assign, store, administer and resolve persistent identifiers or names of digital objects known as __handles__. +
+See also: Persistent identifier.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}212#
+
+**Handle System** +
+Sistema distribuído de computadores concebido para assinalar, armazenar, administrar e resolver identificadores ou nomes persistentes de objetos digitais conhecidos como __handles__. +
+Ver também: Identificador persistente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Hardware** +
+Set of the physical components needed to operate a computer system. (I) Hardware, (E) Hardware, (F) Matériel. +
+See also: Technological context.
+--
+
+[.pt]
+[lang=pt]
+--
+**Hardware** +
+Conjunto dos componentes físicos necessários à operação de um sistema computacional. (I) Hardware, (E) Hardware, (F) Matériel. +
+Ver também: Contexto tecnológico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Hypermedia** +
+Extension of the concept of hypertext whereby various media of storage and transmission of information are integrated through links (hyperlinks), allowing the simultaneous use of sounds, still and moving images, and texts. (I) Hypermedia. +
+See also: Hypertext.
+--
+
+[.pt]
+[lang=pt]
+--
+**Hipermídia** +
+Ampliação do conceito de hipertexto segundo a qual vários meios e armazenamento e transmissão de informação são integrados através de enlaces (hyperlinks), permitindo a utilização simultânea de sons, imagens estáticas e em movimento, e textos. (I) Hypermedia. +
+Ver também: Hipertexto.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Hypertext** +
+Way of structuring documents that allows reading by means of links (hyperlinks) that provide a direct connection between the various items of a document and/or from it to others. (I) Hypertext. +
+See also: Hypermedia.
+--
+
+[.pt]
+[lang=pt]
+--
+**Hipertexto** +
+Forma de estruturação de documentos que permite a leitura por meio de enlaces (hyperlinks) que possibilitam a conexão direta entre os diversos itens de um documento e/ou deste para outros. (I) Hypertext. +
+Ver também: Hipermídia.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**ICP** +
+See Public Key Infrastructure.
+--
+
+[.pt]
+[lang=pt]
+--
+**ICP** +
+Ver Infraestrutura de Chaves Públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Identity** +
+Set of attributes of a record that characterise it as unique and distinguish it from other records. Example: date, author, addressee, subject, identifying number and registry number. +
+See also: Authenticity, Authentic record, Integrity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Identidade** +
+Conjunto dos atributos de um documento arquivístico que o caracterizam como único e o diferenciam de outros documentos arquivísticos. Exemplo: data, autor, destinatário, assunto, número identificador e número de protocolo. +
+Ver também: Autenticidade, Documento arquivístico autêntico, Integridade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Persistent identifier** +
+Long-lasting identifier of a resource on the internet that remains valid even if the access technology or the physical location of the identified resource changes over time. (I) Persistent Identifier. +
+See also: Handle System, URN.
+--
+
+[.pt]
+[lang=pt]
+--
+**Identificador persistente** +
+Identificador de longa duração de um recurso na internet que se mantém válido mesmo que a tecnologia de acesso ou a localização física do recurso identificado se modifique no tempo. (I) Persistent Identifier. +
+Ver também: Handle System, URN.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Unique identifier** +
+Automatically generated code that identifies the dossier, the case file or the documentary item so as to distinguish them from all others. (I) Unique Identifier. +
+See also: Version control, Registration.
+--
+
+[.pt]
+[lang=pt]
+--
+**Identificador único** +
+Código gerado automaticamente que identifica o dossiê, o processo ou o item documental de maneira a distingui-los dos demais. (I) Unique Identifier. +
+Ver também: Controle de versão, Registro.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Indexing** +
+Process by which documents or information are represented by terms, keywords or descriptors, enabling information retrieval. (ARQUIVO NACIONAL, 2005, p. 107)
+--
+
+[.pt]
+[lang=pt]
+--
+**Indexação** +
+Processo pelo qual documentos ou informações são representados por termos, palavras-chave ou descritores, propiciando a recuperação da informação. (ARQUIVO NACIONAL, 2005, p. 107)
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Information** +
+Referential element, notion, idea or message contained in a document. (ARQUIVO NACIONAL, 2005, p. 107)
+--
+
+[.pt]
+[lang=pt]
+--
+**Informação** +
+Elemento referencial, noção, ideia ou mensagem contidos num documento. (ARQUIVO NACIONAL, 2005, p. 107)
+--
+====
+
+[[p213]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}213#
+
+**Public Key Infrastructure (ICP)** +
+Set of techniques, practices and procedures that establish the technical and methodological foundations of a digital certification system based on public keys. It is normally made up of a chain of certification authorities formed by the root certification authority – AC Raiz, the other certification authorities – AC and the registration authorities – AR. +
+See also: Certification authority, Timestamp Authority, Registration authority, Digital timestamp, Digital certificate, Private key, Public key, Asymmetric encryption.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}213#
+
+**Infraestrutura de Chaves Públicas (ICP)** +
+Conjunto de técnicas, práticas e procedimentos que estabelecem os fundamentos técnicos e metodológicos de um sistema de certificação digital baseado em chave pública. Normalmente, é composto por uma cadeia de autoridades certificadoras formada pela autoridade certificadora raiz – AC Raiz, pelas demais autoridades certificadoras – AC e pelas autoridades de registro – AR. +
+Ver também: Autoridade certificadora, Autoridade de Carimbo do Tempo, Autoridade de registro, Carimbo digital do tempo, Certificado digital, Chave privada, Chave pública, Criptografia assimétrica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Integrity** +
+State of documents that are complete and have not suffered any kind of corruption or unauthorised or undocumented alteration. +
+Note: not to be confused with “archival integrity”, whose aim, deriving from the principle of provenance, “consists in protecting a fonds from mixtures (sic) with others, from fragmentation and from indiscriminate destruction. Also called integrity of the fonds”. (ARQUIVO NACIONAL, 2005, p. 108) +
+See also: Authenticity, Authentic record, Identity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Integridade** +
+Estado dos documentos que se encontram completos e que não sofreram nenhum tipo de corrupção ou alteração não autorizada nem documentada. +
+Nota: não confundir com “integridade arquivística”, cujo objetivo, decorrente do princípio da proveniência, “consiste em resguardar um fundo de misturas (sic) com outros, de parcelamentos e de eliminações indiscriminadas. Também chamado integridade do fundo”. (ARQUIVO NACIONAL, 2005, p. 108) +
+Ver também: Autenticidade, Documento arquivístico autêntico, Identidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Documentary item** +
+Smallest intellectually indivisible archival unit. +
+See also: Dossier.
+--
+
+[.pt]
+[lang=pt]
+--
+**Item documental** +
+Menor unidade arquivística intelectualmente indivisível. +
+Ver também: Dossiê.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital watermark** +
+Watermarks serve to mark a digital image with information about its provenance and characteristics and are used to protect intellectual property. Watermarks superimpose a complex pattern, visible or invisible, on the bitmap of an image, which can only be removed by using an algorithm and a protected key. (I) Digital Watermark. +
+See also: Extrinsic element.
+--
+
+[.pt]
+[lang=pt]
+--
+**Marca d’água digital** +
+Marcas d’água servem para marcar uma imagem digital com informação sobre a sua proveniência e características e são utilizadas para proteger a propriedade intelectual. As marcas d’água sobrepõem, no mapa de bits de uma imagem, um desenho complexo, visível ou invisível, o qual só pode ser suprimido mediante a utilização de um algoritmo e uma chave protegida. (I) Digital Watermark. +
+Ver também: Elemento extrínseco.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Email message** +
+Digital document created or received via an electronic mail system, including attachments that may be transmitted with the message. (I) Email Message. +
+See also: Attachment, Electronic mail, Email address.
+--
+
+[.pt]
+[lang=pt]
+--
+**Mensagem de correio eletrônico** +
+Documento digital produzido ou recebido via um sistema de correio eletrônico, incluindo anexos que possam ser transmitidos com a mensagem. (I) Email Message. +
+Ver também: Anexo, Correio eletrônico, Endereço de correio eletrônico.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Metadata** +
+Structured data that describe records and make it possible to find, manage, understand and/or preserve them over time. +
+See also: Data, Metadata encoding scheme, Metadata scheme.
+--
+
+[.pt]
+[lang=pt]
+--
+**Metadados** +
+Dados estruturados que descrevem e permitem encontrar, gerenciar, compreender e/ou preservar documentos arquivísticos ao longo do tempo. +
+Ver também: Dado, Esquema de codificação de metadados, Esquema de metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Media** +
+See Medium.
+--
+
+[.pt]
+[lang=pt]
+--
+**Mídia** +
+Ver Suporte.
+--
+====
+
+[[p214]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}214#
+
+**Migration** +
+Set of procedures and techniques to ensure that digital objects can be accessed in the face of technological change. Migration consists of transferring a digital object: a) from a medium that is becoming obsolete, physically deteriorated or unstable to a newer medium; b) from an obsolete format to a more current or standardised format; c) from a computing platform that is being discontinued to a more modern one. +
+See also: Refreshing, Format conversion, Digital object, Digital preservation, Reformatting (migration).
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}214#
+
+**Migração** +
+Conjunto de procedimentos e técnicas para assegurar a capacidade de os objetos digitais serem acessados frente às mudanças tecnológicas. A migração consiste na transferência de um objeto digital: a) de um suporte que está se tornando obsoleto, fisicamente deteriorado ou instável para um suporte mais novo; b) de um formato obsoleto para um formato mais atual ou padronizado; c) de uma plataforma computacional em vias de descontinuidade para uma outra mais moderna. +
+Ver também: Atualização de suporte, Conversão de formato, Objeto digital, Preservação digital, Reformatação (migração).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Draft** +
+Preliminary wording of a document subject to approval. (ARQUIVO NACIONAL, 2005, p. 123) +
+See also: Original.
+--
+
+[.pt]
+[lang=pt]
+--
+**Minuta** +
+Redação preliminar de documento sujeita à aprovação. (ARQUIVO NACIONAL, 2005, p. 123) +
+Ver também: Original.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Format normalisation** +
+Conversion of file formats into a manageable range of formats suitable for preservation and access. +
+See also: Format conversion, File format.
+--
+
+[.pt]
+[lang=pt]
+--
+**Normalização de formato** +
+Conversão de formatos de arquivo para um elenco gerenciável de formatos apropriados para preservação e acesso. +
+Ver também: Conversão de formato, Formato de arquivo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital object** +
+Unit of information in digital format made up of one or more bitstreams and of metadata that identify it and describe its properties. (I) Digital Object. +
+See also: Digital file, Digital component, Migration.
+--
+
+[.pt]
+[lang=pt]
+--
+**Objeto digital** +
+Unidade de informação em formato digital composta de uma ou mais cadeias de bits e de metadados que a identificam e descrevem suas propriedades. (I) Digital Object. +
+Ver também: Arquivo digital, Componente digital, Migração.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**OCR (Optical Character Recognition)** +
+Technique for converting a digital object from image format to text format, so as to allow, for example, editing and searching of the text content. +
+See also: Digitisation.
+--
+
+[.pt]
+[lang=pt]
+--
+**OCR (Optical Character Recognition)** +
+Técnica de conversão de um objeto digital do formato de imagem para o formato textual, de forma a permitir, por exemplo, edição e pesquisa no conteúdo do texto. +
+Ver também: Digitalização.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Optical Character Recognition** +
+See OCR.
+--
+
+[.pt]
+[lang=pt]
+--
+**Optical Character Recognition** +
+Ver OCR.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Organicity** +
+Attribute of a body of records that maintain an organic relationship with one another. Essential for a given body of documents to be considered an archive. (F) Organicité, (E) Organicidad. +
+See also: Archive (Fonds), Organic relationship.
+--
+
+[.pt]
+[lang=pt]
+--
+**Organicidade** +
+Atributo do conjunto de documentos arquivísticos que mantêm relação orgânica entre si. Essencial para que um determinado conjunto de documentos seja considerado um arquivo. (F) Organicité, (E) Organicidad. +
+Ver também: Arquivo (Fundo), Relação orgânica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Original** +
+First complete and effective document. +
+See also: Document, Draft.
+--
+
+[.pt]
+[lang=pt]
+--
+**Original** +
+Primeiro documento completo e efetivo. +
+Ver também: Documento, Minuta.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Classification scheme** +
+Scheme for distributing documents into classes, according to specific filing methods, drawn up from a study of the structures and functions of an institution and an analysis of the archive it creates. Expression generally adopted in current archives. (ARQUIVO NACIONAL, 2005, p. 132) +
+See also: Class, Archival classification, Classification code.
+--
+
+[.pt]
+[lang=pt]
+--
+**Plano de classificação** +
+Esquema de distribuição de documentos em classes, de acordo com métodos de arquivamento específicos, elaborado a partir do estudo das estruturas e funções de uma instituição e da análise do arquivo por ela produzido. Expressão geralmente adotada em arquivos correntes. (ARQUIVO NACIONAL, 2005, p. 132) +
+Ver também: Classe, Classificação arquivística, Código de classificação.
+--
+====
+
+[[p215]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}215#
+
+**Digital preservation** +
+Set of managerial and technical actions required to overcome technological change and the fragility of media, guaranteeing access to and interpretation of digital documents for as long as necessary. +
+See also: Refreshing, Digital component, Emulation, Migration.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}215#
+
+**Preservação digital** +
+Conjunto de ações gerenciais e técnicas exigidas para superar as mudanças tecnológicas e a fragilidade dos suportes, garantindo o acesso e a interpretação de documentos digitais pelo tempo que for necessário. +
+Ver também: Atualização de suporte, Componente digital, Emulação, Migração.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Presumption of authenticity** +
+Inference of the authenticity of a record drawn from known facts about the way in which that document was created and maintained. +
+See also: Authenticity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Presunção de autenticidade** +
+Inferência da autenticidade de um documento arquivístico feita a partir de fatos conhecidos sobre a maneira como aquele documento foi produzido e mantido. +
+Ver também: Autenticidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Case file** (__processo__) +
+Set of documents officially brought together in the course of an administrative or judicial action, which constitutes a unit. +
+See also: Dossier, Hybrid case file.
+--
+
+[.pt]
+[lang=pt]
+--
+**Processo** +
+Conjunto de documentos oficialmente reunidos no decurso de uma ação administrativa ou judicial, que constitui uma unidade. +
+Ver também: Dossiê, Processo híbrido.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Hybrid case file** +
+Case file made up of digital and non-digital documents of different kinds, officially brought together in the course of an administrative or judicial action, forming a conceptually indivisible whole. +
+See also: Digital document, Hybrid dossier.
+--
+
+[.pt]
+[lang=pt]
+--
+**Processo híbrido** +
+Processo constituído de documentos digitais e não digitais de natureza diversa, oficialmente reunidos no decurso de uma ação administrativa ou judicial, formando um conjunto conceitualmente indivisível. +
+Ver também: Documento digital, Dossiê híbrido.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Creator** +
+Natural or legal person that creates, receives or accumulates records by virtue of its mandate/mission, functions or activities. +
+See also: Archive (Fonds), Organic relationship.
+--
+
+[.pt]
+[lang=pt]
+--
+**Produtor** +
+Pessoa física ou jurídica que produz, recebe ou acumula documentos arquivísticos em função de seu mandato/missão, funções ou atividades. +
+Ver também: Arquivo (Fundo), Relação orgânica.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Computer program** +
+Logical sequence of instructions that the computer is able to execute to obtain a specific result. +
+See also: Technological context, Hardware, Database Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Programa de computador** +
+Sequência lógica de instruções que o computador é capaz de executar para obter um resultado específico. +
+Ver também: Contexto tecnológico, Hardware, Sistema Gerenciador de Banco de Dados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Transfer to permanent custody** +
+One of the ways in which documents enter permanent archives; it refers to the final stage of the records management process. +
+Note: documents may also enter permanent archives by acquisition (donation, purchase etc.). +
+See also: Custody, Disposition, Transfer.
+--
+
+[.pt]
+[lang=pt]
+--
+**Recolhimento** +
+Uma das formas de entrada de documentos em arquivos permanentes, refere-se à etapa final do processo de gestão documental. +
+Nota: a entrada de documentos em arquivos permanentes também pode ocorrer por aquisição (doação, compra etc.). +
+Ver também: Custódia, Destinação, Transferência.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Information retrieval** +
+Process of searching, retrieval and presentation of the document in information systems. Searching is done by formulating search strategies to identify and locate documents and/or their metadata. Presentation may be by on-screen viewing, printing, or playback of audio and/or video data. +
+See also: Information system.
+--
+
+[.pt]
+[lang=pt]
+--
+**Recuperação da informação** +
+Processo de pesquisa, localização e apresentação do documento em sistemas de informação. A pesquisa é feita por intermédio da formulação de estratégias de busca para identificação e localização de documentos e/ou seus metadados. A apresentação pode ser feita por meio de visualização em tela, impressão, leitura de dados de áudio e/ou vídeo. +
+Ver também: Sistema de informação.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Reformatting (migration)** +
+Migration technique that consists of changing the form of presentation of a document for the purposes of access or data maintenance. Example: printing or transforming digital documents onto microfilm (COM technology), or else capturing a document into the digital medium by means of digitisation. (I) Reformatting. +
+See also: Refreshing, Format conversion, Digitisation, Migration.
+--
+
+[.pt]
+[lang=pt]
+--
+**Reformatação (migração)** +
+Técnica de migração que consiste na mudança da forma de apresentação de um documento para fins de acesso ou manutenção dos dados. Exemplo: impressão ou transformação de documentos digitais em microfilme (tecnologia COM), ou ainda, a captura de um documento para o meio digital por intermédio da digitalização. (I) Reformatting. +
+Ver também: Atualização de suporte, Conversão de formato, Digitalização, Migração.
+--
+====
+
+[[p216]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}216#
+
+**Registration** +
+Procedure that formalises the capture of the record into the records management system by assigning a unique identifier and other metadata (date, classification, title etc.) that describe the document. +
+See also: Capture, Unique identifier.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}216#
+
+**Registro** +
+Procedimento que formaliza a captura do documento arquivístico no sistema de gestão arquivística por meio da atribuição de um identificador único e de outros metadados (data, classificação, título etc.) que descrevem o documento. +
+Ver também: Captura, Identificador único.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Organic relationship** +
+Set of links that records maintain with one another, insofar as they represent and reflect the activities and functions of the creating entity. Records are not collected artificially, but are linked to one another by a bond that is materialised through registration, the classification scheme or filing, which places them in the context of the whole to which they belong. Records present a set of relationships that should be maintained. (I) Archival Bond. +
+See also: Record, Organicity.
+--
+
+[.pt]
+[lang=pt]
+--
+**Relação orgânica** +
+Conjunto dos vínculos que os documentos arquivísticos mantêm entre si, na medida em que representam e refletem as atividades e funções da entidade produtora. Os documentos arquivísticos não são coletados artificialmente, mas estão ligados uns aos outros por um elo que se materializa por meio do registro ou do plano de classificação ou do arquivamento, que os contextualiza no conjunto ao qual pertencem. Os documentos arquivísticos apresentam um conjunto de relações que devem ser mantidas. (I) Archival Bond. +
+Ver também: Documento arquivístico, Organicidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital archival repository** +
+Digital repository that stores and manages records, whether in the current and intermediate phases or in the permanent phase. (CONARQ, 2014, p. 9) +
+See also: Digital repository.
+--
+
+[.pt]
+[lang=pt]
+--
+**Repositório arquivístico digital** +
+Repositório digital que armazena e gerencia documentos arquivísticos, seja nas fases corrente e intermediária, seja na fase permanente. (CONARQ, 2014, p. 9) +
+Ver também: Repositório digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital repository** +
+Technological platform that supports the management of digital materials for as long as necessary, and is made up of __hardware__, __software__ and metadata elements, as well as an organisational infrastructure and regulatory and technical procedures. (CONARQ, 2014) +
+See also: Digital archival repository.
+--
+
+[.pt]
+[lang=pt]
+--
+**Repositório digital** +
+Plataforma tecnológica que apoia o gerenciamento dos materiais digitais, pelo tempo que for necessário, e é formado por elementos de __hardware__, __software__ e metadados, bem como por uma infraestrutura organizacional e procedimentos normativos e técnicos. (CONARQ, 2014) +
+Ver também: Repositório arquivístico digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Digital surrogate** +
+Representation in digital format of a document that was originally non-digital. It is a way of distinguishing it from the born-digital archival document. (I) Digital Surrogate. +
+See also: Digitisation, Non-digital document.
+--
+
+[.pt]
+[lang=pt]
+--
+**Representante digital** +
+Representação em formato digital de um documento originalmente não digital. É uma forma de diferenciá-lo do documento de arquivo nato digital. (I) Digital Surrogate. +
+Ver também: Digitalização, Documento não digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Functional requirement** +
+Requirement that specifies a function that the system should be able to perform from the end user’s point of view. Example: in e-ARQ Brasil, the functional requirements cover organisation of documents (including the classification scheme), capture, appraisal (including disposition), information retrieval, creation of documents, routing, security and preservation. +
+See also: Non-functional requirement.
+--
+
+[.pt]
+[lang=pt]
+--
+**Requisito funcional** +
+Requisito que especifica uma função que o sistema deve ser capaz de realizar sob o ponto de vista do usuário final. Exemplo: no e-ARQ Brasil, os requisitos funcionais tratam de organização de documentos (incluindo o plano de classificação), captura, avaliação (incluindo a destinação), recuperação da informação, elaboração de documentos, tramitação, segurança e preservação. +
+Ver também: Requisito não funcional.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Non-functional requirement** +
+Requirement that is not directly related to the functionality of the system, but that is relevant to its implementation. Example: in e-ARQ Brasil, the non-functional requirements cover storage, administrative functions, compliance with legislation and regulations, usability, interoperability, availability, performance and scalability. +
+See also: Functional requirement.
+--
+
+[.pt]
+[lang=pt]
+--
+**Requisito não funcional** +
+Requisito que não está diretamente relacionado à funcionalidade do sistema, mas que são relevantes para a sua implementação. Exemplo: no e-ARQ Brasil, os requisitos não funcionais tratam de armazenamento, funções administrativas, conformidade com a legislação e regulamentações, usabilidade, interoperabilidade, disponibilidade, desempenho e escalabilidade. +
+Ver também: Requisito funcional.
+--
+====
+
+[[p217]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}217#
+
+**Access restriction** +
+Generic name for the various possible categories of access restriction to which a document may be subject. +
+Note: they may be levels (restricted, secret and top secret) and preparatory phase, whose use is restricted to public bodies, but they may also be, among others provided for in legislation, secrecy concerning personal information, banking secrecy, tax secrecy, judicial secrecy, telephone secrecy, industrial secrecy etc. +
+See also: Access, Security classification.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}217#
+
+**Restrição de acesso** +
+Denominação genérica para as diversas possibilidades de categorização de restrição de acesso às quais pode estar vinculado um documento. +
+Nota: podem ser graus (reservado, secreto e ultrassecreto) e em fase preparatória, cujo uso é restrito aos órgãos públicos, mas podem ser ainda, dentre outras previstas em legislação, sigilo quanto a informações pessoais, sigilo bancário, sigilo fiscal, segredo de justiça, sigilo telefônico, sigilo industrial etc. +
+Ver também: Acesso, Classificação de segurança.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**SIGAD** +
+See Computerised Archival Records Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**SIGAD** +
+Ver Sistema Informatizado de Gestão Arquivística de Documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Storage system** +
+__Hardware__ and __software__ technological solution used to store data. +
+See also: Storage (Digital document).
+--
+
+[.pt]
+[lang=pt]
+--
+**Sistema de armazenamento** +
+Solução tecnológica de __hardware__ e __software__ utilizada para armazenar dados. +
+Ver também: Armazenamento (Documento digital).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Records management system** +
+Set of procedures and technical operations whose interaction enables records management to be efficient and effective. +
+See also: Records management, Information system, Computerised Archival Records Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Sistema de gestão arquivística de documentos** +
+Conjunto de procedimentos e operações técnicas cuja interação permite a eficiência e a eficácia da gestão arquivística de documentos. +
+Ver também: Gestão arquivística de documentos, Sistema de informação, Sistema Informatizado de Gestão Arquivística de Documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Information system** +
+Organised set, not necessarily computerised, of policies, procedures, people, equipment and computer programs that create, process, store and provide access to information. (I) Information System. +
+See also: Information retrieval, Business system, Records management system.
+--
+
+[.pt]
+[lang=pt]
+--
+**Sistema de informação** +
+Conjunto organizado, não necessariamente informatizado, de políticas, procedimentos, pessoas, equipamentos e programas computacionais que produzem, processam, armazenam e provêm acesso à informação. (I) Information System. +
+Ver também: Recuperação da informação, Sistema de negócio, Sistema de gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Business system** +
+A computerised system designed and built to serve a specific process of the organisation. Example: human resources, financial, academic, medical record and geographic information systems. +
+See also: Information system, Computerised system.
+--
+
+[.pt]
+[lang=pt]
+--
+**Sistema de negócio** +
+É um sistema informatizado projetado e construído para atender a processo específico da organização. Exemplo: sistemas de recursos humanos, atividades financeiras, acadêmicos, prontuários e informação geográfica. +
+Ver também: Sistema de informação, Sistema informatizado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Sistema de storage** +
+See: Storage system.footnote:[__Translator’s note:__ Brazilian Portuguese term that uses the English word __storage__; it is a synonym of __sistema de armazenamento__ (storage system) and is kept here as printed.]
+--
+
+[.pt]
+[lang=pt]
+--
+**Sistema de storage** +
+Ver: Sistema de armazenamento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Database Management System (SGBD)** +
+__Software__ that implements the database and allows data manipulation operations (insertion, alteration, deletion, query) and administrative operations (user management, data backup and restore, changes to the data model) to be carried out. +
+See also: Database (computing environment), Data base, Computer program.
+--
+
+[.pt]
+[lang=pt]
+--
+**Sistema Gerenciador de Banco de Dados (SGBD)** +
+__Software__ que implementa o banco de dados e permite a realização de operações de manipulação de dados (inclusão, alteração, exclusão, consulta) e administrativas (gestão de usuários, cópia e restauração de dados, alterações no modelo de dados). +
+Ver também: Banco de dados (ambiente computacional), Base de dados, Programa de computador.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Computerised system** +
+System that supports access to and management of data, information and/or documents in a computer system. +
+See also: Business system, Computerised Archival Records Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Sistema informatizado** +
+Sistema que apoia o acesso e a gestão de dados, informação e/ou documentos em um sistema computacional. +
+Ver também: Sistema de negócio, Sistema Informatizado de Gestão Arquivística de Documentos.
+--
+====
+
+[[p218]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}218#
+
+**Computerised Archival Records Management System (SIGAD)** +
+Set of procedures and technical operations characteristic of the records management system, processed electronically and applicable in digital environments or in hybrid environments, that is, where digital and non-digital documents exist at the same time. +
+See also: Records management, Records management system, Audit trail.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}218#
+
+**Sistema Informatizado de Gestão Arquivística de Documentos (SIGAD)** +
+Conjunto de procedimentos e operações técnicas característico do sistema de gestão arquivística de documentos, processado eletronicamente e aplicável em ambientes digitais ou em ambientes híbridos, isto é, em que existem documentos digitais e não digitais ao mesmo tempo. +
+Ver também: Gestão arquivística de documentos, Sistema de gestão arquivística de documentos, Trilha de auditoria.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Software** +
+See Computer program.
+--
+
+[.pt]
+[lang=pt]
+--
+**Software** +
+Ver Programa de computador.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Medium** +
+Physical base on which information is recorded. (I) Medium, (I) Storage Medium. +
+See also: Document.
+--
+
+[.pt]
+[lang=pt]
+--
+**Suporte** +
+Base física sobre a qual a informação é registrada. (I) Medium, (I) Storage Medium. +
+Ver também: Documento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Timestamp** +
+See Digital timestamp.
+--
+
+[.pt]
+[lang=pt]
+--
+**Timestamp** +
+Ver Carimbo digital do tempo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Routing** +
+Course of the document from its creation or receipt until the fulfilment of its administrative function. Also called __trâmite__ or __movimentação__. (ARQUIVO NACIONAL, 2005, p. 164)
+--
+
+[.pt]
+[lang=pt]
+--
+**Tramitação** +
+Curso do documento desde a sua produção ou recepção até o cumprimento de sua função administrativa. Também denominado de trâmite ou movimentação. (ARQUIVO NACIONAL, 2005, p. 164)
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Transfer** +
+Movement of documents from the current archive to the intermediate archive. (ARQUIVO NACIONAL, 2005, p. 165) +
+Note: transfer involves more than moving the documentation, physically or from one system to another. It covers the assumption that the document has fulfilled its purposes and the formal handover of responsibility for maintaining the documents to an institutional unit with that competence. +
+See also: Transfer to permanent custody.
+--
+
+[.pt]
+[lang=pt]
+--
+**Transferência** +
+Passagem de documentos do arquivo corrente para o arquivo intermediário. (ARQUIVO NACIONAL, 2005, p. 165) +
+Nota: a transferência contempla mais que a movimentação da documentação, física ou de um sistema para outro. Abrange a assunção de que o documento concluiu seus objetivos e a formalização da passagem da responsabilidade pela manutenção dos documentos a uma unidade institucional com essa competência. +
+Ver também: Recolhimento.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Audit trail** +
+Set of recorded information that makes it possible to trace interventions or attempted interventions made on the digital record or on the computer system. (I) Audit Trail. +
+See also: Computerised Archival Records Management System.
+--
+
+[.pt]
+[lang=pt]
+--
+**Trilha de auditoria** +
+Conjunto de informações registradas que permite o rastreamento de intervenções ou tentativas de intervenções feitas no documento arquivístico digital ou no sistema computacional. (I) Audit Trail. +
+Ver também: Sistema Informatizado de Gestão Arquivística de Documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**URN (Uniform Resource Name)** +
+Name assigned to an information resource on the internet with the aim of identifying it uniquely, persistently and independently of its location, so that it can be found.
+--
+
+[.pt]
+[lang=pt]
+--
+**URN (Uniform Resource Name)** +
+Nome atribuído a um recurso informacional na internet que tem por objetivo sua identificação única, de forma persistente e independente da sua localização, de modo que seja possível encontrá-lo.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Primary value** +
+Value assigned to a document by reason of the interest it may have for the creating entity, taking into account its usefulness for administrative, legal and fiscal purposes. (ARQUIVO NACIONAL, 2005, p. 171) +
+See also: Appraisal, Secondary value.
+--
+
+[.pt]
+[lang=pt]
+--
+**Valor primário** +
+Valor atribuído a documento em função do interesse que possa ter para a entidade produtora, levando-se em conta a sua utilidade para fins administrativos, legais e fiscais. (ARQUIVO NACIONAL, 2005, p. 171) +
+Ver também: Avaliação, Valor secundário.
+--
+====
+
+[[p219]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}219#
+
+**Secondary value** +
+Value assigned to a document by reason of the interest it may have for the creating entity and other users, in view of its usefulness for purposes other than those for which it was originally created. (ARQUIVO NACIONAL, 2005, p. 172) +
+See also: Appraisal, Primary value.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}219#
+
+**Valor secundário** +
+Valor atribuído a um documento em função do interesse que possa ter para a entidade produtora e outros usuários, tendo em vista a sua utilidade para fins diferentes daqueles para os quais foi originalmente produzido. (ARQUIVO NACIONAL, 2005, p. 172) +
+Ver também: Avaliação, Valor primário.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Version** +
+One or more variants of the same document. A version is generally an instance of a document made during its drafting process. However, a version may also indicate a different form of the document, such as a summary version, a translation or an adaptation. (I) Version. +
+Note: subsequent revisions of a document are different versions. +
+See also: Version control.
+--
+
+[.pt]
+[lang=pt]
+--
+**Versão** +
+Uma ou mais variantes de um mesmo documento. Uma versão geralmente é uma instância de um documento feita durante seu processo de elaboração. No entanto, uma versão também pode indicar uma forma diferente do documento, tal como uma versão resumida, uma tradução ou uma adaptação. (I) Version. +
+Nota: subsequentes revisões de um documento são diferentes versões. +
+Ver também: Controle de versão.
+--
+====

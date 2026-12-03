@@ -1,0 +1,22 @@
+                                                                     e-Arq Brasil     220
+
+
+
+
+ANEXO
+
+
+
+Modelo de Entidades e Relacionamentos do e-ARQ Brasil
+
+O Modelo de Entidades e Relacionamentos (MER) tem por objetivo orientar a estruturação do
+banco de dados na implementação de um Sistema Informatizado de Gestão Arquivística de Do-
+cumentos (SIGAD). O MER é um modelo conceitual e, como tal, é uma abstração da realidade
+de acordo com o e-ARQ Brasil. Como todo modelo conceitual, não trata de todos os aspectos da
+implementação, como o armazenamento dos componentes digitais, mas pode ser utilizado para
+apoiar a comunicação, o aprendizado e a análise de determinados aspectos relevantes da gestão
+arquivística de documentos.
+
+O diagrama a seguir apresenta as entidades e relacionamentos mais significativos para a imple-
+mentação de um SIGAD, sem esgotar todas as possibilidades.
+

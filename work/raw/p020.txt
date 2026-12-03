@@ -1,0 +1,65 @@
+                                                                           e-Arq Brasil     20
+
+
+
+
+SIGAD ou por ele geridos. Deve-se também considerar os documentos híbridos, compostos por
+partes digitais e não digitais, gerenciando cada uma dessas partes adequadamente.
+
+A produção de documentos digitais levou à criação de sistemas informatizados de gerenciamento
+de documentos. Entretanto, para se assegurar que documentos arquivísticos digitais sejam con-
+fiáveis e autênticos e possam ser preservados com essas características, é fundamental que os
+sistemas acima referidos incorporem os conceitos arquivísticos e suas implicações no gerencia-
+mento dos documentos digitais.
+
+Nesse sentido, é importante conceituar o termo sistema e, então, apresentar as características
+de sistema de informação, sistema informatizado, gestão arquivística de documentos, sistema de
+gestão arquivística de documentos e sistema informatizado de gestão arquivística de documentos
+(SIGAD), assumidas no e-ARQ Brasil.
+
+
+Sistema
+
+Conjunto de elementos interdependentes distribuído por entradas (recursos), saídas (resultados), re-
+alimentação (controle) e meio ambiente. Este último, embora se constitua em um elemento externo
+ao sistema, exerce alguma influência sobre ele e é responsável pela demarcação de suas fronteiras.
+
+
+Sistema de informação
+
+Conjunto organizado, não necessariamente informatizado, de políticas, procedimentos, pessoas e
+equipamentos que produzem, processam, armazenam e proveem acesso à informação proveniente
+de fontes internas e externas para apoiar o desempenho das atividades de um órgão ou entidade.
+
+
+Sistema informatizado
+
+Sistema que apoia o acesso e a gestão de dados, informação e/ou documentos em um ambien-
+te computacional. A maioria dos sistemas não possui funcionalidades de gestão arquivística de
+documentos.
+
+
+Gestão arquivística de documentos
+
+Conjunto de procedimentos e operações técnicas referentes à produção, tramitação, uso, avalia-
+ção e arquivamento dos documentos em idades corrente e intermediária, visando a sua elimina-
+ção ou recolhimento para guarda permanente.
+
+
+Sistema de gestão arquivística de documentos
+
+Conjunto de procedimentos e operações técnicas, cuja interação permite a eficiência e a eficácia
+da gestão arquivística de documentos.
+
+
+Sistema informatizado de gestão arquivística de documentos (SIGAD)
+
+É uma solução informatizada que visa o controle do ciclo de vida dos documentos, desde a pro-
+dução até a destinação final, seguindo os princípios da gestão arquivística de documentos. Pode
+compreender um software particular ou um determinado número de softwares integrados, adqui-
+ridos ou desenvolvidos por encomenda.
+
+Um SIGAD tem que ser capaz de manter a relação orgânica entre os documentos e de garantir a
+confiabilidade, a autenticidade e o acesso, ao longo do tempo, aos documentos arquivísticos, ou
+seja, seu valor como fonte de prova das atividades do órgão produtor.
+

@@ -1,0 +1,55 @@
+                                                                         e-Arq Brasil     189
+
+
+
+
+5.12. 	
+      Outras dependências
+
+
+
+ Designação        Outras dependências
+
+
+ Rótulo            earq.componente.outrasDependencias
+
+
+                   Informações sobre outras dependências, que não sejam as de software e hardwa-
+ Definição         re, necessárias para apresentar ou usar os documentos (por exemplo, DTD, XML
+                   Schema, fontes, folha de estilo).
+
+                   Dar informação sobre outros tipos de dependências, além de software e hardware,
+ Objetivo
+                   necessárias para uso do recurso.
+
+
+ Obrigatoriedade                                         OA
+
+
+ Repetibilidade                                       Repetível
+
+
+                   Esse metadado deve ser registrado de forma estruturada, em dois subelementos,
+                   conforme a seguir:
+
+ Nota de           earq.componente.outrasDependenciasTipo
+ aplicação         earq.componente.outrasDependenciasId
+                   Em alguns casos o identificador do recurso já torna evidente o tipo do componente
+                   necessário.
+
+                   earq.componente.outrasDependenciasTipo: URI
+ Exemplos          earq.componente.outrasDependenciasId: http://www.arquivonacional.gov.br/
+                   XYZ/DTD/ojns.dtd
+
+ Regra de
+                   --
+ preenchimento
+
+
+ Requisito         Ver capítulo 8 (Preservação)
+
+
+                   Premis:dependencyName
+ Equivalência      Premis:dependencyIdentifierType
+                   Premis:dependencyIdentifierValue
+

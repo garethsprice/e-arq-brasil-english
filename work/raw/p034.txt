@@ -1,0 +1,68 @@
+                                                                                  e-Arq Brasil     34
+
+
+
+
+8 	 Procedimentos e operações técnicas do sistema de gestão arquivística de
+    documentos digitais e não digitais22
+
+
+8.1. 	
+     Captura
+
+A captura consiste em declarar um documento como um documento arquivístico, incorporando-o
+ao sistema de gestão arquivística por meio, no mínimo, das seguintes ações:
+
+• registro;
+
+• classificação;
+
+• indexação;
+
+• atribuição de restrição de acesso;
+
+• arquivamento.
+
+O objetivo principal da captura é declarar o documento como arquivístico ao demonstrar a relação
+orgânica dos documentos.
+
+Quando da incorporação de um documento ao sistema de gestão arquivística, ele passa a seguir as
+rotinas de tramitação, quando for o caso, e arquivamento. Uma vez capturado, o documento pode
+ser incluído num fluxo de trabalho e, posteriormente, arquivado, ou ser imediatamente arquivado.
+No caso dos documentos em papel o documento é arquivado em uma pasta, no caso dos documen-
+tos digitais o SIGAD realiza o arquivamento reunindo os documentos logicamente, por exemplo,
+registrando em metadados o identificador do dossiê/processo e o código de classificação.
+
+Tradicionalmente, nos sistemas de gestão arquivística de documentos em papel, a captura é feita
+quando o documento é registrado, classificado e/ou arquivado.
+
+Um SIGAD deve capturar e registrar todos os documentos arquivísticos que foram produzidos em
+outros sistemas informatizados da organização. Eventualmente, o SIGAD poderá também incluir
+funcionalidades de produção de documentos, que serão capturados automaticamente no momen-
+to do registro, bem como fluxo de trabalho.
+
+Além do código de classificação, descritores, número de protocolo e número de registro, a cap-
+tura pode prever a introdução de outros metadados, tais como data e hora de produção, da
+transmissão e do recebimento do documento; nome do autor, do originador, do redator e do
+destinatário, entre outros. Esses metadados podem ser registrados em vários níveis de detalha-
+mento, dependendo das necessidades geradas pelos procedimentos do órgão ou entidade e do
+seu contexto jurídico-administrativo.
+
+Os metadados são essenciais para identificar o documento arquivístico de maneira inequívoca e
+mostrar sua relação com os outros documentos.
+
+A captura tem como pré-requisito a definição de:
+
+• quais documentos (produzidos e recebidos) serão capturados pelo sistema de gestão arquivís-
+     tica de documentos;
+
+• os critérios de acesso a esses documentos;
+
+• por quanto tempo serão retidos.
+
+
+
+
+22    Este capítulo utilizou como texto base a norma AS ISO 15.489.2:2002 (STANDARDS AUSTRALIA INTERNATIONAL,
+      2002, p. 13–20).
+

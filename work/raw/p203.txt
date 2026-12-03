@@ -1,0 +1,55 @@
+                                                                       e-Arq Brasil     203
+
+
+
+
+Carimbo digital do tempo
+     É um documento eletrônico emitido por uma Autoridade de Carimbo do Tempo (ACT) que
+     serve como evidência de que uma informação digital existia numa determinada data e
+     hora. O timestamp, calculado a partir do hash do documento, é o registro da data e hora
+     em que a requisição do timestamp (Time Stamp Request) chegou à Autoridade de Carimbo
+     do Tempo, e não se refere à data e hora de criação do documento. É uma forma de auten-
+     ticação do documento. (I) Digital Timestamp.
+     Ver também: Assinatura digital, Autenticação, Autoridade de Carimbo do Tempo, Infraes-
+     trutura de Chaves Públicas.
+
+Categoria de sigilo
+     Ver Grau de sigilo.
+
+Certificação digital
+     Atividade pela qual se estabelece uma relação única, exclusiva e intransferível entre um
+     elemento criptográfico e uma pessoa física ou jurídica.
+     Ver também: Assinatura digital, Assinatura eletrônica, Autoridade certificadora, Autoridade
+     de Carimbo do Tempo, Autoridade de registro, Criptografia.
+
+Certificado de autenticidade
+     Declaração de autenticidade das reproduções dos documentos arquivísticos digitais emitida
+     pela instituição responsável por sua preservação.
+     Ver também: Autenticação, Autenticidade.
+
+Certificado digital
+     Registro eletrônico assinado, gerado por meio de um procedimento de certificação digital,
+     que se destina a comprovar a relação existente entre um elemento criptográfico e uma
+     pessoa física ou jurídica. (INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO, 2017)
+     Ver também: Assinatura digital, Chave privada, Chave pública, Criptografia assimétrica,
+     Infraestrutura de Chaves Públicas.
+
+Chave privada
+     Chave matemática formada por uma sequência de dígitos, usada para criptografia assi-
+     métrica e criada em conjunto com a chave pública correspondente que deve ser mantida
+     em segredo pelo portador. Usada para assinar digitalmente documentos, bem como para
+     decifrar aqueles criptografados com a chave pública correspondente.
+     Ver também: Assinatura digital, Autoridade certificadora, Autoridade de registro, Certifica-
+     do digital, Chave pública, Criptografia, Criptografia assimétrica, Infraestrutura de Chaves
+     Públicas.
+
+Chave pública
+     Chave matemática formada por uma sequência de dígitos, usada para criptografia assimé-
+     trica, criada em conjunto com a chave privada correspondente, disponibilizada publicamen-
+     te por certificado digital e utilizada para verificar assinaturas digitais. Também pode ser
+     usada para criptografar mensagens ou arquivos a serem decifrados com a chave privada
+     correspondente.
+     Ver também: Assinatura digital, Autoridade certificadora, Autoridade de registro, Certifica-
+     do digital, Chave privada, Criptografia, Criptografia assimétrica, Infraestrutura de Chaves
+     Públicas.
+

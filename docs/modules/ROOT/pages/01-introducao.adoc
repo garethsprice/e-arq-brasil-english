@@ -1,0 +1,1004 @@
+= Introduction
+:title-pt: Introdução
+:page-toclevels: 2
+
+[[p10]]
+[.pair]
+====
+[.en]
+--
+The preparation of e-ARQ Brasil was based on similar documents already published at the beginning of the 2000s by various European and American institutions. At the time, the base document used was the __Modelo de requisitos para a gestão de arquivos eletrônicos__ [Model requirements for the management of electronic records] – MoReq, published in 2001 by the DLM Forum and the European Commission. The decision to prepare a requirements model of our own, distinct from MoReq, arose from the need to introduce procedures and concepts that would be understandable and suited to Brazilian legislation, as well as to our administrative and archival tradition, which differs in many respects from the European and North American context. In addition, it was considered necessary to present concepts, methods and guidelines that would underpin the planning of records management actions, in order to assist professionals in specific programmes and projects. Other important references that supported the first version were the standard DOD 5015.2-STD – __Design criteria standard for electronic records management software applications__ (USA, Department of Defense, 2002), the __Requirements for electronic records management systems: functional requirements__ (UK, Public Record Office, 2020), as well as the results and publications of the InterPARES Projectfootnote:[International Research on Permanent Authentic Records in Electronic Systems. Available at: http://www.interpares.org. Accessed on: 30 mar. 2018.] and the standard AS ISO 15.489/2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002).
+--
+
+[.pt]
+[lang=pt]
+--
+A elaboração do e-ARQ Brasil foi baseada em documentos similares já publicados no início dos anos 2000, por diferentes instituições europeias e americanas. Na ocasião, o documento base utilizado foi o Modelo de requisitos para a gestão de arquivos eletrônicos – MoReq, publicado em 2001 pelo DLM Forum e Comissão Europeia. A decisão de se elaborar um modelo de requisitos próprio, diferenciado do MoReq, foi em razão da necessidade de se introduzirem procedimentos e conceitos que fossem compreensíveis e adequados à legislação brasileira, bem como à nossa tradição administrativa e arquivística, que se diferencia, em muitos aspectos, do contexto europeu e norte-americano. Além disso, considerou-se necessário apresentar conceitos, métodos e diretrizes, que fundamentassem o planejamento das ações de gestão de documentos, a fim de auxiliar os profissionais em programas e projetos específicos. Outras referências importantes que subsidiaram a primeira versão foram a norma DOD 5015.2-STD – __Design criteria standard for electronic records management software applications__ (USA, Department of Defense, 2002), os __Requirements for electronic records management systems: functional requirements__ (UK, Public Record Office, 2020), bem como os resultados e publicações do InterPARES Project^[2]^ e a norma AS ISO 15.489/2002 (STANDARDS AUSTRALIA INTERNATIONAL, 2002).
+
+[.fn-pt]
+^[2]^ International Research on Permanent Authentic Records in Electronic Systems. Disponível em: http://www.interpares.org. Acesso em: 30 mar. 2018.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil took into account the existence of a substantial body of digital documents that has been dealt with by specialists in various fields, among them archival science and information technology. The document started from the definition of the concepts of record and digital record, based on the foundations of diplomatics and archival science, and emphasised the concepts and practice of records management, in order to provide a set of requirements that is broad, rigorous and of high quality.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil considerou a existência de um importante acervo de documentos digitais que vem sendo tratado por especialistas de diversas áreas, entre as quais arquivologia e tecnologia da informação. O documento partiu da definição dos conceitos de documento arquivístico e documento arquivístico digital, tendo como base os fundamentos da diplomática e da arquivologia, enfatizando os conceitos e a prática de gestão de documentos, para fornecer um conjunto de requisitos que seja amplo, rigoroso e de qualidade.
+--
+====
+
+[.pair.tbl]
+====
+[.en]
+--
+[cols="1*", options=header]
+|===
+|**What is e-ARQ Brasil?**
+
+|It is a specification of requirements to be met by the organisation that creates/receives documents, by the archival management system and by the documents themselves, in order to ensure their reliability and authenticity, as well as access to them, for as long as necessary. +
+ +
+In addition, e-ARQ Brasil may be used to guide the identification of digital records.
+
+|===
+--
+
+[.pt]
+[lang=pt]
+--
+[cols="1*", options=header]
+|===
+|**O que é e-ARQ Brasil?**
+
+|É uma especificação de requisitos a serem cumpridos pela organização produtora/recebedora de documentos, pelo sistema de gestão arquivística e pelos próprios documentos, a fim de garantir sua confiabilidade e autenticidade, assim como seu acesso, pelo tempo que for necessário. +
+ +
+Além disso, o e-ARQ Brasil pode ser usado para orientar a identificação de documentos arquivísticos digitais.
+
+|===
+--
+====
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil establishes minimum requirements for a Computerised Archival Records Management System (SIGAD), regardless of the technological platform on which it is developed and/or implemented.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil estabelece requisitos mínimos para um Sistema Informatizado de Gestão Arquivística de Documentos (SIGAD), independentemente da plataforma tecnológica em que for desenvolvido e/ou implantado.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The requirements are addressed to everyone who uses computerised systems as part of their routine work of creating, receiving, storing and accessing records. A SIGAD may include a computerised registry system, among other records management functions.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos dirigem-se a todos que fazem uso de sistemas informatizados como parte do seu trabalho rotineiro de produzir, receber, armazenar e acessar documentos arquivísticos. Um SIGAD pode incluir um sistema de protocolo informatizado, entre outras funções da gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil specifies all the activities and technical operations of records management. All these activities may be performed by the SIGAD, which, having been developed in compliance with the requirements presented here, will lend credibility to the creation and maintenance of records.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil especifica todas as atividades e operações técnicas da gestão arquivística de documentos. Todas essas atividades poderão ser desempenhadas pelo SIGAD, o qual, tendo sido desenvolvido em conformidade com os requisitos aqui apresentados, conferirá credibilidade à produção e à manutenção de documentos arquivísticos.
+--
+====
+
+[[p11]]
+== 1 Objectives
+
+[.pt-h]
+[.pg]#p.{nbsp}11# 1 Objetivos
+
+[.pair]
+====
+[.en]
+--
+* To guide the implementation of records management for digital and non-digital records;
+* to provide technical and functional specifications, as well as metadata, to guide the acquisition and/or the specification and development of computerised archival records management systems.
+--
+
+[.pt]
+[lang=pt]
+--
+* Orientar a implantação da gestão arquivística de documentos arquivísticos digitais e não digitais;
+* fornecer especificações técnicas e funcionais, além de metadados, para orientar a aquisição e/ou a especificação e desenvolvimento de sistemas informatizados de gestão arquivística de documentos.
+--
+====
+
+== 2 Scope and use
+
+[.pt-h]
+2 Âmbito e utilização
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil should be used to develop a computerised system, or to evaluate an existing one, whose main activity is records management.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil deve ser utilizado para desenvolver um sistema informatizado ou para avaliar um já existente, cuja atividade principal seja a gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil applies to systems that create and maintain only digital documents and to systems that comprise digital, non-digital and hybrid documents. With regard to non-digital documents, the system only supports recording the metadata of those documents. In the case of digital documents, the system includes the documents themselves, or the reference to digital documents external to the SIGAD, as well as the metadata.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil é aplicável aos sistemas que produzem e mantêm somente documentos digitais e aos sistemas que compreendem documentos digitais, não digitais e híbridos. Com relação aos documentos não digitais, o sistema apenas apoia o registro dos metadados desses documentos. No caso dos documentos digitais, o sistema inclui os próprios documentos, ou a referência a documentos digitais externos ao SIGAD, além dos metadados.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Provided that the organisation establishes a records management programme, e-ARQ Brasil applies to the public and private sectors in any sphere and field of action, and serves for all types of records. It is equally intended for the documents relating to the support activities and the core activities of a body or entity, and it is not restricted to a specific line of activity. It may be adopted as a standard or norm by the federal, state and municipal public administration, in the Executive, Legislative and Judicial branches, in order to standardise the development and acquisition of systems intended to create and maintain records in digital format.
+--
+
+[.pt]
+[lang=pt]
+--
+Desde que a organização estabeleça um programa de gestão arquivística de documentos, o e-ARQ Brasil é aplicável aos setores público e privado de qualquer esfera e âmbito de atuação, servindo para todos os tipos de documentos arquivísticos. Destina-se, igualmente, aos documentos relativos às atividades-meio e às atividades-fim de um órgão ou entidade e não se restringe a um ramo de atividade específica. Pode ser adotado como padrão ou norma pela administração pública federal, estadual, municipal, dos poderes Executivo, Legislativo e Judiciário, a fim de uniformizar o desenvolvimento e aquisição de sistemas que visem produzir e manter documentos arquivísticos em formato digital.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil is especially addressed to:
+
+* records management professionals: to guide the performance of these services from an archival approach;
+* information technology professionals: to guide the development of a SIGAD in compliance with the requirements laid down;
+* auditors: as a basis for auditing or inspecting the installed SIGAD;
+* potential users of a SIGAD: as support in drawing up a call for tenders for the supply of software;
+* potential buyers of external records management services: as auxiliary material for specifying the services to be bought;
+* academic institutions and professional training organisations: as a reference document and teaching resource for training in records management.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil é especialmente dirigido a:
+
+* profissionais da gestão arquivística de documentos: para orientar a execução desses serviços a partir de uma abordagem arquivística;
+* profissionais de tecnologia da informação: para orientar o desenvolvimento de um SIGAD em conformidade com os requisitos exigidos;
+* auditores: como base para auditoria ou inspeção do SIGAD instalado;
+* potenciais usuários de um SIGAD: como apoio na elaboração de edital para apresentação de propostas de fornecimento de __software__;
+* potenciais compradores de serviços externos de gestão de documentos: como material auxiliar para a especificação dos serviços a serem comprados;
+* instituições acadêmicas e organizações de formação profissional: como um documento de referência e recurso de ensino para a formação em gestão arquivística de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+All the content of this document is in line with the policy of the National Archives Council (CONARQ), which oversees the special protection of archival documents and, in particular, the preservation of the digital archival heritage. The guidance, policies and specifications contained in this document are aligned with the need to ensure that digital records are created and maintained in a reliable and authentic manner, and remain accessible.
+--
+
+[.pt]
+[lang=pt]
+--
+Todo o conteúdo deste documento está em consonância com a política do Conselho Nacional de Arquivos, que verifica a proteção especial dos documentos de arquivo e, particularmente, a preservação do patrimônio arquivístico digital. As orientações, políticas e especificações contidas neste documento estão alinhadas com a necessidade de garantir que os documentos arquivísticos digitais sejam produzidos e mantidos de forma confiável, autêntica, e permaneçam acessíveis.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The content of this document is in the public domain, and there are no restrictions on its reproduction or on the use of the information it contains. It may be reproduced on any medium, without the need for specific authorisation, provided that credit is given to the National Archives Council. Use of the material, in whole or in part, for disparaging purposes will be subject [.pg]##p.{nbsp}12##to legal action by the National Archives Council, which is attached to the National Archives (of Brazil), a body of the Ministry of Justice and Public Security, the copyright holder.
+--
+
+[.pt]
+[lang=pt]
+--
+O conteúdo deste documento é de domínio público, não havendo restrições à sua reprodução nem à utilização das informações nele contidas. A reprodução pode ser feita em qualquer suporte, sem necessidade de autorização específica, desde que sejam mencionados os créditos ao Conselho Nacional de Arquivos. O uso do material, no todo ou em parte, com fins depreciativos será objeto [.pg]##p.{nbsp}12##de tratamento jurídico por parte do Conselho Nacional de Arquivos, vinculado ao Arquivo Nacional, órgão do Ministério da Justiça e Segurança Pública, detentor dos direitos autorais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The use of all or part of the content of this document for commercial purposes is prohibited.
+--
+
+[.pt]
+[lang=pt]
+--
+É proibida a utilização do todo ou de parte do conteúdo deste documento para fins comerciais.
+--
+====
+
+== 3 Limits of the specification
+
+[.pt-h]
+3 Limites da especificação
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil comprises a wide variety of requirements for different spheres of action, lines of activity and types of document. However, e-ARQ Brasil alone does not cover all the requirements any body or entity needs in order to create, maintain and provide access to digital documents. Organisations have distinct legal and regulatory requirements that should be taken into account when adopting this model. Each organisation should consider its activities, the documents it creates, and the context in which the document is created and maintained, and, depending on the situation, add specific requirements and/or ensure that the requirements listed here as optional or highly desirable can be classified as mandatory. In addition, the success of the implementation depends on a series of decisions that will require the adoption of a comprehensive archival policy, which is not limited purely and simply to selecting a piece of software or adapting an existing one.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil compreende uma extensa variedade de requisitos para diferentes esferas de atuação, ramos de atividade e tipos de documentos. No entanto, o e-ARQ Brasil sozinho não abrange todos os requisitos necessários para qualquer órgão ou entidade poder criar, manter e dar acesso a documentos digitais. As organizações possuem exigências legais e regulamentares distintas que devem ser levadas em conta ao se adotar este modelo. Cada organização deve considerar as suas atividades, os documentos que produz, bem como o contexto de produção e manutenção do documento e, dependendo da situação, acrescentar requisitos específicos e/ou assegurar que os requisitos listados aqui como facultativos ou altamente desejáveis possam ser classificados como obrigatórios. Além disso, o sucesso da implementação depende de uma série de decisões, que vão exigir a adoção de uma política arquivística abrangente que não se limita, pura e simplesmente, a selecionar um __software__ ou adaptar um já existente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil, although it discusses various aspects of records management, leaves it to each organisation or group of organisations to decide how to adopt it, that is, whether in modular or complete form. Some chapters or sections of requirements are not wholly mandatory to support carrying out records management, and their adoption is left to the organisation's discretion, according to its context. It should be stressed that this document was prepared for professionals in the fields of administration, archives and information technology, and requires interaction between them for the implementation to be successful.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil, ainda que discorra sobre vários aspectos da gestão arquivística de documentos, deixa a critério de cada organização ou grupo de organizações a decisão de como adotá-lo, isto é, se de forma modular ou completa. Alguns capítulos ou seções de requisitos não são integralmente obrigatórios para apoiar a realização da gestão arquivística dos documentos, ficando sua adoção a critério da organização, de acordo com seu contexto. Cabe ressaltar que o presente documento foi elaborado para profissionais das áreas de administração, de arquivo e de tecnologia da informação, requerendo a interação entre eles para que a implementação seja bem-sucedida.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Finally, it should be noted that the records management of image, audiovisual and sound documents, among others, demands specific management and description metadata that are not covered by this standard. Merely by way of illustration, the following are cited: a) photographs: chromaticity and expressive dimension; b) sound recordings: duration, interviewer, interviewee; c) films: chromaticity, direction and duration; d) maps: metric scale etc. When the SIGAD covers these documents, specific metadata should be implemented to ensure that they are incorporated into the institution's records management programme.
+--
+
+[.pt]
+[lang=pt]
+--
+Por último, observa-se que a gestão arquivística de documentos imagéticos, audiovisuais e sonoros, dentre outros, demandam metadados específicos de gestão e descrição que não estão contemplados por esta norma. Apenas para ilustrar, citam-se os seguintes: a) fotografias: cromia e dimensão expressiva; b) registros sonoros: duração, entrevistador, depoente; c) filmes: cromia, direção e duração; d) mapas: escala métrica etc. Quando o SIGAD contemplar esses documentos, deverão ser implementados metadados específicos para garantir sua incorporação no programa de gestão documental da instituição.
+--
+====
+
+== 4 Standards and other reference guidance
+
+[.pt-h]
+4 Normas e outras orientações de referência
+
+=== 4.1 Standards
+
+[.pt-h]
+4.1 Normas
+
+[.pair]
+====
+[.en]
+--
+{empty}a. On the specification of functional security requirements:
+
+* ISO/IEC 15408-1:2009 – Evaluation criteria for IT security.
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}a. Sobre especificação de requisitos funcionais de segurança:
+
+* ISO/IEC 15408-1:2009 – Evaluation criteria for IT security.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}b. On records management:
+
+* ABNT NBR ISO 15489-1:2018 – __Gestão de documentos de arquivo. Parte 1: Conceitos e princípios__ [Records management. Part 1: Concepts and principles].
+* ABNT NBR ISO 30300:2016 – __Sistema de gestão de documentos de arquivo – Fundamentos e vocabulário__ [Management systems for records – Fundamentals and vocabulary].
+* ABNT NBR ISO 30301:2016 – __Sistema de gestão de documentos de arquivo – Requisitos__ [Management systems for records – Requirements].
+* ABNT NBR ISO 30302:2017 – __Sistema de gestão de documentos de arquivo – Diretrizes para implementação__ [Management systems for records – Guidelines for implementation].
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}b. Sobre gestão de documentos:
+
+* ABNT NBR ISO 15489-1:2018 – Gestão de documentos de arquivo. Parte 1: Conceitos e princípios.
+* ABNT NBR ISO 30300:2016 – Sistema de gestão de documentos de arquivo – Fundamentos e vocabulário.
+* ABNT NBR ISO 30301:2016 – Sistema de gestão de documentos de arquivo – Requisitos.
+* ABNT NBR ISO 30302:2017 – Sistema de gestão de documentos de arquivo – Diretrizes para implementação.
+--
+====
+
+[[p13]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}13# {empty}c. On preservation:
+
+* ISO 14721:2012 – Reference model for an open archival information system (OAIS).
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}13# {empty}c. Sobre preservação:
+
+* ISO 14721:2012 – Reference model for an open archival information system (OAIS).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+{empty}d. On metadata:
+
+* ABNT NBR ISO 23081-1:2019 – __Metadados para documentos de arquivo – Parte 1: Princípios__ [Metadata for records – Part 1: Principles].
+* ABNT NBR ISO 23081-2:2020 – __Gerenciamento de metadados para documentos de arquivo – Parte 2: Problemas conceituais e implementação__ [Managing metadata for records – Part 2: Conceptual and implementation issues].
+* ISO 15836-1:2017 – Information and documentation – the Dublin Core metadata2 element.
+--
+
+[.pt]
+[lang=pt]
+--
+{empty}d. Sobre metadados:
+
+* ABNT NBR ISO 23081-1:2019 – Metadados para documentos de arquivo – Parte 1: Princípios.
+* ABNT NBR ISO 23081-2:2020 – Gerenciamento de metadados para documentos de arquivo – Parte 2: Problemas conceituais e implementação.
+* ISO 15836-1:2017 – Information and documentation – the Dublin Core metadata2 element.
+--
+====
+
+=== 4.2 Resolutions of the National Archives Council
+
+[.pt-h]
+4.2 Resoluções do Conselho Nacional de Arquivos
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 1, of 18 October 1995
+
+Provides for the need to adopt document classification schemes and/or codes in current archives that take into account the nature of the subjects resulting from their activities and functions.
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 1, de 18 de outubro de 1995
+
+Dispõe sobre a necessidade da adoção de planos e/ou códigos de classificação de documentos nos arquivos correntes, que considerem a natureza dos assuntos resultantes de suas atividades e funções.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 5, of 30 September 1996
+
+Provides for the publication of notices for the destruction of documents in the Official Gazettes of the Union, the Federal District, the States and the Municipalities.
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 5, de 30 de setembro de 1996
+
+Dispõe sobre a publicação de editais para a eliminação de documentos nos Diários Oficiais da União, Distrito Federal, Estados e Municípios.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 20, of 16 July 2004
+
+Provides for the inclusion of digital documents in the records management programmes of the bodies and entities that are members of the National Archives System.
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 20, de 16 de julho de 2004
+
+Dispõe sobre a inserção dos documentos digitais em programas de gestão arquivística de documentos dos órgãos e entidades integrantes do Sistema Nacional de Arquivos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 24, of 3 August 2006
+
+Establishes guidelines for the transfer and the transfer to permanent custody of digital records to public archival institutions.
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 24, de 3 de agosto de 2006
+
+Estabelece diretrizes para a transferência e recolhimento de documentos arquivísticos digitais para instituições arquivísticas públicas.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 36, of 19 December 2012
+
+Provides for the adoption of the guidelines for the records management of corporate email by the bodies and entities that are members of the National Archives System (SINAR).
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 36, de 19 de dezembro de 2012
+
+Dispõe sobre a adoção das diretrizes para a gestão arquivística do correio eletrônico corporativo pelos órgãos e entidades integrantes do Sistema Nacional de Arquivos (SINAR).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 37, of 19 April 2012
+
+Approves guidelines for the presumption of authenticity of digital records.
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 37, de 19 de abril de 2012
+
+Aprova diretrizes para a presunção de autenticidade de documentos arquivísticos digitais.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 39, of 29 April 2014
+
+Establishes guidelines for the implementation of trustworthy digital repositories for the transfer and the transfer to permanent custody of digital records to archival institutions of the bodies and entities that are members of the National Archives System (SINAR). [As reworded by Resolution n. 43, of 4 September 2015]
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 39, de 29 de abril de 2014
+
+Estabelece diretrizes para a implementação de repositórios digitais confiáveis para a transferência e recolhimento de documentos arquivísticos digitais para instituições arquivísticas dos órgãos e entidades integrantes do Sistema Nacional de Arquivos (SINAR). [Com a nova redação dada pela Resolução n. 43, de 4 de setembro de 2015]
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 40, of 9 December 2014
+
+Provides for the procedures for the destruction of documents within the bodies and entities that are members of the National Archives System (SINAR).
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 40, de 9 de dezembro de 2014
+
+Dispõe sobre os procedimentos para a eliminação de documentos no âmbito dos órgãos e entidades integrantes do Sistema Nacional de Arquivos (SINAR).
+--
+====
+
+[.pair]
+====
+[.en]
+--
+* CONARQ Resolution n. 45, of 14 February 2020
+
+Deals with guidelines for the preparation and use of the technical records management instruments by the bodies and entities that are members of the National Archives System (SINAR).
+--
+
+[.pt]
+[lang=pt]
+--
+* Resolução do CONARQ n. 45, de 14 de fevereiro de 2020
+
+Trata de diretrizes para elaboração e uso dos instrumentos técnicos de gestão de documentos pelos órgãos e entidades integrantes do Sistema Nacional de Arquivos (SINAR).
+--
+====
+
+[[p14]]
+=== 4.3 Standards and requirements models for computerised archival records management systems
+
+[.pt-h]
+[.pg]#p.{nbsp}14# 4.3 Normas e modelos de requisitos para sistemas informatizados de gestão arquivística de documentos
+
+[.pair]
+====
+[.en]
+--
+* Design criteria standard for electronic records management software applications: DOD 5015.2-STD, 2002.
+* MoReq – __Modelo de requisitos para a gestão de arquivos eletrônicos__, 2002.
+* MoReq 2010 – Modular Requirements for Records Systems, 2011.
+* Requirements for electronic records management systems: functional requirements, United Kingdom, 2002.
+--
+
+[.pt]
+[lang=pt]
+--
+* Design criteria standard for electronic records management software applications: DOD 5015.2-STD, 2002.
+* MoReq – Modelo de requisitos para a gestão de arquivos eletrônicos, 2002.
+* MoReq 2010 – Modular Requirements for Records Systems, 2011.
+* Requirements for electronic records management systems: functional requirements, United Kingdom, 2002.
+--
+====
+
+=== 4.4 Metadata standards, models and schemes
+
+[.pt-h]
+4.4 Padrões, modelos e esquemas de metadados
+
+[.pair]
+====
+[.en]
+--
+* e-Government Metadata Standard – e-GMS, United Kingdom, v. 3.0, 2004.
+* __Metainformação para Interoperabilidade de Portugal__ [Metainformation for Interoperability of Portugal] – MIP, Lisbon, 2006.
+* MoReq 2 – Model requirements for the management of electronic records update and extension, 2007.
+* __Padrão de Metadados do Governo Eletrônico__ [Electronic Government Metadata Standard] – e-PMG, Brazil, version 1.1, 2014.
+* PREMIS Data Dictionary for Preservation Metadata – version 3, 2015.
+--
+
+[.pt]
+[lang=pt]
+--
+* e-Government Metadata Standard – e-GMS, United Kingdom, v. 3.0, 2004.
+* Metainformação para Interoperabilidade de Portugal – MIP, Lisboa, 2006.
+* MoReq 2 – Model requirements for the management of electronic records update and extension, 2007.
+* Padrão de Metadados do Governo Eletrônico – e-PMG, Brasil, versão 1.1, 2014.
+* PREMIS Data Dictionary for Preservation Metadata – version 3, 2015.
+--
+====
+
+=== 4.5 Guidance on the management and preservation of digital documents
+
+[.pt-h]
+4.5 Orientações para gestão e preservação de documentos digitais
+
+[.pair]
+====
+[.en]
+--
+* __Directrices para la preservación del patrimonio digital__ [Guidelines for the preservation of digital heritage], UNESCO, 2002.
+* __Documentos de arquivo electrónico: manual para arquivistas__ [Electronic records: a workbook for archivists], ICA, Study n. 16, 2005.
+* Electronic Records Management Initiative. Available at: http://www.archives.gov/ records-mgmt/initiatives/erm-overview.html.
+* InterPARES Project. Available at: http://www.interpares.org.
+* Management, appraisal and preservation of electronic records guidelines. The National Archives, UK.
+--
+
+[.pt]
+[lang=pt]
+--
+* Directrices para la preservación del patrimonio digital, UNESCO, 2002.
+* Documentos de arquivo electrónico: manual para arquivistas, ICA, Estudo n. 16, 2005.
+* Electronic Records Management Initiative. Disponível em: http://www.archives.gov/ records-mgmt/initiatives/erm-overview.html.
+* InterPARES Project. Disponível em: http://www.interpares.org.
+* Management, appraisal and preservation of electronic records guidelines. The National Archives, UK.
+--
+====
+
+== 5 Organisation of the specification
+
+[.pt-h]
+5 Organização da especificação
+
+[.pair]
+====
+[.en]
+--
+e-ARQ Brasil is divided into two parts. Part I, __Records management__, aims to provide a theoretical and conceptual framework so that each body or entity can develop a records management programme. Part II, __Specification of requirements for computerised archival records management systems__, describes the requirements needed to develop the SIGAD.
+--
+
+[.pt]
+[lang=pt]
+--
+O e-ARQ Brasil está dividido em duas partes. A Parte I, __Gestão arquivística de documentos__, pretende fornecer um arcabouço teórico e conceitual para que cada órgão ou entidade possa desenvolver um programa de gestão arquivística de documentos. A Parte II, __Especificação de requisitos para sistemas informatizados de gestão arquivística de documentos__, descreve os requisitos necessários para desenvolver o SIGAD.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Part I contains nine chapters, some divided into sections, and deals with archival policy, with the planning and implementation of the records management programme, with the procedures and controls of the SIGAD and with the instruments used in records management.
+--
+
+[.pt]
+[lang=pt]
+--
+A Parte I contém nove capítulos, alguns divididos em seções, e trata da política arquivística, do planejamento e da implantação do programa de gestão arquivística de documentos, dos procedimentos e controles do SIGAD e dos instrumentos utilizados na gestão de documentos.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Part II is organised into functional requirements, non-functional requirements, metadata, glossary and references.
+--
+
+[.pt]
+[lang=pt]
+--
+A Parte II está organizada em requisitos funcionais, requisitos não funcionais, metadados, glossário e referências.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Functional requirements are those that specify a function that the system should be able to perform from the end user's point of view. In e-ARQ Brasil, the functional requirements comprise eight chapters, divided into sections, and deal with the organisation of documents (including the classification scheme), capture, appraisal (including disposition), information retrieval, creation of documents, routing, security and preservation.
+--
+
+[.pt]
+[lang=pt]
+--
+Requisitos funcionais são aqueles que especificam uma função que o sistema deve ser capaz de realizar sob o ponto de vista do usuário final. No e-ARQ Brasil, os requisitos funcionais compreendem oito capítulos, divididos em seções, e tratam de organização de documentos (incluindo o plano de classificação), captura, avaliação (incluindo a destinação), recuperação da informação, elaboração de documentos, tramitação, segurança e preservação.
+--
+====
+
+[[p15]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}15# Non-functional requirements are those that are not directly related to the functionality of the system but are relevant to its implementation. Accordingly, it should be stressed that, when a SIGAD is implemented, it is necessary to check and observe compliance with these requirements, taking into account the legal, administrative and technological contexts of each institution, so as to comply with the requirements of this specification. In e-ARQ Brasil, the non-functional requirements comprise seven chapters, and deal with storage, administrative functions, compliance with legislation and regulations, usability, interoperability, availability, performance and scalability.
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}15# Requisitos não funcionais são aqueles que não estão diretamente relacionados à funcionalidade do sistema, mas que são relevantes para a sua implementação. Dessa forma, ressalta-se que, quando da implantação de um SIGAD, é necessário verificar e observar o cumprimento desses requisitos, considerando os contextos jurídico, administrativo e tecnológico de cada instituição de maneira a cumprir com os requisitos desta especificação. No e-ARQ Brasil, os requisitos não funcionais compreendem sete capítulos, e tratam de armazenamento, funções administrativas, conformidade com a legislação e regulamentações, usabilidade, interoperabilidade, disponibilidade, desempenho e escalabilidade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Each section comprises a preamble and the list of the requirements corresponding to that section. The requirements are presented in numbered tables with the corresponding statement and the classification of the obligation levels.
+--
+
+[.pt]
+[lang=pt]
+--
+Cada seção compreende um preâmbulo e a relação dos requisitos correspondentes àquela seção. Os requisitos são apresentados em quadros numerados com o enunciado correspondente e a classificação dos níveis de obrigatoriedade.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+The metadata scheme presents elements relating to document, class, digital component, life-cycle management events, case-file (__processo__) management events, class management events, preservation events and agent.
+--
+
+[.pt]
+[lang=pt]
+--
+O esquema de metadados apresenta elementos relacionados a documento, classe, componente digital, eventos de gestão do ciclo de vida, eventos de gestão do processo, eventos de gerenciamento da classe, eventos de preservação e agente.
+--
+====
+
+== Obligation of the requirements
+
+[.pt-h]
+Obrigatoriedade dos requisitos
+
+[.pair]
+====
+[.en]
+--
+The requirements have been classified as mandatory, highly desirable and optional, according to the greater or lesser degree to which they are needed for the SIGAD to perform its functions.
+--
+
+[.pt]
+[lang=pt]
+--
+Os requisitos foram classificados em obrigatórios, altamente desejáveis e facultativos, de acordo com o grau maior ou menor de exigência para que o SIGAD possa desempenhar suas funções.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+In e-ARQ Brasil, the requirements were considered:
+--
+
+[.pt]
+[lang=pt]
+--
+No e-ARQ Brasil, os requisitos foram considerados:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**(O)** mandatory when indicated by the phrase: “The SIGAD **must**...”
+--
+
+[.pt]
+[lang=pt]
+--
+**(O)** obrigatórios quando indicados pela frase: “O SIGAD **tem que**...”
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**(AD)** highly desirable when indicated by the phrase: “It is **highly desirable** that the SIGAD ...”
+--
+
+[.pt]
+[lang=pt]
+--
+**(AD)** altamente desejáveis quando indicados pela frase: “É **altamente desejável** que o SIGAD ...”
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**(F)** optional when indicated by the phrase: “The SIGAD **may**...”
+--
+
+[.pt]
+[lang=pt]
+--
+**(F)** facultativos quando indicados pela frase: “O SIGAD **pode**...”
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**MUST** = the requirement is essential.
+--
+
+[.pt]
+[lang=pt]
+--
+**TEM** = o requisito é imprescindível.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**HIGHLY DESIRABLE** = there may be valid reasons in particular circumstances to ignore a given item, but the full implications should be carefully examined before choosing a different course.
+--
+
+[.pt]
+[lang=pt]
+--
+**ALTAMENTE DESEJÁVEL** = podem existir razões válidas em circunstâncias particulares para ignorar um determinado item, mas a totalidade das implicações deve ser cuidadosamente examinada antes de se escolher uma proposta diferente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**MAY** = the requirement is optional.
+--
+
+[.pt]
+[lang=pt]
+--
+**PODE** = o requisito é opcional.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+For both the requirements considered highly desirable and the optional requirements, it should be noted that an implementation that does not include a given highly desirable or optional item should be prepared to interoperate with another implementation that does include the item, even if with reduced functionality. Conversely, an implementation that includes a highly desirable or optional item should be prepared to interoperate with another implementation that does not include the item.
+--
+
+[.pt]
+[lang=pt]
+--
+Tanto para os requisitos considerados altamente desejáveis como para os requisitos facultativos, é preciso observar que uma implementação que não inclua determinado item altamente desejável ou facultativo deve estar preparada para interoperar com uma outra implementação que inclui o item, mesmo tendo funcionalidade reduzida. De forma inversa, uma implementação que inclua um item altamente desejável ou facultativo deve estar preparada para interoperar com uma outra implementação que não inclui o item.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Some chapters or sections are wholly optional, and the decision to adopt that set of requirements as a whole will depend on the organisation's context, on identified needs and on the controls and procedures adopted. These cases are indicated in the respective preambles.
+--
+
+[.pt]
+[lang=pt]
+--
+Alguns capítulos ou seções são integralmente opcionais, e a decisão pela adoção daquele conjunto de requisitos como um todo dependerá do contexto da organização, de necessidades identificadas e de controles e procedimentos adotados. Esses casos são apontados nos respectivos preâmbulos.
+--
+====
+
+== Obligation of the metadata
+
+[.pt-h]
+Obrigatoriedade dos metadados
+
+[.pair]
+====
+[.en]
+--
+The metadata presented in this document have also been classified according to the greater or lesser degree to which they are needed to support the functionality of the SIGAD.
+--
+
+[.pt]
+[lang=pt]
+--
+Os metadados apresentados neste documento também foram classificados de acordo com o grau maior ou menor de exigência para apoiar as funcionalidades do SIGAD.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+Each metadata element is classified as:
+--
+
+[.pt]
+[lang=pt]
+--
+Cada elemento de metadado é classificado como:
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**(O)** mandatory
+--
+
+[.pt]
+[lang=pt]
+--
+**(O)** obrigatório
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**(OA)** mandatory, if applicable
+--
+
+[.pt]
+[lang=pt]
+--
+**(OA)** obrigatório, se aplicável
+--
+====
+
+[[p16]]
+[.pair]
+====
+[.en]
+--
+[.pg]#p.{nbsp}16#
+
+**(F)** optional
+--
+
+[.pt]
+[lang=pt]
+--
+[.pg]#p.{nbsp}16#
+
+**(F)** facultativo
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Mandatory** = the element should, compulsorily, be present.
+--
+
+[.pt]
+[lang=pt]
+--
+**Obrigatório** = o elemento deve, obrigatoriamente, estar presente.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Mandatory, if applicable** = the element may or may not be applicable, but, if applicable, its presence is mandatory.
+--
+
+[.pt]
+[lang=pt]
+--
+**Obrigatório, se aplicável** = o elemento pode ser aplicável ou não, porém, se aplicável, sua presença é obrigatória.
+--
+====
+
+[.pair]
+====
+[.en]
+--
+**Optional** = optional elements relate to the implementation of the SIGAD, and it is for the institution to decide whether or not to use them. The optional level may become mandatory for a given institution, depending on its specific needs.
+--
+
+[.pt]
+[lang=pt]
+--
+**Facultativo** = os elementos facultativos estão relacionados à implementação do SIGAD e cabe à instituição decidir ou não pelo seu uso. O grau facultativo pode tornar-se obrigatório para determinada instituição, dependendo de suas necessidades específicas.
+--
+====

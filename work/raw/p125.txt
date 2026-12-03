@@ -1,0 +1,56 @@
+                                                                           e-Arq Brasil     125
+
+
+
+
+1.4. 	
+     Identificador do processo/dossiê
+
+
+
+ Designação       Identificador do processo | dossiê
+
+
+ Rótulo           earq.processoDossie.id
+
+
+                  Identificador único atribuído pelo SIGAD ao processo ou dossiê no ato de sua cap-
+ Definição
+                  tura para o sistema.
+
+                  Identificar de forma unívoca e persistente o processo ou dossiê para que o SIGAD
+                  possa gerenciá-lo.
+ Objetivo
+                  Estabelecer a relação entre o processo ou dossiê e os volumes e documentos que
+                  os integram.
+
+                       Processo/dossiê                 Volume                    Documento
+ Aplica-se a
+                              O                          NA                         NA
+
+
+ Repetibilidade         Não repetível                      -                          -
+
+
+                  Aplicável no âmbito do SIGAD.
+                  Pode ser um elemento identificador simples e conter um componente para localiza-
+ Nota de          ção em ambiente eletrônico.
+ aplicação        Esse identificador não está disponível para o usuário. É um controle interno do
+                  sistema.
+                  Esse identificador tem de ser unívoco e persistente.
+
+
+ Exemplos         --
+
+
+                  Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+ Regra de
+ preenchimento    As instituições devem seguir normas específicas em seu âmbito de atuação ou es-
+                  fera de competência.
+
+
+ Requisito        2.1.6 / 2.1.8 / 4.2.6 / 5.5.2
+
+
+ Equivalência     e-PMG: identificador.idDoSistema (identifier.systemID)
+

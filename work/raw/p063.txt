@@ -1,0 +1,69 @@
+                                                                               e-Arq Brasil     63
+
+
+
+
+3 	 Avaliação: temporalidade e destinação
+
+Os requisitos deste capítulo referem-se a funcionalidades que servem para apoiar os procedimen-
+tos de avaliação e destinação dos documentos gerenciados pelo SIGAD.
+
+No contexto de um SIGAD, a avaliação dos documentos refere-se à aplicação da tabela de tem-
+poralidade e destinação de documentos. Essa tabela define o prazo pelo qual os documentos têm
+que ser mantidos em um SIGAD e a sua destinação após esse prazo, ou seja, recolhimento ou
+eliminação.
+
+Para cumprir a destinação prevista na tabela de temporalidade e destinação, um documento deve
+ser exportado do SIGAD. Além disso, um SIGAD pode exportar documentos para outro sistema
+por outras razões, como cumprimento de trâmite e migração.
+
+Este capítulo estabelece requisitos para a aplicação da tabela de temporalidade e destinação de
+documentos no SIGAD e para a exportação e eliminação de documentos de um SIGAD.
+
+
+3.1. 	
+     Aplicação da tabela de temporalidade e destinação de documentos
+
+Estes requisitos referem-se à aplicação da tabela de temporalidade e destinação de documentos,
+ou seja, aos procedimentos de controle e verificação dos prazos e da destinação previstos, que
+devem ser realizados antes de se proceder às ações de destinação propriamente ditas.
+
+
+
+ Referência   Requisito                                                                         Obrig.
+
+
+ 3.1.1        Um SIGAD tem que fornecer recursos integrados à tabela de temporalidade e             O
+              destinação de documentos para implementar as ações de destinação.
+
+ 3.1.2        Para cada dossiê/processo, um SIGAD tem que acompanhar automaticamente                O
+              os prazos de guarda determinados para a classe à qual pertence.
+
+ 3.1.3        Um SIGAD tem que prover funcionalidades para informar ao usuário autorizado           O
+              sobre os documentos ou dossiês/processos que já cumpriram ou estão para cumprir
+              o prazo de guarda previsto.
+
+ 3.1.4        Um SIGAD tem de prover funcionalidades para gerenciar o processo de destinação,       O
+              que tem de ser iniciado por usuário autorizado e cumprir os seguintes passos:
+              • identificar automaticamente os documentos ou dossiês/processos que atin-
+                giram os prazos de guarda previstos;
+              • informar o usuário autorizado sobre todos os documentos ou dossiês/proces-
+                sos que foram identificados no passo anterior;
+              • possibilitar a alteração do prazo ou destinação previstos para aqueles docu-
+                mentos ou dossiês/processos, caso necessário;
+              • proceder à ação de destinação quando confirmada pelo usuário autorizado.
+
+ 3.1.5        Um SIGAD tem sempre que pedir confirmação antes de realizar as ações de               O
+              destinação.
+
+ 3.1.6        É altamente desejável que um SIGAD preveja, em determinados casos, dispo-            AD
+              sitivo de aviso antes do início de uma ação de destinação.
+              Por exemplo, emitir aviso ao administrador, caso um documento arquivístico
+              possua restrição de acesso.
+
+ 3.1.7        Um SIGAD tem que restringir as funções de destinação a usuários autorizados.          O
+
+ 3.1.8        Quando um administrador transfere documentos ou dossiês/processos de uma              O
+              classe para outra, em virtude de uma reclassificação, o SIGAD tem que adotar
+              automaticamente a temporalidade e a destinação vigentes na nova classe.
+

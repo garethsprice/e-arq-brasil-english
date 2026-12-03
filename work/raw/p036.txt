@@ -1,0 +1,72 @@
+                                                                                       e-Arq Brasil     36
+
+
+
+
+• autor: nome da pessoa física com autoridade e capacidade para emitir o documento ou em
+     nome da qual ou sob cujo comando o documento é emitido;
+
+• redator: nome da pessoa física responsável pela redação do documento;
+
+• originador: identificação da pessoa física ou jurídica designada no endereço eletrônico ou login
+     em que o documento é gerado ou enviado.
+
+O registro pode incluir informações descritivas mais detalhadas a respeito do documento em
+questão e de outros a ele relacionados, tais como:
+
+• data de produção;
+
+• data e hora de transmissão e recebimento;
+
+• destinatário (com identificação do cargo): organização ou pessoa para quem o documento foi
+     dirigido;
+
+• espécie documental: divisão de gênero documental que reúne tipos de documentos por seu formato.
+     São exemplos de espécies documentais ata, carta, decreto, memorando, ofício, planta, relatório;
+
+• classificação de acordo com o código de classificação;23
+
+• associações a documentos diferentes que podem estar relacionados pelo fato de registrarem a
+     mesma atividade ou se referirem à mesma pessoa ou situação;
+
+• formato, software e versão em que o documento foi produzido ou capturado;
+
+• máscaras de formatação (template) necessárias para apresentar o documento;
+
+• restrição de acesso;24
+
+• descritor: palavra ou grupo de palavras que, em indexação e tesauro, designam um conceito
+     ou assunto preciso, excluindo outros sentidos e significados;
+
+• prazos de guarda;25
+
+• destinação final;
+
+• documentos anexos.
+
+
+8.1.2. 	Classificação
+
+Classificação é o ato ou efeito de analisar e identificar o conteúdo dos documentos arquivísticos
+e de selecionar a classe sob a qual serão recuperados. Essa classificação é feita a partir de um
+plano de classificação elaborado pelo órgão ou entidade e que pode incluir ou não a atribuição de
+código aos documentos.
+
+A classificação determina o agrupamento de documentos em unidades menores (processos e dossi-
+ês) e o agrupamento destas em unidades maiores, formando o arquivo do órgão ou entidade. Para
+isso, deve tomar por base o conteúdo do documento, que reflete a atividade que o gerou e determina
+o uso da informação nele contida. A classificação também define a organização física dos documen-
+tos, constituindo-se em referencial básico para sua recuperação.
+
+Os objetivos da classificação são:
+
+• estabelecer a relação orgânica dos documentos arquivísticos;
+
+
+
+23    Ver 6.1.2 – Classificação na norma AS ISO 15.489.2:2002.
+
+24    Ver 6.1.4 – Atribuição de restrição de acesso na norma AS ISO 15.489.2:2002.
+
+25    Ver 6.2 – Avaliação, temporalidade e destinação na norma AS ISO 15.489.2:2002.
+

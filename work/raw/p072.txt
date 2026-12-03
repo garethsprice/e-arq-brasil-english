@@ -1,0 +1,73 @@
+                                                                                e-Arq Brasil     72
+
+
+
+
+5 	 Elaboração de documentos
+
+Os requisitos deste capítulo referem-se a funcionalidades que apoiam a elaboração de documentos,
+ou seja, a redação e a configuração destes documentos, bem como a formação de dossiês/ processos.
+
+É facultativo que um SIGAD apoie a elaboração de documentos. Assim, a adoção e a obrigatorie-
+dade dos requisitos apontados neste capítulo devem ser atendidas quando, e somente quando,
+um SIGAD apoiar a elaboração de documentos.
+
+
+5.1. 	
+     Procedimentos gerais
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 5.1.1         Um SIGAD pode automatizar a produção de documentos por meio da exibição                F
+               de formulários e modelos predefinidos pelo programa de gestão arquivística
+               de documentos.
+
+ 5.1.2         Um SIGAD pode vincular à automatização da produção de documentos:                      F
+               • numeração automática por espécie documental;
+               • classificação arquivística;
+               • marcação de sigilo legal;
+               • autuação de processo;
+               • outras.
+
+
+
+
+5.2. 	
+     Gerenciamento dos dossiês/processos
+
+Esses requisitos referem-se ao gerenciamento dos documentos arquivísticos no que diz respeito a
+controles de abertura e encerramento de dossiês/processos e seus respectivos volumes, e à inclusão
+de novos documentos nesses dossiês/processos e seus volumes.
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 5.2.1         Um SIGAD tem que registrar nos metadados as datas de abertura e de encer-              O
+               ramento do dossiê/processo.
+               Essa data pode servir de parâmetro para aplicação dos prazos de guarda e
+               destinação do dossiê/processo.
+
+ 5.2.2         Um SIGAD tem que emitir um aviso caso o usuário anexe um documento que                 O
+               já tenha sido anexado no mesmo dossiê/processo.
+
+ 5.2.3         Um SIGAD tem que permitir que um dossiê/processo seja encerrado por meio               O
+               de procedimentos regulamentares e somente por usuários autorizados.
+
+ 5.2.4         Um SIGAD tem que permitir a consulta aos dossiês/processos já encerrados               O
+               por usuários autorizados.
+
+ 5.2.5         Um SIGAD tem que impedir o acréscimo de novos documentos a dossiês/pro-                O
+               cessos já encerrados.
+               Dossiês/processos encerrados devem ser reabertos para receber novos documentos.
+
+ 5.2.6         Um SIGAD tem que garantir sempre a integridade da relação hierárquica entre            O
+               classe, dossiê/processo, volume e documento, independentemente de ativi-
+               dades de manutenção, ações do usuário ou falha de componentes do SIGAD.
+               Em hipótese alguma pode o SIGAD permitir que uma ação do usuário ou falha
+               do SIGAD dê origem a inconsistência em sua base de dados.
+

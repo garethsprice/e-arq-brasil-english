@@ -1,0 +1,57 @@
+                                                                             e-Arq Brasil     103
+
+
+
+
+9.3. 	
+     Efetividade de armazenamento
+
+
+
+Referência   Requisito                                                                          Obrig.
+
+
+9.3.1        É altamente desejável que os dispositivos de armazenamento de um SIGAD                AD
+             suportem métodos de detecção de erros para leitura e escrita de dados.
+
+9.3.2        Um SIGAD tem que utilizar técnicas de restauração de dados em caso de falhas.          O
+
+
+9.3.3        Um SIGAD tem que utilizar mecanismos de proteção contra escrita, que previ-            O
+             nam alterações indevidas e mantenham a integridade dos dados armazenados.
+
+9.3.4        É altamente desejável que a infraestrutura de um SIGAD preveja o uso de               AD
+             técnicas para garantir maior confiabilidade e desempenho.
+             As técnicas recomendadas incluem:
+             • espelhamento (mirroring) nas memórias secundárias para maior confiabilidade;
+             • partição de dados (data stripping) nas memórias secundárias para maior
+               desempenho.
+
+9.3.5        A integridade dos dispositivos de armazenamento tem que ser, periodicamen-             O
+             te, verificada.
+
+
+
+
+10 	Funções administrativas
+
+
+
+Referência   Requisito                                                                          Obrig.
+
+
+10.1.1       Um SIGAD tem que permitir que os administradores, de maneira controlada e sem          O
+             esforço excessivo, recuperem, visualizem e reconfigurem os parâmetros do siste-
+             ma e os atributos dos usuários.
+
+10.1.2       Um SIGAD tem que fornecer relatórios flexíveis para que o administrador possa          O
+             gerenciar os documentos e seu uso. Esses relatórios devem apresentar, no mínimo:
+             • quantidade de dossiês/processos, volumes e itens a partir de parâmetros ou
+               atributos definidos (tempo, classe, unidade administrativa etc.);
+             • estatísticas de transações relativas a dossiês/processos, volumes e itens;
+             • atividades por usuário.
+
+10.1.3       Um SIGAD tem que dispor de documentação referente a aspectos de adminis-               O
+             tração do sistema. A documentação deve incluir todas as informações neces-
+             sárias para o correto gerenciamento do sistema.
+

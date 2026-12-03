@@ -1,0 +1,49 @@
+                                                                        e-Arq Brasil     180
+
+
+
+
+5.3. 	
+     Tamanho
+
+
+
+ Designação        Tamanho
+
+
+ Rótulo            earq.componente.tamanho
+
+
+ Definição         Informa o tamanho do componente digital em bytes.
+
+
+                   Esta informação é útil para garantir a previsão de espaço de memória suficiente
+ Objetivo          para mover ou processar arquivos, bem como para previsão de capacidade de
+                   armazenamento.
+
+
+ Obrigatoriedade                                         F
+
+
+ Repetibilidade                                     Não repetível
+
+
+                   O tamanho deve ser sempre indicado na mesma unidade (bytes), pois dessa forma
+ Nota de           fica dispensado o registro da unidade de medida. No caso de transferência desse
+ aplicação         metadado para outro sistema, é necessário que a outra parte esteja ciente da
+                   unidade de medida.
+
+
+ Exemplos          Tamanho: 345687
+
+
+ Regra de
+                   Deve ser obtido automaticamente pelo SIGAD.
+ preenchimento
+
+
+ Requisito         Ver capítulo 8 (Preservação)
+
+
+ Equivalência      Premis:size
+

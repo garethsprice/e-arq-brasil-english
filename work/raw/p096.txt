@@ -1,0 +1,67 @@
+                                                                                e-Arq Brasil     96
+
+
+
+
+ Referência    Requisito                                                                         Obrig.
+
+
+ 7.12.5        Um SIGAD tem que permitir a um usuário autorizado fazer uma cópia truncada            O
+               de um documento, com o objetivo de não alterar o original.
+               Se o SIGAD não fornecer, diretamente, esses recursos, tem que permitir que
+               outros pacotes de software os proporcionem.
+
+ 7.12.6        Um SIGAD tem que possibilitar a ocultação de informação sigilosa contida no do-       O
+               cumento original, permitindo:
+               • retirada de páginas de um documento;
+               • adição de retângulos opacos para ocultar nomes ou palavras sensíveis;
+               • quaisquer outros recursos necessários para formatos de vídeo ou áudio, caso
+                 existam.
+               É essencial que, quando os recursos para truncar documentos forem
+               empregados, nenhuma informação retirada ou ocultada seja passível de
+               visualização na cópia truncada, na tela, nem quando impressa ou reproduzida
+               por meios audiovisuais, independentemente da utilização de quaisquer recur-
+               sos, tais como rotação, variação focal ou qualquer outra manipulação.
+
+ 7.12.7        Quando uma cópia truncada é produzida, um SIGAD tem que registrar essa                O
+               ação nos metadados do documento e da cópia truncada, incluindo, pelo me-
+               nos, data, hora, motivo e quem a produziu.
+
+ 7.12.8        É altamente desejável que um SIGAD registre uma referência cruzada a uma             AD
+               cópia truncada nos mesmos dossiês/processos e documentos em que se en-
+               contra o documento original.
+
+ 7.12.9        Um SIGAD tem que armazenar, na trilha de auditoria, qualquer alteração efe-           O
+               tuada para satisfazer os requisitos desta seção.
+
+
+
+
+8 	 Preservação
+
+Exatamente como no caso dos documentos não digitais, a preservação de documentos arquivís-
+ticos digitais não é um fim em si mesmo. A razão para se preservar um determinado documento
+pode ser seu valor probatório e/ou informativo.
+
+Os documentos arquivísticos digitais gerenciados por um SIGAD devem ser preservados durante
+todo o período previsto para sua guarda, conforme determinado na tabela de temporalidade e
+destinação de documentos. Ressalte-se que as características desses documentos demandam
+atenção específica, sobretudo em relação àqueles que serão mantidos por mais de cinco anos, o
+que, no contexto tecnológico, já se considera preservação de longo prazo.
+
+A degradação do suporte e a obsolescência tecnológica são os principais fatores de compro-
+metimento da preservação dos documentos digitais, uma vez que ameaçam sua autenticidade,
+integridade e acesso.
+
+A degradação do suporte é causada por fatores como falta de controle de temperatura, umidade,
+luminosidade, agentes químicos e biológicos agressores, bem como pela manipulação inadequa-
+da ou baixa/má qualidade do suporte utilizado. Além de respeitar as condições ambientais espe-
+cificadas pelo fabricante, é preciso realizar a substituição dos suportes antes do fim de sua vida
+útil, técnica conhecida como atualização de suporte (refreshing).
+
+A obsolescência tecnológica refere-se tanto a hardware como a software e formatos. É resultado
+das mudanças causadas pelo desenvolvimento de novas tecnologias e sua ascensão no mercado.
+
+O hardware obsoleto pode ser, por exemplo, um determinado tipo de suporte (como o disco óptico,
+fita magnética), unidades de disco rígido, unidades de fita magnética ou mesmo os processadores
+

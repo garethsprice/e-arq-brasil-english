@@ -1,0 +1,56 @@
+                                                                         e-Arq Brasil     124
+
+
+
+
+1.3. 	
+     Número do protocolo
+
+
+
+ Designação       Número do protocolo
+
+
+ Rótulo           earq.documento.protocolo
+
+
+                  Número ou código alfanumérico atribuído ao documento no ato do seu registro no
+ Definição
+                  protocolo.
+
+
+ Objetivo         Permitir a identificação e o controle da tramitação do documento.
+
+
+                      Processo/dossiê
+                                                        Volume
+                            NA
+                                                          NA                      Documento
+ Aplica-se a         Ver elemento 1.5
+                                                   Ver elemento 1.7                  OA
+                   (Número de protocolo
+                                                 (Número do volume)
+                       do processo)
+
+
+ Repetibilidade              -                              -                    Não repetível
+
+
+ Nota de          Pode ser acrescido da data de registro.
+ aplicação        Esse número deve estar visível para o usuário.
+
+                  Carta: AB/11.000/2008;
+ Exemplos
+                  Número de protocolo: 00400.001412/2000-26.
+
+                  Os órgãos e entidades devem seguir normas específicas em seu âmbito de atuação
+ Regra de         ou esfera de competência.
+ preenchimento
+                  Deve, preferencialmente, ser gerado automaticamente pelo SIGAD.
+
+
+ Requisito        2.1.9
+
+
+ Equivalência     --
+

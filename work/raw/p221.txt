@@ -1,0 +1,103 @@
+                                                  PlanoDeClassificação
+                                              EarqPlanoDeClassificacaoId
+                                                                                                                                                                                                                    e-Arq Brasil     221
+
+
+                                                         Classe
+                                              EarqClasseId
+                                              EarqClasseNome                           DocumentoArquivistico
+                                                                                                                                                                               ComponenteComponente
+                                              EarqTipoDeClasseId             EarqDocumentoId
+                                                                                                                                                                        ComponenteEarqComponenteId
+                                              EarqClassePrazoCorrente        EarqDocumentoNumero
+                                                                                                                                                                        EarqComponenteIdRelacionado
+                                              EarqClasseDestinacao           EarqDocumentoProtocolo
+                                                                                                                                                                        EarqComponenteComponenteTipoRelacao
+                                              EarqPlanoDeClassificacaoId     EarqProcessoDossieId
+                                              EarqClasseCodigo               EarqVolumeId
+                                              EarqClasseIndicadorUso         EarqDocumentoMeio
+                                              EarqClasseSubordinante         EarqDocumentoStatus
+             ProcessoDossie
+                                              EarqClasseIndicadorAtiva       EarqDocumentoVersao
+EarqProcessoDossieId
+                                              EarqClassePrazoIntermediaria   DcTitle                                                                                                Componente
+EarqProcessoProtocolo
+                                                                             DcDescription                                                                              EarqComponenteId
+EarqProcessoMeio
+                                                                             DcSubject                                                                                  EarqComponenteNomeOriginal
+DcTitle
+                                                                             EarqDocumentoAutor                                                                         EarqComponenteTamanho
+DcDescription                                       NivelDeAcesso
+                                                                             EarqDocumentoDestinatario                                                                  EarqComponenteSoftwareCriacao
+DcSubject                                        EarqNivelDeAcessoId
+                                                                             EarqDocumentoOriginador                                                                    EarqComponenteNivelComposicao
+EarqProcessoDossieAutor                          EarqNivelDeAcessoTipo
+                                                                             EarqDocumentoRedator                                                                       EarqComponenteInibidor
+EarqProcessoDossieDestinatario
+                                                                             EarqDocumentoInteressado                                   DocumentoRelationDocumento      EarqComponenteFormato
+DcRelation
+                                                                             EarqDocumentoGenero                                    EarqDocumentoIdRelationSource       EarqComponenteLocalizacao
+EarqNivelDeAcessoId
+                                                                             EarqDocumentoEspecie                                   EarqDocumentIdRelationTarget        EarqComponenteSuporte
+EarqProcessoDossiePrevisaoDesclassificacao              Volume
+                                                                             EarqDocumentoTipo                                      RelationQualifier                   EarqComponenteSW
+DcDate                                       EarqVolumeId
+                                                                             EarqDocumentoIdioma                                                                        EarqComponenteHW
+EarqClasseId                                 EarqVolumeNumero
+                                                                             EarqDocumentoFolhaNum                                                                      EarqComponenteOutrasDependencias
+EarqProcessoDossieLocalizacao                EarqProcessoDossieId
+                                                                             EarqDocumentoSequencia                                                                     EarqComponenteFixidade
+                                                                             EarqDocumentoAnexo                                                                         EarqComponenteAssinaturaDigital
+                                                                             DcRelation                                                                                 DocumentoArquivisticoEarqDocumentoId
+                                                                             EarqDocumentoPrevisaoDesclassificacao
+                                                                             DcDate
+                                                   EarqEventoProc
+                                                                             EarqClasseId
+                                             EarqEventoProcId
+                                                                             EarqDocumentoDestinacao
+                                             TipoDeEventoId                                                                                                                   EarqEventoPreservacao
+                                                                             EarqDocumentoPrazoDeGuarda
+                                             EarqProcessoDossieId                                                                                                        EarqEPresEventoId
+                                                                             EarqDocumentoLocalizacao
+                                             EarqDocumentoId                                                                                                             TipoDeEventoId
+                                                                             EarqNivelDeAcessoId
+                                             EarqVolumeId                                                                                                                EarqAgenteId
+                                                                             EarqDocumentoIndicacaoAnotacao
+                                             EarqEventoProcDataHora                                                                                                      EarqComponenteId
+                                                                             EarqDocumentoSetorExecucao
+                                             EarqAgenteId                                                                                                                EarqEPresDataHora
+                                                                                                                                                                         EarqEPresResultado
+                                                                                                                                                                         EarqEPresDetalhe
+
+
+
+
+                                                     TipoDeEvento
+                                               TipoDeEventoId
+                                               TipoDeEventoNome
+
+
+
+
+                                                    EarqEventoCv
+                                             EarqEventoCvId
+                                             TipoDeEventoId                                                                Agente
+                                             EarqProcessoDossieId                                                    EarqAgenteId
+                                             EarqDocumentoId                                                         EarqAgenteNome
+                                             EarqEventoCvLoteId                                                      EarqAgenteStatus
+                                             EarqEventoCvDataHora
+                                             EarqEventoCvDetalhe
+                                             EarqAgenteId
+
+
+
+
+                                                   EarqEventoClasse
+                                             EarqEventoClasseId
+                                             TipoDeEventoTipoDeEventoId
+                                             AgenteEarqAgenteId
+                                             ClasseEarqClasseId
+                                             EarqEventoClasseDataHora
+                                             EarqEventoClasseDetalhe
+                                                                                                                                                                     Powered By Visual Paradigm Community Edition
+

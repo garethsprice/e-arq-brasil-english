@@ -1,0 +1,67 @@
+                                                                                              e-Arq Brasil     29
+
+
+
+
+Exigência: o programa de gestão arquivística deve prever a identificação de cada documento
+individualmente, sem perder de vista o conjunto de relações que o envolve.
+
+c. Confiabilidade18
+
+Um documento arquivístico confiável é aquele que tem a capacidade de sustentar os fatos que
+atesta. A confiabilidade está relacionada ao momento em que o documento é produzido e à vera-
+cidade do seu conteúdo. Para tanto, há que ser dotado de completeza19 e ter seus procedimentos
+de produção bem controlados. Dificilmente, pode-se assegurar a veracidade do conteúdo de um
+documento; ela é inferida da completeza e dos procedimentos de produção. A confiabilidade é
+uma questão de grau, ou seja, um documento pode ser mais ou menos confiável.
+
+Exigência: para garantir a confiabilidade, o programa de gestão arquivística dos órgãos e enti-
+dades deve assegurar que os documentos arquivísticos sejam produzidos no momento em que
+ocorre a ação, ou imediatamente após, por pessoas diretamente envolvidas na condução das
+atividades e devidamente autorizadas; e com o grau de completeza requerido tanto pelo próprio
+órgão ou entidade como pelo sistema jurídico.
+
+d. Autenticidade
+
+Um documento arquivístico autêntico é aquele que é o que diz ser, independentemente de se tra-
+tar de minuta, original ou cópia, e que é livre de adulterações ou qualquer outro tipo de corrup-
+ção. Enquanto a confiabilidade está relacionada ao momento da produção, a autenticidade está
+ligada à transmissão do documento e à sua preservação e custódia. Um documento autêntico
+é aquele que se mantém da forma como foi produzido e, portanto, apresenta o mesmo grau de
+confiabilidade que tinha no momento de sua produção. Assim, um documento não completamen-
+te confiável, mas transmitido e preservado sem adulteração ou qualquer outro tipo de corrupção,
+é autêntico.
+
+Exigência: para assegurar a autenticidade dos documentos arquivísticos, o programa de gestão
+arquivística tem que garantir sua identidade20 e integridade.21 Para tanto, deve implementar e do-
+cumentar políticas e procedimentos que controlem a transmissão, manutenção, avaliação, desti-
+nação e preservação dos documentos, garantindo que eles estejam protegidos contra acréscimo,
+supressão, alteração, uso e ocultação indevidos.
+
+e. Acessibilidade
+
+Um documento arquivístico acessível é aquele que pode ser localizado, recuperado, apresentado
+e interpretado.
+
+Exigência: para assegurar o acesso, o programa de gestão arquivística deve garantir a transmis-
+são de documentos para outros sistemas sem perda de informação e de funcionalidade. O SIGAD
+deve ser capaz de recuperar qualquer documento, a qualquer tempo, e de apresentá-lo com a
+mesma forma que tinha no momento de sua produção.
+
+
+
+
+18   Confiabilidade é sinônimo de fidedignidade, tradução do termo em inglês reliability. “Reliability is conferred to records
+     by the controls exercised on the creation and by the completeness of their form.” DURANTI, Luciana. The InterPARES
+     Project. In: Authentic records in the electronic age. Vancouver: University of British Columbia, 2000, p. 12, nota 2.
+
+19   Completeza se refere à presença, no documento arquivístico, de todos os elementos intrínsecos e extrínsecos exigidos
+     pela organização produtora e pelo sistema jurídico-administrativo ao qual pertence, de maneira que esse mesmo docu-
+     mento possa ser capaz de gerar consequências (ver Glossário).
+
+20   Refere-se a atributos que caracterizam o documento arquivístico e o distinguem dos demais. Esses atributos se consti-
+     tuem nos elementos intrínsecos da forma documental e nas anotações.
+
+21   Refere-se ao estado dos documentos que se encontram completos e não sofreram nenhum tipo de corrupção ou alte-
+     ração não autorizada nem documentada.
+

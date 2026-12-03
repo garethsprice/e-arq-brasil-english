@@ -1,0 +1,55 @@
+                                                                        e-Arq Brasil     201
+
+
+
+
+Arquivo (instituição ou serviço)
+     Instituição ou serviço que tem por finalidade a custódia, o processamento técnico, a con-
+     servação e o acesso a documento arquivístico.
+
+Arquivo digital
+     Sequência de bytes ordenada e nomeada que é reconhecida por um sistema operacional.
+     (I) File.
+     Ver também: Objeto digital.
+
+Assinatura digital
+     Modalidade de assinatura eletrônica, resultado de uma operação matemática, que utiliza
+     algoritmos de criptografia e permite aferir, com segurança, a origem e a integridade do
+     documento. Os atributos da assinatura digital são: a) ser única para cada documento,
+     mesmo que o signatário seja o mesmo; b) comprovar a autoria do documento digital; c)
+     possibilitar a verificação da integridade; d) assegurar ao destinatário o “não repúdio” do
+     documento digital, uma vez que, a princípio, o emitente é a única pessoa que tem acesso
+     à chave privada que gerou a assinatura.
+     Ver também: Assinatura eletrônica, Autenticação, Carimbo digital do tempo, Certificação
+     digital, Certificado digital, Chave privada, Chave pública, Criptografia.
+
+Assinatura eletrônica
+     Geração, por computador, de qualquer símbolo ou série de símbolos executados, adotados
+     ou autorizados por um indivíduo para ser o laço legalmente equivalente à assinatura ma-
+     nual do indivíduo.
+     Ver também: Assinatura digital, Certificação digital.
+
+Atualização de suporte
+     Técnica de migração que consiste em copiar os dados de um suporte para outro, sem mu-
+     dar sua codificação, para evitar perdas de dados provocadas por deterioração do suporte.
+     (I) Refreshing, (E) Refrescamiento, (F) Repiquage.
+     Ver também: Migração, Conversão de formato, Preservação digital, Reformatação (migração).
+
+Autenticação
+     Declaração de que um documento original é autêntico – ou que uma cópia reproduz fiel-
+     mente o original – feita por uma pessoa jurídica com autoridade para tal (servidor público,
+     notário, autoridade certificadora) num determinado momento, por meio da adição de ele-
+     mentos ou afirmações.
+     Ver também: Assinatura digital, Autenticidade, Carimbo digital do tempo, Certificado de
+     autenticidade.
+
+Autenticidade
+     Credibilidade de um documento enquanto documento, isto é, a qualidade de um documento
+     ser o que diz ser e que está livre de adulteração ou qualquer outro tipo de corrupção. A
+     autenticidade é composta de identidade e integridade.
+     Nota: identidade e integridade são constatadas à luz do contexto (jurídico-administrativo,
+     de proveniência, de procedimentos, documental e tecnológico) no qual o documento arqui-
+     vístico foi produzido e usado ao longo do tempo.
+     Ver também: Autenticação, Carimbo digital do tempo, Certificado de autenticidade, Docu-
+     mento arquivístico autêntico, Identidade, Integridade, Presunção de autenticidade.
+

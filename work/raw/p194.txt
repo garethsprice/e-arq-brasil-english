@@ -1,0 +1,73 @@
+                                                                                             e-Arq Brasil     194
+
+
+
+
+EPRES5 	
+       Verificação de fixidade72
+
+Registro da verificação da fixidade do componente digital.
+
+EPRES6 	
+       Migração
+
+Registro de procedimento de migração do componente digital.
+
+EPRES7 	
+       Replicação
+
+Registro de procedimento de replicação do componente digital.
+
+EPRES8 	
+       Verificação de vírus
+
+Registro de verificação de vírus no componente digital.
+
+EPRES9 	
+       Validação
+
+Registro da validação do documento.
+
+
+6.1. 	
+     Identificador do evento
+
+
+
+ Designação                 Identificador do evento
+
+
+ Rótulo                     earq.ePres.id
+
+
+ Definição                  Identificador do evento de preservação que está sendo registrado no SIGAD.
+
+
+ Obrigatoriedade                                                           O
+
+
+ Repetibilidade                                                     Não repetível
+
+
+ Regra de
+                            Deve ser registrado automaticamente pelo SIGAD.
+ preenchimento
+
+                            2.1.4 / 7.5.4 / 7.5.5 / 7.9.3 / 7.9.6 / 7.7.2 / 7.11.1 / 7.11.9/ 7.12.7 / 8.2.6 /
+ Requisito
+                            8.3.1/ 8.3.6 / 9.3.1 / 9.3.2 / 9.3.3 / 9.3.4 / 9.3.5
+
+
+ Equivalência               --
+
+
+
+
+72   A verificação da fixidade é um evento de preservação que consiste em verificar a integridade da cadeia de bits que consti-
+     tui um componente digital. É realizada por meio da comparação do resultado do cálculo hash com o valor armazenado no
+     metadado earq.componente.fixidade. Não confundir com fixidez da forma documental, que diz respeito à manutenção da
+     forma de um documento, ou seja, a garantia de que sua aparência ou apresentação documental permanece a mesma cada
+     vez que o documento é manifestado, ou pode ser alterada segundo regras fixas (i.e., é dotado de variabilidade limitada).
+     É importante notar que a perda da integridade dos bits não implica necessariamente a perda da integridade do documento
+     conceitual, que só se dá quando há alteração na sua forma e conteúdo, de maneira lícita ou ilícita.
+
