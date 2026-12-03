@@ -18,6 +18,7 @@ e-ARQ Brasil is Brazil's national model of requirements for a *SIGAD*: a compute
 == Contents
 
 * xref:00-introducao-do-tradutor.adoc[Translator's Introduction]: what the standard is, where it comes from, and the Brazilian law and administration it takes for granted. Start here.
+* xref:00-mapas-conceituais.adoc[Concept Maps]: diagrams of the standard's structure, the life of a record, the classification scheme, the case file, the metadata scheme and the timeline.
 * xref:00-sobre-a-traducao.adoc[About this translation]: terminology choices and conventions.
 * xref:00-prefacio.adoc[Preface]
 * xref:01-introducao.adoc[Introduction]: objectives, scope, reference standards, obligation levels

@@ -193,10 +193,10 @@ html[data-lang-mode="both"] aside.toc.sidebar { display: none; }
   html[data-lang-mode="both"] .doc .exampleblock.pair > .content::after { display: none; content: none; }
   html[data-lang-mode="both"] .doc .exampleblock.pair > .content > .pt { order: 2; border-left: 1px solid #E4E6EB; padding-left: 1.25rem; }
   html[data-lang-mode="both"] .doc .exampleblock.pair > .content > .en { order: 1; }
-  html[data-lang-mode="both"] .doc:not(.essay) :is(h1.page, h2, h3, h4, h5, h6):has(> .h-pt) {
+  html[data-lang-mode="both"] .doc:not(.essay):not(.diagrams) :is(h1.page, h2, h3, h4, h5, h6):has(> .h-pt) {
     display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 2.5rem; align-items: start;
   }
-  html[data-lang-mode="both"] .doc:not(.essay) :is(h1.page, h2, h3, h4, h5, h6) > .h-pt {
+  html[data-lang-mode="both"] .doc:not(.essay):not(.diagrams) :is(h1.page, h2, h3, h4, h5, h6) > .h-pt {
     font-size: 1em; font-style: inherit; font-weight: inherit; line-height: inherit; margin: 0; color: #3d4250;
     border-left: 1px solid #E4E6EB; padding-left: 1.25rem;
   }

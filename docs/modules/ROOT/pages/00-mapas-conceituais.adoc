@@ -1,0 +1,260 @@
+= Concept Maps
+:page-title-pt: Mapas conceituais
+:page-role: diagrams
+:page-toclevels: 1
+
+[.lead]
+These diagrams map how the standard is put together, the life of a record that a SIGAD has to support, and the history behind it. Like the Translator's Introduction, they are reading aids of mine, not part of the standard. Each one follows the standard's own wording and numbering, and the references in brackets tell you which requirement or section to read for the detail.
+
+== 1. The standard at a glance
+
+The parts of the standard and what each one covers. Part I explains the records management the software has to serve; Part II says what the software must do.
+
+++++
+<pre class="mermaid">
+mindmap
+  root((e-ARQ Brasil v2))
+    Part I: Records management
+      concepts: record, organic relationship, authenticity
+      archival policy and responsibilities
+      planning and implementing a programme
+      procedures: capture, appraisal, search, security, storage, preservation
+      instruments: classification scheme, retention schedule, manual
+    Part II: functional requirements
+      1 Organisation of records
+      2 Capture
+      3 Appraisal: retention and disposition
+      4 Search, retrieval and presentation
+      5 Creation of documents
+      6 Routing and workflow
+      7 Security
+      8 Preservation
+    Part II: non-functional requirements
+      9 Storage
+      10 Administrative functions
+      11 Compliance with legislation
+      12 Usability
+      13 Interoperability
+      14 Availability
+      15 Performance and scalability
+    Metadata scheme
+      4 entities: document, class, digital component, agent
+      4 families of events
+      about 100 elements
+    Glossary
+    Annex: data model
+</pre>
+++++
+
+== 2. How many requirements, and how strict
+
+Part II has 391 numbered requirements. Each carries an obligation level, signalled by its verb: _must_ (O, mandatory), _it is highly desirable that_ (AD) and _may_ (F, optional). The introduction to Part II names the chapters it considers essential: 1, 2, 3, 7 and 8, plus 5 and 6 when the SIGAD is also used to create documents.
+
+++++
+<pre class="mermaid">
+pie showData
+  title Requirements by obligation level
+  "Mandatory (O)" : 239
+  "Highly desirable (AD)" : 134
+  "Optional (F)" : 18
+</pre>
+++++
+
+[cols="4,1,1,1,1",options="header"]
+|===
+|Chapter |O |AD |F |Total
+
+|1 Organisation of records ★ |31 |7 |3 |41
+|2 Capture ★ |28 |8 |1 |37
+|3 Appraisal: retention and disposition ★ |26 |8 |1 |35
+|4 Search, retrieval and presentation |18 |20 |3 |41
+|5 Creation of documents ☆ |29 |4 |3 |36
+|6 Routing and workflow ☆ |14 |9 |1 |24
+|7 Security ★ |63 |33 |4 |100
+|8 Preservation ★ |10 |7 |1 |18
+|9 Storage |10 |9 |0 |19
+|10 Administrative functions |3 |0 |0 |3
+|11 Compliance with legislation and regulations |3 |0 |0 |3
+|12 Usability |1 |23 |1 |25
+|13 Interoperability |1 |2 |0 |3
+|14 Availability |1 |0 |0 |1
+|15 Performance and scalability |1 |4 |0 |5
+|*Total* |*239* |*134* |*18* |*391*
+|===
+
+★ essential; ☆ essential when the SIGAD creates documents. Chapters 1–8 are the functional requirements and 9–15 the non-functional ones, though seven requirements in chapter 8 are themselves non-functional.
+
+== 3. The life of a record
+
+What a SIGAD does with a record from capture to final disposition, and the life-cycle event (ECV) it must record at each step. Capture follows Part I, section 8.1; retention and disposition follow chapter 3 of Part II. The retention periods and the final disposition come from the class the record is filed in (map 4).
+
+++++
+<pre class="mermaid">
+flowchart TB
+  A["Document created or received&lt;br/&gt;in the course of an activity"] --&gt; B
+  subgraph CAP ["Capture"]
+    B["Registration"] --&gt; C["Classification"] --&gt; D["Indexing"] --&gt; E["Access restrictions"] --&gt; F["Filing"]
+  end
+  F -- "ECV1 Capture" --&gt; G["Current phase&lt;br/&gt;in active use"]
+  R["Access restriction set or changed,&lt;br/&gt;at any point: ECV6, ECV7"] -.- G
+  G -- "current-phase period ends&lt;br/&gt;ECV2 Transfer – Sending&lt;br/&gt;ECV3 Transfer – Receipt" --&gt; H["Intermediate phase&lt;br/&gt;kept for administrative reasons"]
+  G -- "no intermediate period" --&gt; I
+  H -- "intermediate-phase period ends" --&gt; I{"Final disposition&lt;br/&gt;in the retention schedule"}
+  I -- "destruction" --&gt; J["Destruction (3.3)&lt;br/&gt;authorised user confirms,&lt;br/&gt;report, metadata kept&lt;br/&gt;ECV5 Destruction"]
+  I -- "permanent retention" --&gt; K["Transfer to permanent custody&lt;br/&gt;export with metadata (3.2)&lt;br/&gt;ECV4 Transfer to permanent custody – Sending"]
+  K --&gt; L["Archival institution /&lt;br/&gt;trustworthy digital repository (RDC-Arq)"]
+</pre>
+++++
+
+The disposition process itself (3.1.4) is started by an authorised user: the SIGAD finds what has reached its retention period, lists it, allows the period or disposition to be changed if necessary, and acts only on confirmation.
+
+== 4. The classification scheme
+
+The classification scheme is "the central core of any SIGAD" (Part II, chapter 1). Classes form a hierarchy, and the retention and disposition schedule is attached to them: each class carries its own retention periods and final disposition, which every record filed in it inherits. The example is the one given in requirement 1.1.12, from the federal scheme for support activities: documents may not be filed in group 021 itself, only in its subgroups.
+
+++++
+<pre class="mermaid">
+flowchart TB
+  C["Class: GENERAL ADMINISTRATION"] --&gt; SC["Subclass: PERSONNEL"]
+  SC --&gt; G["Group 021 RECRUITMENT AND SELECTION&lt;br/&gt;(not permitted for use)"]
+  G --&gt; S1["Subgroup 021.1 CANDIDATES FOR&lt;br/&gt;PUBLIC OFFICE AND EMPLOYMENT"]
+  G --&gt; S2["Subgroup 021.2&lt;br/&gt;SELECTION EXAMINATIONS"]
+  S1 --&gt; U["Filing units:&lt;br/&gt;case files, dossiers, documents"]
+  S2 --&gt; U
+  M["Each class records (metadata 3.1–3.13):&lt;br/&gt;code and name, subordination,&lt;br/&gt;permission for use, active or inactive,&lt;br/&gt;retention period and counting event&lt;br/&gt;in the current and intermediate phases,&lt;br/&gt;final disposition, associated secrecy"] -.- G
+</pre>
+++++
+
+A class has a life of its own, and each change is a class management event (metadata group 4):
+
+++++
+<pre class="mermaid">
+stateDiagram-v2
+  direction LR
+  [*] --&gt; Active : opening (1.1.3, 1.1.4)
+  Active --&gt; Active : name or code change (1.1.5)&lt;br/&gt;relocation, splitting, merging (1.1.6)
+  Active --&gt; Inactive : deactivation, when no longer used&lt;br/&gt;for classifying (1.1.7)
+  Inactive --&gt; Active : reactivation
+  Inactive --&gt; [*] : abolition (1.1.8), only when&lt;br/&gt;no documents remain in it (1.1.9)
+</pre>
+++++
+
+== 5. The case file and the registry
+
+The Brazilian _processo_ (case file) is formed and managed by the registry through formal procedures, each recorded as a case-file management event (EPROC). The Portuguese names are the ones Brazilian records managers use; see the Translator's Introduction for the background.
+
+++++
+<pre class="mermaid">
+flowchart LR
+  O["EPROC1 Opening&lt;br/&gt;of case file or volume&lt;br/&gt;(abertura, autuação)"] --&gt; P(("Case file&lt;br/&gt;open"))
+  P -- "EPROC2 Closure&lt;br/&gt;(encerramento)" --&gt; C(("Case file&lt;br/&gt;closed"))
+  C -- "EPROC3 Reopening&lt;br/&gt;(reabertura)" --&gt; P
+  P --- W
+  subgraph W ["While the case file is open"]
+    direction TB
+    T["EPROC9 Routing – Sending&lt;br/&gt;EPROC10 Routing – Receipt&lt;br/&gt;(tramitação)"]
+    J1["EPROC4 Joining by annexation, permanent&lt;br/&gt;(juntada por anexação)"]
+    J2["EPROC5 Joining by attachment, temporary&lt;br/&gt;(juntada por apensação)&lt;br/&gt;undone by EPROC6 Detachment (desapensação)"]
+    R1["EPROC7 Removal of documents&lt;br/&gt;(desentranhamento)"]
+    R2["EPROC8 Splitting&lt;br/&gt;(desmembramento)"]
+    T ~~~ J1 ~~~ J2 ~~~ R1 ~~~ R2
+  end
+</pre>
+++++
+
+Chapter 5 of Part II has the requirements for these procedures (5.2–5.4), and chapter 6 those for routing and workflow.
+
+== 6. The metadata scheme at a glance
+
+The metadata scheme has four entities and four families of events. Every event records the agent responsible for it. The figure in brackets is the number of metadata elements in each group. This is the model in the Metadata section, with its bottom box read as the agent: it is printed as a second CLASS box, which is probably a misprint.
+
+++++
+<pre class="mermaid">
+flowchart TB
+  CL["3 Class (13)"] --- PR["Case file / dossier"]
+  CL --- DOC
+  PR --- VOL["Volume"] --- DOC["1 Document (37)"]
+  DOC --- CD["5 Digital component (15)"]
+  ECL["4 Class management events (6)&lt;br/&gt;opening, deactivation, reactivation,&lt;br/&gt;name change, relocation, abolition"] --- CL
+  ECV["2.1 Life-cycle management events (8)&lt;br/&gt;ECV1–ECV7: capture, transfer,&lt;br/&gt;permanent custody, destruction,&lt;br/&gt;access restriction"] --- DOC
+  EPROC["2.2 Case file management events (7)&lt;br/&gt;EPROC1–EPROC10: opening, closure,&lt;br/&gt;joining, detachment, removal,&lt;br/&gt;splitting, routing"] --- PR
+  EPRES["6 Preservation events (7)&lt;br/&gt;EPRES1–EPRES9: compression, decipherment,&lt;br/&gt;signature validation, hash, fixity check,&lt;br/&gt;migration, replication, virus check, validation"] --- CD
+  ECL --- AG["7 Agent (3)"]
+  ECV --- AG
+  EPROC --- AG
+  EPRES --- AG
+  classDef ev fill:#FBF4EA,stroke:#9A5B13
+  class ECL,ECV,EPROC,EPRES ev
+</pre>
+++++
+
+The events follow the PREMIS model: instead of storing a record's history in its own fields, the scheme records each thing that happens to it as a separate event, with a type, a date and time, and an agent.
+
+== 7. A SIGAD and its neighbours
+
+Where records come from, what a SIGAD does to keep them trustworthy, and where they go. Part I is careful to separate a SIGAD from electronic document management (GED) and enterprise content management software, which can store documents without managing them as records.
+
+++++
+<pre class="mermaid">
+flowchart LR
+  subgraph IN ["Sources"]
+    direction TB
+    S1["Business systems"]
+    S2["Email (2.3)"]
+    S3["Batch import (2.2)"]
+    S4["Paper and hybrid records (2.4)"]
+    S5["Documents created&lt;br/&gt;in the SIGAD (5)"]
+    S1 ~~~ S2 ~~~ S3 ~~~ S4 ~~~ S5
+  end
+  subgraph SG ["SIGAD"]
+    direction TB
+    X1["Classification scheme and&lt;br/&gt;retention schedule (1, 3)"]
+    X2["Access control and&lt;br/&gt;secrecy levels (7.2, 7.3)"]
+    X3["Audit trail (7.4)"]
+    X4["Digital signatures and&lt;br/&gt;timestamps (7.5, 7.6)"]
+    X5["Preservation: formats,&lt;br/&gt;fixity, migration (8)"]
+    X1 ~~~ X2 ~~~ X3 ~~~ X4 ~~~ X5
+  end
+  subgraph OUT ["Destinations"]
+    direction TB
+    O1["Other systems, inside or&lt;br/&gt;outside the body: export (3.2),&lt;br/&gt;interoperability (13)"]
+    O2["RDC-Arq trustworthy digital&lt;br/&gt;repository: permanent custody&lt;br/&gt;and long retention"]
+    O3["Non-digital archive: location&lt;br/&gt;and medium tracked (7.10)"]
+    O1 ~~~ O2 ~~~ O3
+  end
+  IN -- "capture (2)" --&gt; SG
+  SG --&gt; OUT
+  GED["GED / ECM software stores documents&lt;br/&gt;but applies no scheme or schedule:&lt;br/&gt;not a SIGAD"] -.- SG
+</pre>
+++++
+
+== 8. Timeline: the standard and its context
+
+The versions of e-ARQ Brasil, the international models it drew on and the Brazilian law around it. See the Translator's Introduction for more. Scroll sideways to follow it.
+
+++++
+<pre class="mermaid">
+timeline
+  section Foundations
+    1991 : Archives Law (Law n. 8.159) creates CONARQ
+    2001 : MoReq, European Commission
+    2002 : DoD 5015.2 standard, USA
+  section Version 1
+    2006 : e-ARQ Brasil version 1, Part I and functionality aspects
+    2007 : CONARQ Resolution n. 25 recommends adoption
+    2008 : MoReq2 : ICA principles and functional requirements
+    2009-11 : metadata scheme added, version 1.1 (Resolution n. 32 of 2010)
+  section Changing context
+    2011 : Access to Information Law (Law n. 12.527) : MoReq2010
+    2015 : RDC-Arq guidelines (Resolution n. 43)
+    2018 : Personal Data Protection Law (Law n. 13.709)
+  section Version 2
+    2019 : technical chamber abolished (Decree n. 9.759)
+    2020 : public consultation
+    2021 : version 2 approved by CONARQ in June
+    2022 : published in May, Resolution n. 50
+    2023 : RDC-Arq guidelines version 2 (Resolution n. 51)
+</pre>
+++++
+
+include::partial$mermaid.adoc[]
