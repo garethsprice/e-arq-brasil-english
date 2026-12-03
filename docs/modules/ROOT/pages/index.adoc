@@ -17,7 +17,8 @@ e-ARQ Brasil is Brazil's national model of requirements for a *SIGAD*: a compute
 
 == Contents
 
-* xref:00-sobre-a-traducao.adoc[About this translation]: terminology choices and conventions. Start here.
+* xref:00-introducao-do-tradutor.adoc[Translator's Introduction]: what the standard is, where it comes from, and the Brazilian law and administration it takes for granted. Start here.
+* xref:00-sobre-a-traducao.adoc[About this translation]: terminology choices and conventions.
 * xref:00-prefacio.adoc[Preface]
 * xref:01-introducao.adoc[Introduction]: objectives, scope, reference standards, obligation levels
 
@@ -43,4 +44,4 @@ e-ARQ Brasil is Brazil's national model of requirements for a *SIGAD*: a compute
 
 == Licence
 
-The original is © 2022 Conselho Nacional de Arquivos and licensed under https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 (CC BY 4.0)], which allows translation and redistribution with attribution. This translation is not made or endorsed by CONARQ or the Arquivo Nacional.
+The original is © 2022 Conselho Nacional de Arquivos and licensed under https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 (CC BY 4.0)], which allows translation and redistribution with attribution. This translation is not made or endorsed by CONARQ or the Arquivo Nacional. The translation is released under the same licence: you may reuse it with credit to CONARQ for the original and to this edition for the translation.

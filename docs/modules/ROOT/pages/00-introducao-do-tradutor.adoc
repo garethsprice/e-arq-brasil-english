@@ -1,0 +1,107 @@
+= Translator's Introduction
+:title-pt: Introdução do tradutor
+:page-role: essay
+:page-toclevels: 1
+
+[.lead]
+_e-ARQ Brasil_ is non-fiction of the most practical kind: a national technical standard. It tells Brazilian public bodies what a computer system must do before it can be trusted to manage their records, and what it must record about every document it holds. It makes most sense when you know two things it takes for granted: the international records-management literature it was built from, and the Brazilian administrative and legal world it was built for. This introduction sketches both.
+
+[NOTE]
+====
+This introduction is mine, written for this English edition in December 2026. It is not part of the standard. Where it relies on the standard's own account of itself, mostly its Preface and Introduction, it says so. Where it relies on CONARQ resolutions or Arquivo Nacional publications, it names them.
+====
+
+== What kind of document this is
+
+It is not an essay or a book to be read from start to finish. It is a reference specification, closer to an ISO standard or a procurement checklist than to anything with an argument or a narrator. There is no author's voice beyond the Preface, which is signed by the president of the technical chamber that wrote it. Most of its pages are lists: numbered requirements, metadata element tables and glossary entries.
+
+It has three main parts, plus the apparatus around them:
+
+* *Part I, Records management*, is the only continuous prose. It sets out the concepts a SIGAD rests on (what a record is, what makes it authentic and reliable), and the records management programme a body must have in place before any software can help: an archival policy, assigned responsibilities, a classification scheme and a retention and disposition schedule.
+* *Part II, the requirements*, is the core. It contains roughly four hundred numbered requirements, grouped by function: organising records, capture, appraisal, search, creation of documents, workflow, security and preservation, followed by non-functional requirements such as storage, usability, interoperability and performance.
+* *The metadata scheme* defines about a hundred metadata elements for documents, classes, digital components, agents and four families of events, one table per element.
+* The *Glossary* defines the terms, the *Annex* gives an entity-relationship model for the database, and the *References* list the sources.
+
+The requirements have legal-sounding verbs on purpose. Every requirement carries an obligation level, and the wording signals it: _tem que_ (must) for mandatory, _é altamente desejável que_ (it is highly desirable that) for highly desirable, _pode_ (may) for optional. The Introduction explains the levels. The translation keeps that mapping fixed throughout, so that the English can be used in the same way as the Portuguese: as a checklist against which a system can be assessed.
+
+Being non-fiction changes what a translation has to do. There is no style to recreate and no wordplay to carry across. What matters is that every requirement says exactly what the Portuguese says, with the same strength, and that the technical terms line up with the ones English-speaking records managers already use. That is why the translation leans on ISO 15489, MoReq, ICA-Req and InterPARES for its vocabulary, and why identifiers such as requirement numbers, metadata labels and event codes are left untouched.
+
+== Who wrote it
+
+e-ARQ Brasil is published by the _Conselho Nacional de Arquivos_ (CONARQ), the National Archives Council. CONARQ was created by the Archives Law, Law n. 8.159 of 8 January 1991. It sets national archival policy and is the central body of the _Sistema Nacional de Arquivos_ (SINAR), the National Archives System, which joins the Arquivo Nacional (the National Archives of Brazil) with the archives of the three branches of government and of the states and municipalities. CONARQ works through resolutions and through technical chambers of specialists.
+
+The standard was written by one of those chambers, the _Câmara Técnica de Documentos Eletrônicos_ (CTDE), the Technical Chamber on Electronic Documents. The chamber was abolished in April 2019, along with many other federal collegiate bodies, by Decree n. 9.759, while the revision was still under way. The Preface notes this in a footnote, and its signatory, Claudia Lacombe Rocha of the Arquivo Nacional, signs as the chamber's president "(2004–2019)". The work was finished by a smaller consultative technical chamber (_Câmara Técnica Consultiva_), which Rocha coordinated. The credits page lists its members, from the Arquivo Nacional, the Federal University of the State of Rio de Janeiro, the federal data-processing service Serpro and the National Nuclear Energy Commission, and invited specialists from the Arquivo Nacional, the Fluminense Federal University and the Chamber of Deputies.
+
+The same page thanks three people for advice given by email: the Brazilian archival scholar Ana Maria Camargo; Luciana Duranti, director of the InterPARES research project on the authenticity of digital records; and Kenneth Thibodeau, long the head of electronic records programmes at the US National Archives and Records Administration. The last two tell you where the standard's ideas about authenticity and preservation come from.
+
+== A short history
+
+* *2006.* The first version is published: Part I and the "Functionality aspects".
+* *2007.* CONARQ Resolution n. 25, of 27 April 2007, recommends that SINAR's bodies and entities adopt e-ARQ Brasil. "Recommend" is the operative word: the resolution makes it the reference model, not a legal obligation in itself.
+* *2009–2011.* A metadata scheme is added. CONARQ Resolution n. 32 of 2010 inserts it into Part II, and the result is published as version 1.1.
+* *2017–2020.* The CTDE revises the model, drawing on the newer international standards, on Brazilian legislation passed since 2006, and on its members' experience of SIGAD projects at Unicamp, the Chamber of Deputies and DATAPREV, the social-security data-processing company. Members also evaluated two systems developed for the Office of the Attorney General of the Union and the Federal Regional Court of the 2nd Region against the requirements. A public consultation follows in 2020.
+* *2021–2022.* CONARQ adopts version 2 in June 2021, according to its title page. It is published in May 2022, and CONARQ Resolution n. 50 of 2022 makes it official, revoking Resolution n. 32.
+
+The Preface lists the main changes in version 2. The requirements are split into functional and non-functional. A new section, "Creation of documents", gathers everything about creating documents inside the system. A section on "registered signatures" (user name and password) is added under security. The metadata scheme is rebuilt around events, on the PREMIS model. Terminology is tightened, notably the difference between the _organic relationship_ of a single record to the others from the same action, and the _organicity_ of an archive as a whole.
+
+== Where it sits internationally
+
+The Introduction is candid about its sources. The first version was based on MoReq, the European Commission's _Model Requirements for the Management of Electronic Records_ (2001), with the US Department of Defense standard DoD 5015.2 and the UK Public Record Office's functional requirements as further references. Version 2 draws on MoReq2 (2008) and MoReq2010, on the International Council on Archives' _Principles and Functional Requirements for Records in Electronic Office Environments_ (2008, known as ICA-Req, later the basis of ISO 16175), and on PREMIS for preservation metadata.
+
+Its theory comes from two other places. ISO 15489, the international records management standard, supplies the programme in Part I; several chapters say they used it as their base text. Archival diplomatics, as renewed by Duranti and the InterPARES project, supplies the definitions of record, documentary form, reliability and authenticity, and the idea that a record's authenticity must be presumed from evidence of how it was created and kept.
+
+Why not simply adopt MoReq? The Introduction answers directly: Brazil needed concepts and procedures that fit its own legislation and its "administrative and archival tradition, which differs in many respects" from the European one. Most of what follows is about that tradition.
+
+== Brazilian context: what the standard takes for granted
+
+=== The _processo_ and the registry
+
+The biggest difference from English-language standards is the _processo_. In Brazilian public administration a _processo_ is not just a file. It is a formally constituted administrative case file. A registry unit (the _protocolo_) "forms" it (_autuação_), giving it a registry number, a cover and numbered pages. It then routes it (_tramitação_) from unit to unit, and every later act on it is itself a formal procedure: documents are joined to it (_juntada_), case files are annexed permanently (_anexação_) or attached temporarily (_apensação_) and later detached (_desapensação_), documents are removed (_desentranhamento_) or split off (_desmembramento_), and the file is eventually closed and may be reopened (_desarquivamento_).
+
+These procedures are governed for the federal government by interministerial rules on registry activities, which the metadata section cites. They explain why e-ARQ has a whole section of requirements on managing case files, why "case file/dossier" appears on almost every page, and why the metadata scheme has a separate family of case-file management events. In this translation _processo_ is "case file", and the first appearance of the key procedures is glossed with the Portuguese term.
+
+=== The law around the records
+
+Several laws are assumed throughout:
+
+* the *Archives Law* (Law n. 8.159, 1991), which defines public archives, creates CONARQ and SINAR, and allows public records to be destroyed only with the authorisation of the competent public archival institution;
+* the *Access to Information Law* (LAI, Law n. 12.527, 2011), which makes access the rule and secrecy the exception, with three secrecy classification levels: _reservado_ (up to 5 years), _secreto_ (up to 15) and _ultrassecreto_ (up to 25). This is why Part II has detailed requirements on classifying, declassifying and redacting information, and why unclassified information is called _ostensiva_;
+* the *General Personal Data Protection Law* (LGPD, Law n. 13.709, 2018), behind the requirements on personal information;
+* the *Brazilian Public Key Infrastructure* (ICP-Brasil), which issues the digital certificates that give electronic signatures legal effect, and behind it the accredited timestamp authorities.
+
+=== Classification and retention
+
+Every requirement on organising, appraising and destroying records assumes two instruments: a classification scheme (_plano_ or _código de classificação_) and a retention and disposition schedule (_tabela de temporalidade e destinação_). In the federal administration, CONARQ and the Arquivo Nacional publish a common scheme and schedule for "support activities" (_atividades-meio_) such as personnel and procurement, and each body adds its own for its "core activities" (_atividades-fim_). The schedule assigns each class a retention period in the current and intermediate phases and a final disposition, either destruction or transfer to an archival institution for permanent custody. Destruction itself is a formal procedure: a destruction list approved by the competent archival institution, a public notice, and a destruction certificate.
+
+This is the "theory of the three ages" (current, intermediate, permanent) that Part I describes, and it is why the SIGAD's job ends where permanent custody begins.
+
+=== SIGAD, RDC-Arq and the systems people actually use
+
+A SIGAD manages records while they are active and semi-active. Records kept permanently are meant to pass to a _repositório arquivístico digital confiável_ (RDC-Arq), a trustworthy digital archival repository, governed by separate CONARQ guidelines (Resolution n. 43 of 2015, revised in a second version by Resolution n. 51 of 2023). e-ARQ asks that the two interoperate. Part I also distinguishes a SIGAD from electronic document management (GED) or enterprise content management (ECM) software: those can store documents, but they do not manage them as records under a classification scheme and retention schedule.
+
+That distinction has real consequences. Much of the federal government now runs on SEI, the _Sistema Eletrônico de Informações_, an electronic case-file system developed by the Federal Regional Court of the 4th Region and distributed free to public bodies. An Arquivo Nacional analysis concluded that SEI cannot be considered a SIGAD because it does not meet e-ARQ Brasil's minimum mandatory requirements. The Arquivo Nacional has since been developing SIGAD.BR, a SIGAD meant to work alongside SEI. Much of the Brazilian literature on e-ARQ is about this gap between the standard and the systems in use.
+
+== Reading tips
+
+* *Start with the Introduction's section on obligation levels.* It is short and explains how the requirements are worded and graded.
+* *Read Part II as a checklist, not as prose.* Each requirement is self-contained and numbered. The italic notes under many requirements, set in italics as in the original, explain, qualify or give examples of the requirement above them.
+* *Follow the cross-references.* Metadata tables point to the requirements that need each element, and requirements point back. The numbering is the same in both languages.
+* *Watch the verbs.* "Must", "it is highly desirable that" and "may" are the obligation levels. "Should" translates _deve_ in explanatory text.
+* *The page tags* match the printed page numbers of the 2022 PDF, so you can cite the original.
+* *The Portuguese is authoritative.* Where something matters, check the right-hand column.
+
+== Further reading
+
+In English:
+
+* ISO 15489-1:2016, _Information and documentation – Records management – Part 1: Concepts and principles_.
+* ISO 16175-1:2020, _Information and documentation – Processes and functional requirements for software for managing records_, the successor to ICA-Req.
+* DLM Forum, _MoReq2010: Modular Requirements for Records Systems_ (2011).
+* PREMIS Editorial Committee, _PREMIS Data Dictionary for Preservation Metadata_, version 3.0 (2015).
+* Luciana Duranti, _Diplomatics: New Uses for an Old Science_ (1998), and the publications of the InterPARES project.
+
+In Portuguese:
+
+* Margareth da Silva and Claudia Lacombe Rocha, on the revision of e-ARQ Brasil's requirements and metadata, in _Officina_ (Associação de Arquivistas de São Paulo, 2022). Both authors worked on version 2. The article has an English abstract.
+* Arquivo Nacional, _Dicionário brasileiro de terminologia arquivística_ (2005), the source of many of the Glossary's definitions.
+* The CONARQ resolutions cited above, on the https://www.gov.br/conarq/pt-br/legislacao-arquivistica/resolucoes-do-conarq[CONARQ website].

@@ -1,4 +1,5 @@
 * xref:index.adoc[Home]
+* xref:00-introducao-do-tradutor.adoc[Translator's Introduction]
 * xref:00-sobre-a-traducao.adoc[About this translation]
 * xref:00-prefacio.adoc[Preface]
 * xref:01-introducao.adoc[Introduction]

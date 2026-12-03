@@ -43,3 +43,7 @@ Nacional, 2022. ISBN 978-85-7009-007-2. Licensed under
 Changes: the Portuguese text is transcribed into Markdown, translated into English, and laid out side by side;
 the diagrams are redrawn in Mermaid. This translation is unofficial and is not made or endorsed by CONARQ or the
 Arquivo Nacional. Only the Portuguese text is authoritative.
+
+This repository (the translation, the transcription, the translator's introduction and the build scripts) is
+released under the same licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see `LICENSE`.
+When you reuse it, credit both CONARQ for the original and this repository for the translation.
