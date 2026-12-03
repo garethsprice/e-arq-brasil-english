@@ -1,10 +1,8 @@
 site:
   title: e-ARQ Brasil (English)
-  url: http://localhost:8420
+  url: https://garethsprice.github.io/e-arq-brasil-english
   start_page: ROOT::index.adoc
-  robots: |
-    User-agent: *
-    Disallow: /
+  robots: allow
 
 content:
   sources:

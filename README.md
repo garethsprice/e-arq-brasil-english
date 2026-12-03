@@ -1,5 +1,7 @@
 # e-ARQ Brasil in English
 
+Read it online: https://garethsprice.github.io/e-arq-brasil-english/ (published from `main` by `.github/workflows/pages.yml`).
+
 Unofficial English translation of CONARQ, *e-ARQ Brasil: Modelo de Requisitos para Sistemas Informatizados de
 Gestão Arquivística de Documentos*, version 2 (2022), set side by side with the Portuguese. The source is
 licensed CC BY 4.0 (`source/e-ARQ-Brasil-v2-2022.pdf`).
